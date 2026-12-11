@@ -1,0 +1,669 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 9: nine event admission investigations, seven date-scoped accepted claims (two event identities) and seven deferred event targets. No calendar scheduling or coordinates changed.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "surbitonFarmersMarket",
+      "date": "2027-01-16",
+      "location": "Maple Road, Surbiton KT6 4AW",
+      "url": "https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General visitor admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Town Centre Partnership lists cost free for 16 January 2027 at Maple Road; operator confirms recurring market identity. No standing tariff established for subsequent months."
+      },
+      "observations": [
+        {
+          "url": "https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "town centre partnership dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "16 January 2027, 9–1, Maple Road KT6 4AW, explicitly free.",
+          "locator": "Details; Cost; Venue"
+        },
+        {
+          "url": "https://www.surbitonfarmersmarket.co.uk/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Third Saturday monthly at Maple Road, stall fees benefit charities; no public admission tariff stated.",
+          "locator": "Homepage"
+        },
+        {
+          "url": "https://thegoodlifesurbiton.co.uk/event/surbiton-farmers-market-8/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "21 November 2026 at Maple Road, cost free; historical edition only.",
+          "locator": "Details"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.surbitonfarmersmarket.co.uk/",
+        "https://thegoodlifesurbiton.co.uk/event/surbiton-farmers-market-8/"
+      ],
+      "decision": "Accept dated free entry only; retain remaining months unknown."
+    },
+    {
+      "eventId": "kewOrchidsAfterHours",
+      "date": "2027-02-12",
+      "location": "Princess of Wales Conservatory, Kew Gardens; entry via Jodrell Gate",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult early-bird admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "18+; early-bird availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Kew member early-bird admission",
+            "audience": "member",
+            "purpose": "admission",
+            "session": "18+; early-bird availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1600
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+        "notes": "Advertised early-bird prices for six specified February 2027 evenings; no standard tariff or cutoff verified. Adults only, no daytime garden entry. Food and drink separate. Booking interface did not expose selected ticket totals; mandatory fees unknown."
+      },
+      "observations": [
+        {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator event page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12–13, 19–20, 26–27 February 2027; £20 adult early bird, £16 member early bird, 18+ only; separate evening event; optional food and drinks.",
+          "locator": "Dates; Prices; Important information"
+        },
+        {
+          "url": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary booking interface",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same six dates, venue and adult-only event; ticket amounts unavailable in retrieved JavaScript-dependent selection table.",
+          "locator": "Select your ticket"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/"
+      ],
+      "decision": "Accept published date-scoped promotional prices, not guaranteed current totals."
+    },
+    {
+      "eventId": "kewOrchidsAfterHours",
+      "date": "2027-02-13",
+      "location": "Princess of Wales Conservatory, Kew Gardens; entry via Jodrell Gate",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult early-bird admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "18+; early-bird availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Kew member early-bird admission",
+            "audience": "member",
+            "purpose": "admission",
+            "session": "18+; early-bird availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1600
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+        "notes": "Advertised early-bird prices for six specified February 2027 evenings; no standard tariff or cutoff verified. Adults only, no daytime garden entry. Food and drink separate. Booking interface did not expose selected ticket totals; mandatory fees unknown."
+      },
+      "observations": [
+        {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator event page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12–13, 19–20, 26–27 February 2027; £20 adult early bird, £16 member early bird, 18+ only; separate evening event; optional food and drinks.",
+          "locator": "Dates; Prices; Important information"
+        },
+        {
+          "url": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary booking interface",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same six dates, venue and adult-only event; ticket amounts unavailable in retrieved JavaScript-dependent selection table.",
+          "locator": "Select your ticket"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/"
+      ],
+      "decision": "Accept published date-scoped promotional prices, not guaranteed current totals."
+    },
+    {
+      "eventId": "kewOrchidsAfterHours",
+      "date": "2027-02-19",
+      "location": "Princess of Wales Conservatory, Kew Gardens; entry via Jodrell Gate",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult early-bird admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "18+; early-bird availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Kew member early-bird admission",
+            "audience": "member",
+            "purpose": "admission",
+            "session": "18+; early-bird availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1600
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+        "notes": "Advertised early-bird prices for six specified February 2027 evenings; no standard tariff or cutoff verified. Adults only, no daytime garden entry. Food and drink separate. Booking interface did not expose selected ticket totals; mandatory fees unknown."
+      },
+      "observations": [
+        {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator event page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12–13, 19–20, 26–27 February 2027; £20 adult early bird, £16 member early bird, 18+ only; separate evening event; optional food and drinks.",
+          "locator": "Dates; Prices; Important information"
+        },
+        {
+          "url": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary booking interface",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same six dates, venue and adult-only event; ticket amounts unavailable in retrieved JavaScript-dependent selection table.",
+          "locator": "Select your ticket"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/"
+      ],
+      "decision": "Accept published date-scoped promotional prices, not guaranteed current totals."
+    },
+    {
+      "eventId": "kewOrchidsAfterHours",
+      "date": "2027-02-20",
+      "location": "Princess of Wales Conservatory, Kew Gardens; entry via Jodrell Gate",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult early-bird admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "18+; early-bird availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Kew member early-bird admission",
+            "audience": "member",
+            "purpose": "admission",
+            "session": "18+; early-bird availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1600
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+        "notes": "Advertised early-bird prices for six specified February 2027 evenings; no standard tariff or cutoff verified. Adults only, no daytime garden entry. Food and drink separate. Booking interface did not expose selected ticket totals; mandatory fees unknown."
+      },
+      "observations": [
+        {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator event page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12–13, 19–20, 26–27 February 2027; £20 adult early bird, £16 member early bird, 18+ only; separate evening event; optional food and drinks.",
+          "locator": "Dates; Prices; Important information"
+        },
+        {
+          "url": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary booking interface",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same six dates, venue and adult-only event; ticket amounts unavailable in retrieved JavaScript-dependent selection table.",
+          "locator": "Select your ticket"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/"
+      ],
+      "decision": "Accept published date-scoped promotional prices, not guaranteed current totals."
+    },
+    {
+      "eventId": "kewOrchidsAfterHours",
+      "date": "2027-02-26",
+      "location": "Princess of Wales Conservatory, Kew Gardens; entry via Jodrell Gate",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult early-bird admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "18+; early-bird availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Kew member early-bird admission",
+            "audience": "member",
+            "purpose": "admission",
+            "session": "18+; early-bird availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1600
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+        "notes": "Advertised early-bird prices for six specified February 2027 evenings; no standard tariff or cutoff verified. Adults only, no daytime garden entry. Food and drink separate. Booking interface did not expose selected ticket totals; mandatory fees unknown."
+      },
+      "observations": [
+        {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator event page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12–13, 19–20, 26–27 February 2027; £20 adult early bird, £16 member early bird, 18+ only; separate evening event; optional food and drinks.",
+          "locator": "Dates; Prices; Important information"
+        },
+        {
+          "url": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary booking interface",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same six dates, venue and adult-only event; ticket amounts unavailable in retrieved JavaScript-dependent selection table.",
+          "locator": "Select your ticket"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/"
+      ],
+      "decision": "Accept published date-scoped promotional prices, not guaranteed current totals."
+    },
+    {
+      "eventId": "kewOrchidsAfterHours",
+      "date": "2027-02-27",
+      "location": "Princess of Wales Conservatory, Kew Gardens; entry via Jodrell Gate",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult early-bird admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "18+; early-bird availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Kew member early-bird admission",
+            "audience": "member",
+            "purpose": "admission",
+            "session": "18+; early-bird availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1600
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+        "notes": "Advertised early-bird prices for six specified February 2027 evenings; no standard tariff or cutoff verified. Adults only, no daytime garden entry. Food and drink separate. Booking interface did not expose selected ticket totals; mandatory fees unknown."
+      },
+      "observations": [
+        {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator event page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12–13, 19–20, 26–27 February 2027; £20 adult early bird, £16 member early bird, 18+ only; separate evening event; optional food and drinks.",
+          "locator": "Dates; Prices; Important information"
+        },
+        {
+          "url": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary booking interface",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same six dates, venue and adult-only event; ticket amounts unavailable in retrieved JavaScript-dependent selection table.",
+          "locator": "Select your ticket"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/"
+      ],
+      "decision": "Accept published date-scoped promotional prices, not guaranteed current totals."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "kewOrchids",
+      "location": "Princess of Wales Conservatory, Kew Gardens, Richmond",
+      "missingOccurrencesAtCheckpoint": 37,
+      "reason": "Required garden admission established but published general ticket prices only cover September–January, and booking interface did not expose February/March adult tariff. No production price claim.",
+      "observations": [
+        {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "6 February–14 March 2027; garden entry required, timed reservation mandatory; public event page says daily from 10.30.",
+          "locator": "Dates; Prices"
+        },
+        {
+          "url": "https://www.kew.org/kew-gardens/visit-kew-gardens/tickets?src=BuyTicketsTwo",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary tariff",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Adult peak prices cover 2 September–31 October; off-peak prices cover 1 November–31 January; no February/March adult price shown.",
+          "locator": "Adult"
+        },
+        {
+          "url": "https://shop.kew.org/tickets/event/orchid-festival-garden-entry-amazon-2027/booking/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary booking interface",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Mandatory garden ticket; free orchid slot with reservation; daily from 11am (differs from event page); no ticket amounts rendered.",
+          "locator": "Overview; Select your ticket"
+        }
+      ]
+    },
+    {
+      "eventId": "calthorpeFleaMarket",
+      "location": "Calthorpe Community Garden, 258–274 Gray's Inn Road, London WC1X 8LH",
+      "missingOccurrencesAtCheckpoint": 12,
+      "reason": "£15 is seller pitch cost, not visitor admission; no visitor tariff verified.",
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/calthorpes-flea-market-tickets-2001876093284?aff=ebdssbdestsearch&dsrp_sid=33cddca3-431e-4920-8207-6dd3e7c059f1",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "organiser booking listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Every third Sunday at 258–274 Grays Inn Road; £15 explicitly buys seller pitch.",
+          "locator": "Overview; Location"
+        },
+        {
+          "url": "https://www.calthorpecommunitygarden.org.uk/events",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue programme",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Flea markets mentioned in overview, free entry text relates to other events; no specific ordinary flea visitor tariff established.",
+          "locator": "Events"
+        }
+      ]
+    },
+    {
+      "eventId": "chingfordSaturdayMarket",
+      "location": "Station Road, Chingford, London E4",
+      "missingOccurrencesAtCheckpoint": 12,
+      "reason": "December 2026 free listing not a standing 2027 tariff; trading hours differ.",
+      "observations": [
+        {
+          "url": "https://walthamstowsundaysocial.com/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Second Saturday, Station Road E4, 9–5; no admission price.",
+          "locator": "Chingford Saturday Market"
+        },
+        {
+          "url": "https://www.askgreaterlondon.co.uk/events/858140",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12 December 2026, 10–3, free entry, Station Road E4 7BJ.",
+          "locator": "At a glance"
+        }
+      ]
+    },
+    {
+      "eventId": "decorativeFair",
+      "location": "Evolution London, Battersea Park, London SW11 4NJ",
+      "missingOccurrencesAtCheckpoint": 12,
+      "reason": "Published 2027 tariff is explicitly January only; no inference for May/September editions.",
+      "observations": [
+        {
+          "url": "https://decorativefair.com/plan-your-visit/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Winter Fair 19 January £20, 20–24 January £10, free after 4pm. May 11–16 and September 28–October 3 dates listed separately without tariffs.",
+          "locator": "Admission & Tickets; Our other fairs"
+        }
+      ]
+    },
+    {
+      "eventId": "goldsmithsFair",
+      "location": "Goldsmiths' Hall, City of London",
+      "missingOccurrencesAtCheckpoint": 12,
+      "reason": "2026 visitor tariffs and 2027 exhibitor dates do not establish 2027 general admission price.",
+      "observations": [
+        {
+          "url": "https://www.goldsmithsfair.co.uk/plan-your-visit/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2026 visitor page £30 early run of show, £35 later, £40 door run of show, £35 single day door.",
+          "locator": "Tickets"
+        },
+        {
+          "url": "https://www.goldsmithsfair.co.uk/apply/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2027 dates 21–26 September and 28 September–3 October, exhibitor applications; no visitor tariff.",
+          "locator": "Dates; Application criteria"
+        }
+      ]
+    },
+    {
+      "eventId": "southWoodfordMarket",
+      "location": "George Lane, South Woodford, London E18 1AY",
+      "missingOccurrencesAtCheckpoint": 12,
+      "reason": "No explicit visitor price; hours differ between operator and society.",
+      "observations": [
+        {
+          "url": "https://sowosoc.org/get-involved/collaborations/monthly-market/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "local society",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "George Lane third Sunday 11–4, no visitor tariff.",
+          "locator": "Where and when"
+        },
+        {
+          "url": "https://www.aceeventsltd.co.uk/our-markets",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "George Lane E18 1AY third Sunday 10–4, no visitor tariff.",
+          "locator": "South Woodford Market"
+        }
+      ]
+    },
+    {
+      "eventId": "westGreenMarket",
+      "location": "Harris Primary School Playground, West Green Road, Tottenham, London N15 3QR",
+      "missingOccurrencesAtCheckpoint": 12,
+      "reason": "2026 dated free entry not a standing tariff; secondary address/postcode differs.",
+      "observations": [
+        {
+          "url": "https://westgreenmarket.com/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "First Saturday monthly, Harris Primary School Playground, West Green Road N15 3QR; no visitor tariff.",
+          "locator": "Who's trading; Address"
+        },
+        {
+          "url": "https://askgreaterlondon.co.uk/events/714949",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "5 December 2026 free entry, Harris Primary Academy Philip Lane N15 4AB.",
+          "locator": "At a glance"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48843187126,
+    "sourceArtifact": 16554198375,
+    "zipSha256": "d847e646caf0133c3bba8565d0ebfde9c1f3f62231ef85212268f04d35743807",
+    "priorityJsonSha256": "c4e4e3a73d05893e5f0a5bdfeb32bd44669662dc5d0d81a1d67ba14f45342406",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20795,
+    "estimatedAdditionalAdmissionOccurrences": 7,
+    "estimatedAdmissionAfter": 20802,
+    "notes": "Independent of pending PR610 (+48 projected). Surbiton only January covered; other dates remain unknown."
+  }
+}
