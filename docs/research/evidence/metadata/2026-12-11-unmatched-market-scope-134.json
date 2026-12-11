@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only next eight targets outside exact normalized GLA name matches in original priority ordering. Both original CI artifacts re-downloaded and ZIP/JSON SHA-256 values independently recomputed. Targeted case-insensitive GLA name scan for horniman|hoxton|islington|upper street|balham|blackheath|ealing|highbury|kensington|phillimore. Five plausible name leads, three no distinct match. Direct page text retrieved for all eight targets; stale Ealing producer-page search excerpt distinguished from direct retrieval. No geometry or production claims promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "hornimanMarket",
+      "location": "Horniman Museum, 100 London Road, Forest Hill, SE23 3PQ",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        183
+      ],
+      "observations": [
+        {
+          "url": "https://www.horniman.ac.uk/event/horniman-market/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekly Sunday market is specifically on the Bandstand Terrace within the gardens; the December Christmas edition is listed separately.",
+          "locator": "Market overview; Christmas Special"
+        },
+        {
+          "url": "https://www.horniman.ac.uk/event/horniman-market/",
+          "consultedOn": "2026-12-11",
+          "field": "admission review",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Ordinary market listed as free, drop in.",
+          "locator": "Event admission label"
+        }
+      ],
+      "reason": "GLA Hornimans is a plausible alias; museum building or garden centroid is not a verified Bandstand Terrace point."
+    },
+    {
+      "eventId": "hoxtonStreetMarket",
+      "location": "Hoxton Street, London N1",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        235
+      ],
+      "observations": [
+        {
+          "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Full Saturday market on Hoxton Street off Old Street, 09:00–16:00; council describes renewed stalls. Markets Service office is separately located on Ridley Road.",
+          "locator": "Location; Opening times; Markets Service"
+        }
+      ],
+      "reason": "GLA object 235 is the Saturday market lead. Object 139 is weekday trading and must not be silently substituted. Current footprint and source-point licence unresolved."
+    },
+    {
+      "eventId": "islingtonSquareSaturdayMarket",
+      "location": "The Boulevard, 116 Upper Street, London N1 1AB",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.islingtonsquare.com/market-in-islington",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday Urban Food Fest market is on the Boulevard in front of Megan's and Arlo & Jacob; body lists N1 1QP while general contact lists N1 1AB.",
+          "locator": "Saturday Market; What's going on; Contact"
+        },
+        {
+          "url": "https://www.islingtonsquare.com/all-events/saturday-market",
+          "consultedOn": "2026-12-11",
+          "field": "schedule and admission review",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12 December 2026 event address is N1 1AB; event header gives 11:00–12:00, while standing description gives 11:00–17:00 and explicit free entry.",
+          "locator": "Dated event header; description"
+        }
+      ],
+      "reason": "No distinct matching feature in targeted GLA scan; Islington Farmers' Market object 111 is a separate Chapel Market series. Reconcile postcode and event header discrepancy; dated free entry not automatically a verified 2027 value."
+    },
+    {
+      "eventId": "lfmBalham",
+      "location": "Henry Cavendish Primary School, Hydethorpe Road, SW12 0JA",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        131
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/balham/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday market at Henry Cavendish Primary School, Hydethorpe Road SW12 0JA, 09:00–13:00.",
+          "locator": "Address; weekly hours"
+        },
+        {
+          "url": "https://www.lfm.org.uk/markets/balham/",
+          "consultedOn": "2026-12-11",
+          "field": "2026 schedule review",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Extra Tuesday 22 December market 09:00–12:00 for Christmas shopping and orders.",
+          "locator": "Extra pre-Christmas market date"
+        }
+      ],
+      "reason": "Balham Farmers Market object 131 plausible alias; school building point alone does not establish market footprint. Seasonal exception is not standing 2027 recurrence."
+    },
+    {
+      "eventId": "lfmBlackheath",
+      "location": "Blackheath Station car park, SE3 9LA",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        42
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/blackheath/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday market in Blackheath station car park SE3 9LA, 10:00–14:00.",
+          "locator": "Address; weekly hours"
+        },
+        {
+          "url": "https://www.lfm.org.uk/markets/blackheath/",
+          "consultedOn": "2026-12-11",
+          "field": "2026 schedule review",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Extra Wednesday 23 December market 10:00–13:00.",
+          "locator": "Extra pre-Christmas market date"
+        }
+      ],
+      "reason": "Blackheath Farmers Market object 42 plausible alias; use car park trading area, not station building; independently reusable point not confirmed."
+    },
+    {
+      "eventId": "lfmEaling",
+      "location": "Leeland Road, W13 9HH",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        13
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/ealing/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market page explicitly announces return to Leeland Road; Saturday 09:00–13:00.",
+          "locator": "Return notice; Opening times"
+        },
+        {
+          "url": "https://www.lfm.org.uk/markets-home/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Current directory lists Leeland Road W13 9HH.",
+          "locator": "Ealing directory entry"
+        },
+        {
+          "url": "https://www.lfm.org.uk/producers/unholy-health/",
+          "consultedOn": "2026-12-11",
+          "field": "venue history",
+          "sourceRole": "primary operator producer page",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed excerpt still lists The Avenue W13 8PH as new location; page not directly retrieved in this review.",
+          "locator": "Indexed producer page"
+        }
+      ],
+      "reason": "Ealing Farmers' Market object 13 plausible alias; current return notice supports Leeland Road over possibly stale alternative; historical GLA point still needs independent point validation."
+    },
+    {
+      "eventId": "lfmHighburyFields",
+      "location": "Highbury Crescent, N5 1RR",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/highbury-fields/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekly Sunday market at Highbury Crescent N5 1RR began on 26 July 2026, 10:00–14:00.",
+          "locator": "Address; Established; Opening times"
+        }
+      ],
+      "reason": "No distinct GLA feature in targeted scan; launch in 2026 means historic source coverage cannot be presumed. No proprietary location reference copied; park centroid inappropriate."
+    },
+    {
+      "eventId": "lfmHighStreetKensington",
+      "location": "Phillimore Walk, W8 7RX",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/high-street-kensington/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday market on Phillimore Walk W8 7RX, close to town hall and Hornton Street junction, established September 2020.",
+          "locator": "Address; Other info; Established"
+        }
+      ],
+      "reason": "No distinct feature in targeted scan; South Kensington market objects 41 and 60 are separate venues. Licensed market reference point unresolved."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 408,
+    "aliasLeadTargets": 5,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates. Resolve source point currency and licence; compare observed admission and seasonal schedule evidence with catalogue separately."
+  }
+}
