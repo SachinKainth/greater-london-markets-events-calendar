@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 19: six outstanding admission targets; four dated admission claims and four deferred identities. No schedule changes.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "listedPropertyShow",
+      "date": "2027-02-05",
+      "location": "West Hall, Olympia, Blythe Road, London W14 0JQ",
+      "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Advertised public admission from £25",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "from",
+              "minPence": 2500
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Venue dates and advertised starting tariff, not a guaranteed day-specific price or fee-inclusive total. Organiser advertises two complimentary tickets for joining the club; membership requirement means not unrestricted free admission. Free consultations are not general entry."
+      },
+      "observations": [
+        {
+          "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Public show 5–6 February 2027, West Hall, ticket price from £25.",
+          "locator": "Lines 64–102"
+        },
+        {
+          "url": "https://www.lpoc.co.uk/the-listed-property-show-london/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Two complimentary tickets conditional on joining the club; free expert consultations distinct from admission. No general price in retrieved text.",
+          "locator": "Lines 120–136"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.lpoc.co.uk/the-listed-property-show-london/"
+      ],
+      "decision": "Accept published edition price within evidence scope; preserve unknown total."
+    },
+    {
+      "eventId": "listedPropertyShow",
+      "date": "2027-02-06",
+      "location": "West Hall, Olympia, Blythe Road, London W14 0JQ",
+      "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Advertised public admission from £25",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "from",
+              "minPence": 2500
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Venue dates and advertised starting tariff, not a guaranteed day-specific price or fee-inclusive total. Organiser advertises two complimentary tickets for joining the club; membership requirement means not unrestricted free admission. Free consultations are not general entry."
+      },
+      "observations": [
+        {
+          "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Public show 5–6 February 2027, West Hall, ticket price from £25.",
+          "locator": "Lines 64–102"
+        },
+        {
+          "url": "https://www.lpoc.co.uk/the-listed-property-show-london/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Two complimentary tickets conditional on joining the club; free expert consultations distinct from admission. No general price in retrieved text.",
+          "locator": "Lines 120–136"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.lpoc.co.uk/the-listed-property-show-london/"
+      ],
+      "decision": "Accept published edition price within evidence scope; preserve unknown total."
+    },
+    {
+      "eventId": "londonFilmComicCon",
+      "date": "2027-08-14",
+      "location": "Olympia London, Hammersmith Road, London",
+      "url": "https://londonfilmandcomiccon.com/ticket-info/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Saturday adult admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 3000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Child aged 4–12",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2200
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://londonfilmandcomiccon.com/ticket-info/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Current organiser homepage identifies 14–15 August 2027 and links its tariff page. Tariff page is undated and says both booking fees extra and £1 per ticket charge; relationship between the charge and booking fees unclear, so mandatory fee total not asserted. Dated organiser Eventbrite page confirms matching date but does not expose prices. Family, weekend and Gold Pass not individual day tickets. Recheck at checkout."
+      },
+      "observations": [
+        {
+          "url": "https://londonfilmandcomiccon.com/ticket-info/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser tariff page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday adult £30, child 4–12 £22; booking fees extra and £1 per ticket charge mentioned; no explicit year on tariff page.",
+          "locator": "Lines 35–65"
+        },
+        {
+          "url": "https://londonfilmandcomiccon.com/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser current homepage",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "14–15 August 2027 Olympia; links Ticket Info.",
+          "locator": "Lines 22–51"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/london-film-comic-con-2027-saturday-tickets-1606423187999?aff=erelexpmlt",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "organiser-issued dated ticket listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2027-08-14 at Olympia, matching Saturday; no £ prices in retrieved text.",
+          "locator": "Event date; overview; price search"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://londonfilmandcomiccon.com/",
+        "https://www.eventbrite.co.uk/e/london-film-comic-con-2027-saturday-tickets-1606423187999?aff=erelexpmlt"
+      ],
+      "decision": "Accept published edition price within evidence scope; preserve unknown total."
+    },
+    {
+      "eventId": "londonFilmComicCon",
+      "date": "2027-08-15",
+      "location": "Olympia London, Hammersmith Road, London",
+      "url": "https://londonfilmandcomiccon.com/ticket-info/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Sunday adult admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2800
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Child aged 4–12",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2200
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://londonfilmandcomiccon.com/ticket-info/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Current organiser homepage identifies 14–15 August 2027 and links its tariff page. Tariff page is undated and says both booking fees extra and £1 per ticket charge; relationship between the charge and booking fees unclear, so mandatory fee total not asserted. Dated organiser Eventbrite page confirms matching date but does not expose prices. Family, weekend and Gold Pass not individual day tickets. Recheck at checkout."
+      },
+      "observations": [
+        {
+          "url": "https://londonfilmandcomiccon.com/ticket-info/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser tariff page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday adult £28, child 4–12 £22; booking fees extra and £1 per ticket charge mentioned; no explicit year on tariff page.",
+          "locator": "Lines 35–65"
+        },
+        {
+          "url": "https://londonfilmandcomiccon.com/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser current homepage",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "14–15 August 2027 Olympia; links Ticket Info.",
+          "locator": "Lines 22–51"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/london-film-comic-con-2027-sunday-tickets-1606423970339",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "organiser-issued dated ticket listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2027-08-15 at Olympia, matching Sunday; no £ prices in retrieved text.",
+          "locator": "Event date; overview; price search"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://londonfilmandcomiccon.com/",
+        "https://www.eventbrite.co.uk/e/london-film-comic-con-2027-sunday-tickets-1606423970339"
+      ],
+      "decision": "Accept published edition price within evidence scope; preserve unknown total."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "freeFromFestivalLondon",
+      "location": "Woolwich Works, Woolwich, London",
+      "missingOccurrencesAtCheckpoint": 2,
+      "reason": "General tour ticket types shown, but London has signup only; cannot confirm London-specific tariffs.",
+      "observations": [
+        {
+          "url": "https://www.freefromfestival.co.uk/tickets",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "General all-day from £25, morning/afternoon from £15, plus booking fee; London Woolwich Works 29–30 May 2027 signup only.",
+          "locator": "Lines 15–19 and 48–55"
+        }
+      ]
+    },
+    {
+      "eventId": "frockMeChelsea",
+      "location": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "missingOccurrencesAtCheckpoint": 2,
+      "reason": "Price list explicitly 2026, not April/May 2027.",
+      "observations": [
+        {
+          "url": "https://www.frockmevintagefashion.com/plan-your-visit",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2026 adult £8, student £5, accompanied under-16 free; booking link 7 February only.",
+          "locator": "Lines 13–20"
+        },
+        {
+          "url": "https://frockmevintagefair.squarespace.com/fair-dates/april2027",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "11 April 2027 Chelsea Old Town Hall; no tariff.",
+          "locator": "Lines 11–25"
+        },
+        {
+          "url": "https://www.frockmevintagefashion.com/fair-dates/may2027",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "9 May 2027 Chelsea Old Town Hall; no tariff.",
+          "locator": "Lines 11–25"
+        }
+      ]
+    },
+    {
+      "eventId": "londonCoffeeFestival",
+      "location": "The Truman Brewery, 15 Hanbury Street, London E1 6QR",
+      "missingOccurrencesAtCheckpoint": 2,
+      "reason": "Public dates confirmed; ticket reminder signup, no 2027 tariff.",
+      "observations": [
+        {
+          "url": "https://www.londoncoffeefestival.com/visiting",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "13–16 May 2027, public weekend, sign up for ticket reminders; session timetable explicitly 2026.",
+          "locator": "Lines 138–174"
+        }
+      ]
+    },
+    {
+      "eventId": "londonFestivalRailwayModelling",
+      "location": "Alexandra Palace, Alexandra Palace Way, London N22 7AY",
+      "missingOccurrencesAtCheckpoint": 2,
+      "reason": "Dated secondary directory £19 conflicts with undated indexed organiser £17 advance/£18 door; organiser pricing pages inaccessible, dated ticket listing no prices. Do not promote.",
+      "observations": [
+        {
+          "url": "https://www.railwayclubdirectory.com/calendar-of-railway-club-exhibitions",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary specialist directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Information as at 8 December 2026: 20–21 March 2027 Alexandra Palace, adult £19, child £8, family £40.",
+          "locator": "Lines 20 and 71–76"
+        },
+        {
+          "url": "https://www.world-of-railways.co.uk/information/the-london-festival-of-railway-modelling-book-now",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Search-index text says £17 advance, £18 arrival; direct page inaccessible; year unclear.",
+          "locator": "Search index"
+        },
+        {
+          "url": "https://www.world-of-railways.co.uk/information/the-london-festival-of-railway-modelling-general-information",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Search-index text adult £18 or £17 advance; direct retrieval inaccessible.",
+          "locator": "Search index"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/the-london-festival-of-railway-modelling-2027-tickets-2004063237090?aff=ebdssbcitybrowse",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "organiser-issued dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "20–21 March 2027 at Alexandra Palace; free parking only; ticket amounts not visible.",
+          "locator": "Lines 103–150"
+        },
+        {
+          "url": "https://themodelrailwayclub.org/events/london-festival-of-railway-modelling/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "co-organiser club",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "21 March 2027 and venue; advance tickets/details to follow.",
+          "locator": "Lines 18–38"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48861125695,
+    "sourceArtifact": 16563635236,
+    "zipSha256": "3295f4326927a0e7e28791f10c865b0dc90a98119bc00c45e619e7233f229de7",
+    "priorityJsonSha256": "d9890dfe650b7c8a98d378ec8f4f138d049b5e42eba6a914ac4b95cd2df470ff",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20910,
+    "estimatedAdditionalAdmissionOccurrences": 4,
+    "notes": "Main audit predates merged PR618 (+10 projected). Combined projection 20924."
+  }
+}
