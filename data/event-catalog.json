@@ -1618,6 +1618,65 @@
           "method": "Bexley Council lists Crook Log Leisure Centre; the 2027 organiser schedule identifies that venue and its address."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Adult general admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 300
+          },
+          "mandatoryFeePence": 0,
+          "session": "10:00–16:00"
+        },
+        {
+          "label": "Older visitors and students",
+          "audience": "restricted",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 200
+          },
+          "mandatoryFeePence": 0,
+          "session": "10:00–16:00"
+        },
+        {
+          "label": "Children",
+          "audience": "child",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        },
+        {
+          "label": "Early trade admission",
+          "audience": "restricted",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 400
+          },
+          "mandatoryFeePence": 0,
+          "session": "09:00"
+        }
+      ],
+      "evidence": {
+        "url": "https://antiques-atlas.com/antique_fair/crook_log_leisure_centre_antiques_collectors_fair/af1582",
+        "reviewedOn": "2026-12-11",
+        "verification": "verified"
+      },
+      "notes": "Antiques Atlas listing attributed to Haddon Events explicitly gives gate prices and all four 2027 dates; organiser corroborates dates, location and pay-on-day policy, not tariff. No age cutoff stated for children or older visitors. Free parking separate."
     }
   },
   "hallPlaceFarmers": {
@@ -10078,6 +10137,52 @@
           "method": "Newham Council licensed venue directory identifies ExCeL International Exhibition Centre at Royal Victoria Dock."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Advance standard single-day admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1995
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Advance concession (60+ or disabled visitors)",
+          "audience": "restricted",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1695
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Advance student concession age 18+",
+          "audience": "restricted",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1695
+          },
+          "mandatoryFeePence": null,
+          "session": "Saturday and Sunday"
+        }
+      ],
+      "evidence": {
+        "url": "https://www.photographyshow.com/",
+        "reviewedOn": "2026-12-11",
+        "verification": "verified"
+      },
+      "notes": "13–16 March 2027. £1.50 mandatory booking fee per transaction, not per ticket; a single-ticket order totals £21.45 for standard admission. Schema has per-option fee only; null avoids applying per-order fee to every ticket. VAT included; on-site price not established. Approved professionals and eligible students have separate free access, not unrestricted admission. Under-18 admission is free, but source leaves an age-five ticket-requirement gap; see organiser for booking."
     }
   },
   "londonCardShowXL": {
