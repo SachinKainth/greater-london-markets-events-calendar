@@ -33,7 +33,7 @@ const expected = {
   ],
   "londonConcours": [
     "E09000019",
-    "unknown"
+    "paid"
   ],
   "wineTribeAfricanWineExhibition": [
     "E09000028",
@@ -77,4 +77,12 @@ test("Highgate fairs have distinct boroughs and member-only free tickets are res
  expect(matchAdmission(eventCatalog.highgatePlantFair.admission,free).matches).toBe(false);
  expect(matchAdmission(eventCatalog.highgatePlantFair.admission,budget).matches).toBe(false);
  expect(matchAdmission(eventCatalog.pbfaLondonRareBook.admission,budget).matches).toBe(true);
+});
+
+test("London Concours public prices distinguish entry windows and unknown fees",()=>{
+ const admission=eventCatalog.londonConcours.admission;
+ expect(matchAdmission(admission).status).toBe("paid");
+ expect(admission.options.filter(o=>o.audience==="general").map(o=>o.price.amountPence)).toEqual([7200,5100,4100]);
+ expect(admission.options[0].mandatoryFeePence).toBeNull();
+ expect(matchAdmission(admission,normaliseAdmissionFilter({status:"free"})).matches).toBe(false);
 });

@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 17: six ranked outstanding admission targets; one verified edition tariff covering three dates; five deferred with consultation evidence.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "londonConcours",
+      "location": "Honourable Artillery Company, Armoury House, City Road, London EC1Y 2BQ",
+      "url": "https://londonconcours.co.uk/tickets/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult day admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 7200
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Afternoon-only admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 5100
+            },
+            "mandatoryFeePence": null,
+            "session": "14:00–20:00"
+          },
+          {
+            "label": "Evening-only admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 4100
+            },
+            "mandatoryFeePence": null,
+            "session": "16:00–20:00"
+          },
+          {
+            "label": "Student with valid ID",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 5100
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Accompanied child aged 5–16",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 4100
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Carer accompanying disabled guest",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://londonconcours.co.uk/tickets/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://www.universe.com/events/london-concours-tickets-FCDR1X",
+        "notes": "Applies to the 8–10 June 2027 edition. Organiser publishes separate day, afternoon and evening options. Fees not established: linked booking page yielded no readable ticket rows. Prices may change. Cocktail/hospitality packages and separate tastings omitted from basic admission. No claim for children under five."
+      },
+      "missingOccurrencesAtCheckpoint": 3,
+      "observations": [
+        {
+          "url": "https://londonconcours.co.uk/tickets/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Explicit 2027 admission tariff, 8–10 June: adult day £72; afternoon £51 from 14:00; evening £41 from 16:00; students £51, accompanied children 5–16 £41; eligible carer free.",
+          "locator": "General Admission, lines 58–71"
+        },
+        {
+          "url": "https://londonconcours.co.uk/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "8–10 June 2027 confirmed, Honourable Artillery Company; December updates say tickets on sale and prices may rise.",
+          "locator": "Heading and 9 December / 26 November updates"
+        },
+        {
+          "url": "https://www.universe.com/events/london-concours-tickets-FCDR1X",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "linked official booking partner",
+          "field": "admission",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": "No readable ticket rows returned.",
+          "locator": "Direct linked ticket page"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://londonconcours.co.uk/",
+        "https://www.universe.com/events/london-concours-tickets-FCDR1X"
+      ],
+      "decision": "Accept edition-specific public tariff and concessions; mandatory fees remain unknown."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "handmadeChelsea",
+      "location": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "missingOccurrencesAtCheckpoint": 3,
+      "reason": "2027 public dates announced, visitor tickets not yet on sale; exhibitor stand rates are not admission.",
+      "observations": [
+        {
+          "url": "https://www.handmadeinbritain.co.uk/event/handmade-chelsea-the-contemporary-craft-and-design-fair/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "11–13 November 2027 public dates, ticket sales forthcoming, separate exhibitor stand rates.",
+          "locator": "Dates, Rates & Packages; Visit, lines 142–157 and 198–213"
+        }
+      ]
+    },
+    {
+      "eventId": "hydeParkWinterWonderland",
+      "location": "Hyde Park, London",
+      "missingOccurrencesAtCheckpoint": 3,
+      "reason": "Season-wide price tiers not mapped to 1–3 January slots; off-peak text conflicts with displayed £1. Booking calendar inaccessible. Conditional free admission with £25 spend is not unrestricted free entry.",
+      "observations": [
+        {
+          "url": "https://hydeparkwinterwonderland.com/tickets-guide/?dm_i=3W8U,1QN0L,A3IBRG,6TKN7,1",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Off-peak displayed £1 yet text says free; standard £5.50 and peak £8.25, fees included; £25 qualifying advance spend waives entry; no January slot mapping.",
+          "locator": "Our entry tickets; Get your entry for free, lines 99–131 and 180–182"
+        },
+        {
+          "url": "https://winterwonderland.seetickets.com/winterwonderland",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "official booking partner",
+          "field": "admission",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Linked ticket calendar"
+        }
+      ]
+    },
+    {
+      "eventId": "judysHydePark",
+      "location": "St John's Church, Hyde Park Crescent, London W2 2QD",
+      "missingOccurrencesAtCheckpoint": 3,
+      "reason": "General adult tariff not exposed for the January daytime edition; separate twilight event must not supply daytime tariff. March/May prices not established in retrieved calendar.",
+      "observations": [
+        {
+          "url": "https://judysvintagefair.com/markets/judys-at-hyde-park-2027-01-30-16f2a743",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "30 January 2027 daytime market; ticket link; under 16 free; adult tariff not stated.",
+          "locator": "Entry; Good to know"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/judys-hyde-park-market-tickets-2004776883626?aff=Website",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "organiser-issued ticket listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "30 January venue and hours confirmed; no price in retrieved text.",
+          "locator": "Overview; Location"
+        },
+        {
+          "url": "https://judysvintagefair.com/markets/judys-twilight-at-hyde-park-2027-01-29-27e58487",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "29 January separate evening event: £6 early online, £5 general online, £7 door; online fees extra.",
+          "locator": "Tickets & entry"
+        },
+        {
+          "url": "https://judysvintagefair.com/calendar?year=2027",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Daytime market entries 30 January, 20 March and 8 May; no displayed tariff in retrieved calendar.",
+          "locator": "2027 calendar"
+        }
+      ]
+    },
+    {
+      "eventId": "londonCardShowXL",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "missingOccurrencesAtCheckpoint": 3,
+      "reason": "Organiser information and dated Eventbrite listing confirm edition but no price amounts found in readable text.",
+      "observations": [
+        {
+          "url": "https://londoncardshow.co.uk/lcs-xl-info/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "April 2027 XL show at ExCeL; no pound-denominated prices found in page text.",
+          "locator": "XL information; search within page"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/xl-london-card-show-xl-april-16th-18th-2027-tickets-1987054108328?aff=ebdssbdestsearch&dsrp_item_id=1987054108328&dsrp_sid=1812e598-d41a-4d49-aebc-f5118a9d98fa",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "organiser-issued ticket listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "16–18 April 2027 at ExCeL; no pound-denominated price found in retrieved text.",
+          "locator": "Event overview; search within page"
+        }
+      ]
+    },
+    {
+      "eventId": "moveIt",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "missingOccurrencesAtCheckpoint": 3,
+      "reason": "Venue confirms dates but linked organiser and ticket partner unavailable; no general public tariff established.",
+      "observations": [
+        {
+          "url": "https://www.excel.london/exhibitor/after-hours/after-hours-guide/visitor/whats-on/move-it-2027",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "19–21 March 2027 and official ticket link, no tariff.",
+          "locator": "Event description; opening dates"
+        },
+        {
+          "url": "https://www.moveitdance.co.uk/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval"
+        },
+        {
+          "url": "https://moveit.seetickets.com/content/ticket-options/?src=website-excel-eventlisting",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "official ticket partner",
+          "field": "admission",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Venue booking link"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48854883271,
+    "sourceArtifact": 16558659945,
+    "zipSha256": "cf350a26aaa2adb8db46e77c9cd1d90e0a2f75561ab976e5eee0961a741ecd34",
+    "priorityJsonSha256": "bf4a5c4e5086556055bc0d2573aa76351198df46afa9552889011daa04f09098",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20894,
+    "estimatedAdditionalAdmissionOccurrences": 3,
+    "notes": "Independent of PR616 projected +13. ZIP and priority JSON hashes recomputed directly."
+  }
+}

@@ -11658,6 +11658,87 @@
           "method": "Statutory listing identifies Armoury House, City Road, headquarters of the Honourable Artillery Company, in Islington."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Adult day admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 7200
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Afternoon-only admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 5100
+          },
+          "mandatoryFeePence": null,
+          "session": "14:00–20:00"
+        },
+        {
+          "label": "Evening-only admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 4100
+          },
+          "mandatoryFeePence": null,
+          "session": "16:00–20:00"
+        },
+        {
+          "label": "Student with valid ID",
+          "audience": "restricted",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 5100
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Accompanied child aged 5–16",
+          "audience": "child",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 4100
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Carer accompanying disabled guest",
+          "audience": "restricted",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://londonconcours.co.uk/tickets/",
+        "reviewedOn": "2026-12-11",
+        "verification": "verified"
+      },
+      "bookingUrl": "https://www.universe.com/events/london-concours-tickets-FCDR1X",
+      "notes": "Applies to the 8–10 June 2027 edition. Organiser publishes separate day, afternoon and evening options. Fees not established: linked booking page yielded no readable ticket rows. Prices may change. Cocktail/hospitality packages and separate tastings omitted from basic admission. No claim for children under five."
     }
   },
   "mindBodySoulExperience": {
