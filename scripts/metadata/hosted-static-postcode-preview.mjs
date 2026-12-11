@@ -33,7 +33,12 @@ try{
    });
    page.on("pageerror",error=>errors.push(String(error)));
    const response=await page.goto(target.url,{waitUntil:"domcontentloaded",timeout:30000});
-   assert(response?.ok());assert.equal(page.url(),target.url);
+   // Record only HTTP status and redirect origin, not query strings, tokens,
+   // response bodies or private headers.
+   item.httpStatus=response?.status()??null;
+   item.finalOrigin=new URL(page.url()).origin;
+   assert(response?.ok(),"Preview navigation returned HTTP "+item.httpStatus);
+   assert.equal(page.url(),target.url,"Preview did not remain at its expected URL");
    await page.locator("#filter-query").waitFor();
    await page.waitForFunction(sha=>globalThis.CALENDAR_BUILD_INFO?.sha===sha,target.sha);
    const config=await page.evaluate(async()=>({
