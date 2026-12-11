@@ -168,13 +168,70 @@ export function metadataReferenceClassification(entries,triage=metadataDocumenta
   referenceCount:rows.reduce((n,r)=>n+r.references.length,0),byRole,byDisposition,rows,
   note:"Reference purpose and same-record links are documentation classifications, not proof of independent consultation or current claim accuracy. Direct-source gaps are reconciled separately; unresolved references remain visible."};
 }
+// Preserve legacy narrative evidence without promoting it to an explicit
+// consultation or silently assigning the batch date to an individual lookup.
+function atPointer(value,pointer){
+ if(pointer==="")return value;
+ for(const token of pointer.slice(1).split("/"))value=value?.[token.replace(/~1/g,"/").replace(/~0/g,"~")];
+ return value;
+}
+const nonblank=v=>typeof v==="string"&&v.trim().length>0;
+export function metadataHistoricalReferenceDispositions(entries,classification=metadataReferenceClassification(entries)){
+ const byEntry=new Map(entries.map(e=>[JSON.stringify([e.path,e.pointer]),e]));
+ const counts={},rows=[];
+ let total=0,remaining=0;
+ for(const row of classification.rows){
+  const entry=byEntry.get(JSON.stringify([row.path,row.pointer]));
+  if(!entry)throw Error("Missing historical metadata entry "+row.path+row.pointer);
+  const references=row.references.map(ref=>{
+   if(!ref.disposition.endsWith("-review"))return {...ref,historicalDisposition:"already-classified"};
+   const parentPointer=ref.pointer.slice(0,ref.pointer.lastIndexOf("/"));
+   const parent=atPointer(entry.record,parentPointer);
+   let historicalDisposition="manual-review-required",narrativePointer=null,linkedClaimPointer=null;
+   // Claim-source objects with their own method or observation preserve the
+   // written finding; this does not establish the precise retrieval outcome.
+   if(ref.role==="claim-source-reference"&&parent?.url===ref.url){
+    for(const field of ["method","observation"]){
+     if(nonblank(parent[field])){narrativePointer=parentPointer+"/"+field;historicalDisposition="historical-claim-narrative-recorded";break;}
+    }
+    // An admission evidence reference belongs to the enclosing admission;
+    // notes are evidence context, not a substitute for a consultation record.
+    if(!narrativePointer&&ref.pointer==="/admission/evidence/url"&&nonblank(entry.record.admission?.notes)){
+     narrativePointer="/admission/notes";historicalDisposition="historical-claim-narrative-recorded";
+    }
+   }
+   // A top-level alias to the same recorded admission claim is a linkage,
+   // not an additional consultation. Do not merge distinct dates or scopes.
+   if(ref.pointer==="/url"&&entry.record.admission?.evidence?.url===ref.url&&
+      nonblank(entry.record.admission?.notes)&&
+      (!entry.record.reviewedOn||entry.record.reviewedOn===entry.record.admission.evidence.reviewedOn)){
+    historicalDisposition="historical-admission-alias-linked";linkedClaimPointer="/admission/evidence/url";narrativePointer="/admission/notes";
+   }
+   // Supporting links and superseded claims remain discoverable as references.
+   // Their exact historical consultation details may still be absent.
+   if(historicalDisposition==="manual-review-required"&&["corroborating-reference","historical-claim-reference"].includes(ref.role))
+    historicalDisposition="supporting-reference-retained";
+   if(historicalDisposition==="manual-review-required"&&ref.pointer==="/url"&&nonblank(entry.record.reason)&&
+      ["deferred","admissionRechecks"].includes(entry.section)){
+    historicalDisposition="historical-deferral-narrative-recorded";narrativePointer="/reason";
+   }
+   return {...ref,historicalDisposition,recordedBatchDate:entry.recordedBatchDate,
+    ...(narrativePointer?{narrativePointer}:{}),...(linkedClaimPointer?{linkedClaimPointer}:{})};
+  });
+  for(const ref of references){total++;counts[ref.historicalDisposition]=(counts[ref.historicalDisposition]??0)+1;if(ref.historicalDisposition==="manual-review-required")remaining++;}
+  rows.push({path:row.path,pointer:row.pointer,eventIds:row.eventIds,section:row.section,missingSourceReference:row.missingSourceReference,references});
+ }
+ return {referenceCount:total,manualReviewReferences:remaining,byDisposition:counts,rows,
+  note:"Historical narrative and supporting-reference dispositions preserve recorded context, not proof of independent consultation, recertification or full historical lookup detail. Exact observation dates remain separate from batch dates. Direct-source gaps remain in the separate gap audit."};
+}
 export function metadataHistorySummary(entries){
  const triage=metadataDocumentationTriage(entries);
+ const classification=metadataReferenceClassification(entries,triage);
  const gaps=entries.filter(e=>e.eventIds.length&&(!e.sourceReferences.length||!/^\d{4}-\d{2}-\d{2}$/.test(e.recordedBatchDate??"")))
  .map(e=>({path:e.path,pointer:e.pointer,eventIds:e.eventIds,section:e.section,missingSourceReference:!e.sourceReferences.length,missingBatchDate:!/^\d{4}-\d{2}-\d{2}$/.test(e.recordedBatchDate??"")}));
  return {files:unique(entries.map(e=>e.path)).length,entries:entries.length,eventIds:unique(entries.flatMap(e=>e.eventIds)).length,
  uniqueExactUrls:unique(entries.flatMap(e=>e.sourceReferences.map(r=>r.url))).length,sourceReferences:entries.reduce((n,e)=>n+e.sourceReferences.length,0),
- gaps,documentation:metadataDocumentationAudit(entries),documentationTriage:triage,documentationReferenceClassification:metadataReferenceClassification(entries,triage),note:"Recorded references only, not proof of consultation or verification. Gaps include intentionally deferred records and require disposition, not invented URLs or dates."};
+ gaps,documentation:metadataDocumentationAudit(entries),documentationTriage:triage,documentationReferenceClassification:classification,documentationHistoricalReferenceDispositions:metadataHistoricalReferenceDispositions(entries,classification),note:"Recorded references only, not proof of consultation or verification. Gaps include intentionally deferred records and require disposition, not invented URLs or dates."};
 }
 export function attachMetadataHistory(historical,entries,{eventKey,source}){
  const metadataEvidence=source!==undefined?metadataSourceHistory(entries,source):metadataEventHistory(entries,[eventKey,historical?.production?.id,...(historical?.candidate?.productionIds??[])].filter(Boolean));
