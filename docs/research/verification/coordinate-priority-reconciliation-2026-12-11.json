@@ -1,0 +1,789 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "issue": 31,
+  "scope": "Checkpoint reconciliation of the 2027 coordinate investigation queue; research accounting only, not source verification, coordinate approval, or evidence promotion.",
+  "repositorySnapshot": "8130d52273996a1c60593816c560495b3072c6ad",
+  "priorityArtifact": {
+    "artifactId": 16470620255,
+    "zipSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "jsonPath": "metadata-research-priorities.json",
+    "jsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "year": 2027,
+    "field": "coordinates",
+    "targetCount": 237,
+    "occurrences": 16933
+  },
+  "method": {
+    "early": "Actual batch 123–129 files fetched at pinned merged snapshot; compare eventId and count with unique original priority entries. Location copied from original priority artifact, not inferred from source observation. Historical files left unchanged.",
+    "later": "Expected groups obtained from original artifact after excluding the 51 unique early event IDs, preserving priority order, 8 per batch through 151, 10 in batch 152. For each group compare FNV-1a 64-bit fingerprint of UTF-8 bytes of lexicographically sorted eventId NUL location NUL decimal occurrenceCount tuples joined by LF without trailing LF. Independently calculated expected from mounted artifact and observed from fetched repository files at final batch head. SHA-256 verified original artifact; fingerprints noncryptographic, not substitute for direct exact-key comparison.",
+    "observationCounts": "Count recorded outcome retrieved-page-text only; no re-fetching external source pages in this audit."
+  },
+  "summary": {
+    "earlyAssociatedByUniqueIdAndCount": 51,
+    "earlyOccurrences": 10135,
+    "explicitPairFingerprintMatchedTargets": 186,
+    "explicitPairFingerprintMatchedOccurrences": 6798,
+    "recordedDirectObservationTargets": 235,
+    "totalAccountedTargets": 237,
+    "totalAccountedOccurrences": 16933,
+    "newVerifiedCoordinates": 0,
+    "unaccountedByCheckpointMethod": 0,
+    "exactPairAuditStatus": "pending deterministic exact tuple comparison; 51 earlier records lack explicit location fields"
+  },
+  "earlyAssociations": [
+    {
+      "batch": 123,
+      "path": "docs/research/evidence/metadata/2026-12-11-gla-venue-scope-123.json",
+      "blobSha": "d73535c9ffc925c1122cb5da5d6c7ec9a69de003",
+      "associations": [
+        {
+          "priorityIndex": 0,
+          "eventId": "camdenMarket",
+          "location": "Camden Lock Place, London NW1 8AF",
+          "occurrences": 364,
+          "evidencePointer": "/deferred/0",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 3,
+          "eventId": "lewishamMarket",
+          "location": "In front of Lewisham Shopping Centre, London",
+          "occurrences": 362,
+          "evidencePointer": "/deferred/1",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 6,
+          "eventId": "surreyStreetMarket",
+          "location": "Surrey Street, Croydon",
+          "occurrences": 362,
+          "evidencePointer": "/deferred/2",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 8,
+          "eventId": "berwickStreetMarket",
+          "location": "Berwick Street, Soho, London W1",
+          "occurrences": 311,
+          "evidencePointer": "/deferred/3",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 11,
+          "eventId": "churchStreetMarket",
+          "location": "Church Street, London NW8",
+          "occurrences": 311,
+          "evidencePointer": "/deferred/4",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 14,
+          "eventId": "rupertStreetMarket",
+          "location": "Rupert Street, Soho, London W1",
+          "occurrences": 311,
+          "evidencePointer": "/deferred/5",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 15,
+          "eventId": "tachbrookStreetMarket",
+          "location": "Tachbrook Street, Pimlico, London SW1",
+          "occurrences": 311,
+          "evidencePointer": "/deferred/6",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 27,
+          "eventId": "struttonGroundMarket",
+          "location": "Strutton Ground, Westminster, London SW1",
+          "occurrences": 260,
+          "evidencePointer": "/deferred/7",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        }
+      ]
+    },
+    {
+      "batch": 124,
+      "path": "docs/research/evidence/metadata/2026-12-11-gla-venue-scope-124.json",
+      "blobSha": "4965f8ad5675216c86bf80cca92c868352bc5d1a",
+      "associations": [
+        {
+          "priorityIndex": 5,
+          "eventId": "stratfordIndoorMarket",
+          "location": "Stratford Shopping Centre, Broadway, London E15 1NG",
+          "occurrences": 362,
+          "evidencePointer": "/deferred/0",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 21,
+          "eventId": "stratfordOutdoorMarket",
+          "location": "The Broadway, Stratford, London E15 1NG",
+          "occurrences": 310,
+          "evidencePointer": "/deferred/1",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 29,
+          "eventId": "theGroveMarket",
+          "location": "The Broadway, Stratford, London E15 1NG",
+          "occurrences": 259,
+          "evidencePointer": "/deferred/2",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 4,
+          "eventId": "pilgrimsWayMarket",
+          "location": "Pilgrim's Way, East Ham E6",
+          "occurrences": 362,
+          "evidencePointer": "/deferred/3",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 34,
+          "eventId": "queensMarket",
+          "location": "Green Street, Upton Park E13 9BA",
+          "occurrences": 207,
+          "evidencePointer": "/deferred/4",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 96,
+          "eventId": "queensSundayMarket",
+          "location": "Green Street, Upton Park E13 9BA",
+          "occurrences": 51,
+          "evidencePointer": "/deferred/5",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 35,
+          "eventId": "rathboneMarket",
+          "location": "Barking Road, Canning Town, London E16 1EH",
+          "occurrences": 207,
+          "evidencePointer": "/deferred/6",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 7,
+          "eventId": "sevenSistersMarket",
+          "location": "245–253 High Road, London N15 5BT",
+          "occurrences": 360,
+          "evidencePointer": "/deferred/7",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        }
+      ]
+    },
+    {
+      "batch": 125,
+      "path": "docs/research/evidence/metadata/2026-12-11-gla-venue-scope-125.json",
+      "blobSha": "081ab5b4c2070b7c6a423166ac938e38824af2ad",
+      "associations": [
+        {
+          "priorityIndex": 9,
+          "eventId": "bethnalGreenMarket",
+          "location": "Bethnal Green Road, London E2",
+          "occurrences": 311,
+          "evidencePointer": "/deferred/0",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 41,
+          "eventId": "romanRoadMarket",
+          "location": "Roman Road, London E3",
+          "occurrences": 155,
+          "evidencePointer": "/deferred/1",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 18,
+          "eventId": "chapelMarket",
+          "location": "Chapel Market, Angel, London",
+          "occurrences": 310,
+          "evidencePointer": "/deferred/2",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 24,
+          "eventId": "exmouthMarket",
+          "location": "Exmouth Market, Clerkenwell, London",
+          "occurrences": 260,
+          "evidencePointer": "/deferred/3",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 28,
+          "eventId": "whitecrossStreetMarket",
+          "location": "Whitecross Street between Old Street and Fortune Street, London",
+          "occurrences": 260,
+          "evidencePointer": "/deferred/4",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 19,
+          "eventId": "eastStreetMarket",
+          "location": "East Street, Walworth Road, London SE17 1EL",
+          "occurrences": 310,
+          "evidencePointer": "/deferred/5",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 12,
+          "eventId": "northEndRoadMarket",
+          "location": "North End Road, Fulham, London",
+          "occurrences": 311,
+          "evidencePointer": "/deferred/6",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 23,
+          "eventId": "shepherdsBushMarket",
+          "location": "Uxbridge Road and Goldhawk Road entrances, London W12 8DF",
+          "occurrences": 304,
+          "evidencePointer": "/deferred/7",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        }
+      ]
+    },
+    {
+      "batch": 126,
+      "path": "docs/research/evidence/metadata/2026-12-11-gla-venue-scope-126.json",
+      "blobSha": "10a6cd64dcb0d8a672159d9a79fd1102e80d7564",
+      "associations": [
+        {
+          "priorityIndex": 1,
+          "eventId": "coventGardenEastColonnadeMarket",
+          "location": "East Colonnade, Covent Garden, London",
+          "occurrences": 362,
+          "evidencePointer": "/deferred/0",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 22,
+          "eventId": "ridleyRoadMarket",
+          "location": "Ridley Road, London E8 2NP",
+          "occurrences": 305,
+          "evidencePointer": "/deferred/1",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 25,
+          "eventId": "lowerMarshMarket",
+          "location": "Lower Marsh, Waterloo, London SE1 7RG",
+          "occurrences": 260,
+          "evidencePointer": "/deferred/2",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 30,
+          "eventId": "walthamstowMarket",
+          "location": "High Street, London E17 7JX",
+          "occurrences": 259,
+          "evidencePointer": "/deferred/3",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 32,
+          "eventId": "barkingMarket",
+          "location": "East Street, Barking, London",
+          "occurrences": 252,
+          "evidencePointer": "/deferred/4",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 38,
+          "eventId": "bromleyCharterMarket",
+          "location": "High Street pedestrian area, Bromley",
+          "occurrences": 155,
+          "evidencePointer": "/deferred/5",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 40,
+          "eventId": "enfieldMarket",
+          "location": "Church Street, Enfield EN2 6LN",
+          "occurrences": 155,
+          "evidencePointer": "/deferred/6",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 42,
+          "eventId": "romfordMarket",
+          "location": "Market Place, Romford",
+          "occurrences": 155,
+          "evidencePointer": "/deferred/7",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        }
+      ]
+    },
+    {
+      "batch": 127,
+      "path": "docs/research/evidence/metadata/2026-12-11-gla-venue-scope-127.json",
+      "blobSha": "cf83cff122f427a5eb484205844bbfb8292cd0e9",
+      "associations": [
+        {
+          "priorityIndex": 43,
+          "eventId": "canopyMarket",
+          "location": "West Handyside Canopy, King's Cross, London N1C 4BH",
+          "occurrences": 154,
+          "evidencePointer": "/deferred/0",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 44,
+          "eventId": "portobelloGreenMarket",
+          "location": "Under the Westway, Portobello Road, London W10",
+          "occurrences": 154,
+          "evidencePointer": "/deferred/1",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 47,
+          "eventId": "newAddingtonMarket",
+          "location": "Central Parade, New Addington, Croydon CR0 0JD",
+          "occurrences": 104,
+          "evidencePointer": "/deferred/2",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 49,
+          "eventId": "portobelloRoadMarket",
+          "location": "Portobello Road and Golborne Road, Notting Hill, London",
+          "occurrences": 103,
+          "evidencePointer": "/deferred/3",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 50,
+          "eventId": "broadwayMarket",
+          "location": "Broadway Market, London Fields, London E8",
+          "occurrences": 102,
+          "evidencePointer": "/deferred/4",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 53,
+          "eventId": "maidaHillMarket",
+          "location": "Maida Hill Market Square, Fernhead Road, London W9",
+          "occurrences": 102,
+          "evidencePointer": "/deferred/5",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 61,
+          "eventId": "archwayMarket",
+          "location": "Navigator Square, Archway, London",
+          "occurrences": 51,
+          "evidencePointer": "/deferred/6",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 68,
+          "eventId": "chatsworthRoadMarket",
+          "location": "Chatsworth Road between Dunlace Road and Lockhurst Street, London E5 0LH",
+          "occurrences": 51,
+          "evidencePointer": "/deferred/7",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        }
+      ]
+    },
+    {
+      "batch": 128,
+      "path": "docs/research/evidence/metadata/2026-12-11-gla-venue-scope-128.json",
+      "blobSha": "8fe5714b55e85c93b55a086a9ba4400748b03898",
+      "associations": [
+        {
+          "priorityIndex": 69,
+          "eventId": "columbiaRoadFlowerMarket",
+          "location": "Columbia Road, London E2",
+          "occurrences": 51,
+          "evidencePointer": "/deferred/0",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 70,
+          "eventId": "crystalPalaceFoodMarket",
+          "location": "Haynes Lane / Bedwardine Road, London SE19 3AP",
+          "occurrences": 51,
+          "evidencePointer": "/deferred/1",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 73,
+          "eventId": "herneHillMarket",
+          "location": "Station Square, Herne Hill, London",
+          "occurrences": 51,
+          "evidencePointer": "/deferred/2",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 93,
+          "eventId": "northCrossRoadMarket",
+          "location": "North Cross Road, East Dulwich, London SE22 9ET",
+          "occurrences": 51,
+          "evidencePointer": "/deferred/3",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 94,
+          "eventId": "petticoatLaneMarket",
+          "location": "Middlesex Street and surrounding streets, London E1",
+          "occurrences": 51,
+          "evidencePointer": "/deferred/4",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 100,
+          "eventId": "stroudGreenMarket",
+          "location": "Stroud Green Primary School, London",
+          "occurrences": 51,
+          "evidencePointer": "/deferred/5",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        }
+      ]
+    },
+    {
+      "batch": 129,
+      "path": "docs/research/evidence/metadata/2026-12-11-gla-venue-scope-129.json",
+      "blobSha": "62ad3081e7ce5d94debc2fcb5ea101b0c1498a30",
+      "associations": [
+        {
+          "priorityIndex": 103,
+          "eventId": "vennStreetMarket",
+          "location": "Venn Street, Clapham Common, London SW4",
+          "occurrences": 51,
+          "evidencePointer": "/deferred/0",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 104,
+          "eventId": "victoriaParkMarket",
+          "location": "Nightwalk, between Bonner Gate and Gore Gate, Victoria Park, London E2 9JW",
+          "occurrences": 51,
+          "evidencePointer": "/deferred/1",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 110,
+          "eventId": "stokeNewingtonFarmersMarket",
+          "location": "St Paul's Church, Stoke Newington, London N16 7UY",
+          "occurrences": 50,
+          "evidencePointer": "/deferred/2",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 132,
+          "eventId": "hamParadeMarket",
+          "location": "Ham Parade KT2 5PU",
+          "occurrences": 11,
+          "evidencePointer": "/deferred/3",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        },
+        {
+          "priorityIndex": 133,
+          "eventId": "kewVillageMarket",
+          "location": "Kew village, Richmond",
+          "occurrences": 11,
+          "evidencePointer": "/deferred/4",
+          "locationSource": "priority artifact only; not an explicit historical evidence field",
+          "recordedDirectObservation": true
+        }
+      ]
+    }
+  ],
+  "laterBatchFingerprints": [
+    {
+      "batch": 130,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-130.json",
+      "blobSha": "71f20db9a2a5246043df53c351b271f462f482d2",
+      "targets": 8,
+      "occurrences": 2435,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "162bd804e9bcea20",
+      "observedFingerprint": "162bd804e9bcea20"
+    },
+    {
+      "batch": 131,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-131.json",
+      "blobSha": "dd4e6a1034c74142502896b0d5310c9955b72842",
+      "targets": 8,
+      "occurrences": 1119,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "ebecd4e2bdd230eb",
+      "observedFingerprint": "ebecd4e2bdd230eb"
+    },
+    {
+      "batch": 132,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-132.json",
+      "blobSha": "8e4f8733048f3e3e3f60341ec8a445d652c160a6",
+      "targets": 8,
+      "occurrences": 613,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "9a34aa6bcd77647a",
+      "observedFingerprint": "9a34aa6bcd77647a"
+    },
+    {
+      "batch": 133,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-133.json",
+      "blobSha": "1bd8b49ff96644b64ab63e6e86110c7da6b21797",
+      "targets": 8,
+      "occurrences": 408,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "20efcd0e3d8863fd",
+      "observedFingerprint": "20efcd0e3d8863fd"
+    },
+    {
+      "batch": 134,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-134.json",
+      "blobSha": "2c929a790b993cf9ff1ad46abfdbe5f7ae5d8346",
+      "targets": 8,
+      "occurrences": 408,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "f859b36cb5cfe3a2",
+      "observedFingerprint": "f859b36cb5cfe3a2"
+    },
+    {
+      "batch": 135,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-135.json",
+      "blobSha": "3a212da0c3f429d1468ebfb61c1aa8936ecc886a",
+      "targets": 8,
+      "occurrences": 408,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "263b636e369b2249",
+      "observedFingerprint": "263b636e369b2249"
+    },
+    {
+      "batch": 136,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-136.json",
+      "blobSha": "64519c8f2973f70eb4feff70797d05d2fbaf5c86",
+      "targets": 8,
+      "occurrences": 408,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "65ccc59aac443912",
+      "observedFingerprint": "65ccc59aac443912"
+    },
+    {
+      "batch": 137,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-137.json",
+      "blobSha": "ea5c82a2cebccfc8dd189b0f1262ad7ca0f45829",
+      "targets": 8,
+      "occurrences": 383,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "f32c520f90293d25",
+      "observedFingerprint": "f32c520f90293d25"
+    },
+    {
+      "batch": 138,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-138.json",
+      "blobSha": "1dd3f60fd4e8f34b19550c576523b1d260c7e58c",
+      "targets": 8,
+      "occurrences": 164,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "51fdf9f90e9dea4d",
+      "observedFingerprint": "51fdf9f90e9dea4d"
+    },
+    {
+      "batch": 139,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-139.json",
+      "blobSha": "647006c87adb462d35193678059b6e699ef8d2df",
+      "targets": 8,
+      "occurrences": 95,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "6c6e6d20b697d710",
+      "observedFingerprint": "6c6e6d20b697d710"
+    },
+    {
+      "batch": 140,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-140.json",
+      "blobSha": "9a96333f40c75222bfc9c675235e3fe5458d61b5",
+      "targets": 8,
+      "occurrences": 85,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "319b26b5f7a2de73",
+      "observedFingerprint": "319b26b5f7a2de73"
+    },
+    {
+      "batch": 141,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-141.json",
+      "blobSha": "dd006741a3703006250998062f50c6902e5b211c",
+      "targets": 8,
+      "occurrences": 55,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "72771be137672d49",
+      "observedFingerprint": "72771be137672d49"
+    },
+    {
+      "batch": 142,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-142.json",
+      "blobSha": "508a8b16e30e30273adc54c07d62d570c043e7fd",
+      "targets": 8,
+      "occurrences": 42,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "851d6ed53bf9f84e",
+      "observedFingerprint": "851d6ed53bf9f84e"
+    },
+    {
+      "batch": 143,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-143.json",
+      "blobSha": "da42fff4461511c449c3ab7fc5d7351d2bfe3597",
+      "targets": 8,
+      "occurrences": 33,
+      "recordedDirectObservationTargets": 7,
+      "expectedFingerprint": "6f1da667a347b6f8",
+      "observedFingerprint": "6f1da667a347b6f8"
+    },
+    {
+      "batch": 144,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-144.json",
+      "blobSha": "aa91bddb058e3eea9911a7444d9ba0bc0bcaa2c2",
+      "targets": 8,
+      "occurrences": 26,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "ed3ae856b5572374",
+      "observedFingerprint": "ed3ae856b5572374"
+    },
+    {
+      "batch": 145,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-145.json",
+      "blobSha": "f7c0e1d8d8a1a9b0b0dadf63625adf4573638051",
+      "targets": 8,
+      "occurrences": 24,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "81d144a5f54375fa",
+      "observedFingerprint": "81d144a5f54375fa"
+    },
+    {
+      "batch": 146,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-146.json",
+      "blobSha": "888a6f41fd1e208e3de7233cef2a005628a079b8",
+      "targets": 8,
+      "occurrences": 19,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "35bc8625258ed442",
+      "observedFingerprint": "35bc8625258ed442"
+    },
+    {
+      "batch": 147,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-147.json",
+      "blobSha": "20850e51043cbe590b95def067993651e1f483a1",
+      "targets": 8,
+      "occurrences": 16,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "50cb812fca2d12d8",
+      "observedFingerprint": "50cb812fca2d12d8"
+    },
+    {
+      "batch": 148,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-148.json",
+      "blobSha": "37c9ef23d49b466ed434eae0b88e07486ef166f6",
+      "targets": 8,
+      "occurrences": 16,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "9928c6f3d3593788",
+      "observedFingerprint": "9928c6f3d3593788"
+    },
+    {
+      "batch": 149,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-149.json",
+      "blobSha": "e356b447778449e0a249f76d7a25b629ada87a45",
+      "targets": 8,
+      "occurrences": 15,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "1b152d5340e0c775",
+      "observedFingerprint": "1b152d5340e0c775"
+    },
+    {
+      "batch": 150,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-150.json",
+      "blobSha": "7be9654a34bb0d585fa6dfae0cdb1e54258b61be",
+      "targets": 8,
+      "occurrences": 8,
+      "recordedDirectObservationTargets": 8,
+      "expectedFingerprint": "8a10982129fb3a71",
+      "observedFingerprint": "8a10982129fb3a71"
+    },
+    {
+      "batch": 151,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-151.json",
+      "blobSha": "e4e8bcf2ab651c84db01ff3e5c9c35db4be75623",
+      "targets": 8,
+      "occurrences": 8,
+      "recordedDirectObservationTargets": 7,
+      "expectedFingerprint": "116ea2ad01e754d2",
+      "observedFingerprint": "116ea2ad01e754d2"
+    },
+    {
+      "batch": 152,
+      "path": "docs/research/evidence/metadata/2026-12-11-unmatched-market-scope-152.json",
+      "blobSha": "64212c04a89a25d9b13c1ff52296ed5eb4b00f8d",
+      "targets": 10,
+      "occurrences": 10,
+      "recordedDirectObservationTargets": 10,
+      "expectedFingerprint": "065a8505a14b6979",
+      "observedFingerprint": "065a8505a14b6979"
+    }
+  ],
+  "limitations": [
+    "Early locations are checkpoint associations, not independently verified source facts. Do not retroactively change prior observations.",
+    "Batch 121 name-match candidates are not counted again.",
+    "Fingerprints are noncryptographic; direct exact tuple comparison is still required before formal closure.",
+    "No original source-page consultation claims reverified by this audit.",
+    "Two Local Makers venue targets lack recorded directly retrieved page text.",
+    "No geometry or production values added."
+  ],
+  "next": [
+    "Run exact tuple reconciliation using original artifact, actual evidence and early association manifest; fail on duplicates, omissions, counts or association mismatch.",
+    "Verify independently reusable venue-point sources and permission; promote only validated facts.",
+    "Recompute actual coordinate/admission coverage and run hosted radius/filter acceptance."
+  ]
+}
