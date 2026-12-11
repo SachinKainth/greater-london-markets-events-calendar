@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only eight targets at zero-based indexes 113–120 of original 2027 coordinate priority report. Recomputed SHA-256 of both original artifact ZIPs and respective JSON files from actual downloaded bytes. Case-insensitive scan of GLA feature names for spitalfields|hackney bridge|eltham|abney|royal arsenal|artillery|decorative|chiswick|canary wharf|woolwich|flea. Two tentative aliases; six have no distinct match. Current primary source text retrieved for all eight, including alternate correct Spitalfields URL; initial inaccessible URL retained. No raw geometry or production metadata promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "spitalfieldsArtsMarket",
+      "location": "Market Street, Spitalfields, London E1",
+      "missingOccurrencesAtCheckpoint": 30,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.spitalfields.co.uk/arts-market/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary estate",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval failed"
+        },
+        {
+          "url": "https://www.spitalfields.co.uk/spitalfields-arts-market/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary estate",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Monthly arts market on Market Street; ten explicitly dated Friday–Sunday weekends March–December 2027.",
+          "locator": "Market Street; 2027 dates"
+        },
+        {
+          "url": "https://find.london/whats-on/by/spitalfields-arts-market/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "secondary event directory",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Identifies Market Street adjoining the older covered market and links to the correct estate page.",
+          "locator": "Venue description; estate link"
+        }
+      ],
+      "reason": "GLA names 21,150,151,152 relate to style, covered, food or general trading markets; no distinct arts market feature in scan. Exact market footprint not independently licensed."
+    },
+    {
+      "eventId": "fleaLondonHackneyBridge",
+      "location": "Hackney Bridge, Queen Elizabeth Olympic Park, London",
+      "missingOccurrencesAtCheckpoint": 26,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://flealondon.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekend market at Hackney Bridge E15 2SJ; Christmas-specific 2026 dates separate.",
+          "locator": "Homepage; Christmas market dates"
+        },
+        {
+          "url": "https://hackneybridge.org/em_event/weekend-flea-market/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Recurring Saturday and Sunday market 11:00–17:00.",
+          "locator": "Weekend Flea Market"
+        }
+      ],
+      "reason": "GLA Hackney Flea Market 143 is a different event series; no distinct Hackney Bridge match. Need a verified point for actual market space."
+    },
+    {
+      "eventId": "elthamProducersMarket",
+      "location": "Passey Place, Eltham High Street SE9 5DA",
+      "missingOccurrencesAtCheckpoint": 22,
+      "sourceObjectIds": [
+        218
+      ],
+      "observations": [
+        {
+          "url": "https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council lists Passey Place, Eltham High Street SE9 5DA.",
+          "locator": "Address"
+        },
+        {
+          "url": "https://www.enjoyroyalgreenwich.org.uk/shopping/eltham-producers-market-p1393551",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "visitor directory",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same street location but postcode SE9 1TD; hours 10:00–14:00 on fourth Sundays explicitly scoped to 2025.",
+          "locator": "Address; Opening Times"
+        }
+      ],
+      "reason": "GLA Eltham Farmers Market 218 is tentative alias; historic Sunday hours 10:00–15:00 differ, postcode conflict and 2027 dates unresolved."
+    },
+    {
+      "eventId": "hackneyFlea",
+      "location": "Abney Hall, 73a Stoke Newington Church Street, London N16 0AS",
+      "missingOccurrencesAtCheckpoint": 22,
+      "sourceObjectIds": [
+        143
+      ],
+      "observations": [
+        {
+          "url": "https://hackneyfleamarket.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Venue directory identifies Abney Hall, 73a Stoke Newington Church Street N16 0AS; dated 2027 Hackney Flea entries include June 12–13 and July 10–11, 10:00–17:00.",
+          "locator": "Locations; dated events"
+        }
+      ],
+      "reason": "GLA Hackney Flea Market 143 plausible alias; historical third-weekend hours differ from dated schedule. Distinguish other events run by the same operator; do not copy embedded map."
+    },
+    {
+      "eventId": "royalArsenalProducersMarket",
+      "location": "Artillery Square, Woolwich",
+      "missingOccurrencesAtCheckpoint": 22,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.theproducersmarkets.co.uk/events",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Artillery Square SE18 4DX; second and fourth Saturdays 10:00–15:00. Described as a new 2026 market, with explicit dates for 2026 only.",
+          "locator": "New markets for 2026; Royal Arsenal"
+        }
+      ],
+      "reason": "No distinct GLA name in targeted scan; do not infer 2027 exceptions from standing cadence or free activities as admission evidence. Square point unverified."
+    },
+    {
+      "eventId": "decorativeFair",
+      "location": "Evolution London, Battersea Park, London SW11 4NJ",
+      "missingOccurrencesAtCheckpoint": 18,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://decorativefair.com/winter-fair/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Evolution London; three 2027 editions: 19–24 January, 11–16 May, 28 September–3 October.",
+          "locator": "Fair Facts; other fairs"
+        },
+        {
+          "url": "https://decorativefair.com/plan-your-visit/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Winter edition venue address SW11 4NJ; separate vehicle access via Chelsea Bridge Gate, with satnav postcode SW8 4NW.",
+          "locator": "Venue & Opening Times; By Car"
+        },
+        {
+          "url": "https://decorativefair.com/plan-your-visit/",
+          "consultedOn": "2026-12-11",
+          "field": "admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Winter 2027 entry £20 on opening Tuesday, £10 Wednesday–Sunday, free after 16:00.",
+          "locator": "Admission & Tickets"
+        }
+      ],
+      "reason": "Not a street market; no distinct GLA match. Use exhibition building rather than park centroid, gate or shuttle location. Winter admission not automatically valid for other editions."
+    },
+    {
+      "eventId": "antiques",
+      "location": "Old Market Place",
+      "missingOccurrencesAtCheckpoint": 12,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://democraticservices.hounslow.gov.uk/ieDecisionDetails.aspx?Id=20263",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "October 2025 decision grants six-month temporary licence from 10 November 2025, up to 62 pitches beside 123–211 Chiswick High Road; excludes two proposed pitches and Hogarth statue area.",
+          "locator": "Decision paragraphs 19 and 20; site"
+        },
+        {
+          "url": "https://chiswickcalendar.co.uk/this-is-chiswick/places/chiswick-antiques-vintage-market/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "local publication",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Old Market Place outside George IV with trading extending east along south side of High Road; regular second Sunday 09:00–15:00.",
+          "locator": "Market description"
+        }
+      ],
+      "reason": "No distinct antiques feature in targeted scan. Historic licence is expired by review date; current licence/footprint not established. Do not substitute Chiswick Food Market object 38."
+    },
+    {
+      "eventId": "canaryWharfWinterLights",
+      "location": "Canary Wharf estate, London",
+      "missingOccurrencesAtCheckpoint": 12,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "19–30 January 2027, free public light-art installations across district streets, parks and waterways. Full artist line-up due January 2027.",
+          "locator": "Press release 8 October 2026; event description"
+        }
+      ],
+      "reason": "Not a street market; no distinct GLA match. Distributed exhibition requires separately evidenced installation locations; do not use estate centroid as sole radius-search point."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 164,
+    "aliasLeadTargets": 2,
+    "newVerifiedCoordinates": 0,
+    "decision": "Keep coordinates unknown; verify independent licensed points or distributed locations, current Chiswick licence, Eltham postcode and 2027 dates; reconcile admission evidence separately."
+  }
+}
