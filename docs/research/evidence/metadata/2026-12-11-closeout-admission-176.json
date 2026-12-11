@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 20: six previously unrevisited targets; eight dated admissions and two deferred targets.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "megaConLiveLondon",
+      "date": "2027-01-23",
+      "location": "ExCeL London, Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "url": "https://megaconlive.com/london/tickets/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Standard day admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2500
+            },
+            "mandatoryFeePence": 0,
+            "session": "From 11:00"
+          },
+          {
+            "label": "Early day admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 3000
+            },
+            "mandatoryFeePence": 0,
+            "session": "From 09:00"
+          },
+          {
+            "label": "Child under 10",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://megaconlive.com/london/tickets/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "All fees included. Organiser and venue advertise children 10 and under free, but organiser paid ticket cards say age 10+; age 10 remains ambiguous, so only under 10 represented as free. Weekend £50 pass excluded from daily pricing."
+      },
+      "observations": [
+        {
+          "url": "https://megaconlive.com/london/tickets/",
+          "sourceRole": "primary organiser",
+          "observedValue": "23–24 January 2027; standard Saturday £25 Sunday £24; early £30/£27; all fees included; age 10 overlaps paid and free wording.",
+          "locator": "Lines 52–107",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.excel.london/whats-on/megacon-live",
+          "sourceRole": "primary venue",
+          "observedValue": "Same dates, early opening hours, children 10 and under advertised free.",
+          "locator": "Lines 21–33",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.excel.london/whats-on/megacon-live"
+      ],
+      "decision": "Accept dated public tariff only, preserve restrictions and fee scope."
+    },
+    {
+      "eventId": "megaConLiveLondon",
+      "date": "2027-01-24",
+      "location": "ExCeL London, Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "url": "https://megaconlive.com/london/tickets/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Standard day admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2400
+            },
+            "mandatoryFeePence": 0,
+            "session": "From 11:00"
+          },
+          {
+            "label": "Early day admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2700
+            },
+            "mandatoryFeePence": 0,
+            "session": "From 10:00"
+          },
+          {
+            "label": "Child under 10",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://megaconlive.com/london/tickets/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "All fees included. Organiser and venue advertise children 10 and under free, but organiser paid ticket cards say age 10+; age 10 remains ambiguous, so only under 10 represented as free. Weekend £50 pass excluded from daily pricing."
+      },
+      "observations": [
+        {
+          "url": "https://megaconlive.com/london/tickets/",
+          "sourceRole": "primary organiser",
+          "observedValue": "23–24 January 2027; standard Saturday £25 Sunday £24; early £30/£27; all fees included; age 10 overlaps paid and free wording.",
+          "locator": "Lines 52–107",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.excel.london/whats-on/megacon-live",
+          "sourceRole": "primary venue",
+          "observedValue": "Same dates, early opening hours, children 10 and under advertised free.",
+          "locator": "Lines 21–33",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.excel.london/whats-on/megacon-live"
+      ],
+      "decision": "Accept dated public tariff only, preserve restrictions and fee scope."
+    },
+    {
+      "eventId": "motorsportExpoCarCulture",
+      "date": "2027-02-27",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "url": "https://carshowco.com/culture/car-culture-uk-tickets/general-admission/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General day admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 3000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Accompanied child under 14",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://carshowco.com/culture/car-culture-uk-tickets/general-admission/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "27–28 February 2027 combined access; separate £50 weekend pass and optional Live Action Arena not included in single-day price. Checkout fee not established. Friday Motorsport Expo only not within this calendar event."
+      },
+      "observations": [
+        {
+          "url": "https://carshowco.com/culture/car-culture-uk-tickets/general-admission/",
+          "sourceRole": "primary organiser ticket page",
+          "observedValue": "27–28 February 2027; £30 each day, £50 weekend, accompanied under 14 free; Motorsport Expo included.",
+          "locator": "Lines 7–65, 91–102",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://carshowco.com/motorsport/motorsport-expo-tickets/general-admission/",
+          "sourceRole": "primary organiser parallel ticket page",
+          "observedValue": "Same £30 daily and £50 weekend rates, under 14 free, Car Culture open Saturday and Sunday only.",
+          "locator": "Lines 17–75, 104–117",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://carshowco.com/motorsport/motorsport-expo-tickets/general-admission/"
+      ],
+      "decision": "Accept dated public tariff only, preserve restrictions and fee scope."
+    },
+    {
+      "eventId": "motorsportExpoCarCulture",
+      "date": "2027-02-28",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "url": "https://carshowco.com/culture/car-culture-uk-tickets/general-admission/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General day admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 3000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Accompanied child under 14",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://carshowco.com/culture/car-culture-uk-tickets/general-admission/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "27–28 February 2027 combined access; separate £50 weekend pass and optional Live Action Arena not included in single-day price. Checkout fee not established. Friday Motorsport Expo only not within this calendar event."
+      },
+      "observations": [
+        {
+          "url": "https://carshowco.com/culture/car-culture-uk-tickets/general-admission/",
+          "sourceRole": "primary organiser ticket page",
+          "observedValue": "27–28 February 2027; £30 each day, £50 weekend, accompanied under 14 free; Motorsport Expo included.",
+          "locator": "Lines 7–65, 91–102",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://carshowco.com/motorsport/motorsport-expo-tickets/general-admission/",
+          "sourceRole": "primary organiser parallel ticket page",
+          "observedValue": "Same £30 daily and £50 weekend rates, under 14 free, Car Culture open Saturday and Sunday only.",
+          "locator": "Lines 17–75, 104–117",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://carshowco.com/motorsport/motorsport-expo-tickets/general-admission/"
+      ],
+      "decision": "Accept dated public tariff only, preserve restrictions and fee scope."
+    },
+    {
+      "eventId": "nationalWeddingShow",
+      "date": "2027-04-10",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "url": "https://www.nationalweddingshow.co.uk/london-excel",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Online standard adult",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2200
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "On-the-day standard adult",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2500
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Online VIP adult",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 4000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "On-the-day VIP adult",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 5000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Child aged 10–15",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Child under 10",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Eligible carer",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.nationalweddingshow.co.uk/london-excel",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "10–11 April 2027 ExCeL. £1.50 transaction fee per order, not per ticket; adult fee fields unknown rather than misallocating. Single advance adult order £23.50. Group 5+ online £19 per person separately advertised; not unrestricted individual tariff. Page title says 2026 but body explicitly specifies 2027."
+      },
+      "observations": [
+        {
+          "url": "https://www.nationalweddingshow.co.uk/london-excel",
+          "sourceRole": "primary organiser",
+          "observedValue": "10–11 April 2027; online/day adult £22/£25; VIP £40/£50; child 10–15 £10; under 10 and eligible carer free; £1.50 per order.",
+          "locator": "Lines 8–41, 143–149",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [],
+      "decision": "Accept dated public tariff only, preserve restrictions and fee scope."
+    },
+    {
+      "eventId": "peckhamSalvageYard",
+      "date": "2027-04-11",
+      "location": "Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN",
+      "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005535866765",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Door admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 200
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005535866765",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Dated organiser listing states £2 entry with card payment. Online fee not established. Structured heading location says Londonderry but body and organiser calendar confirm Unit 8 Copeland Park Peckham; no location changes."
+      },
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005535866765",
+          "sourceRole": "organiser-issued dated ticket listing",
+          "observedValue": "2027-04-11 £2 entry; card payments; Unit 8, Copeland Park Peckham; structured header incorrectly mentions Londonderry.",
+          "locator": "Event header; Overview; Location",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://hackneyfleamarket.com/?page=2",
+          "sourceRole": "primary organiser calendar",
+          "observedValue": "11 April and 24 October 2027, Unit 8 Copeland Park SE15 3SN with dated ticket links.",
+          "locator": "Lines 214–225, 409–420",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://hackneyfleamarket.com/?page=2"
+      ],
+      "decision": "Accept dated public tariff only, preserve restrictions and fee scope."
+    },
+    {
+      "eventId": "nationalWeddingShow",
+      "date": "2027-04-11",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "url": "https://www.nationalweddingshow.co.uk/london-excel",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Online standard adult",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2200
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "On-the-day standard adult",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2500
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Online VIP adult",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 4000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "On-the-day VIP adult",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 5000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Child aged 10–15",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Child under 10",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Eligible carer",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.nationalweddingshow.co.uk/london-excel",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "10–11 April 2027 ExCeL. £1.50 transaction fee per order, not per ticket; adult fee fields unknown rather than misallocating. Single advance adult order £23.50. Group 5+ online £19 per person separately advertised; not unrestricted individual tariff. Page title says 2026 but body explicitly specifies 2027."
+      },
+      "observations": [
+        {
+          "url": "https://www.nationalweddingshow.co.uk/london-excel",
+          "sourceRole": "primary organiser",
+          "observedValue": "10–11 April 2027; online/day adult £22/£25; VIP £40/£50; child 10–15 £10; under 10 and eligible carer free; £1.50 per order.",
+          "locator": "Lines 8–41, 143–149",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [],
+      "decision": "Accept dated public tariff only, preserve restrictions and fee scope."
+    },
+    {
+      "eventId": "peckhamSalvageYard",
+      "date": "2027-10-24",
+      "location": "Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN",
+      "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Door admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 200
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Dated organiser listing states £2 entry with card payment. Online fee not established. Structured heading location says Londonderry but body and organiser calendar confirm Unit 8 Copeland Park Peckham; no location changes."
+      },
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752",
+          "sourceRole": "organiser-issued dated ticket listing",
+          "observedValue": "2027-10-24 £2 entry; card payments; Unit 8, Copeland Park Peckham; structured header incorrectly mentions Londonderry.",
+          "locator": "Event header; Overview; Location",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://hackneyfleamarket.com/?page=2",
+          "sourceRole": "primary organiser calendar",
+          "observedValue": "11 April and 24 October 2027, Unit 8 Copeland Park SE15 3SN with dated ticket links.",
+          "locator": "Lines 214–225, 409–420",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://hackneyfleamarket.com/?page=2"
+      ],
+      "decision": "Accept dated public tariff only, preserve restrictions and fee scope."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "newGamePlus",
+      "location": "Business Design Centre, 52 Upper Street, London N1 0QH",
+      "missingOccurrencesAtCheckpoint": 2,
+      "reason": "Primary event page inaccessible; organiser press release confirms dates but no tariff.",
+      "observations": [
+        {
+          "url": "https://festival.games.london/new-game-plus",
+          "sourceRole": "primary organiser",
+          "observedValue": null,
+          "locator": "Direct retrieval",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.gamespress.com/nl/LONDON-GAMES-FESTIVAL-LOCKS-DATES-AND-NEW-VENUE-FOR-2027",
+          "sourceRole": "organiser press release hosted by Games Press",
+          "observedValue": "16–17 April 2027 public showcase, Business Design Centre; no price provided.",
+          "locator": "Lines 49–56",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    },
+    {
+      "eventId": "secondFloorDeptford",
+      "location": "Deptford Foundry and Deptford Foreshore, London",
+      "missingOccurrencesAtCheckpoint": 2,
+      "reason": "Both dated pages confirm open studios but do not state admission price.",
+      "observations": [
+        {
+          "url": "https://www.secondfloor.co.uk/open-studios",
+          "sourceRole": "primary organiser",
+          "observedValue": "Foundry and Foreshore 15–16 May 2027, no tariff.",
+          "locator": "Lines 49–55",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.laasn.co.uk/open-studios/2027/5/15/open-studios-deptford",
+          "sourceRole": "studio network dated listing",
+          "observedValue": "15–16 May 2027, Alloy House; no admission price.",
+          "locator": "Lines 1–11",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48862251285,
+    "sourceArtifact": 16563621450,
+    "zipSha256": "d0b51b653730a278e15b2c21eefcd5ce1c96ee84e61df6185b031b1b52498e5f",
+    "priorityJsonSha256": "6bf8912d46c6c8bf32028a47ca9ddee435f33f0688c4385bcf9b7364c326e0a7",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20924,
+    "estimatedAdditionalAdmissionOccurrences": 8,
+    "estimatedAdmissionAfter": 20932
+  }
+}
