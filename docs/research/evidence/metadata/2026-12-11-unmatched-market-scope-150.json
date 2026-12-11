@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only original 2027 coordinate priority indexes 211–218 inclusive. Both original ZIP files and relevant JSON SHA-256 digests independently recalculated from mounted bytes. Targeted case-insensitive GLA feature name and market_name scan for peckham|copeland|eastway|hackney wick|ham common|ham parade|hampstead|regent|highgate|mile end|enfield|east ham|loanhood returned IDs 50,57,72,141,171,175,182,225; none established as matching series. All eight have directly retrieved organiser or organiser ticket text. No raw geometry or production claims promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "diyArtMarketPeckham",
+      "location": "Unit 8, 133 Copeland Road, Copeland Park, Peckham SE15 3SN",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/diy-art-market-valentines-edition-tickets-1997326648773?aff=ebdssbdestsearch",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "13 February 2027 11:00–17:00; £2 entry; Unit 8, 133 Copeland Road, SE15 3SN. Platform locality incorrectly says Londonderry; detailed address identifies Peckham.",
+          "locator": "Heading; Overview; Location"
+        }
+      ],
+      "reason": "GLA Peckham Farmers Market 175 and Peckham Salvage 182 do not identify this art market. Independently reusable Unit 8 point not obtained."
+    },
+    {
+      "eventId": "goEastVintage",
+      "location": "Eastway Baths, 80 Eastway, Hackney Wick, London E9 5JH",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.goeast.uk/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "23 January 2027, 14:00–19:00, free entry at Eastway Baths, 80 Eastway E9 5JH.",
+          "locator": "Eastway Baths event listing"
+        }
+      ],
+      "reason": "No distinct GLA match. Event-specific building point and licence unresolved."
+    },
+    {
+      "eventId": "hamFair",
+      "location": "Ham Common, Upper Ham Road, Richmond TW10 7JU",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://hamandpetersham.com/ham-fair-homepage/ham-fair-2026-overview/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12 June 2027, 11:00–16:30, free admission; Ham Common, Upper Ham Road TW10 7JU.",
+          "locator": "2027 heading; Getting to Ham Fair"
+        },
+        {
+          "url": "https://www.standrewsham.church/ham-fair",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "participating organisation",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Corroborates fair on Ham Common, 12 June 2027, 11:00–16:30.",
+          "locator": "Ham Fair"
+        }
+      ],
+      "reason": "Ham Parade Market object 171 is separate. Common-wide fair footprint and independently reusable visitor point unresolved."
+    },
+    {
+      "eventId": "hampsteadRegentsWeddingFair",
+      "location": "London Marriott Hotel Regents Park, 128 King Henry's Road, London NW3 3ST",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.wedding-exhibitions-uk.co.uk/the-hampstead-and-regents-park-wedding-fair-31-01-2027.asp",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "31 January 2027 from 11:00 at Marriott Regents Park, 128 King Henry's Road NW3 3ST; hotel description discusses Primrose Hill event space and private entrance.",
+          "locator": "Venue heading; About; event description"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/free-hampstead-and-regents-park-wedding-fair-sunday-31-january-2027-tickets-2003854922014",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same date 11:00–15:00; free admission and parking, pre-registration encouraged; same hotel address.",
+          "locator": "Overview; Location"
+        }
+      ],
+      "reason": "No distinct GLA match. General hotel event-space description is not definitive room allocation; reusable venue point unresolved."
+    },
+    {
+      "eventId": "highgatePlantFair",
+      "location": "St Michael's C of E Primary School, Highgate, London N6 4BG",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.plantheritage.org.uk/events/london/april-plant-fair-in-highgate-london/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "24 April 2027 09:30–14:00; £2.50 admission, free for Plant Heritage members; St Michael's Primary School N6 4BG.",
+          "locator": "Event start/end; Cost; Location"
+        }
+      ],
+      "reason": "GLA Highgate object 57 is generic name, not established as this plant fair. Exact school trading space and reusable point unresolved."
+    },
+    {
+      "eventId": "judysEastLondon",
+      "location": "Art Pavilion, Mile End Park, Clinton Road E3 4QY",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://judysvintagefair.com/markets/judys-east-london-2027-01-17-0ea68891",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "17 January 2027 11:00–15:30 at Art Pavilion E3 4QY. Online face-value prices £5 early, £3 noon, £2 from 14:00; door prices £6, £4, £2 respectively. Online booking fees extra. Children free.",
+          "locator": "Date; Venue; Tickets & entry; Good to know"
+        }
+      ],
+      "reason": "No distinct GLA match. Pavilion rather than park centroid requires independent licensed point."
+    },
+    {
+      "eventId": "littleChildrensMarketEnfield",
+      "location": "Enfield Grammar (Upper) School, Little Park Gardens, Enfield EN2 6PQ",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/the-little-childrens-market-enfield-tickets-2005516288205?aff=ebdssbpointsofinterest",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "23 January 2027 10:30–12:00; £2.50 adult, children free, cash only. Event description and address block give Upper School, Market Place EN2 6LN, differing from original priority address.",
+          "locator": "Overview; Location"
+        }
+      ],
+      "reason": "GLA Enfield Market 141 unrelated. Resolve EN2 6PQ vs EN2 6LN and school entrance before coordinate or address promotion."
+    },
+    {
+      "eventId": "loanhoodNewhamClothesSwap",
+      "location": "East Ham Library, 328 Barking Road, London E6 2RT",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/loanhood-newham-clothes-swap-tickets-2005553819462?aff=ebdssbcitybrowse",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "13 March 2027, doors for drop-off 11:30, swapping 12:00–15:30, last drop 15:00; East Ham Library 328 Barking Road E6 2RT. Free repair workshop; up to five items exchanged through tokens.",
+          "locator": "Overview; How it works; Location"
+        }
+      ],
+      "reason": "GLA East Ham Market Hall 225 unrelated. Free workshop not proof of general ticket cost; library-specific reusable point unresolved."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 8,
+    "aliasLeadTargets": 0,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates. Reconcile Enfield address discrepancy, DIY Art Market platform locality, scoped ticket costs and independently licensed venue points."
+  }
+}
