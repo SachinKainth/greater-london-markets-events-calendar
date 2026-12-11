@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only original coordinate priority indexes 121–128 inclusive. Both original ZIP and relevant JSON SHA-256 checksums recomputed from mounted artifact bytes. Targeted case-insensitive scan of GLA feature attributes for chingford|chiswick|duck pond|ealing|woodford|surbiton|west green|brentford|cheese|harris. Two weak historical name leads with schedule conflicts, not accepted aliases. Seven targets have directly retrieved operator/council venue evidence; Brentford operator page yielded no readable lines and indexed snippets are explicitly distinguished from direct retrieval. No coordinates or production claims promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "cheese",
+      "location": "Old Market Place",
+      "missingOccurrencesAtCheckpoint": 12,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.chiswickcheesemarket.uk/visit-us/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Outdoor market at Old Market Place on Chiswick High Road, W4 2DR; third Sunday 09:30–15:00.",
+          "locator": "Visit Us; Accessibility"
+        },
+        {
+          "url": "https://democraticservices.hounslow.gov.uk/ieDecisionDetails.aspx?Id=20023",
+          "consultedOn": "2026-12-11",
+          "field": "historic footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "22 October 2024 decision covered 59 stalls along the High Road between Linden Gardens and Devonshire Road, and Devonshire Road to Annandale Road, through 16 March 2025.",
+          "locator": "Decision; paragraphs 2–3 and 18"
+        }
+      ],
+      "reason": "No distinct cheese market name in GLA scan. Historic permission does not establish current footprint. Do not reuse proprietary location reference."
+    },
+    {
+      "eventId": "chingfordSaturdayMarket",
+      "location": "Station Road, Chingford, London E4",
+      "missingOccurrencesAtCheckpoint": 12,
+      "sourceObjectIds": [
+        208
+      ],
+      "observations": [
+        {
+          "url": "https://www.walthamforest.gov.uk/regeneration-and-growth/regeneration-projects-and-developments/regeneration-north-chingford/about-north-chingford",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "North Chingford Village Market is on Station Road E4, second Saturday each month.",
+          "locator": "About North Chingford"
+        },
+        {
+          "url": "https://walthamstowsundaysocial.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Chingford Saturday Market, Station Road E4; second Saturday 09:00–17:00.",
+          "locator": "Chingford Saturday Market"
+        }
+      ],
+      "reason": "GLA object 208 Chingford Station road lists second Sunday 10:00–15:00; weak historical lead, not proof of current series identity or footprint."
+    },
+    {
+      "eventId": "duckPond",
+      "location": "Chiswick House & Gardens",
+      "missingOccurrencesAtCheckpoint": 12,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://duckpondmarket.com/chiswick",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Trading along the driveway in front of the house, with occasional shifts for weddings. Lists 19–24 December 2026 festive markets. Gardens described as free to enter.",
+          "locator": "Location; Featured; gardens admission"
+        },
+        {
+          "url": "https://chiswickhouseandgardens.org.uk/plan-your-visit/eat-drink-shop/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Venue identifies Duck Pond and Lazy Flea as separate monthly markets; directs visitors to dated listings.",
+          "locator": "Monthly Markets"
+        }
+      ],
+      "reason": "No distinct GLA feature; driveway scope useful but not a licensed representative point. Garden access does not alone verify event admission."
+    },
+    {
+      "eventId": "ealingRecordFair",
+      "location": "Christ the Saviour Parish Church, New Broadway, London W5 2XA",
+      "missingOccurrencesAtCheckpoint": 12,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://ealingrecordfair.com/about",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Fair held in parish hall behind main church, W5 2XA; free entry; About page gives 09:00–17:00.",
+          "locator": "About"
+        },
+        {
+          "url": "https://ealingrecordfair.com/",
+          "consultedOn": "2026-12-11",
+          "field": "schedule and admission review",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Homepage states free admission 10:00–17:00 and lists twelve 2027 dates: 13 Feb, 13 Mar, 24 Apr, 15 May, 12 Jun, 24 Jul, 21 Aug, 18 Sep, 30 Oct, 20 Nov, 11 and 18 Dec.",
+          "locator": "Homepage; 2027 dates"
+        }
+      ],
+      "reason": "No distinct GLA name; hall not church centroid. Opening hour discrepancy recorded; compare existing dates and admission separately."
+    },
+    {
+      "eventId": "southWoodfordMarket",
+      "location": "George Lane, South Woodford, London E18 1AY",
+      "missingOccurrencesAtCheckpoint": 12,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.aceeventsltd.co.uk/our-markets",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "George Lane E18 1AY, third Sunday monthly 10:00–16:00.",
+          "locator": "South Woodford Market"
+        },
+        {
+          "url": "https://www.redbridge.gov.uk/business/licences-and-permits/street-trading-licences",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council confirms George Lane third Sundays and Ace Events as operator; Wanstead is separate.",
+          "locator": "Farmers Markets at Wanstead and South Woodford"
+        }
+      ],
+      "reason": "No distinct GLA name in targeted scan. Current street footprint and independently reusable point remain unresolved."
+    },
+    {
+      "eventId": "surbitonFarmersMarket",
+      "location": "Maple Road, Surbiton KT6 4AW",
+      "missingOccurrencesAtCheckpoint": 12,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.surbitonfarmersmarket.co.uk/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Maple Road, third Saturday monthly 09:00–13:00.",
+          "locator": "Homepage"
+        },
+        {
+          "url": "https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+          "consultedOn": "2026-12-11",
+          "field": "schedule and admission review",
+          "sourceRole": "local town centre partnership",
+          "outcome": "retrieved-page-text",
+          "observedValue": "16 January 2027 confirmed 09:00–13:00, free admission, Maple Road KT6 4AW; road closed to traffic during event.",
+          "locator": "Event details; venue"
+        }
+      ],
+      "reason": "No distinct GLA feature; January free admission is date-scoped and not automatically whole-series proof."
+    },
+    {
+      "eventId": "westGreenMarket",
+      "location": "Harris Primary School Playground, West Green Road, Tottenham, London N15 3QR",
+      "missingOccurrencesAtCheckpoint": 12,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://westgreenmarket.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "First Saturday monthly at Harris Primary School playground, West Green Road, N15 3QR.",
+          "locator": "Who's Trading; How to Get There"
+        }
+      ],
+      "reason": "No distinct GLA feature in targeted scan. Playground, not school building or station, is relevant footprint."
+    },
+    {
+      "eventId": "brentfordProjectMarket",
+      "location": "Bradshaw Yard and Workhouse Dock, The Brentford Project, Brentford",
+      "missingOccurrencesAtCheckpoint": 11,
+      "sourceObjectIds": [
+        16
+      ],
+      "observations": [
+        {
+          "url": "https://www.goodapples.london/markets",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open returned zero readable lines"
+        },
+        {
+          "url": "https://www.goodapples.london/markets",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed excerpt names Bradshaw Yard and Workhouse Dock; another search excerpt includes 6 March 2027, but event-specific context not established from full page.",
+          "locator": "Search excerpts"
+        },
+        {
+          "url": "https://www.thebrentfordproject.com/neighbourhood/",
+          "consultedOn": "2026-12-11",
+          "field": "schedule review",
+          "sourceRole": "primary estate",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Search excerpt describes market twice monthly, second and fourth Saturdays.",
+          "locator": "Indexed market description"
+        },
+        {
+          "url": "https://www.thebrentfordproject.com/neighbourhood/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary estate",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Direct retrieved text describes Workhouse Dock and the estate's waterfront, but no market schedule in visible page text.",
+          "locator": "The Waterside; direct page text"
+        }
+      ],
+      "reason": "GLA Brentford Market object 16 lists Sundays 10:00–14:00, not proven same market. Operator direct retrieval incomplete; keep venue and schedule evidence provisional."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 95,
+    "aliasLeadTargets": 0,
+    "weakHistoricalLeadTargets": 2,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates. Reconcile Ealing opening hour, check current cheese market permission, confirm Brentford operator text, and obtain independently reusable venue points."
+  }
+}
