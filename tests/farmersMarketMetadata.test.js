@@ -1,5 +1,6 @@
 import {eventCatalog} from "../js/data/eventCatalog.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
+import {matchAdmission} from "../js/core/admissionFilter.js";
 import {validateEventData} from "../scripts/validation/eventData.js";
 const expected = {
   "bostonManorFarmers": "E09000018",
@@ -38,4 +39,11 @@ test("farmers market borough metadata remains bound to its venue",()=>{
 test("boundary-sensitive markets do not match the wrong authority",()=>{
  expect(matchGeography(eventCatalog.lfmBlackheath,normaliseGeographyFilter({boroughIds:["E09000011"]})).matches).toBe(false);
  expect(matchGeography(eventCatalog.lfmWestminsterBridgeLunch,normaliseGeographyFilter({boroughIds:["E09000033"]})).matches).toBe(false);
+});
+
+test("Fulham standing admission is free; unresolved farmers markets remain unknown",()=>{
+ expect(matchAdmission(eventCatalog.fulhamFarmersMarket.admission).status).toBe("free");
+ for(const id of ["brookGreenFarmers","ovalFarmersMarket","primroseHillFoodMarket"]){
+  expect(matchAdmission(eventCatalog[id].admission).status).toBe("unknown");
+ }
 });
