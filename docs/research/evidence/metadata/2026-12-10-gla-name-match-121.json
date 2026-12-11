@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Review only: compare all 263 downloaded GLA feature names against all 237 missing 2027 coordinate target event IDs. No coordinates or hours reproduced; no production claims.",
+  "records": [],
+  "sourceAssessments": [
+    {
+      "observations": [
+        {
+          "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27?f=json",
+          "consultedOn": "2026-12-10",
+          "field": "layer metadata",
+          "sourceRole": "official GLA publication",
+          "outcome": "retrieved-json",
+          "observedValue": {
+            "name": "Street markets",
+            "geometryType": "esriGeometryPoint",
+            "copyrightText": ""
+          },
+          "consultedAt": "2026-12-10T23:51:02.587407+00:00",
+          "sha256": "26befea95697590a3457bce14b022246f986286229f74802e08f052eeb1e58b6"
+        },
+        {
+          "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+          "consultedOn": "2026-12-10",
+          "field": "coordinate dataset",
+          "sourceRole": "official GLA publication",
+          "outcome": "retrieved-json",
+          "observedValue": {
+            "featureCount": 263,
+            "geometryType": "esriGeometryPoint",
+            "spatialReference": 4326
+          },
+          "consultedAt": "2026-12-10T23:51:03.102882+00:00",
+          "sha256": "903e34acf23af1751ab0414cf5568186763c3c781754bbc4fd3f87c821cc2da4"
+        },
+        {
+          "url": "https://data.london.gov.uk/dataset/cultural-infrastructure-map-2ko88",
+          "consultedOn": "2026-12-10",
+          "field": "licence scope",
+          "sourceRole": "official GLA publication",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2019 page lists cultural datasets and presumption-to-publish OS data. The explicitly linked service differs from context layer 27; no demonstrated licence for this street market layer."
+        },
+        {
+          "url": "https://data.london.gov.uk/dataset/number-of-fresh-produce-food-markets-in-london-2ogj6",
+          "consultedOn": "2026-12-10",
+          "field": "licence scope",
+          "sourceRole": "official GLA publication",
+          "outcome": "retrieved-page-text",
+          "observedValue": "OGL v3 listed for 2010–2018 fresh produce market spreadsheet; not evidence of permission for layer 27."
+        },
+        {
+          "url": "https://www.london.gov.uk/who-we-are/governance-and-spending/sharing-our-information/freedom-information/foi-disclosure-log/foi-markets-london-data",
+          "consultedOn": "2026-12-10",
+          "field": "dataset history",
+          "sourceRole": "official GLA publication",
+          "outcome": "retrieved-page-text",
+          "observedValue": "March 2019 request MGLA050219-4979 seeks data behind the street-market map; page provides related links, not explicit layer 27 reuse permission."
+        },
+        {
+          "url": "https://www.london.gov.uk/who-we-are/what-london-assembly-does/london-assembly-publications/londons-street-and-covered-markets",
+          "consultedOn": "2026-12-10",
+          "field": "vintage",
+          "sourceRole": "official GLA publication",
+          "outcome": "retrieved-page-text",
+          "observedValue": "6 December 2022 committee recommendation to explore updating mapping tool to reflect current market numbers and locations."
+        },
+        {
+          "url": "https://data.london.gov.uk/about/frequently-asked-questions",
+          "consultedOn": "2026-12-10",
+          "field": "licence scope",
+          "sourceRole": "official GLA publication",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Datastore FAQ states licence conditions vary by data package."
+        },
+        {
+          "url": "https://data.london.gov.uk/about/terms-and-conditions/",
+          "consultedOn": "2026-12-10",
+          "field": "reuse conditions",
+          "sourceRole": "official GLA publication",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Datastore reuse terms apply to data on that site; no demonstrated relationship to this context layer."
+        },
+        {
+          "url": "https://data.london.gov.uk/terms-and-conditions",
+          "consultedOn": "2026-12-10",
+          "field": "licence lookup",
+          "sourceRole": "official GLA publication",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null
+        }
+      ],
+      "decision": "Layer-specific reuse and date not established. Request GLA clarification or locate independently licensed equivalent. Do not assume other datasets' OGL applies; do not copy raw coordinates, hours or geometry into public repository."
+    }
+  ],
+  "comparison": {
+    "method": "Lowercase ASCII alphanumeric normalization of source feature name and local event ID; exact equality only. Case/punctuation removed. This is a lead, not an identity match. No alias/fuzzy matching. One target has duplicate source name; all require current venue and point definition review.",
+    "sourceArtifact": {
+      "runId": 48676246955,
+      "artifactId": 16467719985,
+      "name": "gla-market-candidates.json",
+      "zipSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+      "jsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+      "generatedAt": "2026-12-10T23:51:04.268059+00:00",
+      "featureCount": 263
+    },
+    "priorityArtifact": {
+      "runId": 48676368736,
+      "artifactId": 16470620255,
+      "commit": "f404846b35600a96b434fa2c90b739fb426111ff",
+      "file": "metadata-research-priorities.json",
+      "zipSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+      "jsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8"
+    },
+    "targetCount": 237,
+    "missingOccurrences": 16933,
+    "matchedTargets": 51,
+    "matchedOccurrences": 10135,
+    "uniqueNameTargets": 50,
+    "duplicateNameTargets": 1,
+    "unmatchedTargets": 186,
+    "preservation": "Artifact is time-limited. Preserve query/hash/object identifiers and comparison here; do not redistribute underlying unlicensed raw geometry. If artifact expires, reretrieve exact query and check digest; a changed digest needs a new comparison."
+  },
+  "candidates": [
+    {
+      "eventId": "camdenMarket",
+      "missingOccurrencesAtCheckpoint": 364,
+      "sourceObjectIds": [
+        77
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "coventGardenEastColonnadeMarket",
+      "missingOccurrencesAtCheckpoint": 362,
+      "sourceObjectIds": [
+        159
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "lewishamMarket",
+      "missingOccurrencesAtCheckpoint": 362,
+      "sourceObjectIds": [
+        197
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "pilgrimsWayMarket",
+      "missingOccurrencesAtCheckpoint": 362,
+      "sourceObjectIds": [
+        247
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "stratfordIndoorMarket",
+      "missingOccurrencesAtCheckpoint": 362,
+      "sourceObjectIds": [
+        231
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "surreyStreetMarket",
+      "missingOccurrencesAtCheckpoint": 362,
+      "sourceObjectIds": [
+        245
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "sevenSistersMarket",
+      "missingOccurrencesAtCheckpoint": 360,
+      "sourceObjectIds": [
+        248
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "berwickStreetMarket",
+      "missingOccurrencesAtCheckpoint": 311,
+      "sourceObjectIds": [
+        109
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "bethnalGreenMarket",
+      "missingOccurrencesAtCheckpoint": 311,
+      "sourceObjectIds": [
+        179
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "churchStreetMarket",
+      "missingOccurrencesAtCheckpoint": 311,
+      "sourceObjectIds": [
+        76
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "northEndRoadMarket",
+      "missingOccurrencesAtCheckpoint": 311,
+      "sourceObjectIds": [
+        52
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "rupertStreetMarket",
+      "missingOccurrencesAtCheckpoint": 311,
+      "sourceObjectIds": [
+        91
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "tachbrookStreetMarket",
+      "missingOccurrencesAtCheckpoint": 311,
+      "sourceObjectIds": [
+        64
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "chapelMarket",
+      "missingOccurrencesAtCheckpoint": 310,
+      "sourceObjectIds": [
+        124
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "eastStreetMarket",
+      "missingOccurrencesAtCheckpoint": 310,
+      "sourceObjectIds": [
+        144
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "stratfordOutdoorMarket",
+      "missingOccurrencesAtCheckpoint": 310,
+      "sourceObjectIds": [
+        70
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "ridleyRoadMarket",
+      "missingOccurrencesAtCheckpoint": 305,
+      "sourceObjectIds": [
+        162
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "shepherdsBushMarket",
+      "missingOccurrencesAtCheckpoint": 304,
+      "sourceObjectIds": [
+        238
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "exmouthMarket",
+      "missingOccurrencesAtCheckpoint": 260,
+      "sourceObjectIds": [
+        256
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "lowerMarshMarket",
+      "missingOccurrencesAtCheckpoint": 260,
+      "sourceObjectIds": [
+        116
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "struttonGroundMarket",
+      "missingOccurrencesAtCheckpoint": 260,
+      "sourceObjectIds": [
+        85
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "whitecrossStreetMarket",
+      "missingOccurrencesAtCheckpoint": 260,
+      "sourceObjectIds": [
+        142
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "theGroveMarket",
+      "missingOccurrencesAtCheckpoint": 259,
+      "sourceObjectIds": [
+        229
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "walthamstowMarket",
+      "missingOccurrencesAtCheckpoint": 259,
+      "sourceObjectIds": [
+        54
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "barkingMarket",
+      "missingOccurrencesAtCheckpoint": 252,
+      "sourceObjectIds": [
+        224
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "queensMarket",
+      "missingOccurrencesAtCheckpoint": 207,
+      "sourceObjectIds": [
+        232
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "rathboneMarket",
+      "missingOccurrencesAtCheckpoint": 207,
+      "sourceObjectIds": [
+        35
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "bromleyCharterMarket",
+      "missingOccurrencesAtCheckpoint": 155,
+      "sourceObjectIds": [
+        216
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "enfieldMarket",
+      "missingOccurrencesAtCheckpoint": 155,
+      "sourceObjectIds": [
+        141
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "romanRoadMarket",
+      "missingOccurrencesAtCheckpoint": 155,
+      "sourceObjectIds": [
+        18
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "romfordMarket",
+      "missingOccurrencesAtCheckpoint": 155,
+      "sourceObjectIds": [
+        87,
+        241
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "duplicate source name; scope unresolved, licence unresolved"
+    },
+    {
+      "eventId": "canopyMarket",
+      "missingOccurrencesAtCheckpoint": 154,
+      "sourceObjectIds": [
+        251
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "portobelloGreenMarket",
+      "missingOccurrencesAtCheckpoint": 154,
+      "sourceObjectIds": [
+        237
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "newAddingtonMarket",
+      "missingOccurrencesAtCheckpoint": 104,
+      "sourceObjectIds": [
+        234
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "portobelloRoadMarket",
+      "missingOccurrencesAtCheckpoint": 103,
+      "sourceObjectIds": [
+        239
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "broadwayMarket",
+      "missingOccurrencesAtCheckpoint": 102,
+      "sourceObjectIds": [
+        75
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "maidaHillMarket",
+      "missingOccurrencesAtCheckpoint": 102,
+      "sourceObjectIds": [
+        53
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "archwayMarket",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        262
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "chatsworthRoadMarket",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        187
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "columbiaRoadFlowerMarket",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        176
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "crystalPalaceFoodMarket",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        140
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "herneHillMarket",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        20
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "northCrossRoadMarket",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        188
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "petticoatLaneMarket",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        154
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "queensSundayMarket",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        95
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "stroudGreenMarket",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        258
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "vennStreetMarket",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        106
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "victoriaParkMarket",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        244
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "stokeNewingtonFarmersMarket",
+      "missingOccurrencesAtCheckpoint": 50,
+      "sourceObjectIds": [
+        34
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "hamParadeMarket",
+      "missingOccurrencesAtCheckpoint": 11,
+      "sourceObjectIds": [
+        171
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    },
+    {
+      "eventId": "kewVillageMarket",
+      "missingOccurrencesAtCheckpoint": 11,
+      "sourceObjectIds": [
+        32
+      ],
+      "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "decision": "normalized-name lead only; current venue scope and licence unresolved"
+    }
+  ]
+}
