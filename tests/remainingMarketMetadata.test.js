@@ -24,7 +24,7 @@ test("market metadata is scoped to verified venues",()=>{
   expect(resolvedGeography(event).boroughId).toBe(boroughId);
   expect(matchGeography(event,normaliseGeographyFilter({boroughIds:[boroughId]})).matches).toBe(true);
   expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
-  expect(matchAdmission(event.admission).status).toBe(["alfiesAntiques","goEastVintage","saladDaysSampleSale","petticoatLaneStreetFood","myddletonRoadMarket","stJamesStreetFoodMarket"].includes(eventId)?"free":"unknown");
+  expect(matchAdmission(event.admission).status).toBe(["islingtonSquareSaturdayMarket","alfiesAntiques","goEastVintage","saladDaysSampleSale","petticoatLaneStreetFood","myddletonRoadMarket","stJamesStreetFoodMarket"].includes(eventId)?"free":"unknown");
  }
  expect(resolvedGeography(eventCatalog.petticoatLaneMarket)).toEqual({boroughId:null,point:null});
  expect(resolvedBoroughIds(eventCatalog.petticoatLaneMarket)).toEqual(["E09000001","E09000030"]);
