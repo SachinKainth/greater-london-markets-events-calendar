@@ -17,3 +17,12 @@ test("dated admission evidence does not leak across events or dates",()=>{
  expect(surbiton.some(r=>r.date==="2027-01-16")).toBe(true);
  for(const row of surbiton)expect(matchAdmission(row.event.admission).status).toBe(row.date==="2027-01-16"?"free":"unknown");
 });
+
+test("Adams January adult tariffs are not projected onto later editions",()=>{
+ const rows=buildOccurrenceIndex(calendarData).occurrences.filter(r=>r.eventId==="adamsAntiques");
+ const jan=rows.find(r=>r.date==="2027-01-24");
+ expect(jan).toBeDefined();
+ expect(matchAdmission(jan.event.admission).status).toBe("paid");
+ expect(jan.event.admission.options.filter(o=>o.audience==="general").map(o=>o.price.amountPence)).toEqual([600,300]);
+ for(const row of rows.filter(r=>r.date!=="2027-01-24"))expect(matchAdmission(row.event.admission).status).toBe("unknown");
+});
