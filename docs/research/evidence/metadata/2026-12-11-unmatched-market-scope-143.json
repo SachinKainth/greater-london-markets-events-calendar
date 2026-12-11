@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only original 2027 coordinate priority indexes 155–162 inclusive. Both ZIP and relevant JSON SHA-256 digests independently recomputed from actual mounted bytes. Targeted case-insensitive GLA nongeometry attribute scan for southbank|south bank|olympia|ceramic|crook|bexley|dulwich|excel|ex cel|abney|local makers|photograph returned objects 107,108,138,156,223; no established distinct matching feature. Seven targets have directly retrieved organiser/venue evidence; Local Makers direct pages returned no readable lines and two indexed application excerpts are explicitly provisional. No geometry or production values promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "southbankUnlimited",
+      "location": "Southbank Centre, London SE1",
+      "missingOccurrencesAtCheckpoint": 5,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.southbankcentre.co.uk/events/unlimited/?tab=overview&view=calendar",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "17–21 March 2027 festival; calendar identifies individual events in venues including Purcell Room and Hayward Gallery.",
+          "locator": "Festival dates; 17 and 18 March calendar"
+        }
+      ],
+      "reason": "GLA Southbank food and book markets (107,108) are unrelated. Multi-venue programme requires occurrence-specific locations or appropriate distributed semantics; no arbitrary centre point."
+    },
+    {
+      "eventId": "ceramicArtLondon",
+      "location": "Olympia West Hall, 12 Blythe Road, London W14 8UX",
+      "missingOccurrencesAtCheckpoint": 4,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.ceramicartlondon.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Main page body confirms 6–9 May 2027, Olympia West Hall; page title still mentions 8–10 May 2026.",
+          "locator": "Main heading; page title"
+        },
+        {
+          "url": "https://www.olympia.co.uk/events/ceramic-art-london",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "6–9 May 2027, West Hall entrance; Thursday private view listed 06:00–21:00, Friday/Saturday 10:00–18:00, Sunday 10:00–17:00. Ticket price TBC.",
+          "locator": "Date; Event Times; Entrance; Ticket Price"
+        }
+      ],
+      "reason": "Do not treat private-view date or unusual Thursday time as ordinary public access; reconcile with organiser ticket information. Generic GLA Ceramics Market 156 not established as same event. No licensed hall point."
+    },
+    {
+      "eventId": "crookLogAntiques",
+      "location": "Crook Log Leisure Centre, Brampton Road, Bexleyheath DA7 4HH",
+      "missingOccurrencesAtCheckpoint": 4,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.haddonevents.co.uk/2027-dates.html",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Four dates: 10 January, 7 March, 9 May, 3 October 2027; sports hall at Crook Log Leisure Centre. January listing gives public hours 10:00–16:00 and trade entry 09:00; free parking.",
+          "locator": "2027 event dates; January entry"
+        }
+      ],
+      "reason": "GLA Bexley object 223 generic name does not identify this event. Free parking not proof of free admission. Hall-specific point and licence not established."
+    },
+    {
+      "eventId": "destinationsTravelShow",
+      "location": "Olympia, Olympia Way, London W14 8UX (Grand Hall entrance)",
+      "missingOccurrencesAtCheckpoint": 4,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.destinationsshow.com/london/visiting/plan-visit",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "28–31 January 2027, 10:00–17:30, Grand Hall entrance from Olympia Way W14 8UX.",
+          "locator": "Venue, Date and Opening Times"
+        },
+        {
+          "url": "https://www.olympia.co.uk/events/destinations-the-holiday-travel-show",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same dates and hours; Grand Hall entrance; advertised tickets start at £12.",
+          "locator": "Date; Event Times; Entrance; Ticket Price"
+        }
+      ],
+      "reason": "No distinct GLA market match. Entrance confirmation does not establish a reusable coordinate."
+    },
+    {
+      "eventId": "dulwichFestivalOpenHouse",
+      "location": "Participating studios and venues in Dulwich and surrounding areas, London",
+      "missingOccurrencesAtCheckpoint": 4,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://dulwichfestival.co.uk/artists-open-house/",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "8–9 and 15–16 May 2027, 11:00–18:00; postcode filters listed, but visible artist listing is a Coming Soon placeholder.",
+          "locator": "Artists' Open House 2027; Filter by postcode; listing"
+        }
+      ],
+      "reason": "GLA Dulwich Village object 138 not established as same event; distributed venue list not yet visible. Respect publication windows for residential studios, no inferred addresses or generic point."
+    },
+    {
+      "eventId": "grandDesignsLive",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "missingOccurrencesAtCheckpoint": 4,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.granddesignslive.com/visit/opening-times",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "30 April–3 May 2027, 10:00–17:00 daily; last entry 16:45; ages 15 and under free; fourth ticket release from 1 May £16.",
+          "locator": "Opening times; last entry; children; tickets on day"
+        }
+      ],
+      "reason": "No distinct GLA market match. Specific hall and entrance not established; admission tier not universal."
+    },
+    {
+      "eventId": "localMakers",
+      "location": "Abney Public Hall, Stoke Newington, London",
+      "missingOccurrencesAtCheckpoint": 4,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://localmakers.uk/markets",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open returned zero readable lines"
+        },
+        {
+          "url": "https://www.localmakers.uk/apply",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open returned zero readable lines"
+        },
+        {
+          "url": "https://www.localmakers.uk/apply",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed application lists Abney Public Hall on 6–7 February and 20–21 November 2027; listed fees are trader applications.",
+          "locator": "Search excerpt"
+        },
+        {
+          "url": "https://localmakers.uk/apply-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open returned zero readable lines"
+        },
+        {
+          "url": "https://localmakers.uk/apply-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed application also lists all four Abney Public Hall dates.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "No distinct match in targeted GLA name scan. Indexed application corroboration provisional; visitor hours, entry and hall point not established."
+    },
+    {
+      "eventId": "photographyVideoShow",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "missingOccurrencesAtCheckpoint": 4,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.photographyshow.com/faqs",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "13–16 March 2027 at Excel, 10:00–17:00 daily.",
+          "locator": "When and where"
+        },
+        {
+          "url": "https://www.excel.london/visitor/whats-on/the-photography-video-show",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same dates and hours; visitor directions specify west entrance near Custom House.",
+          "locator": "Opening dates and times; Getting here"
+        }
+      ],
+      "reason": "No distinct GLA market match. West entrance identified but independently licensed point and specific hall not established."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 33,
+    "aliasLeadTargets": 0,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates; independently verify licensed venue points, distributed programme locations, Local Makers current visitor details, and date-scoped public admission separately."
+  }
+}
