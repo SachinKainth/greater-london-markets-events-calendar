@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only venue scope for eight additional exact normalized GLA name leads. Source object IDs and impact counts transcribed from committed batch 121 comparison, not independently re-downloaded in this batch. No coordinate or admission claims promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "bethnalGreenMarket",
+      "sourceObjectIds": [
+        179
+      ],
+      "missingOccurrencesAtCheckpoint": 311,
+      "observations": [
+        {
+          "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council identifies the street market on Bethnal Green Road, E2; York Hall is a nearby landmark.",
+          "locator": "Bethnal Green Market; Location"
+        }
+      ],
+      "reason": "Street extent not defined; landmark or station point is not a market coordinate."
+    },
+    {
+      "eventId": "romanRoadMarket",
+      "sourceObjectIds": [
+        18
+      ],
+      "missingOccurrencesAtCheckpoint": 155,
+      "observations": [
+        {
+          "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Roman Road E3 market includes a food court on St Stephen's Road and a monthly extension. The directory separately identifies Roman Road Square E2 0RN as Globe Town market.",
+          "locator": "Roman Road Market; Roman Road Square Market"
+        }
+      ],
+      "reason": "Distinguish the Bow market from Globe Town; confirm representative point and treatment of extension."
+    },
+    {
+      "eventId": "chapelMarket",
+      "sourceObjectIds": [
+        124
+      ],
+      "missingOccurrencesAtCheckpoint": 310,
+      "observations": [
+        {
+          "url": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council describes the regular street market at Angel and separately identifies a Sunday farmers' market taking place at Chapel Market.",
+          "locator": "Chapel Market; Islington Farmers Market"
+        }
+      ],
+      "reason": "Do not assume Sunday farmers' market footprint is identical; street pitch extent and licensed point unresolved."
+    },
+    {
+      "eventId": "exmouthMarket",
+      "sourceObjectIds": [
+        256
+      ],
+      "missingOccurrencesAtCheckpoint": 260,
+      "observations": [
+        {
+          "url": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council identifies designated street pitches in Clerkenwell; these are distinct from the surrounding shops and restaurants.",
+          "locator": "Exmouth Market"
+        }
+      ],
+      "reason": "A restaurant or single pitch is not a representative market point; pitch extent not established."
+    },
+    {
+      "eventId": "whitecrossStreetMarket",
+      "sourceObjectIds": [
+        142
+      ],
+      "missingOccurrencesAtCheckpoint": 260,
+      "observations": [
+        {
+          "url": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council places the market on the section between Old Street and Fortune Street.",
+          "locator": "Whitecross Street Market"
+        }
+      ],
+      "reason": "Street section identified; no independently licensed geometry or representative point established."
+    },
+    {
+      "eventId": "eastStreetMarket",
+      "sourceObjectIds": [
+        144
+      ],
+      "missingOccurrencesAtCheckpoint": 310,
+      "observations": [
+        {
+          "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/east-street",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council gives East Street at Walworth Road, SE17 1EL.",
+          "locator": "East Street; location"
+        },
+        {
+          "url": "https://moderngov.southwark.gov.uk/mgIssueHistoryHome.aspx?IId=50041562&Opt=0",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Proposed improvements include resurfacing, timed road closures and more stalls; this is a proposal record, not proof of completed changes.",
+          "locator": "East Street Market improvements"
+        }
+      ],
+      "reason": "Confirm current trading layout following proposed improvements and obtain licensed reference point."
+    },
+    {
+      "eventId": "northEndRoadMarket",
+      "sourceObjectIds": [
+        52
+      ],
+      "missingOccurrencesAtCheckpoint": 311,
+      "observations": [
+        {
+          "url": "https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "official visitor guide",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Lists North End Road, Fulham SW6 1NN, and distinguishes regular stalls from seasonal festivals.",
+          "locator": "Location; About"
+        },
+        {
+          "url": "https://www.nmtf.co.uk/market-near-me/north-end-road-outdoor-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "trade association",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Lists Hammersmith and Fulham as operator; 25 Bagleys Lane is the operator contact address, not an identified trading site.",
+          "locator": "Market operator"
+        },
+        {
+          "url": "https://democracy.lbhf.gov.uk/mgAi.aspx?ID=71975",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval attempt"
+        }
+      ],
+      "reason": "Do not geocode council office, seasonal event or embedded visitor map; street extent and reuse unresolved."
+    },
+    {
+      "eventId": "shepherdsBushMarket",
+      "sourceObjectIds": [
+        238
+      ],
+      "missingOccurrencesAtCheckpoint": 304,
+      "observations": [
+        {
+          "url": "https://shepherdsbushmarket.org/visiting/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Operator lists Uxbridge Road W12 8DF, two entrances on Uxbridge Road and Goldhawk Road and shops/stalls between the two stations.",
+          "locator": "Plan your visit; Getting here; Market map"
+        }
+      ],
+      "reason": "A station, entrance or individual trader is not necessarily representative of the entire market; no third-party map coordinates copied."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 2221,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinate values. Current venue scope evidence does not establish GLA geometry currency or licence."
+  }
+}
