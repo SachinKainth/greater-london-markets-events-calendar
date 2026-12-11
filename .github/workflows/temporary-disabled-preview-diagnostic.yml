@@ -1,0 +1,38 @@
+name: Temporary disabled hosted preview diagnostic
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/temporary-disabled-preview-diagnostic.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      STATIC_PREVIEW_URL: https://cb390e0d-greater-london-markets-events-calendar.sachinkainth.workers.dev/
+      STATIC_PREVIEW_SHA: 2fde91e59dc55269a155760a520d9873310f8a6f
+      STATIC_PREVIEW_MODE: disabled
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Prepare isolated browser tooling
+        run: |
+          echo "CALENDAR_BROWSER_TOOLS=$RUNNER_TEMP/static-preview-tools" >> "$GITHUB_ENV"
+          echo "CALENDAR_BROWSER_OUTPUT=$RUNNER_TEMP/static-preview-evidence" >> "$GITHUB_ENV"
+          npm install --prefix "$RUNNER_TEMP/static-preview-tools" --no-audit --no-fund playwright@1.65.2 @axe-core/playwright@4.11.1
+          "$RUNNER_TEMP/static-preview-tools/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verify actual hosted preview without response overrides
+        run: node scripts/metadata/hosted-static-postcode-preview.mjs
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: temporary-disabled-preview-diagnostic
+          path: ${{ runner.temp }}/static-preview-evidence/
+          if-no-files-found: warn
+          retention-days: 14
