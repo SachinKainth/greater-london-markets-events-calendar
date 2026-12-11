@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 6: six priority farmers market targets from independently verified PR605 main checkpoint; two standing claims, four unresolved. No date or coordinate changes.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "barnesFarmers",
+      "location": "Essex House Surgery, Station Road, Barnes SW13 0LW",
+      "url": "https://cornernotice.com/regulars/barnes-farmers-market-essex-house-surgery",
+      "observations": [
+        {
+          "url": "https://cornernotice.com/regulars/barnes-farmers-market-essex-house-surgery",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary standing visitor guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekly market at Essex House Surgery SW13 0LW, explicitly free to attend; updated 9 November 2026.",
+          "locator": "Good to know; header"
+        },
+        {
+          "url": "https://wetlandsproperty.com/barnes-farmers-market/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary local guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekly market at same surgery car park; entry explicitly free; guide reviewed November 2026.",
+          "locator": "Where is Barnes Farmers' Market?"
+        },
+        {
+          "url": "https://barnesfarmersmarket.co.uk/about-us/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Every Saturday 8.30am–2pm, Essex House Surgery opposite duck pond; no explicit admission charge statement.",
+          "locator": "About us"
+        }
+      ],
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://cornernotice.com/regulars/barnes-farmers-market-essex-house-surgery",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Explicit standing free-entry visitor guide; operator corroborates market and venue, not tariff. Purchases separate; review if policy changes. No annual schedule changes."
+      },
+      "missingOccurrencesAtCheckpoint": 51,
+      "corroboratingUrls": [
+        "https://wetlandsproperty.com/barnes-farmers-market/",
+        "https://barnesfarmersmarket.co.uk/about-us/"
+      ],
+      "decision": "Accept explicit standing free tariff under established secondary guide policy; venue corroborated by primary operator."
+    },
+    {
+      "eventId": "fulhamFarmersMarket",
+      "location": "New Kings Road School, New Kings Road, SW6 4LY",
+      "url": "https://cornernotice.com/regulars/fulham-farmers-market",
+      "observations": [
+        {
+          "url": "https://cornernotice.com/regulars/fulham-farmers-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary standing visitor guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Every Saturday at New Kings Road School SW6 4LY, explicitly free to attend; updated 21 November 2026.",
+          "locator": "Good to know; header"
+        },
+        {
+          "url": "https://www.fulhamfarmersmarket.com/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Every Saturday 9.30am–3pm at New Kings Road School, formerly Thomas's Academy, SW6 4LY; no explicit admission tariff.",
+          "locator": "Location; weekly market"
+        }
+      ],
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://cornernotice.com/regulars/fulham-farmers-market",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Explicit standing free-entry visitor guide; operator corroborates market and venue, not tariff. Purchases separate; review if policy changes. No annual schedule changes."
+      },
+      "missingOccurrencesAtCheckpoint": 51,
+      "corroboratingUrls": [
+        "https://www.fulhamfarmersmarket.com/"
+      ],
+      "decision": "Accept explicit standing free tariff under established secondary guide policy; venue corroborated by primary operator."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "brookGreenFarmers",
+      "location": "Addison Primary School, Bolingbroke Road, London W14 0DT",
+      "missingOccurrencesAtCheckpoint": 51,
+      "reason": "Operator confirms venue and weekly market, but no explicit visitor price; free-range products are not free admission.",
+      "observations": [
+        {
+          "url": "https://www.brookgreenmarket.co.uk/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekly market at Addison Primary School with seating, music and playground; no visitor tariff stated.",
+          "locator": "What We Do at the Market; address"
+        }
+      ]
+    },
+    {
+      "eventId": "camberwellGreenMarket",
+      "location": "Camberwell Green, London SE5 7AN",
+      "missingOccurrencesAtCheckpoint": 51,
+      "reason": "No standing general admission established; free winter arts event cannot establish ordinary farmers market admission.",
+      "observations": [
+        {
+          "url": "https://www.urban-farmers-market.co.uk/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekly market and regular traders on Camberwell Green; no explicit visitor tariff identified.",
+          "locator": "Trader descriptions"
+        }
+      ]
+    },
+    {
+      "eventId": "ovalFarmersMarket",
+      "location": "St Mark's Churchyard, opposite Oval station, London",
+      "missingOccurrencesAtCheckpoint": 51,
+      "reason": "Dated December 2026 entry cannot establish standing 2027 price.",
+      "observations": [
+        {
+          "url": "https://www.weareccfm.com/our-markets/oval/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Every Saturday 10–3 at St Mark's churchyard opposite Oval station; no explicit tariff.",
+          "locator": "Every Saturday"
+        },
+        {
+          "url": "https://askgreaterlondon.co.uk/events/856237",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12 December 2026, free admission, St Mark's Churchyard SE11 4PW.",
+          "locator": "At a glance"
+        }
+      ]
+    },
+    {
+      "eventId": "primroseHillFoodMarket",
+      "location": "St Paul's CE school, Elsworthy Road, London",
+      "missingOccurrencesAtCheckpoint": 51,
+      "reason": "No explicit standing admission price; separate school craft market not evidence.",
+      "observations": [
+        {
+          "url": "https://www.primrosehillfoodmarket.co.uk/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Trader-run weekly Saturday market at St Paul's CE school, Elsworthy Road, 9.30–2.30; no explicit visitor price.",
+          "locator": "A Social Enterprise Market; Hours"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48831695830,
+    "sourceArtifact": 16546354305,
+    "zipSha256": "72a91cdde41b6f9c5d5b4de572c59e6dfefdbb0127719fae6a9efad3cc487976",
+    "priorityJsonSha256": "a0b9e1b9dd43f1a8bd6a077e7441a679126dc777b14c5817fe0454c0951d679d",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20337,
+    "estimatedAdditionalAdmissionOccurrences": 102,
+    "notes": "Checkpoint precedes PR607, which separately added 102 Richmond occurrences. Combined projection 20541/25003, subject to fresh CI report."
+  }
+}
