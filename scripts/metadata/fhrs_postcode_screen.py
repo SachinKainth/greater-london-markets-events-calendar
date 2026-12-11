@@ -85,6 +85,26 @@ def self_test():
     assert codes("Park Row, London SE10 9NF") == ["SE109NF"]
     assert codes("SE10 9NF or SE109NF") == ["SE109NF"]
     assert codes("London") == []
+    # Exercise the actual file-to-run adapter, not only the comparison logic.
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        lock_path = root / "lock.json"
+        catalogue_path = root / "catalogue.json"
+        targeted_path = root / "targeted.json"
+        lock_path.write_text('{"schemaVersion": 1, "scope": "GB"}', encoding="utf-8")
+        def fake_run(lock, catalogue, targeted):
+            assert lock == {"schemaVersion": 1, "scope": "GB"}
+            assert catalogue == catalogue_path
+            assert targeted == targeted_path
+            return {"ok": True}
+        assert run_from_files(lock_path, catalogue_path, targeted_path, execute=fake_run) == {"ok": True}
+        lock_path.write_text("[]", encoding="utf-8")
+        try:
+            run_from_files(lock_path, catalogue_path, targeted_path, execute=fake_run)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Accepted non-object lock")
     print("FHRS postcode screening fixtures passed")
 
 def run(lock, catalogue_path, targeted_path):
@@ -128,6 +148,12 @@ def run(lock, catalogue_path, targeted_path):
                             "Only explicit public venue postcodes; no visitor inputs or postcode substitutions."],
             **report}
 
+def run_from_files(lock_path, catalogue_path, targeted_path, execute=run):
+    lock = json.loads(lock_path.read_text(encoding="utf-8"))
+    if not isinstance(lock, dict):
+        raise ValueError("Expected postcode release lock object")
+    return execute(lock, catalogue_path, targeted_path)
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--self-test", action="store_true")
@@ -139,7 +165,7 @@ def main():
     if a.output:
         if not all((a.lock, a.catalogue, a.targeted)):
             parser.error("Live mode requires all input paths")
-        report = run(a.lock, a.catalogue, a.targeted)
+        report = run_from_files(a.lock, a.catalogue, a.targeted)
         a.output.write_text(json.dumps(report, indent=2, ensure_ascii=False)+"\n")
         print(json.dumps({k: len(report[k]) for k in ("targetedCandidates", "existingVerifiedFhrsCatalogueDefaults")}))
     elif not a.self_test:
