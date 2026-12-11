@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only original 2027 coordinate priority indexes 129–131 and 134–138; skip Ham Parade and Kew Village (previously reviewed). Recomputed SHA-256 of priority ZIP and JSON and retained GLA ZIP and JSON from mounted bytes. Case-insensitive feature name scan for chiswick|kidbrooke|wanstead|battersea|olympia|southbank|south bank|flower|car boot. One plausible GLA alias. All eight have directly retrieved primary operator or council text; failed retrievals and differing indexed excerpt distinguished. No raw geometry or production values promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "carBoot",
+      "location": "Chiswick School",
+      "missingOccurrencesAtCheckpoint": 11,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://chiswickcarbootsale.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "PTA event at school, Staveley Road W4 3UN; next sale 7 February 2027, 06:30–12:30.",
+          "locator": "Next sale banner; contact"
+        },
+        {
+          "url": "https://chiswickcarbootsale.com/buyers",
+          "consultedOn": "2026-12-11",
+          "field": "venue and admission review",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Entirely outdoors; buyer parking separately identified in the front school car park and event office on main playground. Standard buyer fee £2, under 12 free; app promotion subject to conditions.",
+          "locator": "Buyers; Parking; Cash machine"
+        },
+        {
+          "url": "https://chiswickcarbootsale.com/rules%2C-ulez-%26-prices",
+          "consultedOn": "2026-12-11",
+          "field": "admission review",
+          "sourceRole": "primary operator",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval returned internal error"
+        }
+      ],
+      "reason": "No distinct GLA name match in scan. Need actual trading area point and reconcile early-bird fees using accessible rules before promoting price tiers."
+    },
+    {
+      "eventId": "flowers",
+      "location": "Old Market Place",
+      "missingOccurrencesAtCheckpoint": 11,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://chiswickflowermarket.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Old Market Place W4 2DR; first Sundays February–December. Next market 7 February 2027. Visitor hours 09:00–16:00 May–September and 09:00–15:30 October–April.",
+          "locator": "Next market; Plan your visit"
+        },
+        {
+          "url": "https://chiswickflowermarket.com/calendar/",
+          "consultedOn": "2026-12-11",
+          "field": "schedule review",
+          "sourceRole": "primary operator",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open returned interstitial"
+        },
+        {
+          "url": "https://democraticservices.hounslow.gov.uk/mgAi.aspx?ID=139610",
+          "consultedOn": "2026-12-11",
+          "field": "historic footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "8 December 2025 decision permitted up to 65 stalls from Linden Gardens past Brackley Road towards Metro Bank, excluding Hogarth statue area; grant ended 7 June 2026.",
+          "locator": "Decision paragraphs 21–22"
+        }
+      ],
+      "reason": "No distinct GLA match; expired trading licence describes former area only, not 2027 authority. Current public visitor hours differ from licensed operating window."
+    },
+    {
+      "eventId": "foodSt",
+      "location": "Old Market Place",
+      "missingOccurrencesAtCheckpoint": 11,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.foodst.co.uk/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Operator gives 167–211 Chiswick High Road W4 2DR.",
+          "locator": "Header address"
+        },
+        {
+          "url": "https://democraticservices.hounslow.gov.uk/ieDecisionDetails.aspx?ID=20362",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Premises licence for segment between Devonshire Road and Linden Gardens: entertainment 11:00–16:00 on fourth Sundays conditional on holding a street trading licence.",
+          "locator": "Decision paragraphs 29–30"
+        }
+      ],
+      "reason": "No distinct GLA match. Entertainment licence does not establish current street trading permission. Do not conflate with Chiswick Food Market object 38."
+    },
+    {
+      "eventId": "kidbrookeVillageMarket",
+      "location": "Kidbrooke Village Centre, Elford Close, London SE3 9FA",
+      "missingOccurrencesAtCheckpoint": 11,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Village Centre on Elford Close, SE3 9FA; fourth Sundays except December, 10:00–15:00, run by CC Events; free live entertainment.",
+          "locator": "Address; Description; Opening times"
+        }
+      ],
+      "reason": "No Kidbrooke name in GLA scan. Free entertainment does not alone establish free entry; exact trading footprint and reusable point needed."
+    },
+    {
+      "eventId": "wansteadMarket",
+      "location": "Wanstead High Street, London E11 2AE",
+      "missingOccurrencesAtCheckpoint": 11,
+      "sourceObjectIds": [
+        217
+      ],
+      "observations": [
+        {
+          "url": "https://www.aceeventsltd.co.uk/our-markets",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Wanstead High Street E11 2AE; first Sundays, 10:00–16:00.",
+          "locator": "Wanstead market"
+        }
+      ],
+      "reason": "GLA Wanstead High Street object 217 is a plausible alias; historic end time 15:00 differs from current operator. Point accuracy and licensing unresolved."
+    },
+    {
+      "eventId": "affordableArtFair",
+      "location": "Evolution London, Battersea Park, London",
+      "missingOccurrencesAtCheckpoint": 10,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://affordableartfair.com/fairs/london-battersea-spring/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Spring edition 3–7 March 2027 at Evolution London on Queenstown Road near Chelsea Bridge; opening night 17:00–21:00 on 3 March.",
+          "locator": "Fair overview; Opening times"
+        },
+        {
+          "url": "https://affordableartfair.com/fairs/london-battersea-autumn/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Autumn edition 13–17 October 2027, same venue, SW11 4NJ.",
+          "locator": "Heading; venue address"
+        }
+      ],
+      "reason": "No relevant GLA street market record. Use exhibition building rather than park centroid; art prices not visitor admission."
+    },
+    {
+      "eventId": "idealHomeShow",
+      "location": "Olympia London, Hammersmith Road, London W14 8UX",
+      "missingOccurrencesAtCheckpoint": 10,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.idealhomeshow.co.uk/plan-visit/faqs",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2–11 April 2027 at Olympia, Hammersmith Road W14 8UX; weekday 10:00–17:00, weekends 10:00–18:00; access description names Grand, National and West halls.",
+          "locator": "Visiting information"
+        }
+      ],
+      "reason": "No relevant GLA street market record; verify actual 2027 hall allocation/entrance independently before point promotion."
+    },
+    {
+      "eventId": "southbankWinterLight",
+      "location": "Riverside Terrace, Southbank Centre, London SE1 8XX",
+      "missingOccurrencesAtCheckpoint": 10,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.southbankcentre.co.uk/whats-on/winter-light/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Live event heading and tickets section both show 11 December 2026–31 January 2027, free entry without ticket. Individual artwork installation dates vary; page links artwork locations map and identifies Riverside Terrace on Royal Festival Hall level 2.",
+          "locator": "Heading; Need to know; Times & tickets; For your visit"
+        },
+        {
+          "url": "https://www.southbankcentre.co.uk/whats-on/winter-light/",
+          "consultedOn": "2026-12-11",
+          "field": "schedule reconciliation",
+          "sourceRole": "primary organiser",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed search excerpt gave 25 November 2026–10 January 2027, unlike directly opened page.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "No relevant street market name; GLA Southbank food/book markets distinct. Original priority report ends 10 January; reconcile changed dates and installation-specific locations; no single arbitrary point."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 85,
+    "aliasLeadTargets": 1,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates. Reconcile Winter Light dates and varying installation dates, current street trading permissions, admission and independently licensed venue points."
+  }
+}
