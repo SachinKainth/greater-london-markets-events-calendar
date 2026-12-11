@@ -5,9 +5,9 @@ import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
 import {validateEventData} from "../scripts/validation/eventData.js";
-test("eight FHRS matches use venue-scoped reference points",()=>{
+test("eight reviewed matches use venue-scoped reference points",()=>{
  const index=buildOccurrenceIndex(calendarData);
- for(const [id,latitude,longitude] of [["londonAnimeGamingCon",51.491895,-0.220695],["londonCoinFair",51.491895,-0.220695],["antiqueDollBearToy",51.501974,-0.194685],["frockMeKensington",51.501974,-0.194685],["huggletsBearFest",51.501974,-0.194685],["kensingtonAntiques",51.501974,-0.194685],["veganFestivalWalthamstow",51.5914242,-0.0405985],["walthamstowFlea",51.5914242,-0.0405985]]){
+ for(const [id,latitude,longitude] of [["londonAnimeGamingCon",51.492115,-0.219759],["londonCoinFair",51.492115,-0.219759],["antiqueDollBearToy",51.501974,-0.194685],["frockMeKensington",51.501974,-0.194685],["huggletsBearFest",51.501974,-0.194685],["kensingtonAntiques",51.501974,-0.194685],["veganFestivalWalthamstow",51.5914242,-0.0405985],["walthamstowFlea",51.5914242,-0.0405985]]){
   const event=eventCatalog[id],point={latitude,longitude},boroughId=event.geography.borough.id;
   expect(resolvedGeography(event)).toEqual({boroughId,point});
   const rows=index.occurrences.filter(o=>o.eventId===id);
