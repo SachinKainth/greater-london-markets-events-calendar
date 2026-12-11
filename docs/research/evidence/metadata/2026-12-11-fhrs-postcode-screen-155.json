@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "FHRS follow-up artifact review and preliminary postcode-reference screening, not production coordinate approval.",
+  "records": [],
+  "sourceArtifact": {
+    "runId": 48813781460,
+    "artifactId": 16537173649,
+    "headSha": "03f5878235328a63300992856eb78de5956d3734",
+    "file": "fhrs-targeted.json",
+    "zipSha256": "496ae0d082a36a51b6a285885e4e69e298d89a5cfee23438d0e447502c22448f",
+    "jsonSha256": "e4f8032f046d452bdf57338bb4ca2c0dd8a348b3b4f967a0b81c00bdec941b5e",
+    "generatedAt": "2026-12-11T15:27:55.457727+00:00",
+    "verification": "Both hashes recomputed from downloaded bytes; ZIP matches GitHub digest.",
+    "sources": [
+      {
+        "authority": "Greenwich",
+        "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS511en-GB.xml",
+        "sha256": "eb7d26b73734b78a402b743dfe54db00e0c3c881605e832dd461423ea7e61df7",
+        "records": 2,
+        "withPoint": 2
+      },
+      {
+        "authority": "Haringey",
+        "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS514en-GB.xml",
+        "sha256": "2e104ccffe66e6074a23d0a2eaf85ccf6f99ecea6672403b03fa2f56797b431e",
+        "records": 2,
+        "withPoint": 1
+      },
+      {
+        "authority": "Southwark",
+        "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS528en-GB.xml",
+        "sha256": "f9a27fd659a95b50d088c81306f0b5cda9b407a61eb5e57a8d3817834420589f",
+        "records": 10,
+        "withPoint": 9
+      }
+    ],
+    "missingIds": 0
+  },
+  "sourceAssessments": [
+    {
+      "observations": [
+        {
+          "url": "https://ratings.food.gov.uk/terms-and-conditions",
+          "consultedOn": "2026-12-11",
+          "field": "reuse licence",
+          "sourceRole": "primary publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "FHRS information and services subject to OGL.",
+          "locator": "Using food hygiene ratings information and services"
+        },
+        {
+          "url": "https://www.ons.gov.uk/methodology/geography/geographicalproducts/postcodeproducts",
+          "consultedOn": "2026-12-11",
+          "field": "postcode reference semantics",
+          "sourceRole": "primary publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "ONSPD uses postcode points and mean address grid reference for boundary allocation, not necessarily a specific premises.",
+          "locator": "ONSPD"
+        },
+        {
+          "url": "https://api.postcodes.io/postcodes/SE109NF",
+          "consultedOn": "2026-12-11",
+          "field": "postcode comparison",
+          "sourceRole": "postcode lookup service",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval failed"
+        },
+        {
+          "url": "https://api.postcodes.io/postcodes/N155BT",
+          "consultedOn": "2026-12-11",
+          "field": "postcode comparison",
+          "sourceRole": "postcode lookup service",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval failed"
+        },
+        {
+          "url": "https://api.postcodes.io/postcodes/SE217AD",
+          "consultedOn": "2026-12-11",
+          "field": "postcode comparison",
+          "sourceRole": "postcode lookup service",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval failed"
+        },
+        {
+          "url": "https://www.data.gov.uk/dataset/983648e9-7500-4f7b-9183-d9c808ea7d70/street-markets",
+          "consultedOn": "2026-12-11",
+          "field": "alternative dataset",
+          "sourceRole": "primary publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Hackney historical street market data under OGL; 2011 creation, 2017 update, data link only council website.",
+          "locator": "Data links; licence; dates"
+        },
+        {
+          "url": "https://ckan.publishing.service.gov.uk/dataset/hackney-street-markets",
+          "consultedOn": "2026-12-11",
+          "field": "alternative dataset",
+          "sourceRole": "primary publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Separate Hackney street-market planning boundary dataset lists OGL but no downloadable data resources.",
+          "locator": "Data and Resources"
+        }
+      ],
+      "decision": "No usable new Hackney spatial download from these two directories. Run screening against our existing immutable Code-Point Open release; near reference is warning only. Retain original production metadata pending review."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "nmmLunarNewYear",
+      "relatedEventIds": [
+        "nmmOutAtSea"
+      ],
+      "location": "National Maritime Museum, Greenwich, London",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceRecordIds": [
+        "1852859",
+        "1845945"
+      ],
+      "candidatePoint": {
+        "latitude": 51.480289,
+        "longitude": -0.0060251
+      },
+      "preliminaryPostcodeReference": {
+        "latitude": 51.480285,
+        "longitude": -0.00602,
+        "distanceMetres": 0.57
+      },
+      "observations": [
+        {
+          "url": "https://ratings.food.gov.uk/business/1852859",
+          "consultedOn": "2026-12-11",
+          "field": "premises identity",
+          "sourceRole": "primary publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Ocean's Court Cafe at National Maritime Museum.",
+          "locator": "Address"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/business/1845945",
+          "consultedOn": "2026-12-11",
+          "field": "premises identity",
+          "sourceRole": "primary publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Parkside Shake Bar at National Maritime Museum.",
+          "locator": "Address"
+        },
+        {
+          "url": "https://www.rmg.co.uk/plan-your-visit/eat-drink",
+          "consultedOn": "2026-12-11",
+          "field": "premises scope",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Shake Bar above Parkside Cafe; Ocean Court Cafe on museum first floor.",
+          "locator": "Cafe sections"
+        },
+        {
+          "url": "https://www.rmg.co.uk/whats-on/national-maritime-museum/lunar-new-year-2027",
+          "consultedOn": "2026-12-11",
+          "field": "event scope",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Lion dance outside East Colonnades, other indoor activities.",
+          "locator": "Performances"
+        },
+        {
+          "url": "https://www.rmg.co.uk/whats-on/national-maritime-museum/out-sea",
+          "consultedOn": "2026-12-11",
+          "field": "event scope",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Museum festival; next full programme pending.",
+          "locator": "Essential information"
+        },
+        {
+          "url": "https://www.doogal.co.uk/ShowMap?postcode=SE10+9NF",
+          "consultedOn": "2026-12-11",
+          "field": "postcode reference",
+          "sourceRole": "secondary postcode directory",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed latitude 51.480285 longitude -0.00602; direct open failed.",
+          "locator": "Search excerpt"
+        },
+        {
+          "url": "https://www.ukpostcodecheck.com/postcode/se10-9nf",
+          "consultedOn": "2026-12-11",
+          "field": "postcode reference",
+          "sourceRole": "secondary postcode directory",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed same ONS-attributed point; direct open failed.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "Identical café coordinates within 0.57m of indexed postcode point are a strong warning, not proof of geocode origin. No promotion."
+    },
+    {
+      "eventId": "slcDulwich",
+      "location": "Dulwich Picture Gallery, London SE21 7AD",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceRecordIds": [
+        "1983610"
+      ],
+      "candidatePoint": {
+        "latitude": 51.4459777,
+        "longitude": -0.0864204
+      },
+      "preliminaryPostcodeReference": {
+        "latitude": 51.445613,
+        "longitude": -0.08668,
+        "distanceMetres": 44.36
+      },
+      "observations": [
+        {
+          "url": "https://www.doogal.co.uk/ShowMap?postcode=SE21+7AD",
+          "consultedOn": "2026-12-11",
+          "field": "postcode reference",
+          "sourceRole": "secondary postcode directory",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Direct page lists 51.445613, -0.08668, September 2026 update.",
+          "locator": "Geography; Data"
+        },
+        {
+          "url": "https://www.ukpostcodecheck.com/postcode/se21-7ad",
+          "consultedOn": "2026-12-11",
+          "field": "postcode reference conflict",
+          "sourceRole": "secondary postcode directory",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Direct page differs from its indexed excerpt; direct point 51.445632,-0.086749, not used in preliminary distance.",
+          "locator": "Postcode Details"
+        }
+      ],
+      "reason": "Combined cafe/canteen record, no rating date. Different from reference but not proof of exact event footprint."
+    },
+    {
+      "eventId": "sevenSistersMarket",
+      "location": "245–253 High Road, London N15 5BT",
+      "missingOccurrencesAtCheckpoint": 360,
+      "sourceRecordIds": [
+        "1839439",
+        "1895480"
+      ],
+      "candidatePoint": {
+        "latitude": 51.5832637,
+        "longitude": -0.0727846
+      },
+      "preliminaryPostcodeReference": {
+        "latitude": 51.583495,
+        "longitude": -0.072754,
+        "distanceMetres": 25.81
+      },
+      "observations": [
+        {
+          "url": "https://sevensisters.market/visit-us/",
+          "consultedOn": "2026-12-11",
+          "field": "venue scope",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Connected indoor 245–249 N15 5BT and outdoor 251–253 N15 5JX areas; Unit 19 Merca Express Latino listed.",
+          "locator": "Directions; Our Traders; Before You Arrive"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/business/1839439",
+          "consultedOn": "2026-12-11",
+          "field": "premises identity",
+          "sourceRole": "primary publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "245 High Road, N15 5BT.",
+          "locator": "Address"
+        },
+        {
+          "url": "https://www.doogal.co.uk/ShowMap?postcode=N15+5BT",
+          "consultedOn": "2026-12-11",
+          "field": "postcode reference",
+          "sourceRole": "secondary postcode directory",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Direct page 51.583495,-0.072754, September 2026 update.",
+          "locator": "Geography; Data"
+        }
+      ],
+      "reason": "Indoor trader point differs from postcode reference, but outdoor record lacks coordinates; existing combined-market deferral retained."
+    },
+    {
+      "eventId": "dealPorterSquareMarket",
+      "location": "21 Surrey Quays Road, London SE16 7AR",
+      "missingOccurrencesAtCheckpoint": 362,
+      "sourceRecordIds": [
+        "1784720",
+        "1983620"
+      ],
+      "candidatePoint": {
+        "latitude": 51.4980677,
+        "longitude": -0.0490498
+      },
+      "preliminaryPostcodeReference": {
+        "latitude": 51.49781,
+        "longitude": -0.049154,
+        "distanceMetres": 29.55
+      },
+      "observations": [
+        {
+          "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/deal-porter-square",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council lists market at 21 Surrey Quays Road SE16 7AR near library and station.",
+          "locator": "Location"
+        },
+        {
+          "url": "https://www.doogal.co.uk/ShowMap?postcode=SE16+7AR",
+          "consultedOn": "2026-12-11",
+          "field": "postcode reference",
+          "sourceRole": "secondary postcode directory",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Direct page 51.49781,-0.049154, September 2026 update.",
+          "locator": "Geography; Data"
+        }
+      ],
+      "reason": "One trader point, other null; point not established as representative market location. Existing deferral retained."
+    }
+  ],
+  "checkpoint": {
+    "artifactRecords": 14,
+    "validPoints": 12,
+    "nullPoints": 2,
+    "newVerifiedCoordinates": 0,
+    "preliminaryDistanceMethod": "Haversine with mean Earth radius 6371008.8m, rounded to 0.01m; secondary public postcode data diagnostic only.",
+    "next": "Review automated screening artifact against immutable Code-Point Open release; verify existing catalogue flags separately; no auto-demotion."
+  }
+}
