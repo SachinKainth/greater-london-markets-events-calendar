@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only next eight unmatched targets from original batch 121 priority artifact. Both ZIP and JSON SHA-256 hashes independently recomputed from retained downloads. Targeted case-insensitive GLA name scan for barnes|beckenham|brick lane|brockley|brook green|camberwell|elephant|liverpool grove|fulham|parson. Two plausible aliases; no other distinct name leads in this targeted scan. Direct page text retrieved for each of eight targets. Supplementary notice observations for previously reviewed markets are not counted in this batch's coverage. No geometry or production claims promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "barnesFarmers",
+      "location": "Essex House Surgery, Station Road, Barnes SW13 0LW",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        28
+      ],
+      "observations": [
+        {
+          "url": "https://barnesfarmersmarket.co.uk/location/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market at Essex House Surgery on Station Road, opposite Duck Pond, SW13 0LW.",
+          "locator": "Location"
+        }
+      ],
+      "reason": "Barnes Farmers Market is a plausible alternate-name match (objectid 28); exclude Barnes Country Market objectid 26. Surgery address is not a verified market reference point."
+    },
+    {
+      "eventId": "beckenhamPlaceFarmers",
+      "location": "Beckenham Place Park, Beckenham Hill Road BR3 1SY",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://foodmarketcompany.com/beckenham-place-park",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday 10:00–15:00 on Beckenham Hill Road BR3 1SY.",
+          "locator": "Where; When"
+        },
+        {
+          "url": "https://www.beckenhamplacepark.com/events/food-and-farmers-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekly market launched March 2022; lists same address and operator.",
+          "locator": "Food and Farmers Market"
+        }
+      ],
+      "reason": "No Beckenham-name feature in targeted GLA scan; park-wide centroid is not sufficient."
+    },
+    {
+      "eventId": "brickLaneStreetMarket",
+      "location": "Brick Lane, London E1",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        167
+      ],
+      "observations": [
+        {
+          "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council-run Brick Lane street market is on Sundays 10:00–15:00.",
+          "locator": "Brick Lane Market (Sundays)"
+        },
+        {
+          "url": "https://publicnoticeportal.uk/notice/statutory/6b06d291288b4fcdf57655d7",
+          "consultedOn": "2026-12-11",
+          "field": "schedule reconciliation",
+          "sourceRole": "council statutory notice via newspaper portal",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Published 19 November 2026: proposal to extend designated Sunday trading end from 15:00 to 16:00. Body allows representations within 28 days; portal's feedback end date 17 November precedes publication.",
+          "locator": "Proposed Street Trading Designations; Open to feedback"
+        }
+      ],
+      "reason": "Brick Lane Market Area objectid 167 is a plausible lead, not confirmation of the exact street footprint; proposed designation is not enacted trading hours."
+    },
+    {
+      "eventId": "brockleyMarket",
+      "location": "Lewisham College car park, Lewisham Way, London SE4 1UT",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://lewisham.gov.uk/inmyarea/markets/catford-markets",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council directory published 4 November 2026 identifies Saturday market in Lewisham College car park, 10:00–14:00.",
+          "locator": "Farmers' markets; Saturdays"
+        }
+      ],
+      "reason": "No Brockley-name feature in targeted scan. Use actual car park trading footprint rather than college building centroid."
+    },
+    {
+      "eventId": "brookGreenFarmers",
+      "location": "Addison Primary School, Bolingbroke Road, London W14 0DT",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.brookgreenmarket.co.uk/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 09:30–15:00 at Addison Primary School.",
+          "locator": "Welcome; address"
+        },
+        {
+          "url": "https://www.brookgreenmarket.co.uk/where-to-find-us",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Addison Gardens site with visitor entrance on Bolingbroke Road; W14 0DT.",
+          "locator": "Find Us"
+        },
+        {
+          "url": "https://downlandproduce.co.uk/markets/brook-green-market/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "trader",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Trader lists St Mary's Catholic Primary School, 40 Masbro Road W14 0LT, 10:00–15:00.",
+          "locator": "Location; Time"
+        }
+      ],
+      "reason": "Operator's current public visitor directions support the catalogue address; conflicting trader page may be stale. Do not copy proprietary what3words coordinate; independently licensed entrance/footprint needed."
+    },
+    {
+      "eventId": "camberwellGreenMarket",
+      "location": "Camberwell Green, London SE5 7AN",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/camberwell",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market at Camberwell Green SE5 7AN on Saturdays 10:00–15:00.",
+          "locator": "Address; Opening times"
+        },
+        {
+          "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/new-sites-markets-southwark",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Purpose-built market hardstanding beside Camberwell Green Park; Saturday farmers market already uses it. Other weekdays/Sundays offered to prospective operators.",
+          "locator": "Camberwell Green tier 2"
+        }
+      ],
+      "reason": "No Camberwell-name feature found; precise hardstanding point unresolved. Proposed additional market opportunities do not establish new events."
+    },
+    {
+      "eventId": "elephantPassageLatinAmericanMarket",
+      "location": "Liverpool Grove, Walworth, London SE17",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Outdoor market at Liverpool Grove; travel text gives SE17 2HH, formal address block SE17 2TG.",
+          "locator": "How to get there; Address"
+        },
+        {
+          "url": "https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove",
+          "consultedOn": "2026-12-11",
+          "field": "schedule reconciliation",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Description gives Saturday 10:00–16:00; individual dated entries including 2 January through 25 December 2027 give 09:55–15:55; dated Christmas Day entry may be generated recurrence, not special opening confirmation.",
+          "locator": "Description; All dates and times"
+        },
+        {
+          "url": "https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove",
+          "consultedOn": "2026-12-11",
+          "field": "admission review",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Tickets marked free; recurring series listing includes 2027 dates.",
+          "locator": "Tickets; All dates and times"
+        }
+      ],
+      "reason": "No distinct Elephant or Liverpool Grove feature found. Resolve postcode and time discrepancies; preserve already recorded admission status, not a new promotion."
+    },
+    {
+      "eventId": "fulhamFarmersMarket",
+      "location": "New Kings Road School, New Kings Road, SW6 4LY",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.fulhamfarmersmarket.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 09:30–15:00 at New Kings Road School, formerly Thomas's Academy, SW6 4LY.",
+          "locator": "Find us; Location"
+        }
+      ],
+      "reason": "No Fulham or Parsons-name feature in targeted scan. School former name helps venue reconciliation, but generic school point does not establish trading footprint."
+    }
+  ],
+  "sourceAssessments": [
+    {
+      "eventId": "columbiaRoadFlowerMarket",
+      "observations": [
+        {
+          "url": "https://publicnoticeportal.uk/notice/statutory/6b06d291288b4fcdf57655d7",
+          "consultedOn": "2026-12-11",
+          "field": "schedule reconciliation",
+          "sourceRole": "council statutory notice via newspaper portal",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Proposed Sunday trading end 16:00 instead of 14:00; published 19 November 2026. Final designation not established.",
+          "locator": "Proposed Street Trading Designations"
+        }
+      ]
+    },
+    {
+      "eventId": "petticoatLaneMarket",
+      "observations": [
+        {
+          "url": "https://publicnoticeportal.uk/notice/statutory/6b06d291288b4fcdf57655d7",
+          "consultedOn": "2026-12-11",
+          "field": "schedule reconciliation",
+          "sourceRole": "council statutory notice via newspaper portal",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Proposed Sunday designation end 16:00 instead of 14:00; council visitor directory currently lists 15:00 closing. Proposal is not final.",
+          "locator": "Proposed Street Trading Designations"
+        },
+        {
+          "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+          "consultedOn": "2026-12-11",
+          "field": "schedule reconciliation",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday visitor hours 09:00–15:00.",
+          "locator": "Petticoat Lane Market (Sunday)"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 408,
+    "aliasLeadTargets": 2,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates; reconcile Brook Green conflicting addresses, Elephant Passage schedule/postcodes, and proposed Tower Hamlets designations. No current licence established."
+  }
+}
