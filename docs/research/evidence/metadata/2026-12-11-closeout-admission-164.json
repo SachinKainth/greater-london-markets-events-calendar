@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 8: five highest-ranked admission targets with no prior closeout-admission ledger; two standing free claims and three deferred. No dates or coordinates changed.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "ruislipDuckPondMarket",
+      "location": "The Great Barn, Manor Farm, Ruislip HA4 7QL",
+      "url": "https://pedddle.com/market/ruislip-artisan-market/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://pedddle.com/market/ruislip-artisan-market/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Standing directory lists general free entry, names Duck Pond Market as organiser and identifies Great Barn, Manor Farm. Operator confirms venue and both monthly Sunday editions, not tariff. Directory postcode HA4 7SU differs from catalogue HA4 7QL; no location change."
+      },
+      "missingOccurrencesAtCheckpoint": 22,
+      "observations": [
+        {
+          "url": "https://pedddle.com/market/ruislip-artisan-market/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary recurring market directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Facilities explicitly list free entry separately from free parking; first and third Sundays at Great Barn, Manor Farm; address Bury Street HA4 7SU.",
+          "locator": "Details; Facilities; description"
+        },
+        {
+          "url": "https://duckpondmarket.com/ruislip",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "First and third Sunday 10–3; Great Barn at Manor Farm; separate Christmas night market.",
+          "locator": "Ruislip Manor Farm"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://duckpondmarket.com/ruislip"
+      ],
+      "decision": "Accept explicit recurring tariff under existing standing admission policy; preserve limitations."
+    },
+    {
+      "eventId": "fleaLondonHackneyBridge",
+      "location": "Hackney Bridge, Queen Elizabeth Olympic Park, London",
+      "url": "https://www.findglocal.com/GB/London/164396010673667/Flea-London",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.findglocal.com/GB/London/164396010673667/Flea-London",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Secondary mirror reproduces operator announcement of 4 October 2026 stating free entrance and every Saturday/Sunday at Hackney Bridge. Operator and venue confirm regular market identity, not tariff. Original social post not independently retrieved. Recheck if policy changes."
+      },
+      "missingOccurrencesAtCheckpoint": 26,
+      "observations": [
+        {
+          "url": "https://www.findglocal.com/GB/London/164396010673667/Flea-London",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary mirror of operator social posts",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "4 October 2026 post specifies free entrance and every Saturday/Sunday at Hackney Bridge; surrounding announcements confirm E15 2SJ.",
+          "locator": "4 October and 8 October posts"
+        },
+        {
+          "url": "https://flealondon.com/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Every weekend at Hackney Bridge E15 2SJ, open Saturday and Sunday; current Christmas dates separately listed.",
+          "locator": "Homepage"
+        },
+        {
+          "url": "https://hackneybridge.org/em_event/weekend-flea-market/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekly flea market every Saturday and Sunday 11–5; no explicit tariff.",
+          "locator": "Weekend Flea Market"
+        },
+        {
+          "url": "https://www.queenelizabetholympicpark.co.uk/whats-on/flea-london-hackney-bridge?_bhlid=34e50e1397e3184f1293c99f81d994af709d4bac",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "site destination listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Retrieved page describes April–August 2026 market; search index showed a later Nov 2026–Mar 2027 period, not reproduced in opened page.",
+          "locator": "Date header; description"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://flealondon.com/",
+        "https://hackneybridge.org/em_event/weekend-flea-market/",
+        "https://www.queenelizabetholympicpark.co.uk/whats-on/flea-london-hackney-bridge?_bhlid=34e50e1397e3184f1293c99f81d994af709d4bac"
+      ],
+      "decision": "Accept explicit recurring tariff under existing standing admission policy; preserve limitations."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "elthamProducersMarket",
+      "location": "Passey Place, Eltham High Street SE9 5DA",
+      "missingOccurrencesAtCheckpoint": 22,
+      "reason": "Historic free admission not sufficient to establish current recurring tariff; free arts and crafts distinct from entry.",
+      "observations": [
+        {
+          "url": "https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council standing directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Second and fourth Saturdays except December, Passey Place SE9 5DA; free arts and crafts on first market of month; no explicit admission tariff.",
+          "locator": "Description; Opening times"
+        },
+        {
+          "url": "https://www.royalgreenwich.gov.uk/site/scripts/events_info.php?locationID=517",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council historical listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "27 June 2021 Eltham producers market free; Christmas listing is separate 2022 event.",
+          "locator": "Events at Passey Place"
+        },
+        {
+          "url": "https://www.royalgreenwich.gov.uk/site/scripts/events_info.php?locationID=171",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council historical listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Historic events at Passey Place; not a 2027 standing tariff.",
+          "locator": "Events at Passey Place"
+        }
+      ]
+    },
+    {
+      "eventId": "royalArsenalProducersMarket",
+      "location": "Artillery Square, Woolwich",
+      "missingOccurrencesAtCheckpoint": 22,
+      "reason": "Free entertainment not general admission; social mirror free entry statement refers to Welling Sparkle, not Royal Arsenal. Operator postcode and second/fourth vs second/last schedule differences retained.",
+      "observations": [
+        {
+          "url": "https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Artillery Square SE18 6ST, second/fourth Saturdays except December; free live music and entertainment, no visitor tariff.",
+          "locator": "Description; Opening times"
+        },
+        {
+          "url": "https://www.theproducersmarkets.co.uk/events",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Artillery Square SE18 4DX, second/fourth Saturdays; free craft and entertainment, no visitor tariff.",
+          "locator": "Royal Arsenal"
+        },
+        {
+          "url": "https://www.gcdamarkets.org.uk/royalarsenalmarket",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "operator profile",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Second and last Saturday, Artillery Square; no tariff.",
+          "locator": "Royal Arsenal"
+        },
+        {
+          "url": "https://www.shops1000.com/GB/London/101960265925271/The-Producer%E2%80%99s-Markets",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary mirror of operator posts",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "14 Nov 2026 Royal Arsenal post mentions free children's crafts; explicit free entry in 11 Nov post is for Welling Sparkle on 15 Nov, not Royal Arsenal.",
+          "locator": "14 November; 11 November posts"
+        }
+      ]
+    },
+    {
+      "eventId": "kewOrchids",
+      "location": "Princess of Wales Conservatory, Kew Gardens, Richmond",
+      "missingOccurrencesAtCheckpoint": 37,
+      "reason": "2027 admission is included in mandatory general garden admission with advance timed reservation, not a standalone free event. Exact applicable general-public garden ticket prices for festival dates not verified in this batch; retain unknown until scoped tariff captured.",
+      "observations": [
+        {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator event",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "6 Feb–14 Mar 2027, Princess of Wales Conservatory, included with garden entry, mandatory timed slot; member-only arrangements distinct.",
+          "locator": "Prices; date"
+        },
+        {
+          "url": "https://www.kew.org/about-us/press-media/orchids-amazon-2027",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator press release",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "13 Oct 2026 release confirms general garden admission includes Orchids; £1 restricted benefit-recipient offer and separate after-hours tickets.",
+          "locator": "Admission paragraph; After Hours"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48840850410,
+    "sourceArtifact": 16553856797,
+    "zipSha256": "35c3189a9970735c134fd29b54db7a6549e6fd75e40256b6ac88a6e89dfd5e6a",
+    "priorityJsonSha256": "c4e4e3a73d05893e5f0a5bdfeb32bd44669662dc5d0d81a1d67ba14f45342406",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20795,
+    "estimatedAdditionalAdmissionOccurrences": 48,
+    "estimatedAdmissionAfter": 20843,
+    "coordinateCoverageUnchanged": 7804
+  }
+}
