@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 5: eight ranked admission targets from merged main artifact; one standing admission claim, seven retained unknowns. No schedule changes.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "richmondDuckPondMarket",
+      "location": "Heron Square, Richmond TW9 1EP",
+      "url": "https://cornernotice.com/regulars/richmond-duck-pond-market",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://cornernotice.com/regulars/richmond-duck-pond-market",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Standing visitor guide explicitly states recurring general admission is free; primary organiser and borough destination guide corroborate market and Heron Square, not price. Purchases separate. Guide last updated 9 November 2026; recheck if admission policy changes. No dates confirmed by admission source."
+      },
+      "corroboratingUrls": [
+        "https://duckpondmarket.com/richmond",
+        "https://www.visitrichmond.co.uk/events/duck-pond-market-p1598451"
+      ],
+      "missingOccurrencesAtCheckpoint": 102,
+      "observations": [
+        {
+          "url": "https://cornernotice.com/regulars/richmond-duck-pond-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary standing visitor guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Recurring weekly market explicitly free to attend; Heron Square TW9 1EP; updated 9 November 2026.",
+          "locator": "Good to know; header"
+        },
+        {
+          "url": "https://duckpondmarket.com/richmond",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Recurring weekend market at Heron Square since 2010; listed December 2026 editions; no explicit admission tariff in retrieved programme.",
+          "locator": "All weekend, every weekend"
+        },
+        {
+          "url": "https://www.visitrichmond.co.uk/events/duck-pond-market-p1598451",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "borough destination guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Richmond Duck Pond Markets at Heron Square every weekend; identity corroboration.",
+          "locator": "About"
+        },
+        {
+          "url": "https://www.foodmarketplace.co.uk/markets/duck-pond-market-richmond",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary market directory",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Search result mentions free-entry FAQ but retrieved page is a loading shell; answer not verified.",
+          "locator": "Search snippet and direct page"
+        }
+      ],
+      "decision": "Accept explicit standing visitor guide tariff with primary identity corroboration; no schedule changes."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "hampsteadCommunityMarket",
+      "location": "78 Hampstead High Street, London NW3 1RE",
+      "missingOccurrencesAtCheckpoint": 362,
+      "observations": [
+        {
+          "url": "https://www.hampsteadcommunitycentre.co.uk/hampstead-community-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Daily outdoor market at 78 Hampstead High Street, varying trader hours; no explicit admission price.",
+          "locator": "About Hampstead Community Market"
+        },
+        {
+          "url": "https://www.askgreaterlondon.co.uk/events/843596",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12 December 2026 outdoor market free entry at same address.",
+          "locator": "At a glance"
+        }
+      ],
+      "reason": "Dated 2026 listing does not establish standing tariff."
+    },
+    {
+      "eventId": "hampsteadSaturdayIndoorMarket",
+      "location": "78 Hampstead High Street, London NW3 1RE",
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.hampsteadcommunitycentre.co.uk/saturday-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Every Saturday 10–5 at same address; visitors welcome, no explicit price.",
+          "locator": "Saturday Indoor Market"
+        },
+        {
+          "url": "https://askgreaterlondon.co.uk/events/843569",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12 December 2026 free entry.",
+          "locator": "At a glance"
+        },
+        {
+          "url": "https://www.stallandcraftcollective.co.uk/hampstead-saturday-indoor-market-58213-event",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated trader directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "5 December 2026 customer admission £0; stall £35 separate.",
+          "locator": "Admission Price"
+        }
+      ],
+      "reason": "Two dated sources confirm December 2026 only; indoor market kept distinct from outdoor."
+    },
+    {
+      "eventId": "ryeLaneIndoorMarket",
+      "location": "48 Rye Lane, Peckham, London SE15 5BY",
+      "missingOccurrencesAtCheckpoint": 362,
+      "observations": [
+        {
+          "url": "https://ryelanemarket.com/visit",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Seven days, exact address, accessibility and hours; no stated admission fee.",
+          "locator": "Visit Us"
+        }
+      ],
+      "reason": "No explicit visitor tariff; step-free entrance not evidence of free admission."
+    },
+    {
+      "eventId": "bethnalGreenMarket",
+      "location": "Bethnal Green Road, London E2",
+      "missingOccurrencesAtCheckpoint": 311,
+      "observations": [
+        {
+          "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Bethnal Green Road E2, Monday–Saturday 8–6; one hour free parking, no visitor tariff.",
+          "locator": "Bethnal Green Market"
+        },
+        {
+          "url": "https://askgreaterlondon.co.uk/events/812122",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Thursday 10 December 2026, free entry, 8–5.",
+          "locator": "At a glance; About this event"
+        }
+      ],
+      "reason": "Dated prior-year price and free parking not standing visitor tariff; hours differ."
+    },
+    {
+      "eventId": "northEndRoadMarket",
+      "location": "North End Road, Fulham, London",
+      "missingOccurrencesAtCheckpoint": 311,
+      "observations": [
+        {
+          "url": "https://www.askgreaterlondon.co.uk/events/846297",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12 December 2026 free entry, Walham Grove to Lillie Road; date coincides with Christmas market.",
+          "locator": "At a glance"
+        },
+        {
+          "url": "https://www.fulhamwire.co.uk/north-end-road-christmas-market/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary seasonal guide",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Search result explicitly states free for Christmas market on 12 December.",
+          "locator": "Search snippet"
+        },
+        {
+          "url": "https://democracy.lbhf.gov.uk/mgAi.aspx?ID=71975",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Search result identifies North End Road among regular regulated markets, not price.",
+          "locator": "Search snippet"
+        }
+      ],
+      "reason": "Special Christmas date and dated regular listing not generalised."
+    },
+    {
+      "eventId": "lloydParkMarket",
+      "location": "Forest Road, London E17 4PP",
+      "missingOccurrencesAtCheckpoint": 102,
+      "observations": [
+        {
+          "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday and Sunday 10–4, Sunday hot food only; Forest Road E17 4PP; no explicit price.",
+          "locator": "Lloyd Park Market"
+        },
+        {
+          "url": "https://roamldn.com/events/free/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated guide",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed Saturday market free in upcoming events collection.",
+          "locator": "Search snippet"
+        },
+        {
+          "url": "https://www.lloydparkmarket.com/local-trader-initiative",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Search result says free trading opportunity for eligible local businesses.",
+          "locator": "Search snippet"
+        }
+      ],
+      "reason": "Free Saturday listing does not establish both days; free trader initiative not public admission."
+    },
+    {
+      "eventId": "newAddingtonMarket",
+      "location": "Central Parade, New Addington, Croydon CR0 0JD",
+      "missingOccurrencesAtCheckpoint": 104,
+      "observations": [
+        {
+          "url": "https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/new-addington-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed market on pedestrianised Central Parade.",
+          "locator": "Search snippet"
+        },
+        {
+          "url": "https://www.croydon.gov.uk/business-licences-and-tenders/markets/apply-market-stall-pitch",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed market runs Tuesday and Friday 9–4.",
+          "locator": "Search snippet"
+        },
+        {
+          "url": "https://www.braymarkets.co.uk/new-addington-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed Central Parade CR0 0JD.",
+          "locator": "Search snippet"
+        },
+        {
+          "url": "https://www.askgreaterlondon.co.uk/events/844605",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed Saturday market free, inconsistent with council weekday description.",
+          "locator": "Search snippet"
+        }
+      ],
+      "reason": "Prior-year Saturday price conflicts with primary Tuesday/Friday schedule; no admission or schedule promotion."
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48831695830,
+    "sourceArtifact": 16546354305,
+    "zipSha256": "72a91cdde41b6f9c5d5b4de572c59e6dfefdbb0127719fae6a9efad3cc487976",
+    "priorityJsonSha256": "a0b9e1b9dd43f1a8bd6a077e7441a679126dc777b14c5817fe0454c0951d679d",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20337,
+    "estimatedAdditionalAdmissionOccurrences": 102,
+    "estimatedAdmissionAfter": 20439,
+    "coordinateCoverageUnchanged": 7804
+  }
+}
