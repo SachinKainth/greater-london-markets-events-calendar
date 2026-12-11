@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 13: six admission targets not revisited at PR612 main checkpoint, two accepted and four deferred; no dates or coordinates changed.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "crookLogAntiques",
+      "location": "Crook Log Leisure Centre, Brampton Road, Bexleyheath DA7 4HH",
+      "url": "https://antiques-atlas.com/antique_fair/crook_log_leisure_centre_antiques_collectors_fair/af1582",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult general admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 300
+            },
+            "mandatoryFeePence": 0,
+            "session": "10:00–16:00"
+          },
+          {
+            "label": "Older visitors and students",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 200
+            },
+            "mandatoryFeePence": 0,
+            "session": "10:00–16:00"
+          },
+          {
+            "label": "Children",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Early trade admission",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 400
+            },
+            "mandatoryFeePence": 0,
+            "session": "09:00"
+          }
+        ],
+        "evidence": {
+          "url": "https://antiques-atlas.com/antique_fair/crook_log_leisure_centre_antiques_collectors_fair/af1582",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Antiques Atlas listing attributed to Haddon Events explicitly gives gate prices and all four 2027 dates; organiser corroborates dates, location and pay-on-day policy, not tariff. No age cutoff stated for children or older visitors. Free parking separate."
+      },
+      "missingOccurrencesAtCheckpoint": 4,
+      "observations": [
+        {
+          "url": "https://antiques-atlas.com/antique_fair/crook_log_leisure_centre_antiques_collectors_fair/af1582",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "organiser-attributed specialist directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Four 2027 dates 10 Jan, 7 Mar, 9 May, 3 Oct; adult £3, older/student £2, children free, early trade £4, named organiser and address.",
+          "locator": "Dates; admission; contact"
+        },
+        {
+          "url": "https://www.haddonevents.co.uk/2027-dates.html",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same dates and exact venue; on-day admission rather than advance sales; no specific Crook Log tariff on page.",
+          "locator": "2027 dates; introduction"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.haddonevents.co.uk/2027-dates.html"
+      ],
+      "decision": "Accept explicit edition-scoped admission with fee and eligibility limitations."
+    },
+    {
+      "eventId": "photographyVideoShow",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "url": "https://www.photographyshow.com/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Advance standard single-day admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1995
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Advance concession (60+ or disabled visitors)",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1695
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Advance student concession age 18+",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1695
+            },
+            "mandatoryFeePence": null,
+            "session": "Saturday and Sunday"
+          }
+        ],
+        "evidence": {
+          "url": "https://www.photographyshow.com/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "13–16 March 2027. £1.50 mandatory booking fee per transaction, not per ticket; a single-ticket order totals £21.45 for standard admission. Schema has per-option fee only; null avoids applying per-order fee to every ticket. VAT included; on-site price not established. Approved professionals and eligible students have separate free access, not unrestricted admission. Under-18 admission is free, but source leaves an age-five ticket-requirement gap; see organiser for booking."
+      },
+      "missingOccurrencesAtCheckpoint": 4,
+      "observations": [
+        {
+          "url": "https://www.photographyshow.com/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Advance standard £19.95 each day, concession £16.95, £1.50 per transaction, VAT included; eligible students free Mon 15/Tue 16, trade applications vetted; child ticket wording leaves age five unspecified.",
+          "locator": "General entry; Pro & Trade; Student access; Children"
+        },
+        {
+          "url": "https://www.photographyshow.com/faqs",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser FAQ",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "13–16 March 2027 at ExCeL; trade free application deadline 11 March 2027; onsite rates from 12 March 2027.",
+          "locator": "When and where; Pro & Trade entry"
+        },
+        {
+          "url": "https://www.digitalcameraworld.com/photography/trade-shows/the-photography-and-video-show-2027-everything-you-need-to-know",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary publisher (same parent company as event organiser)",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "3 November 2026 article confirms standard £19.95 and £1.50 per-order fee; contains contradictory student dates and concession price, so primary tariff preferred.",
+          "locator": "Entry prices"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.photographyshow.com/faqs",
+        "https://www.digitalcameraworld.com/photography/trade-shows/the-photography-and-video-show-2027-everything-you-need-to-know"
+      ],
+      "decision": "Accept explicit edition-scoped admission with fee and eligibility limitations."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "ceramicArtLondon",
+      "location": "Olympia West Hall, 12 Blythe Road, London W14 8UX",
+      "missingOccurrencesAtCheckpoint": 4,
+      "reason": "Public-day tariff £22 plus booking fee and Sunday saver £19 plus fee; private-view date typo and closing-time discrepancy. Date-specific application needed, not catalogue default.",
+      "observations": [
+        {
+          "url": "https://www.ceramicartlondon.com/tickets/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "6 May private view in opening-times section, price section labels Thursday 7 May; general £22, private £35, Sunday saver £19, all plus unspecified fee; Sunday closes 16:00.",
+          "locator": "Opening times; ticket prices"
+        },
+        {
+          "url": "https://www.olympia.co.uk/events/ceramic-art-london",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "6–9 May 2027; private view Thursday; Sunday closes 17:00; prices TBC.",
+          "locator": "Date; event times; ticket price"
+        }
+      ]
+    },
+    {
+      "eventId": "grandDesignsLive",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "missingOccurrencesAtCheckpoint": 4,
+      "reason": "General booking linked but tariff not reproduced; trade passes not general admission.",
+      "observations": [
+        {
+          "url": "https://www.granddesignslive.com/visit/tickets",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "30 April–3 May 2027 general tickets linked; trade and press separate; no general tariff.",
+          "locator": "Tickets; ticket types"
+        },
+        {
+          "url": "https://gdllondon.seetickets.com/tour/grand-designs-live-excel",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "official ticket partner",
+          "field": "admission",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct linked booking page"
+        }
+      ]
+    },
+    {
+      "eventId": "photoLondon",
+      "location": "National Hall, Olympia, Hammersmith Road, London W14 8UX",
+      "missingOccurrencesAtCheckpoint": 4,
+      "reason": "Official booking page identifies general day and weekend tickets, but no amounts rendered.",
+      "observations": [
+        {
+          "url": "https://photolondon.org/?mod=article_inline",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "13–16 May 2027; National Hall Olympia; separate VIP preview 12 May.",
+          "locator": "2027 tickets; visiting"
+        },
+        {
+          "url": "https://photolondon.artsvp.com/23e73c?link=wb",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "official ticket partner",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Single-day and weekend tickets; no adult prices in retrieved text; under five free.",
+          "locator": "Ticket types; conditions"
+        }
+      ]
+    },
+    {
+      "eventId": "slcMansion",
+      "location": "Beckenham Place Park, London BR3 1SY",
+      "missingOccurrencesAtCheckpoint": 5,
+      "reason": "December 2026 free listing cannot establish 2027 admission.",
+      "observations": [
+        {
+          "url": "https://www.solastcenturyfair.co.uk/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12–13 December 2026 winter market at Beckenham Place Park; no 2027 tariff on home page.",
+          "locator": "Winter vintage market"
+        },
+        {
+          "url": "https://www.beckenhamplace.org/whatson/so-last-centurys-winter-vintage-market-2/2026-12-12/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12 December 2026 free, exact venue; not a 2027 tariff.",
+          "locator": "Date; cost; venue"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48849729850,
+    "sourceArtifact": 16558495865,
+    "zipSha256": "b00bc443dff0c51226cca9ed9f88f347f1d3063bc9afaf70fc0fa8b24cffe4ae",
+    "priorityJsonSha256": "db29929eed1055c09077c823d6b7b022e8f737470971ae202826acf0e472de76",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20861,
+    "estimatedAdditionalAdmissionOccurrences": 8,
+    "estimatedAdmissionAfter": 20869,
+    "notes": "Independent of pending PR613's +18 projection."
+  }
+}
