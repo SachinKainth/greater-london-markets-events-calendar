@@ -215,6 +215,50 @@ export function metadataHistoricalReferenceDispositions(entries,classification=m
       ["deferred","admissionRechecks"].includes(entry.section)){
     historicalDisposition="historical-deferral-narrative-recorded";narrativePointer="/reason";
    }
+   // Legacy sources with their own recorded observation or resolution.
+   // Preserve the finding, not an inferred individual consultation.
+   const record=entry.record;
+   if(historicalDisposition==="manual-review-required"&&parent?.url===ref.url&&nonblank(parent.observation)){
+    historicalDisposition="historical-source-observation-recorded";narrativePointer=parentPointer+"/observation";
+   }
+   if(historicalDisposition==="manual-review-required"&&ref.pointer==="/sourceUrl"&&nonblank(record.observation)){
+    historicalDisposition="historical-source-observation-recorded";narrativePointer="/observation";
+   }
+   if(historicalDisposition==="manual-review-required"&&ref.pointer==="/resolutionSource"&&nonblank(record.resolution)){
+    historicalDisposition="historical-resolution-narrative-recorded";narrativePointer="/resolution";
+   }
+   if(historicalDisposition==="manual-review-required"&&ref.pointer==="/additions/admission/evidence/url"&&
+      nonblank(record.additions?.admission?.notes)){
+    historicalDisposition="historical-claim-narrative-recorded";narrativePointer="/additions/admission/notes";
+   }
+   if(historicalDisposition==="manual-review-required"&&/^\/admission\/options\/\d+\/evidence\/url$/.test(ref.pointer)&&
+      nonblank(record.admission?.observation)&&parent?.url===ref.url){
+    historicalDisposition="historical-option-source-retained";narrativePointer="/admission/observation";
+   }
+   // A candidate list is a research lead, never verified geography. Retain
+   // its recorded identifier and exact source without assuming retrieval.
+   if(historicalDisposition==="manual-review-required"&&entry.section==="candidates"&&
+      ((Array.isArray(record.sourceObjectIds)&&record.sourceObjectIds.length&&nonblank(record.decision))||
+       (Array.isArray(record.fhrsIds)&&record.fhrsIds.length)||
+       (Array.isArray(record.candidates)&&record.candidates.length&&record.status==="review-only"))&&
+      (/^\/(?:url|sourceUrl|source\/url|sources\/\d+)$/.test(ref.pointer))){
+    historicalDisposition="historical-candidate-lead-retained";
+   }
+   // Bulk references: require an exact recorded digest or FHRS identifier;
+   // this links provenance, not a fresh download or a verified point.
+   const digest=v=>typeof v==="string"&&/^[a-f0-9]{64}$/.test(v);
+   if(historicalDisposition==="manual-review-required"&&
+      ((ref.pointer==="/extractUrl"&&(digest(record.extractSha256)||digest(record.sha256)))||
+       (ref.pointer==="/dataset/url"&&digest(record.dataset?.sha256))||
+       (ref.pointer==="/sourceRecord"&&typeof record.fhrsId==="string"&&
+        ref.url==="https://ratings.food.gov.uk/business/"+record.fhrsId))){
+    historicalDisposition="historical-bulk-reference-linked";
+   }
+   if(historicalDisposition==="manual-review-required"&&nonblank(record.reason)&&
+      (entry.section==="deferred"||record.status==="deferred")&&
+      /^\/(?:url|sourceRecord|urls\/\d+)$/.test(ref.pointer)){
+    historicalDisposition="historical-deferral-narrative-recorded";narrativePointer="/reason";
+   }
    return {...ref,historicalDisposition,recordedBatchDate:entry.recordedBatchDate,
     ...(narrativePointer?{narrativePointer}:{}),...(linkedClaimPointer?{linkedClaimPointer}:{})};
   });
