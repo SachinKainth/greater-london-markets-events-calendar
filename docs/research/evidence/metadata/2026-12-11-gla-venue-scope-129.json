@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only current venue scope for remaining exact normalized GLA name leads. Source IDs and occurrence counts transcribed from committed batch 121 comparison; original artifacts not re-downloaded. Direct retrieval distinguished from indexed snippets. No production claims promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "vennStreetMarket",
+      "sourceObjectIds": [
+        106
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.vennstreetmarket.co.uk/contact/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market near Clapham Common station, with directions via third-party map.",
+          "locator": "Contact; travel directions"
+        },
+        {
+          "url": "https://www.lambeth.gov.uk/business-rates-services-licensing/markets-street-trading",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Council lists Venn Street as a Saturday market managed on its behalf.",
+          "locator": "Search result extract"
+        }
+      ],
+      "reason": "Do not substitute station or car park point; street extent not confirmed."
+    },
+    {
+      "eventId": "victoriaParkMarket",
+      "sourceObjectIds": [
+        244
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://victoriaparkmarket.com/find-us",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market is on Nightwalk between Bonner Gate and Gore Gate; E2 9JW is described as nearest postcode, not the exact venue.",
+          "locator": "Find us"
+        }
+      ],
+      "reason": "Use market path rather than park centroid, gate or postcode; do not copy third-party embedded map coordinates."
+    },
+    {
+      "eventId": "stokeNewingtonFarmersMarket",
+      "sourceObjectIds": [
+        34
+      ],
+      "missingOccurrencesAtCheckpoint": 50,
+      "observations": [
+        {
+          "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/privately-operated-markets",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Growing Communities market at St Paul's Church on Stoke Newington Road, N16 7UY.",
+          "locator": "Private markets; Growing Communities"
+        },
+        {
+          "url": "https://growingcommunities.org/market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Operator market page links a what3words reference; no proprietary point copied.",
+          "locator": "How to get to the market"
+        },
+        {
+          "url": "https://growingcommunities.org/blog/2026/05/why-shopping-stoke-newington-farmers-market-something-you-dont-want-miss",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Operator article places market in front of St Paul's Church and gives N16 7UE, differing from council directory.",
+          "locator": "Saturday essentials"
+        }
+      ],
+      "reason": "Reconcile two postcodes and front-of-church trading area; do not use church centroid or proprietary point."
+    },
+    {
+      "eventId": "hamParadeMarket",
+      "sourceObjectIds": [
+        171
+      ],
+      "missingOccurrencesAtCheckpoint": 11,
+      "observations": [
+        {
+          "url": "https://www.hamparademarket.org/find-us",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Monthly market at Ham Parade KT2 5PU, first Saturday 10:00–14:00.",
+          "locator": "Find us; address"
+        }
+      ],
+      "reason": "Parade trading extent and precise point not established; postcode alone insufficient."
+    },
+    {
+      "eventId": "kewVillageMarket",
+      "sourceObjectIds": [
+        32
+      ],
+      "missingOccurrencesAtCheckpoint": 11,
+      "observations": [
+        {
+          "url": "https://kewvillagemarket.org/faqs/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market outside Kew Gardens station across both Station Parade and Royal Parade, TW9 3PZ; both streets subject to traffic restriction on market days.",
+          "locator": "Where is it held; parking"
+        }
+      ],
+      "reason": "Two-street footprint, not station centroid; do not infer market footprint from full road closure."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "reviewedTargets": 5,
+    "reviewedMissingOccurrences": 174,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates; venue text does not establish GLA geometry currency, representative point or layer-specific reuse permission."
+  }
+}
