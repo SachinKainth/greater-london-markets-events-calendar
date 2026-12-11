@@ -13,3 +13,14 @@ The shared GitHub Pages staging implementation can also prepare an isolated asse
 Official Workers Builds settings: https://developers.cloudflare.com/workers/ci-cd/builds/configuration/
 
 This handoff is not a deployment or dashboard change. The temporary generated config points at the verified site, not the checkout; production and preview commands have distinct explicit modes. The temporary directory is removed after completion.
+
+## Actual hosted static postcode verification
+
+Use the **Hosted static postcode preview verification** Actions workflow, distinct from the earlier provider CORS probe. It accepts only a non-production project Workers preview URL, an exact deployed 40-character commit SHA, and an explicit expected gate (`disabled` or `enabled`).
+
+1. Complete the staged Preview command migration above. Deploy a disabled preview and run this workflow in `disabled` mode. The browser verifies the build SHA, calendar, disabled gate, absence of a published postcode snapshot, and non-public path restrictions.
+2. Only after the disabled preview passes and the hosting privacy/logging review is recorded, use a dedicated non-production preview branch to select the approved snapshot. Do not change `main` or the production gate. Run the same workflow in `enabled` mode with that preview's exact commit SHA.
+3. The enabled probe exercises the real hosted static manifest and shard using a fixed public example postcode, the postcode controls, radius/borough/admission intersection, validation, clearing, accessibility and mobile overflow. It captures only the outward-district request paths and result counts; no visitor postcode or returned coordinates are persisted. No response overrides are used.
+4. Retain the resulting JSON audit artifact, host configuration and privacy review before considering a separate production activation PR. The preview workflow itself does not deploy, change dashboard settings or certify host log retention. GitHub Pages deployment verification and rollback remain separate.
+
+The workflow requires a manually supplied preview URL and SHA; a green unit-test run does not establish hosted success.
