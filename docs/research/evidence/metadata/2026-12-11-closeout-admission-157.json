@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Bounded issue #31 closeout batch 1: standing admission evidence, using latest PR 603 priority report. No coordinate or schedule changes. Previous evidence retained.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "earlhamStreetMarket",
+      "location": "Earlham Street, London WC2H 9LN",
+      "url": "https://onlyhere.app/london/markets/earlham-street-market",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://onlyhere.app/london/markets/earlham-street-market",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Secondary guide explicitly states standing free admission for the named street market; Camden council corroborates identity and ordinary public market operation, not price. Guide differs on postcode and typical hours, so neither location nor schedule is adopted from it. Ordinary visitor admission only, not purchases, trader fees or separate events; recheck if policy changes."
+      },
+      "corroboratingUrls": [
+        "https://www.camden.gov.uk/markets-in-camden"
+      ],
+      "observations": [
+        {
+          "url": "https://onlyhere.app/london/markets/earlham-street-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary standing visitor guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Explicitly says ordinary open-air Earlham Street Market has no entry charge; purchases separate. Lists WC2H 9LX and approximate 10–16 hours, unlike council postcode WC2H 9LN and typical 10–19 hours.",
+          "locator": "Common questions; Plan your visit"
+        },
+        {
+          "url": "https://www.camden.gov.uk/markets-in-camden",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named street market, Monday–Saturday, WC2H 9LN; council gives typical 10–19 trading; no explicit admission tariff.",
+          "locator": "Earlham Street Market"
+        }
+      ],
+      "missingOccurrencesAtCheckpoint": 311,
+      "decision": "Accept explicit standing visitor-guide tariff under established secondary-source policy, with primary identity corroboration; no independent primary tariff assertion."
+    },
+    {
+      "eventId": "plenderStreetMarket",
+      "location": "Plender Street, London NW1 0JL",
+      "url": "https://www.checklondon.com/london/market/plender-street-market",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.checklondon.com/london/market/plender-street-market",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Secondary standing visitor guide explicitly states free entry and identifies matching market; council confirms identity but not price. Guide reports its own last verification 26 April 2026. Ordinary visitor admission only, not purchases, trader fees or separate events; recheck if policy changes."
+      },
+      "corroboratingUrls": [
+        "https://www.camden.gov.uk/markets-in-camden"
+      ],
+      "observations": [
+        {
+          "url": "https://www.checklondon.com/london/market/plender-street-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary standing visitor guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Entry listed as free, matching Plender Street NW1 0JL, Monday–Saturday; page reports last verified 26 April 2026.",
+          "locator": "Market information; Frequently asked questions"
+        },
+        {
+          "url": "https://www.camden.gov.uk/markets-in-camden",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named market Plender Street NW1 0JL, Monday–Saturday; ordinary visitor information without tariff.",
+          "locator": "Plender Street Market"
+        }
+      ],
+      "missingOccurrencesAtCheckpoint": 311,
+      "decision": "Accept explicit standing visitor-guide tariff under established secondary-source policy, with primary identity corroboration; no independent primary tariff assertion."
+    },
+    {
+      "eventId": "blueMarket",
+      "location": "4 Market Place, Southwark Park Road, London SE16 3UQ",
+      "url": "https://onlyhere.app/london/markets/the-blue-market",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://onlyhere.app/london/markets/the-blue-market",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Secondary standing visitor guide explicitly states free entry for the named ordinary market with matching council address. Council confirms identity, not standing price. Council special-event free entry is not adopted as ordinary tariff. Guide's trading days differ from council; no schedule change. Supersedes earlier deferral because new standing admission source is available. Ordinary visitor admission only, not purchases, trader fees or separate events; recheck if policy changes."
+      },
+      "corroboratingUrls": [
+        "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market"
+      ],
+      "observations": [
+        {
+          "url": "https://onlyhere.app/london/markets/the-blue-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary standing visitor guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Explicitly says ordinary Blue Market entry free and purchases separate; Market Place off Southwark Park Road SE16 3UQ. Guide's Wed–Sat hours differ from council Mon–Sat.",
+          "locator": "Common questions; Around the market"
+        },
+        {
+          "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market Place pedestrianised square at 4 Market Place SE16 3UQ, Mon–Sat 9–17. No explicit ordinary admission tariff; council page updated 29 September 2026.",
+          "locator": "Market description; Opening times"
+        },
+        {
+          "url": "https://www.southwark.gov.uk/southwark-presents/lets-make-music-and-dance",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Free admission to specific 30 May 2026 music/dance event; ordinary market open during event, not proof of standing admission.",
+          "locator": "Date; Description; Tickets"
+        },
+        {
+          "url": "https://thebluemarket.co.uk/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open failed; indexed homepage mentions free events rather than standing visitor tariff."
+        },
+        {
+          "url": "https://thebluemarket.co.uk/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed homepage describes public square and free events, not explicit ordinary admission.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "missingOccurrencesAtCheckpoint": 311,
+      "decision": "Accept explicit standing visitor-guide tariff under established secondary-source policy, with primary identity corroboration; no independent primary tariff assertion."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "hampsteadCommunityMarket",
+      "location": "78 Hampstead High Street, London NW3 1RE",
+      "missingOccurrencesAtCheckpoint": 362,
+      "observations": [
+        {
+          "url": "https://www.hampsteadcommunitycentre.co.uk/hampstead-community-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Daily outdoor market and trader hours; no standing admission tariff established.",
+          "locator": "Our market traders; About"
+        },
+        {
+          "url": "https://www.askgreaterlondon.co.uk/events/843596",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Saturday 12 December 2026 listing says free entry; no standing 2027 policy.",
+          "locator": "At a glance"
+        },
+        {
+          "url": "https://askgreaterlondon.co.uk/events/713200",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Saturday 5 December 2026 free entry; same site as other dated listing.",
+          "locator": "At a glance"
+        }
+      ],
+      "reason": "Repeat review of existing ledger 117; dated listings do not establish standing admission for daily 2027 series."
+    },
+    {
+      "eventId": "ryeLaneIndoorMarket",
+      "location": "48 Rye Lane, Peckham, London SE15 5BY",
+      "missingOccurrencesAtCheckpoint": 362,
+      "observations": [
+        {
+          "url": "https://ryelanemarket.com/visit",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Indoor market at 48 Rye Lane SE15 5BY; step-free entrance, no explicit tariff.",
+          "locator": "Visit Us"
+        },
+        {
+          "url": "https://www.askgreaterlondon.co.uk/events/857377",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Free entry relates to Rye Lane Traders street market, not indoor venue.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "No explicit standing tariff; avoid conflating indoor and street markets."
+    },
+    {
+      "eventId": "bethnalGreenMarket",
+      "location": "Bethnal Green Road, London E2",
+      "missingOccurrencesAtCheckpoint": 311,
+      "observations": [
+        {
+          "url": "https://askgreaterlondon.co.uk/events/812122",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Thursday 10 December 2026 free entry at named street market; not standing policy.",
+          "locator": "At a glance"
+        },
+        {
+          "url": "https://www.askgreaterlondon.co.uk/events/717757",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Saturday listing says free entry.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "Multiple dated listings from same secondary publisher not independent standing 2027 tariff. Prior council review ledger 117 still applies."
+    },
+    {
+      "eventId": "northEndRoadMarket",
+      "location": "North End Road, Fulham, London",
+      "missingOccurrencesAtCheckpoint": 311,
+      "observations": [
+        {
+          "url": "https://www.askgreaterlondon.co.uk/events/846297",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 12 December 2026 free entry, regular North End Road Market.",
+          "locator": "At a glance"
+        },
+        {
+          "url": "https://askgreaterlondon.co.uk/events/808889",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Thursday listing says free entry.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "No newly established standing policy; date-specific prior-year secondary data insufficient."
+    },
+    {
+      "eventId": "richmondDuckPondMarket",
+      "location": "Heron Square, Richmond TW9 1EP",
+      "missingOccurrencesAtCheckpoint": 102,
+      "observations": [
+        {
+          "url": "https://duckpondmarket.com/richmond",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed statement concerns free parking, not visitor admission.",
+          "locator": "Search excerpt"
+        },
+        {
+          "url": "https://duckpondmarket.com/events/2026/12/19-richmond-duck-pond-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Dated listing repeats free parking.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "Do not convert free parking into free entry."
+    },
+    {
+      "eventId": "lloydParkMarket",
+      "location": "Forest Road, London E17 4PP",
+      "missingOccurrencesAtCheckpoint": 102,
+      "observations": [
+        {
+          "url": "https://www.lloydparkmarket.com/local-trader-initiative",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed initiative offers local food business free trading opportunity, not visitor admission.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "Trader fee and visitor tariff separate."
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48820031950,
+    "sourceArtifact": 16543485129,
+    "sourceHead": "12a94f35edfc40500b667565f7294d053f8071bc",
+    "zipSha256": "25c06c6f4fbd9807b8f58a3e73faf7cb514506dbe2714ff2db1b0f8a833508f9",
+    "priorityJsonSha256": "feb2f825851901ce1cd2e3c8947c3b1e416953c07c16ed9bcff7061ed8679bce",
+    "year": 2027,
+    "occurrences": 25003,
+    "borough": 24991,
+    "coordinates": 7804,
+    "admission": 19249,
+    "missingCoordinateTargets": 241,
+    "missingAdmissionTargets": 142,
+    "estimatedAdditionalAdmissionOccurrences": 933,
+    "estimatedAdmissionAfterBothPrs": 20182,
+    "notes": "Report is proposed PR 603 coverage, not yet merged. Counts pending current CI and sequential merges; no auto-confirmation of dates or hours."
+  }
+}
