@@ -1,0 +1,75 @@
+name: Temporary disabled hosted preview diagnostic
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/temporary-disabled-preview-diagnostic.yml'
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      STATIC_PREVIEW_SHA: ${{ github.event.pull_request.head.sha }}
+      STATIC_PREVIEW_MODE: disabled
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Prepare isolated browser tooling
+        run: |
+          echo "CALENDAR_BROWSER_TOOLS=$RUNNER_TEMP/static-preview-tools" >> "$GITHUB_ENV"
+          echo "CALENDAR_BROWSER_OUTPUT=$RUNNER_TEMP/static-preview-evidence" >> "$GITHUB_ENV"
+          npm install --prefix "$RUNNER_TEMP/static-preview-tools" --no-audit --no-fund playwright@1.65.2 @axe-core/playwright@4.11.1
+          "$RUNNER_TEMP/static-preview-tools/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Resolve this open PR's deployed preview from Cloudflare bot
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, re, subprocess, time
+          repo = os.environ["GITHUB_REPOSITORY"]
+          pr = int(os.environ["PR_NUMBER"])
+          sha = os.environ["STATIC_PREVIEW_SHA"]
+          pattern = r"https://[a-z0-9]+(?:-[a-z0-9]+)*-greater-london-markets-events-calendar\.sachinkainth\.workers\.dev/?"
+          for attempt in range(20):
+              raw = subprocess.check_output(["gh", "api", f"repos/{repo}/issues/{pr}/comments", "--paginate", "--slurp"], text=True)
+              for page in json.loads(raw):
+                  for comment in page:
+                      if comment.get("user", {}).get("login") != "cloudflare-workers-and-pages[bot]":
+                          continue
+                      match = re.search(r"\[cloudflare-bot-data\]: #([A-Za-z0-9+/=]+)", comment.get("body", ""))
+                      if not match:
+                          continue
+                      data = json.loads(base64.b64decode(match.group(1)))
+                      if data.get("worker_name") != "greater-london-markets-events-calendar":
+                          continue
+                      for row in data.get("rows", []):
+                          if row.get("commit_hash") != sha or row.get("status") != "Deployed":
+                              continue
+                          for url in row.get("deployment_urls", []):
+                              if re.fullmatch(pattern, url):
+                                  url = url.rstrip("/") + "/"
+                                  with open(os.environ["GITHUB_ENV"], "a") as f:
+                                      f.write("STATIC_PREVIEW_URL=" + url + "\n")
+                                  print("Found deployed preview for exact PR head")
+                                  raise SystemExit(0)
+              print("Exact PR deployment not reported yet", attempt + 1, flush=True)
+              time.sleep(15)
+          raise SystemExit("No matching deployed preview reported within five minutes")
+          PY
+      - name: Verify actual hosted preview without response overrides
+        run: node scripts/metadata/hosted-static-postcode-preview.mjs
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: temporary-disabled-preview-diagnostic
+          path: ${{ runner.temp }}/static-preview-evidence/
+          if-no-files-found: warn
+          retention-days: 14
