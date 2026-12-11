@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only next eight priority targets outside exact normalized GLA name matches. Both retained original CI ZIP and JSON SHA-256 digests independently recomputed in this review. Targeted case-insensitive scan of original GLA feature names for islington|marylebone|notting|parliament|pimlico|queen.?s park|kensington|twickenham|orange square; all eight have plausible alternate-name leads. Distinguish South Kensington Saturday and Tuesday features. Directly retrieved all eight primary operator pages; additional directory excerpt for South Kensington separately labelled. No geometry or production facts promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "lfmIslington",
+      "location": "Chapel Market, between Penton Street and Baron Street, N1 9PZ",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        111
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/islington/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday 10:00–14:00. Farmers' stalls occupy the Penton Street end beyond Baron Street; the regular market occupies the remainder.",
+          "locator": "Address; Opening times; Other info"
+        }
+      ],
+      "reason": "GLA Islington Farmers' Market (111) plausible alias. Distinct from the regular Chapel Market; no independently verified point for its own trading area."
+    },
+    {
+      "eventId": "lfmMarylebone",
+      "location": "St Vincent Street and Aybrook Street, W1U 4DF",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        66
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/marylebone/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday 10:00–14:00. The operator describes stalls across St Vincent Street, Aybrook Street and the upper end of Moxon Street.",
+          "locator": "Address; What's special; Opening times"
+        }
+      ],
+      "reason": "GLA Marylebone Farmers' Market (66) plausible alias. Two-street catalogue address does not fully describe footprint; independently licensed representative point needed."
+    },
+    {
+      "eventId": "lfmNottingHill",
+      "location": "Fox Primary School, Edge Street, W8 7PP",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        46
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/notting-hill/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 10:00–14:00 at Fox Primary School on Edge Street.",
+          "locator": "Address; Opening times"
+        },
+        {
+          "url": "https://www.lfm.org.uk/markets/notting-hill/",
+          "consultedOn": "2026-12-11",
+          "field": "2026 schedule review",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Extra Tuesday 22 December 2026 market, 10:00–13:00, for shopping and order collection.",
+          "locator": "Extra pre-Christmas market date"
+        }
+      ],
+      "reason": "GLA Notting Hill Farmers' Market (46) plausible alias. School building centroid not confirmed as trading point; seasonal exception separate from 2027 recurrence."
+    },
+    {
+      "eventId": "lfmParliamentHill",
+      "location": "Heath entrance by tennis courts, William Ellis School, off Highgate Road, NW5 1RN",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        67
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/parliament-hill/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 10:00–14:00; visitor entrance from the heath by tennis courts at William Ellis School, off Highgate Road.",
+          "locator": "Address; Opening times"
+        },
+        {
+          "url": "https://www.lfm.org.uk/markets/parliament-hill/",
+          "consultedOn": "2026-12-11",
+          "field": "2026 schedule review",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Extra Tuesday 22 December 2026 market, 10:00–13:00.",
+          "locator": "Extra pre-Christmas market date"
+        }
+      ],
+      "reason": "GLA Parliament Hill Farmers' Market (67) plausible alias. Do not substitute hill summit, park centroid or school building for the specified entrance/trading area."
+    },
+    {
+      "eventId": "lfmPimlicoRoad",
+      "location": "Orange Square, Pimlico Road and Ebury Street, SW1W 8UT",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        83
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/pimlico-road/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 09:00–14:00 in Orange Square (also called Mozart Square) at Pimlico Road/Ebury Street junction; operator identifies a public square.",
+          "locator": "Address; What's special; Other info"
+        }
+      ],
+      "reason": "GLA Pimlico Road Farmers' Market (83) plausible alias; not a generic street or station point."
+    },
+    {
+      "eventId": "lfmQueensPark",
+      "location": "Salusbury Primary School, Salusbury Road, NW6 6RG",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        47
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/queens-park/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday 10:00–14:00 at Salusbury Primary School. School headteacher's statement confirms use of school grounds.",
+          "locator": "Address; School statement; Opening times"
+        },
+        {
+          "url": "https://www.lfm.org.uk/markets/queens-park/",
+          "consultedOn": "2026-12-11",
+          "field": "2026 schedule review",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Extra Wednesday 23 December 2026 market, 10:00–13:00.",
+          "locator": "Extra pre-Christmas market date"
+        }
+      ],
+      "reason": "GLA Queens Park Farmers' Market (47) plausible alias; precise trading point on school grounds and licensing unresolved."
+    },
+    {
+      "eventId": "lfmSouthKensington",
+      "location": "Bute Street, SW7 3EX",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        60
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/south-kensington/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 09:00–14:00 on pedestrianised Bute Street.",
+          "locator": "What's special; Opening times"
+        },
+        {
+          "url": "https://www.lfm.org.uk/markets-home/",
+          "consultedOn": "2026-12-11",
+          "field": "venue address corroboration",
+          "sourceRole": "primary operator directory",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Bute Street, SW7 3EX; Saturday 09:00–14:00.",
+          "locator": "South Kensington directory entry"
+        }
+      ],
+      "reason": "GLA South Kensington (Saturdays) Farmers' Market (60) is plausible lead; exclude separate historical Tuesday feature 41. Street trading point and reuse permission unresolved."
+    },
+    {
+      "eventId": "lfmTwickenham",
+      "location": "Holly Road Car Park, TW1 4HF",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        15
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/twickenham/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 09:00–13:00 in Holly Road public car park behind King Street and Marks & Spencer.",
+          "locator": "Address; Opening times; Other info"
+        }
+      ],
+      "reason": "GLA Twickenham Farmers' Market (15) plausible alias; car park trading footprint and source point validation unresolved."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 408,
+    "aliasLeadTargets": 8,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates. Current operator venue descriptions corroborate identity but do not establish point accuracy or licensing. Preserve December 2026 exceptions for schedule reconciliation."
+  }
+}
