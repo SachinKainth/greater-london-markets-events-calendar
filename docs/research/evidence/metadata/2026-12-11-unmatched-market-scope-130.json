@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review top eight targets outside exact normalized-name matches. Both original CI ZIPs re-downloaded; original JSON and ZIP SHA-256 independently reproduced. Targeted case-insensitive source-name scan for deal|canada water|catford|roman road|globe town|watney|whitechapel|queen|petticoat|wood street. Five plausible alternate-name leads, three no distinct matches in this scan. No geometry copied, no new coordinates, admission or schedule values promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "dealPorterSquareMarket",
+      "location": "21 Surrey Quays Road, London SE16 7AR",
+      "missingOccurrencesAtCheckpoint": 362,
+      "sourceObjectIds": [
+        190
+      ],
+      "observations": [
+        {
+          "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/deal-porter-square",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market by Canada Water library and station; 21 Surrey Quays Road SE16 7AR. Directory updated 15 October 2024.",
+          "locator": "Location; last updated"
+        }
+      ],
+      "reason": "GLA name Deal Porter Square is an alias lead; not a licence or precise point. Do not substitute library or station."
+    },
+    {
+      "eventId": "catfordMarket",
+      "location": "Catford Broadway, London",
+      "missingOccurrencesAtCheckpoint": 311,
+      "sourceObjectIds": [
+        199
+      ],
+      "observations": [
+        {
+          "url": "https://lewisham.gov.uk/inmyarea/markets/catford-markets",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Street market Monday–Saturday, historically on Catford Broadway; distinct privately run covered market in Catford Centre.",
+          "locator": "Catford market; Hours; history"
+        },
+        {
+          "url": "https://lewisham.gov.uk/sitecore/content/global/articles/news/a-fresh-plan-for-catford-practical-improvements-for-the-town-centre",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed plan includes market improvements and public realm changes around Broadway Theatre.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "Catford Broadway Market is a plausible alias; current footprint and licensing unresolved."
+    },
+    {
+      "eventId": "romanRoadSquareMarket",
+      "location": "Roman Road Square, London E2 0RN",
+      "missingOccurrencesAtCheckpoint": 311,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Globe Town market is a compact square at E2 0RN, explicitly separate from Roman Road Market in E3.",
+          "locator": "Roman Road Square Market; Roman Road Market"
+        }
+      ],
+      "reason": "Do not reuse GLA object 18 for Roman Road Market in E3. No independent matching feature found by targeted name scan."
+    },
+    {
+      "eventId": "watneyMarket",
+      "location": "Watney Street, London E1",
+      "missingOccurrencesAtCheckpoint": 311,
+      "sourceObjectIds": [
+        180
+      ],
+      "observations": [
+        {
+          "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market between Whitechapel and Shadwell on Watney Street E1; adjacent Idea Store.",
+          "locator": "Watney Market; Location"
+        }
+      ],
+      "reason": "Watney Street Market plausible alias; exact extent and independently reusable point unresolved."
+    },
+    {
+      "eventId": "whitechapelMarket",
+      "location": "Whitechapel Road, London E1",
+      "missingOccurrencesAtCheckpoint": 311,
+      "sourceObjectIds": [
+        178
+      ],
+      "observations": [
+        {
+          "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Street market along Whitechapel Road E1.",
+          "locator": "Whitechapel Market; Location"
+        },
+        {
+          "url": "https://democracy.towerhamlets.gov.uk/ieDecisionDetails.aspx?AIId=155270",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed decision concerns production and installation of new Whitechapel market stalls after trial; publication 13 September 2024.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "Whitechapel Road Market plausible alias; verify post-works trading extent and licensed location."
+    },
+    {
+      "eventId": "queensSquareMarket",
+      "location": "Green Street, Upton Park E13 9BA",
+      "missingOccurrencesAtCheckpoint": 310,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/5",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Open-air market next to Queen's Market; directory gives E13 9BA; quoted charges are trader pitch fees.",
+          "locator": "Visit Queen’s Square Market; Market days; Charges"
+        },
+        {
+          "url": "https://www.newham.gov.uk/regeneration-1/green-street-plaistow/2",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Renovated Queen's Square delivered September 2023.",
+          "locator": "Good Growth Programme"
+        },
+        {
+          "url": "https://www.newham.gov.uk/news/article/1576/green-street-library-to-open-its-new-chapter",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "21 September 2026 announcement confirms square renovation and separate market improvements.",
+          "locator": "Programme achievements"
+        },
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/celebrate-christmas-neighbourhood/2",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed special-event listing gives 412–416 Green Street E13 9JJ, distinct from market-directory postcode.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "Do not conflate GLA Queen's Market 232 or Sunday Market 95 with separate open-air square; reconcile postcodes and scope."
+    },
+    {
+      "eventId": "petticoatLaneStreetFood",
+      "location": "Wentworth Street, London E1",
+      "missingOccurrencesAtCheckpoint": 260,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekday food trading near junctions of Goulston Street, Wentworth Street and Bell Lane; Sunday market has broader footprint.",
+          "locator": "Petticoat Lane Street Food; Sunday Market"
+        }
+      ],
+      "reason": "GLA 154 labels Sunday/overall market name, not confirmed weekday food court; no independent matching feature in targeted scan."
+    },
+    {
+      "eventId": "woodStreetIndoorMarket",
+      "location": "98 and 102 Wood Street, Walthamstow E17 3HX",
+      "missingOccurrencesAtCheckpoint": 259,
+      "sourceObjectIds": [
+        204
+      ],
+      "observations": [
+        {
+          "url": "https://woodstreetindoormarket.co.uk/visit.html",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Two Wood Street entrances at 98 and 102 serving one connected indoor corridor; operator also describes a Marlowe Road ramp entrance. Individual shop hours vary.",
+          "locator": "Where; Inside the market; accessibility FAQ"
+        }
+      ],
+      "reason": "Wood Street Market plausible alias; no confirmation of source point meaning; do not substitute one trader or station."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 2435,
+    "aliasLeadTargets": 5,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinate values. Name aliases are research leads; representative point, currency and layer reuse permission unresolved."
+  }
+}
