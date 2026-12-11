@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "NHLE licensed spatial data pilot; source and asset review only, not production coordinate verification.",
+  "records": [],
+  "sourceAssessments": [
+    {
+      "observations": [
+        {
+          "url": "https://historicengland.org.uk/listing/the-list/data-downloads/",
+          "consultedOn": "2026-12-11",
+          "field": "dataset licence and currency",
+          "sourceRole": "official publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "GIS spatial data is offered under OGL; listed-building point data labelled last updated 2 December 2026.",
+          "locator": "Open Data Hub; Listed building data"
+        },
+        {
+          "url": "https://historicengland.org.uk/terms/website-terms-conditions/open-data-hub/",
+          "consultedOn": "2026-12-11",
+          "field": "reuse terms",
+          "sourceRole": "official publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "OGL v3; attribution requires Historic England and OS Crown copyright/database right with year. Spatial data indicates asset location only.",
+          "locator": "Terms 1–3; disclaimer 7"
+        },
+        {
+          "url": "https://www.data.gov.uk/dataset/c7c57a97-ff4a-404a-aa43-869e4312a2e6/historic-england-listed-buildings",
+          "consultedOn": "2026-12-11",
+          "field": "dataset identity",
+          "sourceRole": "official publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Official Historic England listing points and polygons dataset under OGL; directory updated 7 October 2026.",
+          "locator": "Publisher; Licence; Data links"
+        },
+        {
+          "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/ArcGIS/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/0",
+          "consultedOn": "2026-12-11",
+          "field": "layer metadata",
+          "sourceRole": "official publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Listed Building points, esriGeometryMultipoint, ListEntry integer, Name string; copyright explicitly states OGL and OS copyright/database right 2026.",
+          "locator": "Layer name; geometry; copyright; fields"
+        },
+        {
+          "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/ArcGIS/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/0/query?where=ListEntry%3D1066949&outFields=ListEntry%2CName&returnGeometry=true&outSR=4326&f=json",
+          "consultedOn": "2026-12-11",
+          "field": "coordinate retrieval",
+          "sourceRole": "official publisher",
+          "outcome": "retrieval-failed",
+          "observedValue": null,
+          "locator": "Web direct query returned inaccessible error; local HTTPS request with equivalent parameters failed DNS resolution."
+        },
+        {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066949?section=official-list-entry",
+          "consultedOn": "2026-12-11",
+          "field": "listed asset identity",
+          "sourceRole": "official publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Covent Garden Market Building, Westminster, ID 1066949; east end portico is part of larger listed building.",
+          "locator": "Official List Entry; Location; Details"
+        },
+        {
+          "url": "https://www.coventgarden.london/Shop/Markets",
+          "consultedOn": "2026-12-11",
+          "field": "current event footprint",
+          "sourceRole": "official publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Operator places East Colonnade Market inside Market Building towards East Piazza.",
+          "locator": "East Colonnade Market"
+        },
+        {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1211481",
+          "consultedOn": "2026-12-11",
+          "field": "listed asset identity",
+          "sourceRole": "official publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "National Maritime Museum, Romney Road SE10, ID 1211481; designation includes Queen's House and wings.",
+          "locator": "Official List Entry; Details"
+        },
+        {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1268256?section=official-list-entry",
+          "consultedOn": "2026-12-11",
+          "field": "listed asset identity",
+          "sourceRole": "official publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Alexandra Palace including former station, Haringey, ID 1268256; multi-part asset, not West Hall-specific.",
+          "locator": "Official List Entry; Location"
+        },
+        {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1385543/",
+          "consultedOn": "2026-12-11",
+          "field": "listed asset identity",
+          "sourceRole": "official publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Dulwich Picture Gallery and Mausoleum, Gallery Road, ID 1385543, Southwark.",
+          "locator": "Official List Entry; Location"
+        },
+        {
+          "url": "https://www.data.gov.uk/dataset/983648e9-7500-4f7b-9183-d9c808ea7d70/street-markets",
+          "consultedOn": "2026-12-11",
+          "field": "alternative source assessment",
+          "sourceRole": "official publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Hackney planning evidence dataset created 2011, directory updated 2017, OGL v3; no direct spatial download established from retrieved data links.",
+          "locator": "Licence; creation date; data links"
+        },
+        {
+          "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+          "consultedOn": "2026-12-11",
+          "field": "alternative source current venue identity",
+          "sourceRole": "official publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Current council page corroborates Ridley Road E8 2NP near Dalston Kingsland station, but not precise trading geometry.",
+          "locator": "Location"
+        }
+      ],
+      "decision": "NHLE layer-specific licence established; candidate extraction pilot for four assets linked to seven original targets. No live point data retrieved here; CI must validate source responses. Do not substitute whole listed-building points for a specific event hall, east colonnade, garden or entrance. Hackney historical spatial source remains deferred."
+    }
+  ],
+  "limitations": [
+    "No new verified coordinates or catalogue changes.",
+    "The new script's synthetic fixture checks and live CI retrieval have not yet run in this session.",
+    "Dataset attribution year must be checked on each retrieval before publishing derived data."
+  ]
+}
