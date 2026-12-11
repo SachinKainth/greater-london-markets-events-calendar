@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only original 2027 coordinate priority indexes 195–202 inclusive, read from downloaded report. Independently recomputed both ZIP and both corresponding JSON SHA-256 digests from mounted files. Case-insensitive GLA name and market_name scan for olympia|listed property|truman|hanbury|brick lane|coffee festival|alexandra|railway|comic|open gardens|excel|ex cel|motorsport|car culture|wedding returned 17,105,167; none matches these event series. Direct primary organiser or venue text for all eight; Railway club corroboration and conflicting header hours retained. No geometry or production metadata promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "listedPropertyShow",
+      "location": "West Hall, Olympia, Blythe Road, London W14 0JQ",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Public show 5–6 February 2027, 09:00–17:00 each day, West Hall entrance; admission from £25.",
+          "locator": "Date; Event Times; Entrance; Ticket Price"
+        }
+      ],
+      "reason": "West Hall entrance confirmed but exact hall point and reusable coordinate source not established; entrance postcode in original catalogue not independently corroborated by this event listing."
+    },
+    {
+      "eventId": "londonCoffeeFestival",
+      "location": "The Truman Brewery, 15 Hanbury Street, London E1 6QR",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.londoncoffeefestival.com/?lang=en",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Festival 13–16 May 2027, with Thursday and Friday industry-only days and public weekend on 15–16 May; entrance described as F Block G1, Ely's Yard and as 15 Hanbury Street, both E1 6QR; tickets not yet on sale.",
+          "locator": "When and where; How can I buy tickets; How do I get there"
+        }
+      ],
+      "reason": "Original public-only dates supported. GLA Brick Lane Market Area object 167 does not identify the festival; no independently licensed entrance or hall point obtained."
+    },
+    {
+      "eventId": "londonFestivalRailwayModelling",
+      "location": "Alexandra Palace, Alexandra Palace Way, London N22 7AY",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/the-london-festival-of-railway-modelling-2027-tickets-2004063237090?aff=ebdssbcitybrowse",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "20–21 March 2027, header 09:30–16:00, Alexandra Palace Way N22 7AY. Free parking stated, not free admission.",
+          "locator": "Event header; Location; Good to know"
+        },
+        {
+          "url": "https://themodelrailwayclub.org/events/london-festival-of-railway-modelling/",
+          "consultedOn": "2026-12-11",
+          "field": "schedule and venue reconciliation",
+          "sourceRole": "primary participating club",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday 21 March 10:00–16:30, club preowned stand in West Hall; further show details to be published.",
+          "locator": "Date; Time; About this event"
+        }
+      ],
+      "reason": "Header and club Sunday hours differ; West Hall stand is not evidence of exclusive event hall. GLA Alexandra Palace Market 17 and 105 unrelated. Licensed point unresolved."
+    },
+    {
+      "eventId": "londonFilmComicCon",
+      "location": "Olympia London, Hammersmith Road, London",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.showmastersevents.com/event/london-film-comic-con-4/",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "14–15 August 2027, Olympia Hammersmith Road W14 8UX; event starts 09:00 Saturday and ends 18:00 Sunday.",
+          "locator": "Details; Venue"
+        }
+      ],
+      "reason": "Exact 2027 hall and entrance not established in reviewed page; no distinct GLA match."
+    },
+    {
+      "eventId": "londonOpenGardens",
+      "location": "Participating gardens across London (check individual opening times)",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://londongardenstrust.org/events/london-open-gardens/",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "5–6 June 2027, over 100 gardens in 12 boroughs; participating garden list expected early 2027. Examples describe previous years, not current confirmed venues.",
+          "locator": "Event description"
+        }
+      ],
+      "reason": "Distributed event, no distinct GLA match. Wait for 2027 garden list; do not assign generic London point or reuse historic venue roster."
+    },
+    {
+      "eventId": "megaConLiveLondon",
+      "location": "ExCeL London, Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.excel.london/whats-on/megacon-live",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "23–24 January 2027; Saturday 09:00–18:00, Sunday 10:00–17:00; age 10 and under free, west entrance near Custom House.",
+          "locator": "Opening dates and times; Getting here; event description"
+        }
+      ],
+      "reason": "Specific expo hall and independently licensed entrance point not established. No distinct GLA match."
+    },
+    {
+      "eventId": "motorsportExpoCarCulture",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.excel.london/visitor/whats-on/car-culture-uk",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Car Culture UK 27–28 February 2027, 10:00–18:00 both days; west entrance near Custom House.",
+          "locator": "Opening dates and times; Getting here"
+        }
+      ],
+      "reason": "No distinct GLA match. Reviewed listing confirms Car Culture UK dates matching original target, not combined Motorsport Expo access or admission terms; hall and point unresolved."
+    },
+    {
+      "eventId": "nationalWeddingShow",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.nationalweddingshow.co.uk/london-excel",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "10–11 April 2027 at Excel, One Western Gateway E16 1XL; Saturday 10:00–17:00, Sunday 10:00–16:00.",
+          "locator": "Show dates; Event Location; Opening Times"
+        }
+      ],
+      "reason": "No distinct GLA match; hall, visitor entrance and reusable point not established."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 16,
+    "aliasLeadTargets": 0,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates; verify reusable specific hall/entrance points, distributed Open Gardens locations, Railway hours and combined Motorsport event scope; reconcile admission separately."
+  }
+}
