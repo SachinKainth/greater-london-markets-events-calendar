@@ -1384,7 +1384,54 @@
       "date": "2027-01-23",
       "eventId": "megaConLiveLondon",
       "overrides": {
-        "time": "09:00–18:00 (standard entry from 11:00)"
+        "time": "09:00–18:00 (standard entry from 11:00)",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Standard day admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2500
+              },
+              "mandatoryFeePence": 0,
+              "session": "From 11:00"
+            },
+            {
+              "label": "Early day admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 3000
+              },
+              "mandatoryFeePence": 0,
+              "session": "From 09:00"
+            },
+            {
+              "label": "Child under 10",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://megaconlive.com/london/tickets/",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "All fees included. Organiser and venue advertise children 10 and under free, but organiser paid ticket cards say age 10+; age 10 remains ambiguous, so only under 10 represented as free. Weekend £50 pass excluded from daily pricing."
+        }
       }
     },
     {
@@ -1590,7 +1637,54 @@
       "date": "2027-01-24",
       "eventId": "megaConLiveLondon",
       "overrides": {
-        "time": "10:00–17:00 (standard entry from 11:00)"
+        "time": "10:00–17:00 (standard entry from 11:00)",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Standard day admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2400
+              },
+              "mandatoryFeePence": 0,
+              "session": "From 11:00"
+            },
+            {
+              "label": "Early day admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2700
+              },
+              "mandatoryFeePence": 0,
+              "session": "From 10:00"
+            },
+            {
+              "label": "Child under 10",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://megaconlive.com/london/tickets/",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "All fees included. Organiser and venue advertise children 10 and under free, but organiser paid ticket cards say age 10+; age 10 remains ambiguous, so only under 10 represented as free. Weekend £50 pass excluded from daily pricing."
+        }
       }
     },
     {
@@ -3306,7 +3400,41 @@
       "date": "2027-02-27",
       "eventId": "motorsportExpoCarCulture",
       "overrides": {
-        "time": "09:30–17:00 (general admission)"
+        "time": "09:30–17:00 (general admission)",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "General day admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 3000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Accompanied child under 14",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://carshowco.com/culture/car-culture-uk-tickets/general-admission/",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "27–28 February 2027 combined access; separate £50 weekend pass and optional Live Action Arena not included in single-day price. Checkout fee not established. Friday Motorsport Expo only not within this calendar event."
+        }
       }
     },
     {
@@ -3348,7 +3476,41 @@
       "date": "2027-02-28",
       "eventId": "motorsportExpoCarCulture",
       "overrides": {
-        "time": "09:30–16:00 (general admission)"
+        "time": "09:30–16:00 (general admission)",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "General day admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 3000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Accompanied child under 14",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://carshowco.com/culture/car-culture-uk-tickets/general-admission/",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "27–28 February 2027 combined access; separate £50 weekend pass and optional Live Action Arena not included in single-day price. Checkout fee not established. Friday Motorsport Expo only not within this calendar event."
+        }
       }
     },
     {
@@ -4476,7 +4638,96 @@
       "date": "2027-04-10",
       "eventId": "nationalWeddingShow",
       "overrides": {
-        "time": "10:00–17:00"
+        "time": "10:00–17:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Online standard adult",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2200
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "On-the-day standard adult",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2500
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Online VIP adult",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 4000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "On-the-day VIP adult",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 5000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Child aged 10–15",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Child under 10",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            },
+            {
+              "label": "Eligible carer",
+              "audience": "restricted",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://www.nationalweddingshow.co.uk/london-excel",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "10–11 April 2027 ExCeL. £1.50 transaction fee per order, not per ticket; adult fee fields unknown rather than misallocating. Single advance adult order £23.50. Group 5+ online £19 per person separately advertised; not unrestricted individual tariff. Page title says 2026 but body explicitly specifies 2027."
+        }
       }
     },
     {
@@ -4498,7 +4749,30 @@
       "date": "2027-04-11",
       "eventId": "peckhamSalvageYard",
       "overrides": {
-        "time": "10:00–17:00"
+        "time": "10:00–17:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Door admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 200
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005535866765",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Dated organiser listing states £2 entry with card payment. Online fee not established. Structured heading location says Londonderry but body and organiser calendar confirm Unit 8 Copeland Park Peckham; no location changes."
+        }
       }
     },
     {
@@ -4520,7 +4794,96 @@
       "date": "2027-04-11",
       "eventId": "nationalWeddingShow",
       "overrides": {
-        "time": "10:00–16:00"
+        "time": "10:00–16:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Online standard adult",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2200
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "On-the-day standard adult",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2500
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Online VIP adult",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 4000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "On-the-day VIP adult",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 5000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Child aged 10–15",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Child under 10",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            },
+            {
+              "label": "Eligible carer",
+              "audience": "restricted",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://www.nationalweddingshow.co.uk/london-excel",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "10–11 April 2027 ExCeL. £1.50 transaction fee per order, not per ticket; adult fee fields unknown rather than misallocating. Single advance adult order £23.50. Group 5+ online £19 per person separately advertised; not unrestricted individual tariff. Page title says 2026 but body explicitly specifies 2027."
+        }
       }
     },
     {
@@ -8707,7 +9070,30 @@
       "date": "2027-10-24",
       "eventId": "peckhamSalvageYard",
       "overrides": {
-        "time": "10:00–17:00"
+        "time": "10:00–17:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Door admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 200
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Dated organiser listing states £2 entry with card payment. Online fee not established. Structured heading location says Londonderry but body and organiser calendar confirm Unit 8 Copeland Park Peckham; no location changes."
+        }
       }
     },
     {
