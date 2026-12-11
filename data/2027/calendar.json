@@ -1428,7 +1428,82 @@
     },
     {
       "date": "2027-01-24",
-      "eventId": "adamsAntiques"
+      "eventId": "adamsAntiques",
+      "overrides": {
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult admission from 10:00",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Adult admission from 15:00",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 15:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 300
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Student with ID from 10:00",
+              "audience": "restricted",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 400
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Student with ID from 15:00",
+              "audience": "restricted",
+              "purpose": "admission",
+              "session": "From 15:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 200
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Accompanied under 16",
+              "audience": "child",
+              "purpose": "admission",
+              "session": "Accompanied",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://www.eventbrite.co.uk/e/adams-antiques-fairs-at-the-royal-horticultural-halls-january-2027-tickets-1998531297911?aff=ebdssbdestsearch",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "bookingUrl": "https://www.eventbrite.co.uk/e/adams-antiques-fairs-at-the-royal-horticultural-halls-january-2027-tickets-1998531297911?aff=ebdssbdestsearch",
+          "notes": "Organiser's dated 24 January 2027 ticket listing; door cash/card accepted. Online mandatory fees not established. No standing 2027 tariff inferred. Venue listing uses Vincent Square SW1P 2PE while organiser dates page uses Elverton Street SW1 2PB; both identify Lindley Hall/Royal Horticultural Halls. No location change."
+        }
+      }
     },
     {
       "date": "2027-01-24",
