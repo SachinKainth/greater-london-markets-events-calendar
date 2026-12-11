@@ -383,7 +383,39 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       return {...e,overrides:{...e.overrides,admission:record.admission}};
     });
     expect(batch82Seen.size).toBe(7);
-    expect([...batch82Corrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const closeout165=json("docs/research/evidence/metadata/2026-12-11-closeout-admission-165.json");
+    const closeout165ByKey=new Map(closeout165.admissionRecords.map(r=>[r.date+"|"+r.eventId,r]));
+    expect(closeout165.admissionRecords).toHaveLength(7);
+    expect(closeout165ByKey.size).toBe(7);
+    const closeout165Seen=new Set();
+    const closeout165Corrected=batch82Corrected.map(e=>{
+      const key=e.date+"|"+e.eventId,record=closeout165ByKey.get(key);
+      if(!record)return e;
+      expect(e.overrides?.admission).toBeUndefined();
+      expect(record.admission.evidence.url).toBe(record.url);
+      expect(record.admission.evidence.reviewedOn).toBe(closeout165.reviewedOn);
+      expect(record.admission.evidence.verification).toBe("verified");
+      closeout165Seen.add(key);
+      return {...e,overrides:{...e.overrides,admission:record.admission}};
+    });
+    expect(closeout165Seen.size).toBe(7);
+    const closeout166=json("docs/research/evidence/metadata/2026-12-11-closeout-admission-166.json");
+    expect(closeout166.admissionRecords).toHaveLength(1);
+    const record166=closeout166.admissionRecords[0];
+    expect(record166.eventId).toBe("adamsAntiques");
+    expect(record166.date).toBe("2027-01-24");
+    expect(record166.admission.evidence.url).toBe(record166.url);
+    expect(record166.admission.evidence.reviewedOn).toBe(closeout166.reviewedOn);
+    expect(record166.admission.evidence.verification).toBe("verified");
+    let seen166=0;
+    const closeout166Corrected=closeout165Corrected.map(e=>{
+      if(e.date!==record166.date||e.eventId!==record166.eventId)return e;
+      expect(e.overrides?.admission).toBeUndefined();
+      seen166++;
+      return {...e,overrides:{...e.overrides,admission:record166.admission}};
+    });
+    expect(seen166).toBe(1);
+    expect([...closeout166Corrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);

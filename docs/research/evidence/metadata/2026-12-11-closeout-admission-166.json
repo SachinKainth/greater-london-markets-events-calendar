@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 10: six event identities; one newly verified dated admission and five deferred targets; remaining Adams dates unresolved.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "adamsAntiques",
+      "date": "2027-01-24",
+      "location": "Royal Horticultural Halls, Elverton Street, London SW1 2PB",
+      "url": "https://www.eventbrite.co.uk/e/adams-antiques-fairs-at-the-royal-horticultural-halls-january-2027-tickets-1998531297911?aff=ebdssbdestsearch",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult admission from 10:00",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 10:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 600
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Adult admission from 15:00",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 15:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 300
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Student with ID from 10:00",
+            "audience": "restricted",
+            "purpose": "admission",
+            "session": "From 10:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 400
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Student with ID from 15:00",
+            "audience": "restricted",
+            "purpose": "admission",
+            "session": "From 15:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 200
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Accompanied under 16",
+            "audience": "child",
+            "purpose": "admission",
+            "session": "Accompanied",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.eventbrite.co.uk/e/adams-antiques-fairs-at-the-royal-horticultural-halls-january-2027-tickets-1998531297911?aff=ebdssbdestsearch",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://www.eventbrite.co.uk/e/adams-antiques-fairs-at-the-royal-horticultural-halls-january-2027-tickets-1998531297911?aff=ebdssbdestsearch",
+        "notes": "Organiser's dated 24 January 2027 ticket listing; door cash/card accepted. Online mandatory fees not established. No standing 2027 tariff inferred. Venue listing uses Vincent Square SW1P 2PE while organiser dates page uses Elverton Street SW1 2PB; both identify Lindley Hall/Royal Horticultural Halls. No location change."
+      },
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/adams-antiques-fairs-at-the-royal-horticultural-halls-january-2027-tickets-1998531297911?aff=ebdssbdestsearch",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "organiser dated ticket listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "24 Jan 2027, adult £6 from 10am / £3 from 3pm; student with ID £4 / £2 respectively; accompanied under 16 free; cash/card on door; Eventbrite fee nonrefundable, amount not stated; Lindley Hall, 80 Vincent Square SW1P 2PE.",
+          "locator": "Overview; Location"
+        },
+        {
+          "url": "https://www.adamsantiquesfairs.com/fair-dates",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2027 eleven dates listed at Royal Horticultural Halls, Elverton Street SW1 2PB; tariff shown above 2027 heading applies to December 2026 listing.",
+          "locator": "FAIR DATES 2026; FAIR DATES 2027"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.adamsantiquesfairs.com/fair-dates"
+      ],
+      "decision": "Accept 24 Jan tariff only; retain ten later dates unknown."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "decorativeFair",
+      "location": "Evolution London, Battersea Park, London SW11 4NJ",
+      "missingOccurrencesAtCheckpoint": 12,
+      "reason": "Six January days already have correct date-scoped prices; remaining spring/autumn days have no edition-specific tariff on retrieved pages.",
+      "observations": [
+        {
+          "url": "https://decorativefair.com/plan-your-visit/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Winter only 19–24 Jan 2027; £20 opening day, £10 other days, free after 16:00.",
+          "locator": "Admission & Tickets"
+        },
+        {
+          "url": "https://larta.net/visitor-info/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "co-located fair organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same January dates, venue and tariffs including free late entry.",
+          "locator": "Ticket Prices"
+        },
+        {
+          "url": "https://www.tickettailor.com/events/thedecorativeantiquestextilesfair/2534776",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "organiser ticket listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Winter event only; dates and venue confirmed, selected ticket prices not displayed.",
+          "locator": "Event header"
+        },
+        {
+          "url": "https://decorativefair.com/spring-fair/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "11–16 May 2027; no edition-specific tariff displayed.",
+          "locator": "Spring Fair"
+        },
+        {
+          "url": "https://decorativefair.com/autumn-fair/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "28 Sep–3 Oct 2027; no edition-specific tariff displayed.",
+          "locator": "Autumn Fair"
+        }
+      ]
+    },
+    {
+      "eventId": "hamParadeMarket",
+      "location": "Ham Parade KT2 5PU",
+      "missingOccurrencesAtCheckpoint": 11,
+      "reason": "Destination listing says free but opening times mark event passed; operator monthly page has no tariff.",
+      "observations": [
+        {
+          "url": "https://www.visitrichmond.co.uk/events/ham-parade-market-p1600281",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "borough tourism listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Free event; Ham Parade KT2 5PU; opening times say event passed.",
+          "locator": "Guide Prices; Opening Times"
+        },
+        {
+          "url": "https://www.hamparademarket.org/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "First Saturday 10–2; next date 5 Dec 2026; same postcode, no explicit tariff.",
+          "locator": "Find Us"
+        }
+      ]
+    },
+    {
+      "eventId": "kewVillageMarket",
+      "location": "Kew village, Richmond",
+      "missingOccurrencesAtCheckpoint": 11,
+      "reason": "Recurring directory states free but falsely includes January despite operator explicitly excluding it; borough tourism price is on December 2026 season listing. Retain until standing tariff corroborated.",
+      "observations": [
+        {
+          "url": "https://www.visitrichmond.co.uk/events/kew-village-market-p1932551",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "borough tourism listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Free event, Station Parade TW9 3PZ; recurring description, dated season 6 Dec 2026.",
+          "locator": "Guide Prices; Opening Times"
+        },
+        {
+          "url": "https://kewvillagemarket.org/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Monthly first Sunday excluding January; next 7 Feb 2027; no tariff stated.",
+          "locator": "Next Market"
+        },
+        {
+          "url": "https://vendorsmap.com/events/43504",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Recurring market free entry; wrongly lists 3 Jan 2027 as next market.",
+          "locator": "About; When and where"
+        }
+      ]
+    },
+    {
+      "eventId": "kidbrookeVillageMarket",
+      "location": "Kidbrooke Village Centre, Elford Close, London SE3 9FA",
+      "missingOccurrencesAtCheckpoint": 11,
+      "reason": "Free entertainment does not establish free general admission.",
+      "observations": [
+        {
+          "url": "https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Fourth Sunday except December; free live entertainment; no admission tariff.",
+          "locator": "Description; Opening times"
+        }
+      ]
+    },
+    {
+      "eventId": "wansteadMarket",
+      "location": "Wanstead High Street, London E11 2AE",
+      "missingOccurrencesAtCheckpoint": 11,
+      "reason": "Local guide's free entry refers to different makers market at Christchurch Hall, not High Street market.",
+      "observations": [
+        {
+          "url": "https://www.aceeventsltd.co.uk/our-markets",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "First Sunday monthly 10–4, High Street E11 2AE; no tariff.",
+          "locator": "Wanstead market"
+        },
+        {
+          "url": "https://madeinwanstead.com/posts/wanstead-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary local guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Separately identifies High Street market and free-entry Local Makers Market in Christchurch Hall; 2027 dates projected.",
+          "locator": "Market dates; Local Makers Market"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48843528586,
+    "sourceArtifact": 16555162029,
+    "zipSha256": "e78f0f4fd5e95e7256c47ce092ee629b8a8d6854d24420ebb7f2d787c1efcc00",
+    "priorityJsonSha256": "4dbe35fdd6dbfd07c4c7432bca9bfa7d240379b5bb78f04752af54bbb3986f23",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20843,
+    "estimatedAdditionalAdmissionOccurrences": 1,
+    "notes": "Batch 9 separately adds seven dated claims; combined projection 20851."
+  }
+}

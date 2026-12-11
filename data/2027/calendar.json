@@ -920,7 +920,30 @@
       "eventId": "surbitonFarmersMarket",
       "overrides": {
         "time": "09:00–13:00",
-        "link": "https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/"
+        "link": "https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "General visitor admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Town Centre Partnership lists cost free for 16 January 2027 at Maple Road; operator confirms recurring market identity. No standing tariff established for subsequent months."
+        }
       }
     },
     {
@@ -1405,7 +1428,82 @@
     },
     {
       "date": "2027-01-24",
-      "eventId": "adamsAntiques"
+      "eventId": "adamsAntiques",
+      "overrides": {
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult admission from 10:00",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Adult admission from 15:00",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 15:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 300
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Student with ID from 10:00",
+              "audience": "restricted",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 400
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Student with ID from 15:00",
+              "audience": "restricted",
+              "purpose": "admission",
+              "session": "From 15:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 200
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Accompanied under 16",
+              "audience": "child",
+              "purpose": "admission",
+              "session": "Accompanied",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://www.eventbrite.co.uk/e/adams-antiques-fairs-at-the-royal-horticultural-halls-january-2027-tickets-1998531297911?aff=ebdssbdestsearch",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "bookingUrl": "https://www.eventbrite.co.uk/e/adams-antiques-fairs-at-the-royal-horticultural-halls-january-2027-tickets-1998531297911?aff=ebdssbdestsearch",
+          "notes": "Organiser's dated 24 January 2027 ticket listing; door cash/card accepted. Online mandatory fees not established. No standing 2027 tariff inferred. Venue listing uses Vincent Square SW1P 2PE while organiser dates page uses Elverton Street SW1 2PB; both identify Lindley Hall/Royal Horticultural Halls. No location change."
+        }
+      }
     },
     {
       "date": "2027-01-24",
@@ -2142,7 +2240,44 @@
       "date": "2027-02-12",
       "eventId": "kewOrchidsAfterHours",
       "overrides": {
-        "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
+        "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult early-bird admission",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "18+; early-bird availability",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Kew member early-bird admission",
+              "audience": "member",
+              "purpose": "admission",
+              "session": "18+; early-bird availability",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1600
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "bookingUrl": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+          "notes": "Advertised early-bird prices for six specified February 2027 evenings; no standard tariff or cutoff verified. Adults only, no daytime garden entry. Food and drink separate. Booking interface did not expose selected ticket totals; mandatory fees unknown."
+        }
       }
     },
     {
@@ -2312,7 +2447,44 @@
       "date": "2027-02-13",
       "eventId": "kewOrchidsAfterHours",
       "overrides": {
-        "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
+        "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult early-bird admission",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "18+; early-bird availability",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Kew member early-bird admission",
+              "audience": "member",
+              "purpose": "admission",
+              "session": "18+; early-bird availability",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1600
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "bookingUrl": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+          "notes": "Advertised early-bird prices for six specified February 2027 evenings; no standard tariff or cutoff verified. Adults only, no daytime garden entry. Food and drink separate. Booking interface did not expose selected ticket totals; mandatory fees unknown."
+        }
       }
     },
     {
@@ -2490,7 +2662,44 @@
       "date": "2027-02-19",
       "eventId": "kewOrchidsAfterHours",
       "overrides": {
-        "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
+        "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult early-bird admission",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "18+; early-bird availability",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Kew member early-bird admission",
+              "audience": "member",
+              "purpose": "admission",
+              "session": "18+; early-bird availability",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1600
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "bookingUrl": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+          "notes": "Advertised early-bird prices for six specified February 2027 evenings; no standard tariff or cutoff verified. Adults only, no daytime garden entry. Food and drink separate. Booking interface did not expose selected ticket totals; mandatory fees unknown."
+        }
       }
     },
     {
@@ -2518,7 +2727,44 @@
       "date": "2027-02-20",
       "eventId": "kewOrchidsAfterHours",
       "overrides": {
-        "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
+        "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult early-bird admission",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "18+; early-bird availability",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Kew member early-bird admission",
+              "audience": "member",
+              "purpose": "admission",
+              "session": "18+; early-bird availability",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1600
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "bookingUrl": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+          "notes": "Advertised early-bird prices for six specified February 2027 evenings; no standard tariff or cutoff verified. Adults only, no daytime garden entry. Food and drink separate. Booking interface did not expose selected ticket totals; mandatory fees unknown."
+        }
       }
     },
     {
@@ -2675,7 +2921,44 @@
       "date": "2027-02-26",
       "eventId": "kewOrchidsAfterHours",
       "overrides": {
-        "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
+        "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult early-bird admission",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "18+; early-bird availability",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Kew member early-bird admission",
+              "audience": "member",
+              "purpose": "admission",
+              "session": "18+; early-bird availability",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1600
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "bookingUrl": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+          "notes": "Advertised early-bird prices for six specified February 2027 evenings; no standard tariff or cutoff verified. Adults only, no daytime garden entry. Food and drink separate. Booking interface did not expose selected ticket totals; mandatory fees unknown."
+        }
       }
     },
     {
@@ -2708,7 +2991,44 @@
       "date": "2027-02-27",
       "eventId": "kewOrchidsAfterHours",
       "overrides": {
-        "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
+        "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult early-bird admission",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "18+; early-bird availability",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Kew member early-bird admission",
+              "audience": "member",
+              "purpose": "admission",
+              "session": "18+; early-bird availability",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1600
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "bookingUrl": "https://shop.kew.org/tickets/event/orchid-after-hours-amazon-2027/booking/",
+          "notes": "Advertised early-bird prices for six specified February 2027 evenings; no standard tariff or cutoff verified. Adults only, no daytime garden entry. Food and drink separate. Booking interface did not expose selected ticket totals; mandatory fees unknown."
+        }
       }
     },
     {
