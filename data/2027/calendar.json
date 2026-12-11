@@ -2376,7 +2376,32 @@
     },
     {
       "date": "2027-02-09",
-      "eventId": "guildhallPancakeRaces"
+      "eventId": "guildhallPancakeRaces",
+      "overrides": {
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Public spectator admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://www.londontravelgeek.co.uk/articles/pancake-day-london/",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Dated secondary guide explicitly confirms free spectator access; OneCity confirms spectators welcome and date/venue; Livery Committee confirms date and organiser. Race participant fees, donations and food purchases not included. Conflicting listed times retained as observations, no schedule change."
+        }
+      }
     },
     {
       "date": "2027-02-09",
@@ -4353,7 +4378,30 @@
       "date": "2027-03-21",
       "eventId": "crownGreyhoundWeddingFair",
       "overrides": {
-        "time": "11:00–14:00"
+        "time": "11:00–14:00",
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "General door admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://www.weddingfairs.com/fairs/crown-greyhound-dulwich-boutique-wedding-fair-21st-march-2027",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Dated LK Wedding Fayres listing explicitly offers free registration and free door admission. Organiser-issued Eventbrite listing confirms date and venue but does not expose admission price; free parking and refreshments not used as proof of admission."
+        }
       }
     },
     {
