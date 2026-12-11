@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only current venue scope for eight more exact normalized GLA name leads. IDs and occurrence counts transcribed from committed batch 121 comparison, not freshly downloaded. No production claims promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "canopyMarket",
+      "sourceObjectIds": [
+        251
+      ],
+      "missingOccurrencesAtCheckpoint": 154,
+      "observations": [
+        {
+          "url": "https://canopymarket.co.uk/contact/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "West Handyside Canopy, King's Cross, N1C 4BH; current contact page displays Christmas trading dates and times.",
+          "locator": "Where; Opening times"
+        },
+        {
+          "url": "https://www.kingscross.co.uk/the-canopy-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary estate",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same covered venue; full weekend market distinct from midweek street-food edition.",
+          "locator": "Where; market description"
+        }
+      ],
+      "reason": "Do not apply Christmas hours to the standing market or use station/Granary Square point. Licensed reference point still needed."
+    },
+    {
+      "eventId": "portobelloGreenMarket",
+      "sourceObjectIds": [
+        237
+      ],
+      "missingOccurrencesAtCheckpoint": 154,
+      "observations": [
+        {
+          "url": "https://portobellofashionmarket.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market under Westway on Portobello Road W10, with three weekend editions; described as alongside the main street market.",
+          "locator": "Visit; footer"
+        },
+        {
+          "url": "https://visitportobello.com/where",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "market-area visitor guide",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Canopy near Thorpe Close and Westway; lists separate operators for council street market and Green Market.",
+          "locator": "Portobello Green Market; market operators"
+        }
+      ],
+      "reason": "Distinguish covered market from main street and arcade; no licensed point obtained."
+    },
+    {
+      "eventId": "newAddingtonMarket",
+      "sourceObjectIds": [
+        234
+      ],
+      "missingOccurrencesAtCheckpoint": 104,
+      "observations": [
+        {
+          "url": "https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/new-addington-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Pedestrianised Central Parade; directory gives 61 Central Parade, CR0 0JD.",
+          "locator": "Market description; address"
+        },
+        {
+          "url": "https://www.braymarkets.co.uk/new-addington-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Central Parade CR0 0JD; published weekday trading is Tuesday and Friday. Listed amounts are for a 10-foot stall.",
+          "locator": "When & Where; Price"
+        }
+      ],
+      "reason": "Street market not necessarily centred on number 61; pitch fees are not admission. Verify 2027 schedule separately if needed."
+    },
+    {
+      "eventId": "portobelloRoadMarket",
+      "sourceObjectIds": [
+        239
+      ],
+      "missingOccurrencesAtCheckpoint": 103,
+      "observations": [
+        {
+          "url": "https://visitportobello.com/where",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "market-area visitor guide",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council-managed street market along Portobello and Golborne roads is distinct from Green Market; trading areas vary by day.",
+          "locator": "Market operators; Saturdays; Sundays"
+        },
+        {
+          "url": "https://www.rbkc.gov.uk/planning-and-building-control/amazing-spaces/strengthening-portobello-road",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Page updated 22 October 2026; phase 1 works between Chepstow Villas and Westbourne Grove are due to start in 2027.",
+          "locator": "Phase 1; last updated"
+        },
+        {
+          "url": "https://consult.rbkc.gov.uk/communities/sunday-trading-26/",
+          "consultedOn": "2026-12-11",
+          "field": "venue currency and schedule scope",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Consultation open 4 November–16 December 2026; current 11 Sunday sessions annually; increased frequency, midweek closure and vintage-section expansion are proposals only.",
+          "locator": "Current situation; proposals; consultation dates"
+        }
+      ],
+      "reason": "Future footprint and trading days require monitoring; do not promote proposed changes or reuse Green Market point."
+    },
+    {
+      "eventId": "broadwayMarket",
+      "sourceObjectIds": [
+        75
+      ],
+      "missingOccurrencesAtCheckpoint": 102,
+      "observations": [
+        {
+          "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/broadway-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market street between Regent's Canal and London Fields, E8, off Lansdowne Drive. Footer contact address is the markets service on Ridley Road.",
+          "locator": "Location; Markets Service address"
+        }
+      ],
+      "reason": "Do not geocode service office or station; representative licensed market point still needed."
+    },
+    {
+      "eventId": "maidaHillMarket",
+      "sourceObjectIds": [
+        53
+      ],
+      "missingOccurrencesAtCheckpoint": 102,
+      "observations": [
+        {
+          "url": "https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/maida-hill-w9",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Directory refers to redevelopment and new market with Friday/Saturday trading.",
+          "locator": "Maida Hill W9"
+        },
+        {
+          "url": "https://westminster.moderngov.co.uk/ieListDocuments.aspx?CId=371&MId=6657",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "29 August 2024 committee minutes describe relocation to Fernhead Road and approval to make a designation resolution for numbers 2–17.",
+          "locator": "Item 1; full decision; reasons"
+        },
+        {
+          "url": "https://westminster.moderngov.co.uk/mgAi.aspx?ID=20789",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct item retrieval attempt"
+        },
+        {
+          "url": "https://www.westminster.gov.uk/markets-and-street-trading/market-and-isolated-pitch-vacancies/maida-hill-w9",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "16 October 2026 update advertises temporary trading applications and links a pitch plan; plan not inspected in this batch.",
+          "locator": "Pitch vacancies; last updated"
+        }
+      ],
+      "reason": "Historic GLA point may represent pre-relocation layout. Reconcile current venue metadata and check final designation/pitch plan and independently licensed point."
+    },
+    {
+      "eventId": "archwayMarket",
+      "sourceObjectIds": [
+        262
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.islington.gov.uk/business/markets",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday market at Navigator Square, Archway; 20-plus independent businesses.",
+          "locator": "Archway Market; opening hours"
+        }
+      ],
+      "reason": "Use square rather than station or nearby shops; independently licensed representative point not established."
+    },
+    {
+      "eventId": "chatsworthRoadMarket",
+      "sourceObjectIds": [
+        187
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/chatsworth-road-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Trading location described as Chatsworth Road between Dunlace Road and Lockhurst Street, E5 0LH.",
+          "locator": "Location"
+        },
+        {
+          "url": "https://www.hackney.gov.uk/parking-streets-and-transport/sustainable-transport-and-parking/low-traffic-neighbourhoods/chatsworth-road-liveable-neighbourhood",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday vehicle restriction covers Dunlace Road to Blurton Road.",
+          "locator": "Traffic restrictions"
+        }
+      ],
+      "reason": "Road restriction extent is not necessarily trading footprint; do not substitute endpoints or assume both descriptions identify same segment."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 821,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates. Do not copy third-party map points or treat current venue text as proof of GLA geometry currency or reuse licence. Follow up Maida Hill relocation and Portobello consultation."
+  }
+}
