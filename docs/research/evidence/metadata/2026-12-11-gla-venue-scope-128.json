@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only current venue scope for remaining exact normalized GLA name leads. Source IDs and occurrence counts transcribed from committed batch 121 comparison; original artifacts not re-downloaded. Direct retrieval distinguished from indexed snippets. No production claims promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "columbiaRoadFlowerMarket",
+      "sourceObjectIds": [
+        176
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday flower and plant market on Columbia Road E2; nearby shops are separate from market stalls.",
+          "locator": "Columbia Road Flower Market; Location"
+        }
+      ],
+      "reason": "Street extent and independently licensed representative point unresolved; do not geocode nearby shop or station."
+    },
+    {
+      "eventId": "crystalPalaceFoodMarket",
+      "sourceObjectIds": [
+        140
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.crystalpalacefoodmarket.co.uk/getting-there/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday food market where Haynes Lane meets Bedwardine Road, Upper Norwood SE19 3AP, off Westow Street.",
+          "locator": "Getting there"
+        },
+        {
+          "url": "https://www.crystalpalaceparkmarket.com/find-us",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "other market operator",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed description locates park market on a path near visitor centre and Thicket Road car park.",
+          "locator": "Search result"
+        }
+      ],
+      "reason": "Food market not park market; do not use park or embedded third-party map point."
+    },
+    {
+      "eventId": "herneHillMarket",
+      "sourceObjectIds": [
+        20
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.weareccfm.com/our-markets/herne-hill/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday market in Station Square shopping precinct on Railton Road, SE24 0JN, outside Herne Hill station.",
+          "locator": "Market description; where to find us"
+        }
+      ],
+      "reason": "Market occupies public space outside station; station building point is not necessarily representative. No independently licensed market point."
+    },
+    {
+      "eventId": "northCrossRoadMarket",
+      "sourceObjectIds": [
+        188
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/north-cross-road",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday market on Northcross Road, East Dulwich SE22 9ET; directions from East Dulwich station via Lordship Lane.",
+          "locator": "Location; opening times"
+        }
+      ],
+      "reason": "Extent along road and current representative point not established."
+    },
+    {
+      "eventId": "petticoatLaneMarket",
+      "sourceObjectIds": [
+        154
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday market occupies Middlesex Street and eight surrounding streets; separately describes Monday–Friday food market near Goulston Street, Wentworth Street and Bell Lane.",
+          "locator": "Petticoat Lane Market (Sunday); Petticoat Lane Street Food"
+        }
+      ],
+      "reason": "Do not conflate the two trading footprints or use one food trader as a reference point."
+    },
+    {
+      "eventId": "stroudGreenMarket",
+      "sourceObjectIds": [
+        258
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://stroudgreenmarket.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed title identifies weekly Sunday market at Stroud Green School, Perth Road N4 3HB.",
+          "locator": "Search result"
+        },
+        {
+          "url": "https://stroudgreenmarket.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval returned interstitial"
+        },
+        {
+          "url": "https://islingtonlife.london/things-to-do/stroud-green-market/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "council visitor publication",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday market uses Stroud Green Primary School playground, Perth Road, Finsbury Park N4 3HB.",
+          "locator": "Address; opening hours"
+        }
+      ],
+      "reason": "School playground rather than generic school building or Islington publication as borough evidence; exact venue point unresolved."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "reviewedTargets": 6,
+    "reviewedMissingOccurrences": 306,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates; venue text does not establish GLA geometry currency, representative point or layer-specific reuse permission."
+  }
+}
