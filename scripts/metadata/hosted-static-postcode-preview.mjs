@@ -61,23 +61,18 @@ try{
      await page.waitForFunction(t=>document.getElementById("filter-postcode-status")?.textContent.includes(t),message);
      assert((await status.textContent()).includes(message));
     }
-    async function expectMatches(miles,boroughIds=[],admission="all"){
-     const expected=await page.evaluate(async({miles,boroughIds,admission,year,digest})=>{
-      const {lookupStaticPostcode}=await import("./js/core/staticPostcodeLookup.js");
+    async function expectMatches(point,miles,boroughIds=[],admission="all"){
+     const expected=await page.evaluate(async({point,miles,boroughIds,admission,year})=>{
       const {getCalendarData}=await import("./js/data/index.js");
       const {buildOccurrenceIndex}=await import("./js/core/occurrenceIndex.js");
       const {initialFilterState,reduceFilters,selectOccurrenceMatches}=await import("./js/core/filterState.js");
-      // Read the already loaded static assets from a separate fetch path only
-      // once, outside UI network accounting below.
-      const result=await lookupStaticPostcode("SW1A 1AA",{snapshotSha256:digest});
-      if(result.status!=="resolved")throw Error("Static lookup failed");
       const index=buildOccurrenceIndex(await getCalendarData(year));
       let state=initialFilterState(year);
-      state=reduceFilters(state,{type:"geography",value:{radius:{origin:result.origin,miles},boroughIds}});
+      state=reduceFilters(state,{type:"geography",value:{radius:{origin:point,miles},boroughIds}});
       state=reduceFilters(state,{type:"admission",value:{status:admission}});
       const matches=selectOccurrenceMatches(index,state);
       return {count:matches.length,normal:matches.filter(x=>x.occurrence.kind==="normal").length};
-     },{miles,boroughIds,admission,year:config.year,digest});
+     },{point,miles,boroughIds,admission,year:config.year});
      await page.waitForFunction(({count,normal})=>{
       const text=document.getElementById("filterResults")?.textContent??"";
       return count===0?text.startsWith("No matching events"):text.startsWith(count+" matching occurrences — "+(count-normal)+" dated or legacy recurring; "+normal+" usual market patterns");
@@ -85,22 +80,27 @@ try{
      return expected.count;
     }
     await submit("bad","Enter a complete UK postcode");assert.deepEqual(requests,[]);
+    const shardResponse=page.waitForResponse(res=>new URL(res.url()).pathname.endsWith("/SW1A.json")&&res.ok());
     await submit("SW1A 1AA","Radius applied.");
+    const shard=await (await shardResponse).json();
+    assert(Array.isArray(shard.units?.["1AA"]));
+    const [latitude,longitude]=shard.units["1AA"],point={latitude,longitude};
+    assert(Number.isFinite(latitude)&&Number.isFinite(longitude));
     const base="/data/postcodes/snapshots/"+digest+"/";
     assert.equal(requests.length,2);assert.equal(requests[0],base+"manifest.json");
     assert(requests[1].startsWith(base)&&/\/\d{4}-\d{2}-\d{2}\/SW1A\.json$/.test(requests[1]));
-    const initialCount=await expectMatches(5);
+    const initialCount=await expectMatches(point,5);
     await page.locator("#filter-borough-E09000033").check();
     const boroughCount=await expectMatches(5,["E09000033"]);
     await radius.selectOption("0.25");
-    const quarterCount=await expectMatches(0.25,["E09000033"]);
+    const quarterCount=await expectMatches(point,0.25,["E09000033"]);
     await page.locator("#filter-admission").selectOption("free");
-    const freeCount=await expectMatches(0.25,["E09000033"],"free");
+    const freeCount=await expectMatches(point,0.25,["E09000033"],"free");
     assert(freeCount<=quarterCount&&quarterCount<=boroughCount&&boroughCount<=initialCount);
-    // Four independent expected-result checks each use two static GETs.
-    assert.equal(requests.length,10);
+    // Read the exact UI response in memory; no additional postcode GETs.
+    assert.equal(requests.length,2);
     await page.getByRole("button",{name:"Clear postcode radius",exact:true}).click();
-    await submit("BT1 5GS","Northern Ireland");assert.equal(requests.length,10);
+    await submit("BT1 5GS","Northern Ireland");assert.equal(requests.length,2);
     await page.getByRole("button",{name:"Clear all filters",exact:true}).click();
     assert.equal(await field.inputValue(),"");
     assert(requests.every(p=>p===base+"manifest.json"||p===requests[1]));
