@@ -12,6 +12,10 @@ from concurrent.futures import ThreadPoolExecutor
 from fhrs_candidates import AUTHORITIES, DIRECTORY, discover_sources, download, norm, MAX_BYTES
 
 TARGETS = {
+    "E09000011": {
+        "1845945": "National Maritime Museum - Parkside Shake Bar",
+        "1852859": "National Maritime Museum - Ocean Court Cafe",
+    },
     "E09000012": {
         "469632": "Abney Public Hall",
         "1691749": "Netil Market",
@@ -50,6 +54,7 @@ TARGETS = {
     "E09000033": {"412360": "Alfies Antique Market"},
     "E09000002": {"1700568": "Barking Learning Centre", "1407649": "Barking Learning Centre"},
     "E09000028": {
+        "1983610": "Dulwich Picture Gallery - combined cafe and canteen",
         "1784720": "Deal Porter Square",
         "1983620": "Deal Porter Square",
         "421390": "Glaziers Hall",
