@@ -113,12 +113,68 @@ export function metadataDocumentationAudit(entries){
  return {...counts,queuedEntries:queue.length,bySection,queue,
   note:"A documentation queue, not a count of missing consultations. Corroborating links, licence references and dataset URLs may legitimately remain references; verify or disposition each without inventing past retrievals."};
 }
+// Classify the purpose of references, without inventing missing consultation dates,
+// authority, outcomes, or a claim-level verification. Keep the raw audit intact.
+function referenceRole(pointer){
+ if(/\/(?:licence|license)$/.test(pointer))return "licence-reference";
+ if(/^\/previous(?:Admission|Coordinates)(?:\/|$)/.test(pointer))return "historical-claim-reference";
+ if(/\/(?:bookingUrl)$/.test(pointer))return "booking-reference";
+ if(/\/(?:dataset\/url|extractUrl)$/.test(pointer))return "bulk-dataset-reference";
+ if(/\/(?:corroboratingUrls|additionalUrls|additionalSources)\/\d+$/.test(pointer)||
+    /\/(?:corroboratingUrl|additionalCorroboratingUrl|additionalUrl|additionalSource|alternativeSource)$/.test(pointer))return "corroborating-reference";
+ if(/\/(?:admission|borough|boroughs|coordinates)(?:\/|$)/.test(pointer)||
+    /\/(?:datedOffer|datedAdmissionObservation)\/url$/.test(pointer))return "claim-source-reference";
+ if(/\/(?:observations|additionalSourceObservations)\/\d+\/url$/.test(pointer))return "observation-reference";
+ return "unclassified-reference";
+}
+export function metadataReferenceClassification(entries,triage=metadataDocumentationTriage(entries)){
+ const byEntry=new Map(entries.map(e=>[JSON.stringify([e.path,e.pointer]),e]));
+ const byRole={},byDisposition={},rows=[];
+ let directSourceGapEntries=0,referenceEntries=0;
+ for(const row of triage.queue){
+  const entry=byEntry.get(JSON.stringify([row.path,row.pointer]));
+  if(!entry)throw Error("Missing metadata entry "+row.path+row.pointer);
+  const details=new Map(referenceDocumentation(entry.record).map(r=>[r.pointer,r]));
+  const explicit=[...details.values()].filter(r=>r.level==="explicit-consultation-record");
+  if(row.missingSourceReference)directSourceGapEntries++;
+  if(row.remainingReferences.length)referenceEntries++;
+  const classified=row.remainingReferences.map(ref=>{
+   const detail=details.get(ref.pointer);
+   const role=referenceRole(ref.pointer);
+   // A matching dated general admission claim source can be linked to the
+   // corresponding explicit admission observation, but the two retain their
+   // separate identities. Never match different dates, fields or records.
+   const date=detail?.date??null;
+   const admissionClaim=ref.pointer==="/admission/evidence/url";
+   const linked=admissionClaim&&date?explicit.filter(x=>{
+    if(x.url!==ref.url||x.date!==date)return false;
+    const pointer=x.pointer.slice(0,-4);
+    let observation=entry.record;
+    for(const token of pointer.slice(1).split("/"))observation=observation?.[token.replace(/~1/g,"/").replace(/~0/g,"~")];
+    return observation?.field==="admission"&&observation?.outcome==="retrieved-page-text";
+   }):[];
+   const disposition=linked.length?"same-record-dated-admission-observation-linked":
+    role==="licence-reference"||role==="booking-reference"?"reference-purpose-classified":
+    date?"dated-reference-needs-documentation-review":"reference-needs-documentation-review";
+   byRole[role]=(byRole[role]??0)+1;
+   byDisposition[disposition]=(byDisposition[disposition]??0)+1;
+   return {...ref,role,disposition,recordedDate:date,documentationLevel:detail?.level??"unclassified-reference",
+    ...(linked.length?{observationPointers:linked.map(x=>x.pointer)}:{})};
+  });
+  rows.push({path:row.path,pointer:row.pointer,eventIds:row.eventIds,section:row.section,
+   missingSourceReference:row.missingSourceReference,references:classified});
+ }
+ return {queuedEntries:rows.length,directSourceGapEntries,referenceEntries,
+  referenceCount:rows.reduce((n,r)=>n+r.references.length,0),byRole,byDisposition,rows,
+  note:"Reference purpose and same-record links are documentation classifications, not proof of independent consultation or current claim accuracy. Direct-source gaps are reconciled separately; unresolved references remain visible."};
+}
 export function metadataHistorySummary(entries){
+ const triage=metadataDocumentationTriage(entries);
  const gaps=entries.filter(e=>e.eventIds.length&&(!e.sourceReferences.length||!/^\d{4}-\d{2}-\d{2}$/.test(e.recordedBatchDate??"")))
  .map(e=>({path:e.path,pointer:e.pointer,eventIds:e.eventIds,section:e.section,missingSourceReference:!e.sourceReferences.length,missingBatchDate:!/^\d{4}-\d{2}-\d{2}$/.test(e.recordedBatchDate??"")}));
  return {files:unique(entries.map(e=>e.path)).length,entries:entries.length,eventIds:unique(entries.flatMap(e=>e.eventIds)).length,
  uniqueExactUrls:unique(entries.flatMap(e=>e.sourceReferences.map(r=>r.url))).length,sourceReferences:entries.reduce((n,e)=>n+e.sourceReferences.length,0),
- gaps,documentation:metadataDocumentationAudit(entries),documentationTriage:metadataDocumentationTriage(entries),note:"Recorded references only, not proof of consultation or verification. Gaps include intentionally deferred records and require disposition, not invented URLs or dates."};
+ gaps,documentation:metadataDocumentationAudit(entries),documentationTriage:triage,documentationReferenceClassification:metadataReferenceClassification(entries,triage),note:"Recorded references only, not proof of consultation or verification. Gaps include intentionally deferred records and require disposition, not invented URLs or dates."};
 }
 export function attachMetadataHistory(historical,entries,{eventKey,source}){
  const metadataEvidence=source!==undefined?metadataSourceHistory(entries,source):metadataEventHistory(entries,[eventKey,historical?.production?.id,...(historical?.candidate?.productionIds??[])].filter(Boolean));
