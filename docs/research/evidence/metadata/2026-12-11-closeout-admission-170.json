@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 14: follow-up on batch 13 deferred targets. Seven date-specific public admission records; private-view tariff remains unresolved.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "grandDesignsLive",
+      "date": "2027-04-30",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "url": "https://www.granddesignslive.com/visit/tickets",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult box-office admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1600
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Accompanied child aged 15 and under",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Carer accompanying paying disabled visitor",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.granddesignslive.com/visit/tickets",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "London 30 April–3 May 2027; advertised box-office tariff £16 per adult. Advance prices not verified for London specifically; general FAQ includes Birmingham links. Children require a ticket; maximum two per adult. Carer eligibility requires a paying disabled visitor."
+      },
+      "observations": [
+        {
+          "url": "https://www.granddesignslive.com/visit/tickets",
+          "sourceRole": "primary organiser",
+          "observedValue": "London 30 April–3 May 2027; £16 adult box-office admission; children 15 and under and carers free; single-day ticket.",
+          "locator": "Ticket FAQs",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.granddesignslive.com/visit/faqs",
+          "sourceRole": "primary organiser FAQ",
+          "observedValue": "General admission £8–£16, £16 box office; accompanied children maximum two per adult, carers accompanying paying disabled visitor free. FAQ also links Birmingham ticketing; advance price range not assigned specifically to London.",
+          "locator": "Tickets; Visiting Grand Designs Live",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.granddesignslive.com/visit/opening-times",
+          "sourceRole": "primary organiser London visit page",
+          "observedValue": "£16 fourth-release price from 1 May; children 15 and under free; London 30 April–3 May 2027.",
+          "locator": "Can I buy tickets on the day?; Where and When",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://gdllondon.seetickets.com/tour/grand-designs-live-excel",
+          "sourceRole": "official ticketing partner",
+          "observedValue": null,
+          "locator": "Direct retrieval",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.granddesignslive.com/visit/faqs",
+        "https://www.granddesignslive.com/visit/opening-times",
+        "https://gdllondon.seetickets.com/tour/grand-designs-live-excel"
+      ],
+      "decision": "Accept only within recorded date and eligibility scope."
+    },
+    {
+      "eventId": "grandDesignsLive",
+      "date": "2027-05-01",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "url": "https://www.granddesignslive.com/visit/tickets",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult box-office admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1600
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Accompanied child aged 15 and under",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Carer accompanying paying disabled visitor",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.granddesignslive.com/visit/tickets",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "London 30 April–3 May 2027; advertised box-office tariff £16 per adult. Advance prices not verified for London specifically; general FAQ includes Birmingham links. Children require a ticket; maximum two per adult. Carer eligibility requires a paying disabled visitor."
+      },
+      "observations": [
+        {
+          "url": "https://www.granddesignslive.com/visit/tickets",
+          "sourceRole": "primary organiser",
+          "observedValue": "London 30 April–3 May 2027; £16 adult box-office admission; children 15 and under and carers free; single-day ticket.",
+          "locator": "Ticket FAQs",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.granddesignslive.com/visit/faqs",
+          "sourceRole": "primary organiser FAQ",
+          "observedValue": "General admission £8–£16, £16 box office; accompanied children maximum two per adult, carers accompanying paying disabled visitor free. FAQ also links Birmingham ticketing; advance price range not assigned specifically to London.",
+          "locator": "Tickets; Visiting Grand Designs Live",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.granddesignslive.com/visit/opening-times",
+          "sourceRole": "primary organiser London visit page",
+          "observedValue": "£16 fourth-release price from 1 May; children 15 and under free; London 30 April–3 May 2027.",
+          "locator": "Can I buy tickets on the day?; Where and When",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://gdllondon.seetickets.com/tour/grand-designs-live-excel",
+          "sourceRole": "official ticketing partner",
+          "observedValue": null,
+          "locator": "Direct retrieval",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.granddesignslive.com/visit/faqs",
+        "https://www.granddesignslive.com/visit/opening-times",
+        "https://gdllondon.seetickets.com/tour/grand-designs-live-excel"
+      ],
+      "decision": "Accept only within recorded date and eligibility scope."
+    },
+    {
+      "eventId": "grandDesignsLive",
+      "date": "2027-05-02",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "url": "https://www.granddesignslive.com/visit/tickets",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult box-office admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1600
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Accompanied child aged 15 and under",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Carer accompanying paying disabled visitor",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.granddesignslive.com/visit/tickets",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "London 30 April–3 May 2027; advertised box-office tariff £16 per adult. Advance prices not verified for London specifically; general FAQ includes Birmingham links. Children require a ticket; maximum two per adult. Carer eligibility requires a paying disabled visitor."
+      },
+      "observations": [
+        {
+          "url": "https://www.granddesignslive.com/visit/tickets",
+          "sourceRole": "primary organiser",
+          "observedValue": "London 30 April–3 May 2027; £16 adult box-office admission; children 15 and under and carers free; single-day ticket.",
+          "locator": "Ticket FAQs",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.granddesignslive.com/visit/faqs",
+          "sourceRole": "primary organiser FAQ",
+          "observedValue": "General admission £8–£16, £16 box office; accompanied children maximum two per adult, carers accompanying paying disabled visitor free. FAQ also links Birmingham ticketing; advance price range not assigned specifically to London.",
+          "locator": "Tickets; Visiting Grand Designs Live",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.granddesignslive.com/visit/opening-times",
+          "sourceRole": "primary organiser London visit page",
+          "observedValue": "£16 fourth-release price from 1 May; children 15 and under free; London 30 April–3 May 2027.",
+          "locator": "Can I buy tickets on the day?; Where and When",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://gdllondon.seetickets.com/tour/grand-designs-live-excel",
+          "sourceRole": "official ticketing partner",
+          "observedValue": null,
+          "locator": "Direct retrieval",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.granddesignslive.com/visit/faqs",
+        "https://www.granddesignslive.com/visit/opening-times",
+        "https://gdllondon.seetickets.com/tour/grand-designs-live-excel"
+      ],
+      "decision": "Accept only within recorded date and eligibility scope."
+    },
+    {
+      "eventId": "grandDesignsLive",
+      "date": "2027-05-03",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "url": "https://www.granddesignslive.com/visit/tickets",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult box-office admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1600
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Accompanied child aged 15 and under",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Carer accompanying paying disabled visitor",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.granddesignslive.com/visit/tickets",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "London 30 April–3 May 2027; advertised box-office tariff £16 per adult. Advance prices not verified for London specifically; general FAQ includes Birmingham links. Children require a ticket; maximum two per adult. Carer eligibility requires a paying disabled visitor."
+      },
+      "observations": [
+        {
+          "url": "https://www.granddesignslive.com/visit/tickets",
+          "sourceRole": "primary organiser",
+          "observedValue": "London 30 April–3 May 2027; £16 adult box-office admission; children 15 and under and carers free; single-day ticket.",
+          "locator": "Ticket FAQs",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.granddesignslive.com/visit/faqs",
+          "sourceRole": "primary organiser FAQ",
+          "observedValue": "General admission £8–£16, £16 box office; accompanied children maximum two per adult, carers accompanying paying disabled visitor free. FAQ also links Birmingham ticketing; advance price range not assigned specifically to London.",
+          "locator": "Tickets; Visiting Grand Designs Live",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.granddesignslive.com/visit/opening-times",
+          "sourceRole": "primary organiser London visit page",
+          "observedValue": "£16 fourth-release price from 1 May; children 15 and under free; London 30 April–3 May 2027.",
+          "locator": "Can I buy tickets on the day?; Where and When",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://gdllondon.seetickets.com/tour/grand-designs-live-excel",
+          "sourceRole": "official ticketing partner",
+          "observedValue": null,
+          "locator": "Direct retrieval",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.granddesignslive.com/visit/faqs",
+        "https://www.granddesignslive.com/visit/opening-times",
+        "https://gdllondon.seetickets.com/tour/grand-designs-live-excel"
+      ],
+      "decision": "Accept only within recorded date and eligibility scope."
+    },
+    {
+      "eventId": "ceramicArtLondon",
+      "date": "2027-05-07",
+      "location": "Olympia West Hall, 12 Blythe Road, London W14 8UX",
+      "url": "https://www.ceramicartlondon.com/tickets/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General admission, timed entry",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2200
+            },
+            "mandatoryFeePence": null,
+            "session": "10:00 or 13:00"
+          },
+          {
+            "label": "Accompanied child under 16",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Eligible disabled visitor's companion",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.ceramicartlondon.com/tickets/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "2027 public days only; official ticket page gives £22 general and Sunday 13:00 saver £19, plus unspecified mandatory booking fee. Weekend pass excluded from single-day prices. Private-view price/date conflict retained; historical 2026 ticket page not used. Sunday closing time differs between organiser and venue; schedule unchanged."
+      },
+      "observations": [
+        {
+          "url": "https://www.ceramicartlondon.com/tickets/",
+          "sourceRole": "primary organiser",
+          "observedValue": "Opening times Thursday 6 May private view, Friday 7 to Sunday 9 May public; £22 general, £19 Sunday saver 13:00, £35 private view labelled Thursday 7 May (inconsistent), £50 weekend, booking fee unspecified; accompanied under-16 and eligible companions free.",
+          "locator": "Opening times; Ticket prices",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.ceramicartlondon.com/",
+          "sourceRole": "primary organiser homepage",
+          "observedValue": "2027 dates 6–9 May and tickets on sale; legacy browser title refers to 2026.",
+          "locator": "Main page heading",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.ceramicartlondon.com/visitor-information/",
+          "sourceRole": "primary organiser visitor information",
+          "observedValue": "Thursday 6 May private view 18:00–21:00; public 7–9 May; Sunday closing 16:00.",
+          "locator": "Opening times",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.olympia.co.uk/events/ceramic-art-london",
+          "sourceRole": "primary venue",
+          "observedValue": "6–9 May 2027, Thursday private view; Sunday 17:00 closing conflicts with organiser; prices TBC.",
+          "locator": "Date; Event Times; Ticket Price",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://tickets.ceramicartlondon.com/events/craftpottersassociation/1923293",
+          "sourceRole": "historical official ticket listing",
+          "observedValue": "2026 dates 8–10 May; £21 general, £35 Thursday 7 May private view, £50 weekend; not 2027 evidence.",
+          "locator": "Ticket prices; Opening hours",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.ceramicartlondon.com/",
+        "https://www.ceramicartlondon.com/visitor-information/",
+        "https://www.olympia.co.uk/events/ceramic-art-london",
+        "https://tickets.ceramicartlondon.com/events/craftpottersassociation/1923293"
+      ],
+      "decision": "Accept only within recorded date and eligibility scope."
+    },
+    {
+      "eventId": "ceramicArtLondon",
+      "date": "2027-05-08",
+      "location": "Olympia West Hall, 12 Blythe Road, London W14 8UX",
+      "url": "https://www.ceramicartlondon.com/tickets/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General admission, timed entry",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2200
+            },
+            "mandatoryFeePence": null,
+            "session": "10:00 or 13:00"
+          },
+          {
+            "label": "Accompanied child under 16",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Eligible disabled visitor's companion",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.ceramicartlondon.com/tickets/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "2027 public days only; official ticket page gives £22 general and Sunday 13:00 saver £19, plus unspecified mandatory booking fee. Weekend pass excluded from single-day prices. Private-view price/date conflict retained; historical 2026 ticket page not used. Sunday closing time differs between organiser and venue; schedule unchanged."
+      },
+      "observations": [
+        {
+          "url": "https://www.ceramicartlondon.com/tickets/",
+          "sourceRole": "primary organiser",
+          "observedValue": "Opening times Thursday 6 May private view, Friday 7 to Sunday 9 May public; £22 general, £19 Sunday saver 13:00, £35 private view labelled Thursday 7 May (inconsistent), £50 weekend, booking fee unspecified; accompanied under-16 and eligible companions free.",
+          "locator": "Opening times; Ticket prices",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.ceramicartlondon.com/",
+          "sourceRole": "primary organiser homepage",
+          "observedValue": "2027 dates 6–9 May and tickets on sale; legacy browser title refers to 2026.",
+          "locator": "Main page heading",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.ceramicartlondon.com/visitor-information/",
+          "sourceRole": "primary organiser visitor information",
+          "observedValue": "Thursday 6 May private view 18:00–21:00; public 7–9 May; Sunday closing 16:00.",
+          "locator": "Opening times",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.olympia.co.uk/events/ceramic-art-london",
+          "sourceRole": "primary venue",
+          "observedValue": "6–9 May 2027, Thursday private view; Sunday 17:00 closing conflicts with organiser; prices TBC.",
+          "locator": "Date; Event Times; Ticket Price",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://tickets.ceramicartlondon.com/events/craftpottersassociation/1923293",
+          "sourceRole": "historical official ticket listing",
+          "observedValue": "2026 dates 8–10 May; £21 general, £35 Thursday 7 May private view, £50 weekend; not 2027 evidence.",
+          "locator": "Ticket prices; Opening hours",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.ceramicartlondon.com/",
+        "https://www.ceramicartlondon.com/visitor-information/",
+        "https://www.olympia.co.uk/events/ceramic-art-london",
+        "https://tickets.ceramicartlondon.com/events/craftpottersassociation/1923293"
+      ],
+      "decision": "Accept only within recorded date and eligibility scope."
+    },
+    {
+      "eventId": "ceramicArtLondon",
+      "date": "2027-05-09",
+      "location": "Olympia West Hall, 12 Blythe Road, London W14 8UX",
+      "url": "https://www.ceramicartlondon.com/tickets/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General admission, timed entry",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2200
+            },
+            "mandatoryFeePence": null,
+            "session": "10:00 or 13:00"
+          },
+          {
+            "label": "Sunday saver",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1900
+            },
+            "mandatoryFeePence": null,
+            "session": "13:00 entry"
+          },
+          {
+            "label": "Accompanied child under 16",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Eligible disabled visitor's companion",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.ceramicartlondon.com/tickets/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "2027 public days only; official ticket page gives £22 general and Sunday 13:00 saver £19, plus unspecified mandatory booking fee. Weekend pass excluded from single-day prices. Private-view price/date conflict retained; historical 2026 ticket page not used. Sunday closing time differs between organiser and venue; schedule unchanged."
+      },
+      "observations": [
+        {
+          "url": "https://www.ceramicartlondon.com/tickets/",
+          "sourceRole": "primary organiser",
+          "observedValue": "Opening times Thursday 6 May private view, Friday 7 to Sunday 9 May public; £22 general, £19 Sunday saver 13:00, £35 private view labelled Thursday 7 May (inconsistent), £50 weekend, booking fee unspecified; accompanied under-16 and eligible companions free.",
+          "locator": "Opening times; Ticket prices",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.ceramicartlondon.com/",
+          "sourceRole": "primary organiser homepage",
+          "observedValue": "2027 dates 6–9 May and tickets on sale; legacy browser title refers to 2026.",
+          "locator": "Main page heading",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.ceramicartlondon.com/visitor-information/",
+          "sourceRole": "primary organiser visitor information",
+          "observedValue": "Thursday 6 May private view 18:00–21:00; public 7–9 May; Sunday closing 16:00.",
+          "locator": "Opening times",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.olympia.co.uk/events/ceramic-art-london",
+          "sourceRole": "primary venue",
+          "observedValue": "6–9 May 2027, Thursday private view; Sunday 17:00 closing conflicts with organiser; prices TBC.",
+          "locator": "Date; Event Times; Ticket Price",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://tickets.ceramicartlondon.com/events/craftpottersassociation/1923293",
+          "sourceRole": "historical official ticket listing",
+          "observedValue": "2026 dates 8–10 May; £21 general, £35 Thursday 7 May private view, £50 weekend; not 2027 evidence.",
+          "locator": "Ticket prices; Opening hours",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.ceramicartlondon.com/",
+        "https://www.ceramicartlondon.com/visitor-information/",
+        "https://www.olympia.co.uk/events/ceramic-art-london",
+        "https://tickets.ceramicartlondon.com/events/craftpottersassociation/1923293"
+      ],
+      "decision": "Accept only within recorded date and eligibility scope."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "ceramicArtLondon",
+      "location": "Olympia West Hall, 12 Blythe Road, London W14 8UX",
+      "missingOccurrencesAtCheckpoint": 1,
+      "reason": "Private-view tariff label repeats Thursday 7 May, the date of the 2026 private view, whereas 2027 opening times give Thursday 6 May. Do not assign the £35 amount without dated corroboration.",
+      "observations": [
+        {
+          "url": "https://www.ceramicartlondon.com/tickets/",
+          "sourceRole": "primary organiser",
+          "observedValue": "Opening times Thursday 6 May private view, Friday 7 to Sunday 9 May public; £22 general, £19 Sunday saver 13:00, £35 private view labelled Thursday 7 May (inconsistent), £50 weekend, booking fee unspecified; accompanied under-16 and eligible companions free.",
+          "locator": "Opening times; Ticket prices",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.ceramicartlondon.com/",
+          "sourceRole": "primary organiser homepage",
+          "observedValue": "2027 dates 6–9 May and tickets on sale; legacy browser title refers to 2026.",
+          "locator": "Main page heading",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.ceramicartlondon.com/visitor-information/",
+          "sourceRole": "primary organiser visitor information",
+          "observedValue": "Thursday 6 May private view 18:00–21:00; public 7–9 May; Sunday closing 16:00.",
+          "locator": "Opening times",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.olympia.co.uk/events/ceramic-art-london",
+          "sourceRole": "primary venue",
+          "observedValue": "6–9 May 2027, Thursday private view; Sunday 17:00 closing conflicts with organiser; prices TBC.",
+          "locator": "Date; Event Times; Ticket Price",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://tickets.ceramicartlondon.com/events/craftpottersassociation/1923293",
+          "sourceRole": "historical official ticket listing",
+          "observedValue": "2026 dates 8–10 May; £21 general, £35 Thursday 7 May private view, £50 weekend; not 2027 evidence.",
+          "locator": "Ticket prices; Opening hours",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48850816670,
+    "sourceArtifact": 16558427218,
+    "zipSha256": "893ae7c6f5bedece46bde6c7cee95846ec07a20087c47fd356b3d4d4e1687f34",
+    "priorityJsonSha256": "f29ea398ae563548a436992305a43ba5369112aa6e2fe262dfa08e80302e93e2",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20879,
+    "estimatedAdditionalAdmissionOccurrences": 7,
+    "notes": "PR614 subsequently merged, projected +8 independently; combined projected total 20894."
+  }
+}
