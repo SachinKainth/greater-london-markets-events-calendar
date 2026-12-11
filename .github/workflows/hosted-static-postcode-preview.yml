@@ -1,0 +1,51 @@
+name: Hosted static postcode preview verification
+on:
+  workflow_dispatch:
+    inputs:
+      preview_url:
+        description: 'Non-production Cloudflare Workers preview URL'
+        required: true
+        type: string
+      expected_sha:
+        description: 'Full commit SHA deployed to preview'
+        required: true
+        type: string
+      mode:
+        description: 'Expected preview postcode feature gate'
+        required: true
+        type: choice
+        options:
+          - disabled
+          - enabled
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      STATIC_PREVIEW_URL: ${{ inputs.preview_url }}
+      STATIC_PREVIEW_SHA: ${{ inputs.expected_sha }}
+      STATIC_PREVIEW_MODE: ${{ inputs.mode }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Prepare isolated browser tooling
+        run: |
+          echo "CALENDAR_BROWSER_TOOLS=$RUNNER_TEMP/static-preview-tools" >> "$GITHUB_ENV"
+          echo "CALENDAR_BROWSER_OUTPUT=$RUNNER_TEMP/static-preview-evidence" >> "$GITHUB_ENV"
+          npm install --prefix "$RUNNER_TEMP/static-preview-tools" --no-audit --no-fund playwright@1.65.2 @axe-core/playwright@4.11.1
+          "$RUNNER_TEMP/static-preview-tools/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verify actual hosted preview without response overrides
+        run: node scripts/metadata/hosted-static-postcode-preview.mjs
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hosted-static-postcode-preview
+          path: ${{ runner.temp }}/static-preview-evidence/
+          if-no-files-found: warn
+          retention-days: 14
