@@ -10023,6 +10023,41 @@
           "method": "Hammersmith and Fulham council decision identifies Olympia Exhibition Centre site bounded by Hammersmith Road, Blythe Road and Olympia Way."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Advertised general admission from £14",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "from",
+            "minPence": 1400
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "VIP admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 5000
+          },
+          "mandatoryFeePence": null
+        }
+      ],
+      "evidence": {
+        "url": "https://www.idealhomeshow.co.uk/plan-visit/faqs",
+        "reviewedOn": "2026-12-11",
+        "verification": "verified"
+      },
+      "bookingUrl": "https://idealhome.seetickets.com/content/admission-options",
+      "notes": "Applies to 2–11 April 2027 edition. Official ticket page advertises £14 advance admission; FAQ states from £14 and says weekday-to-weekend changes may incur a price difference. Retain conservative minimum, not a guaranteed tariff for every date. VIP £50 includes general admission; workshops excluded because additional. Booking partner page inaccessible; mandatory fees unknown. Recheck for future editions."
     }
   },
   "photographyVideoShow": {

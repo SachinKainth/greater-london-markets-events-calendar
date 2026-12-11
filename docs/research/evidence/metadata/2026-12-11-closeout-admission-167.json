@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 11: five admission research targets, one accepted edition-specific claim and four deferred targets. No date or coordinate changes.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "idealHomeShow",
+      "location": "Olympia London, Hammersmith Road, London W14 8UX",
+      "url": "https://www.idealhomeshow.co.uk/plan-visit/faqs",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Advertised general admission from £14",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "from",
+              "minPence": 1400
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "VIP admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 5000
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.idealhomeshow.co.uk/plan-visit/faqs",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://idealhome.seetickets.com/content/admission-options",
+        "notes": "Applies to 2–11 April 2027 edition. Official ticket page advertises £14 advance admission; FAQ states from £14 and says weekday-to-weekend changes may incur a price difference. Retain conservative minimum, not a guaranteed tariff for every date. VIP £50 includes general admission; workshops excluded because additional. Booking partner page inaccessible; mandatory fees unknown. Recheck for future editions."
+      },
+      "missingOccurrencesAtCheckpoint": 10,
+      "observations": [
+        {
+          "url": "https://www.idealhomeshow.co.uk/plan-visit/faqs",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser FAQ",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2–11 April 2027, general admission starts at £14; VIP £50; weekday-to-weekend exchanges may incur price difference.",
+          "locator": "Ticket information; Visiting information"
+        },
+        {
+          "url": "https://www.idealhomeshow.co.uk/get-tickets",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser ticket page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2027 date header; advance general £14; VIP £50 includes admission; workshops from £15 require separate admission. Browser title still says 2026.",
+          "locator": "General Admission; VIP; footnotes"
+        },
+        {
+          "url": "https://idealhome.seetickets.com/content/admission-options",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "official ticket partner",
+          "field": "admission",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct link from FAQ"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.idealhomeshow.co.uk/get-tickets",
+        "https://idealhome.seetickets.com/content/admission-options"
+      ],
+      "decision": "Accept dated edition advertised minimum and VIP option; preserve day-price discrepancy and fee uncertainty."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "brentfordProjectMarket",
+      "location": "Bradshaw Yard and Workhouse Dock, The Brentford Project, Brentford",
+      "missingOccurrencesAtCheckpoint": 11,
+      "reason": "No explicit standing public tariff retrieved; Christmas and Boston Manor markets not conflated.",
+      "observations": [
+        {
+          "url": "https://www.goodapples.london/markets",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed description identifies Bradshaw Yard and Workhouse Dock; direct page has no readable lines.",
+          "locator": "Search index; direct page"
+        },
+        {
+          "url": "https://www.foodyas.com/GB/London/117125454720338/The-Potting-Shed-at-Boston-Manor-Park",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary social mirror",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "November 2026 Bradshaw Yard market announcements, no admission charge specified. December Boston Manor appeal concerns a different market.",
+          "locator": "25 and 11 November posts"
+        }
+      ]
+    },
+    {
+      "eventId": "affordableArtFair",
+      "location": "Evolution London, Battersea Park, London",
+      "missingOccurrencesAtCheckpoint": 10,
+      "reason": "Both 2027 editions have dates but no admission tariff established from retrieved organiser pages; £100 is artwork pricing.",
+      "observations": [
+        {
+          "url": "https://affordableartfair.com/fairs/london-battersea-spring/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "3–7 March 2027, separate opening night and general-admission sessions; register for updates; artworks from £100, not entry.",
+          "locator": "Fair overview; Opening Times"
+        },
+        {
+          "url": "https://affordableartfair.com/fairs/london-battersea-autumn/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "13–17 October 2027; times to be announced, ticket updates sign-up; no 2027 entry tariff in retrieved sections.",
+          "locator": "Fair overview; Opening times"
+        }
+      ]
+    },
+    {
+      "eventId": "londonArtFair",
+      "location": "Business Design Centre, 52 Upper Street, London N1 0QH",
+      "missingOccurrencesAtCheckpoint": 5,
+      "reason": "Secondary gallery provides dated prices and per-order fee; primary ticket pages inaccessible. Retain as candidate evidence pending independent tariff confirmation.",
+      "observations": [
+        {
+          "url": "https://whitebankfineart.co.uk/news/london-art-fair-2027",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary art gallery guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Claims checked 10 Nov 2026: £27.75 advance day ticket including £4.25 per-order transaction fee, £28 door, Wednesday Late £21.25 advance/£21 door. Public days 20–24 Jan 2027.",
+          "locator": "London Art Fair tickets"
+        },
+        {
+          "url": "https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Public hours 20–24 January and separate preview on 19 January; links ticket partner; no tariff.",
+          "locator": "Event schedule"
+        },
+        {
+          "url": "https://www.londonartfair.co.uk/tickets/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval"
+        },
+        {
+          "url": "https://londonartfair.seetickets.com/content/ticket-options",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "official ticket partner",
+          "field": "admission",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval"
+        },
+        {
+          "url": "https://londonartfair.seetickets.com/event/london-art-fair/business-design-centre/3701084",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "official dated ticket partner",
+          "field": "admission",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval"
+        }
+      ]
+    },
+    {
+      "eventId": "openArtShow",
+      "location": "JM Gallery, 230 Portobello Road, London W11 1LJ",
+      "missingOccurrencesAtCheckpoint": 6,
+      "reason": "Artist applications and prior pop-up do not establish public admission for PLAY 2027.",
+      "observations": [
+        {
+          "url": "https://www.openartspaces.co.uk/show",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "General group exhibition page, exhibitor package; no 2027 public price in retrieved text.",
+          "locator": "Past shows; exhibition package"
+        },
+        {
+          "url": "https://openartspaces.substack.com/p/open-art-show-is-back",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser newsletter",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "15 September 2026 open call confirms 4–9 February 2027 at JM Gallery; opening night and workshops described, no visitor tariff.",
+          "locator": "Open call; dates"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48846362876,
+    "sourceArtifact": 16556366831,
+    "zipSha256": "76fee4c956f472fcee5ff70391a0fe4693777b9fdca2f0b3d546b1351b8648d5",
+    "priorityJsonSha256": "2f0a883d43bccce320e0f1a5024bfa22b0303d9a7245e4e8bca820e91bc4cba0",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20851,
+    "estimatedAdditionalAdmissionOccurrences": 10,
+    "estimatedAdmissionAfter": 20861,
+    "coordinateCoverageUnchanged": 7804
+  }
+}
