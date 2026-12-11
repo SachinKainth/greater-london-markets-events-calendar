@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Eight current GLA venue-scope checks from actual retrieved council and operator sources. Source object IDs and impact counts checked against downloaded original CI artifacts. No coordinates or pricing promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "stratfordIndoorMarket",
+      "sourceObjectIds": [
+        231
+      ],
+      "missingOccurrencesAtCheckpoint": 362,
+      "observations": [
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/6",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Stratford Shopping Centre, Broadway, E15 1NG; council says the market moved to this site in 1974.",
+          "locator": "Visit Stratford Indoor Market; history"
+        }
+      ],
+      "reason": "Indoor market must be distinguished from outdoor and Grove markets at the same postcode."
+    },
+    {
+      "eventId": "stratfordOutdoorMarket",
+      "sourceObjectIds": [
+        70
+      ],
+      "missingOccurrencesAtCheckpoint": 310,
+      "observations": [
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/7",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Permanent roadside stalls on Broadway opposite St John's Church and the Old Town Hall; E15 1NG.",
+          "locator": "Market description; Visit Stratford Outdoor Market"
+        }
+      ],
+      "reason": "Church or town hall building point is not a market point; distinguish the roadside extent."
+    },
+    {
+      "eventId": "theGroveMarket",
+      "sourceObjectIds": [
+        229
+      ],
+      "missingOccurrencesAtCheckpoint": 259,
+      "observations": [
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/8",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council describes a distinct market established in October 2015, at Broadway E15 1NG.",
+          "locator": "The Grove Market; Visit The Grove Market"
+        }
+      ],
+      "reason": "Do not reuse the indoor or outdoor market point solely because postcode matches."
+    },
+    {
+      "eventId": "pilgrimsWayMarket",
+      "sourceObjectIds": [
+        247
+      ],
+      "missingOccurrencesAtCheckpoint": 362,
+      "observations": [
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/2",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council lists a permanent 13-stall market on Pilgrim's Way, East Ham E6.",
+          "locator": "Market description; Visit Pilgrim’s Way Market"
+        }
+      ],
+      "reason": "Street identified; no precise independently licensed site point."
+    },
+    {
+      "eventId": "queensMarket",
+      "sourceObjectIds": [
+        232
+      ],
+      "missingOccurrencesAtCheckpoint": 207,
+      "observations": [
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/3",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council places the market by Upton Park station on Green Street, E13 9BA.",
+          "locator": "Visit Queen’s Market; market description"
+        }
+      ],
+      "reason": "Do not use station coordinates or assume the Sunday market extent is identical."
+    },
+    {
+      "eventId": "queensSundayMarket",
+      "sourceObjectIds": [
+        95
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/4?categoryId=20009&documentId=17",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council describes a distinct casual Sunday market at Green Street, Upton Park, E13 9BA.",
+          "locator": "Visit Queen’s Sunday Market; casual trading description"
+        }
+      ],
+      "reason": "Same postal address as Queen's Market; actual Sunday footprint and reuse permission unresolved."
+    },
+    {
+      "eventId": "rathboneMarket",
+      "sourceObjectIds": [
+        35
+      ],
+      "missingOccurrencesAtCheckpoint": 207,
+      "observations": [
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council places Rathbone Market off Barking Road in Canning Town and identifies Tudor Markets as private operator.",
+          "locator": "Additional markets in Newham; Rathbone Market"
+        },
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/celebrate-christmas-neighbourhood/2",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Council indexed listing places 4 December 2026 Christmas lights switch-on at Rathbone Market, Barking Road, E16 1EH; dated special event, not confirmation of ordinary market extent.",
+          "locator": "Search excerpt, date and address"
+        }
+      ],
+      "reason": "Confirm present operator trading footprint and reference point before promotion."
+    },
+    {
+      "eventId": "sevenSistersMarket",
+      "sourceObjectIds": [
+        248
+      ],
+      "missingOccurrencesAtCheckpoint": 360,
+      "observations": [
+        {
+          "url": "https://sevensisters.market/visit-us/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Operator gives overall address 245–253 High Road N15 5BT. Indoor premises are 245–249 N15 5BT and outdoor premises 251–253 N15 5JX; describes them as one market experience.",
+          "locator": "Visit Us; Indoor Market; Outdoor Market"
+        }
+      ],
+      "reason": "Distinct indoor/outdoor areas with separate postcodes. Historic GLA point and single trader premises point cannot establish the combined reference point; keep unknown."
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 2118,
+    "newVerifiedCoordinates": 0,
+    "decision": "Do not conflate postcode/address agreement with a verified venue point. GLA reuse permission and geometry scope remain unresolved."
+  }
+}
