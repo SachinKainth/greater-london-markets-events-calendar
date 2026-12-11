@@ -1,0 +1,534 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Disposition of live immutable Code-Point screening artifact; six existing catalogue defaults reviewed, two replaced and four withdrawn from verified radius matching. Preserve old values and exact original evidence.",
+  "sourceArtifact": {
+    "runId": 48817373635,
+    "artifactId": 16538477944,
+    "headSha": "4a5985803f87e8027c13d8205250781163d659a7",
+    "zipSha256": "2bc0ebcc7a0eb4609f239ed0be9c7cbdaf6683fdc0878efb3a077dd8e8116ed4",
+    "screenJsonSha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+    "targetedJsonSha256": "44fc4d5315ccf425a2b80fef5992e5b522d609bae8b751e51d32bbcb2ddabbd5",
+    "catalogueInputSha256": "d46859e88dca5420e7859b09db8f3e1442f3ae5cf2d685e3b9d45db03074c926",
+    "verification": "Recomputed ZIP and both member SHA-256 digests from actual downloaded bytes; ZIP matches GitHub digest, targeted digest matches screen input."
+  },
+  "sourceAssessments": [
+    {
+      "observations": [
+        {
+          "url": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+          "consultedOn": "2026-12-11",
+          "field": "live comparison report",
+          "sourceRole": "repository research workflow",
+          "outcome": "retrieved-json",
+          "observedValue": "14 targeted records (3 near,9 not-near,2 no point); 23 existing defaults (5 near,17 not-near,1 missing postcode). Glaziers Hall matched through targeted ID 421390.",
+          "locator": "screen.json"
+        },
+        {
+          "url": "https://github.com/SachinKainth/greater-london-markets-events-calendar/releases/tag/postcode-gb-11d19f773545f20128b62648ca200b9e860ea070f7c7275882ae2572ee1b296c",
+          "consultedOn": "2026-12-11",
+          "field": "postcode reference",
+          "sourceRole": "repository research workflow",
+          "outcome": "retrieved-json",
+          "observedValue": "Immutable release ID 477335493, archive SHA-256 f6821b2b5c47177db0a021d39e57a0cf8abff0cbbb45380892dcb5a0a35377d3; used by live screen.",
+          "locator": "screen.json release identity"
+        }
+      ],
+      "decision": "Five-metre screen is diagnostic, not proof of geocoding origin or venue identity. No automatic promotion of not-near candidates. Existing 17 not-near records unchanged. Museum and Glaziers candidate points flagged; no new candidate approval."
+    }
+  ],
+  "targetedScreen": [
+    {
+      "fhrsId": "1852859",
+      "distanceMetres": 0.568,
+      "status": "near-postcode-reference"
+    },
+    {
+      "fhrsId": "1845945",
+      "distanceMetres": 0.568,
+      "status": "near-postcode-reference"
+    },
+    {
+      "fhrsId": "1895480",
+      "distanceMetres": null,
+      "status": "no-valid-venue-point"
+    },
+    {
+      "fhrsId": "1839439",
+      "distanceMetres": 25.806,
+      "status": "not-near-reference"
+    },
+    {
+      "fhrsId": "1983620",
+      "distanceMetres": null,
+      "status": "no-valid-venue-point"
+    },
+    {
+      "fhrsId": "1983610",
+      "distanceMetres": 44.365,
+      "status": "not-near-reference"
+    },
+    {
+      "fhrsId": "421390",
+      "distanceMetres": 1.88,
+      "status": "near-postcode-reference"
+    },
+    {
+      "fhrsId": "1874313",
+      "distanceMetres": 38.27,
+      "status": "not-near-reference"
+    },
+    {
+      "fhrsId": "1759855",
+      "distanceMetres": 37.278,
+      "status": "not-near-reference"
+    },
+    {
+      "fhrsId": "1784720",
+      "distanceMetres": 29.549,
+      "status": "not-near-reference"
+    },
+    {
+      "fhrsId": "1796394",
+      "distanceMetres": 38.27,
+      "status": "not-near-reference"
+    },
+    {
+      "fhrsId": "1980008",
+      "distanceMetres": 36.363,
+      "status": "not-near-reference"
+    },
+    {
+      "fhrsId": "1857596",
+      "distanceMetres": 26.423,
+      "status": "not-near-reference"
+    },
+    {
+      "fhrsId": "1856512",
+      "distanceMetres": 26.423,
+      "status": "not-near-reference"
+    }
+  ],
+  "existingScreen": [
+    {
+      "eventId": "alfiesAntiques",
+      "distanceMetres": 0.069,
+      "status": "near-postcode-reference"
+    },
+    {
+      "eventId": "antiqueDollBearToy",
+      "distanceMetres": 61.127,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "blueMarket",
+      "distanceMetres": 26.427,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "calthorpeFleaMarket",
+      "distanceMetres": 128.173,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "frockMeKensington",
+      "distanceMetres": 61.127,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "hampsteadCommunityMarket",
+      "distanceMetres": 12.145,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "hampsteadSaturdayIndoorMarket",
+      "distanceMetres": 12.145,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "huggletsBearFest",
+      "distanceMetres": 61.127,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "kensingtonAntiques",
+      "distanceMetres": 61.127,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "loanhoodBarkingClothesSwap",
+      "distanceMetres": 10.112,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "londonAnimeGamingCon",
+      "distanceMetres": 2.434,
+      "status": "near-postcode-reference"
+    },
+    {
+      "eventId": "londonCoinFair",
+      "distanceMetres": 2.434,
+      "status": "near-postcode-reference"
+    },
+    {
+      "eventId": "nagsHeadIndoorMarket",
+      "distanceMetres": 5.816,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "netilMarket",
+      "distanceMetres": 27.125,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "ryeLaneIndoorMarket",
+      "distanceMetres": 38.284,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "saladDaysSampleSale",
+      "distanceMetres": 90.976,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "southHarrowIndoorMarket",
+      "distanceMetres": 11.369,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "veganFestivalKingston",
+      "distanceMetres": 26.617,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "veganFestivalWalthamstow",
+      "distanceMetres": 159.526,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "vipRecordWembley",
+      "distanceMetres": 0.039,
+      "status": "near-postcode-reference"
+    },
+    {
+      "eventId": "walthamstowFlea",
+      "distanceMetres": 159.526,
+      "status": "not-near-reference"
+    },
+    {
+      "eventId": "welcomeToWhisky",
+      "distanceMetres": null,
+      "status": "missing-or-ambiguous-postcode"
+    },
+    {
+      "eventId": "wimbledonArtFair",
+      "distanceMetres": 0.453,
+      "status": "near-postcode-reference"
+    }
+  ],
+  "records": [
+    {
+      "eventId": "londonAnimeGamingCon",
+      "location": "Novotel London West, Shortlands, London W6 8DR",
+      "previousCoordinates": {
+        "latitude": 51.491895,
+        "longitude": -0.220695,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS513en-GB.xml",
+          "reviewedOn": "2026-12-09",
+          "method": "FHRS 345516, Novotel London West, 1 Shortlands W6 8DR; organiser venue identity and address corroborated by https://winter.londonanimecon.com/key-info, https://summer.londonanimecon.com/key-info and existing borough evidence. Official WGS84 named-premises reference point, not room, gate or stall. Run 48426412113 artifact 16345560585; extract SHA-256 95f8239cee2055745f936afae1ef161e2e500d751cdb02b58a63bd7f43c8af8f. Contains Food Standards Agency data licensed under the Open Government Licence v3.0."
+        }
+      },
+      "screenDistanceMetres": 2.434,
+      "affected2027Occurrences": 6,
+      "boroughId": "E09000013",
+      "coordinates": {
+        "latitude": 51.492115,
+        "longitude": -0.219759,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://all.accor.com/hotel/0737/index.en.shtml",
+          "reviewedOn": "2026-12-11",
+          "method": "Accor official hotel location page publishes GPS 51.492115, -0.219759 for Novotel London West, 1 Shortlands W6 8DR; hotel's own contact page https://www.novotellondonwest.co.uk/contact publishes N 51° 29′ 31.61″ W 0° 13′ 11.13″ (decimal 51.4921138889, -0.2197583333; difference 0.132 m). Both operator publications corroborate same venue point, not independent surveys. Event venue corroborated by https://winter.londonanimecon.com/key-info and https://summer.londonanimecon.com/key-info. Replaces FHRS point after immutable Code-Point reference screening flagged 2.434 m proximity; new hotel point 68.718 m from reference and 69.265 m from old point. Single venue-published factual GPS pair, not copied mapping, not entrance-specific."
+        }
+      },
+      "observations": [
+        {
+          "url": "https://all.accor.com/hotel/0737/index.en.shtml",
+          "consultedOn": "2026-12-11",
+          "field": "venue coordinates",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Hotel location section explicitly publishes decimal GPS 51.492115, -0.219759 at 1 Shortlands W6 8DR.",
+          "locator": "Hotel location; parking information"
+        },
+        {
+          "url": "https://www.novotellondonwest.co.uk/contact",
+          "consultedOn": "2026-12-11",
+          "field": "venue coordinates",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Contact footer publishes DMS N 51° 29′ 31.61″ W 0° 13′ 11.13″, same address.",
+          "locator": "Contact footer"
+        },
+        {
+          "url": "https://winter.londonanimecon.com/key-info",
+          "consultedOn": "2026-12-11",
+          "field": "event venue",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "19–21 February 2027 at Novotel London West, W6 8DR.",
+          "locator": "Venue / location"
+        },
+        {
+          "url": "https://summer.londonanimecon.com/key-info",
+          "consultedOn": "2026-12-11",
+          "field": "event venue",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "27–29 August 2027 at Novotel London West, W6 8DR.",
+          "locator": "Venue / location"
+        }
+      ],
+      "decision": "Replace suspect FHRS point with venue-published GPS reference; retain verified venue scope."
+    },
+    {
+      "eventId": "londonCoinFair",
+      "location": "Novotel London West, 1 Shortlands, London W6 8DR",
+      "previousCoordinates": {
+        "latitude": 51.491895,
+        "longitude": -0.220695,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS513en-GB.xml",
+          "reviewedOn": "2026-12-09",
+          "method": "FHRS 345516, Novotel London West, 1 Shortlands W6 8DR; organiser venue identity and address corroborated by https://www.coinfairs.co.uk/london-coin-fair/, https://www.coinfairs.co.uk/locations/holiday-inn/ and existing borough evidence. Official WGS84 named-premises reference point, not room, gate or stall. Run 48426412113 artifact 16345560585; extract SHA-256 95f8239cee2055745f936afae1ef161e2e500d751cdb02b58a63bd7f43c8af8f. Contains Food Standards Agency data licensed under the Open Government Licence v3.0."
+        }
+      },
+      "screenDistanceMetres": 2.434,
+      "affected2027Occurrences": 5,
+      "boroughId": "E09000013",
+      "coordinates": {
+        "latitude": 51.492115,
+        "longitude": -0.219759,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://all.accor.com/hotel/0737/index.en.shtml",
+          "reviewedOn": "2026-12-11",
+          "method": "Accor official hotel location page publishes GPS 51.492115, -0.219759 for Novotel London West, 1 Shortlands W6 8DR; hotel's own contact page https://www.novotellondonwest.co.uk/contact publishes N 51° 29′ 31.61″ W 0° 13′ 11.13″ (decimal 51.4921138889, -0.2197583333; difference 0.132 m). Both operator publications corroborate same venue point, not independent surveys. Event venue corroborated by https://www.coinfairs.co.uk/london-coin-fair/. Replaces FHRS point after immutable Code-Point reference screening flagged 2.434 m proximity; new hotel point 68.718 m from reference and 69.265 m from old point. Single venue-published factual GPS pair, not copied mapping, not entrance-specific."
+        }
+      },
+      "observations": [
+        {
+          "url": "https://all.accor.com/hotel/0737/index.en.shtml",
+          "consultedOn": "2026-12-11",
+          "field": "venue coordinates",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Hotel location section explicitly publishes decimal GPS 51.492115, -0.219759 at 1 Shortlands W6 8DR.",
+          "locator": "Hotel location; parking information"
+        },
+        {
+          "url": "https://www.novotellondonwest.co.uk/contact",
+          "consultedOn": "2026-12-11",
+          "field": "venue coordinates",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Contact footer publishes DMS N 51° 29′ 31.61″ W 0° 13′ 11.13″, same address.",
+          "locator": "Contact footer"
+        },
+        {
+          "url": "https://www.coinfairs.co.uk/london-coin-fair/",
+          "consultedOn": "2026-12-11",
+          "field": "event venue",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "London Coin & Banknote Fair at Novotel London West, 1 Shortlands W6 8DR.",
+          "locator": "Venue / location"
+        }
+      ],
+      "decision": "Replace suspect FHRS point with venue-published GPS reference; retain verified venue scope."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "alfiesAntiques",
+      "location": "13–25 Church Street, London NW8 8DT",
+      "previousCoordinates": {
+        "latitude": 51.524075,
+        "longitude": -0.168892,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://ratings.food.gov.uk/business/412360",
+          "reviewedOn": "2026-12-10",
+          "method": "Roof Top Kitchen record dated 15 September 2026 expressly names Alfies Antique Market, 13–25 Church Street, NW8 8DT. Operator confirms address and rooftop cafe inside market. Official FHRS extract FHRS533en-GB.xml, SHA-256 91ff66e6dae90824f5c632b2f3aab8703ac176c699b13929e0a1996173f341fc, Actions run 48533168283 artifact 16399229248. WGS84 premises reference point rounded to six decimals; not an entrance or room-specific point. Contains Food Standards Agency data licensed under the Open Government Licence v3.0."
+        }
+      },
+      "screenDistanceMetres": 0.069,
+      "affected2027Occurrences": 259,
+      "boroughId": "E09000033",
+      "observations": [
+        {
+          "url": "https://alfiesantiques.com/faqs/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market operator FAQ and directions identify market; no explicit reusable GPS point in reviewed FAQ.",
+          "locator": "FAQ"
+        },
+        {
+          "url": "https://www.planningsignal.co.uk/planning-application/westminster/25-05081-nma",
+          "consultedOn": "2026-12-11",
+          "field": "possible spatial record",
+          "sourceRole": "secondary planning index",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed application identifies Alfies Antique Market 13–25 Church Street; no independently licensed point established.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "Previous FHRS point within five metres of immutable postcode reference; not proof of derivation, but insufficient independent point evidence to continue treating it as verified. Remove from production radius matching pending replacement; preserve old claim and evidence here. Other metadata unchanged."
+    },
+    {
+      "eventId": "vipRecordWembley",
+      "location": "BOXPARK Wembley, Olympic Way, Wembley Park HA9 0JT",
+      "previousCoordinates": {
+        "latitude": 51.5605177,
+        "longitude": -0.2803927,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://ratings.food.gov.uk/business/1095527",
+          "reviewedOn": "2026-12-10",
+          "method": "FHRS Brent extract, records 1095527, 1095501, 1095532: BOXPARK Trading and multiple units at 18 Olympic Way, HA9 0JT. Exact named venue and address reconciled against organiser and venue sources. WGS84 premises reference point, not a room or entrance. Multiple records sharing a point are not independent spatial measurements. Actions run 48430571931 artifact 16346557487; extract SHA-256 3be034334b2ec6617ea06749c0892b71e57622fc93ddfee77d013651ac46c7f5. Contains Food Standards Agency data licensed under the Open Government Licence v3.0."
+        }
+      },
+      "screenDistanceMetres": 0.039,
+      "affected2027Occurrences": 1,
+      "boroughId": "E09000005",
+      "observations": [
+        {
+          "url": "https://www.boxpark.co.uk/venues/wembley/contact",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Operator confirms Olympic Way HA9 0JT and links Google Maps and What3Words; neither copied.",
+          "locator": "How to find BOXPARK Wembley"
+        },
+        {
+          "url": "https://democracy.brent.gov.uk/mgAi.aspx?ID=36938",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity",
+          "sourceRole": "primary council",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed council licensing record identifies atrium communal space at 18 Olympic Way.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "Previous FHRS point within five metres of immutable postcode reference; not proof of derivation, but insufficient independent point evidence to continue treating it as verified. Remove from production radius matching pending replacement; preserve old claim and evidence here. Other metadata unchanged."
+    },
+    {
+      "eventId": "wimbledonArtFair",
+      "location": "Wimbledon Art Studios, 10 Riverside Yard, London SW17 0BB",
+      "previousCoordinates": {
+        "latitude": 51.432639,
+        "longitude": -0.1882553,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://ratings.food.gov.uk/business/1958403",
+          "reviewedOn": "2026-12-10",
+          "method": "FHRS Wandsworth extract, records 1958403: Riverside Yard Kitchen at Wimbledon Art Studios, 10 Riverside Yard, SW17 0BB; organiser explicitly includes the studio cafe in its fair visitor information. Exact named venue and address reconciled against organiser and venue sources. WGS84 premises reference point, not a room or entrance. Multiple records sharing a point are not independent spatial measurements. Actions run 48430571931 artifact 16346557487; extract SHA-256 bd32d8f5744acbbe31bcd4fe7fcbd262e7ad5d466193ae8717df08bcdd4e9d77. Contains Food Standards Agency data licensed under the Open Government Licence v3.0."
+        }
+      },
+      "screenDistanceMetres": 0.453,
+      "affected2027Occurrences": 4,
+      "boroughId": "E09000032",
+      "observations": [
+        {
+          "url": "https://www.wimbledonartstudios.co.uk/contact",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Operator gives visitor address 10 Riverside Yard SW17 0BB.",
+          "locator": "Get in touch"
+        },
+        {
+          "url": "https://planning.wandsworth.gov.uk/northgate/planningexplorer/Generic/StdDetails.aspx?DAURI=PLANNING&FT=Planning+Application+Details&PARAM0=987801&PT=Planning+Applications+On-Line&PUBLIC=N&TYPE=PL%2FPlanningPK.xml&XMLSIDE=&XSLT=%2FNorthgate%2FPlanningExplorer%2FSiteFiles%2FSkins%2FWandsworth%2Fxslt%2FPL%2FPLDetails.xslt",
+          "consultedOn": "2026-12-11",
+          "field": "alternative spatial lead",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Application 2019/4315 concerns unit 7, not unit 10; textual grid reference exists but not adopted.",
+          "locator": "Application Details"
+        },
+        {
+          "url": "https://www.wandsworth.gov.uk/about-this-website/terms-and-disclaimer/",
+          "consultedOn": "2026-12-11",
+          "field": "reuse terms",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "OS mapping and address gazetteer reuse restrictions; no clear licence for alternative point established.",
+          "locator": "Ordnance Survey mapping; Address information"
+        }
+      ],
+      "reason": "Previous FHRS point within five metres of immutable postcode reference; not proof of derivation, but insufficient independent point evidence to continue treating it as verified. Remove from production radius matching pending replacement; preserve old claim and evidence here. Other metadata unchanged."
+    },
+    {
+      "eventId": "welcomeToWhisky",
+      "location": "Glaziers Hall, London Bridge, London",
+      "previousCoordinates": {
+        "latitude": 51.506732,
+        "longitude": -0.088583,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://ratings.food.gov.uk/business/421390",
+          "reviewedOn": "2026-12-10",
+          "method": "FHRS current extract contains Glaziers Hall at 9 Montague Close, SE1 9DD; rating date 5 December 2017. Current venue operator and 2027 event organiser independently confirm same named premises and address; old rating not used as evidence of present food hygiene. Official FHRS extract FHRS528en-GB.xml, SHA-256 12a9c3a76bbbd04c316419fd70cc9021665e9f5605c7d69b875a71ceb476bcea, Actions run 48533168283 artifact 16399229248. WGS84 premises reference point rounded to six decimals; not an entrance or room-specific point. Contains Food Standards Agency data licensed under the Open Government Licence v3.0."
+        }
+      },
+      "screenDistanceMetres": 1.88,
+      "affected2027Occurrences": 2,
+      "boroughId": "E09000028",
+      "observations": [
+        {
+          "url": "https://www.glaziershall.co.uk/glaziers-hall-faqs/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and postcode",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Venue confirms 9 Montague Close SE1 9DD; original catalogue location lacks postcode, but matching FHRS ID 421390 in targeted screen uses this postcode.",
+          "locator": "Where is Glaziers Hall?"
+        }
+      ],
+      "reason": "Previous FHRS point within five metres of immutable postcode reference; not proof of derivation, but insufficient independent point evidence to continue treating it as verified. Remove from production radius matching pending replacement; preserve old claim and evidence here. Other metadata unchanged."
+    }
+  ],
+  "checkpoint": {
+    "existingScreened": 23,
+    "existingNear": 5,
+    "existingAdditionalLinkedNear": 1,
+    "existingNotNear": 17,
+    "replacedCatalogueDefaults": 2,
+    "withdrawnCatalogueDefaults": 4,
+    "estimated2027OccurrencesRetainedWithCorrectedPoint": 11,
+    "estimated2027OccurrencesRemovedFromVerifiedCoverage": 266,
+    "newlyCoveredOccurrences": 0,
+    "countsMethod": "2027 calendar individualEvents: 6 Anime,5 Coin,1 Wembley,4 Wimbledon,2 Whisky; Alfies Tue-Sat count 261 less 2 explicitly excluded dates =259. Actual resolved coverage awaits CI report.",
+    "limitations": [
+      "Venue-published GPS does not establish room-specific location.",
+      "Near match may be a legitimate venue point; precautionary withdrawal not assertion of invalidity.",
+      "Screen limited to explicit postcode catalogue defaults and targeted FHRS records; overrides not screened.",
+      "No visitor postcode data used."
+    ]
+  }
+}
