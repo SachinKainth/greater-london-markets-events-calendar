@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only top eight remaining unmatched targets from original priority artifact. Both locally retained original ZIP and JSON digests recalculated. Case-insensitive source name scan for kelland|acton|leadenhall|deptford|douglas way|canopy|bloomsbury|camden passage|hounslow; six targets have plausible or component leads, two have no distinct match. Direct web page retrieval for all eight venue targets. No raw geometry or production metadata promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "kellandRoadMarket",
+      "location": "Kelland Road, Plaistow E13",
+      "missingOccurrencesAtCheckpoint": 207,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council identifies an eight-pitch charter market on Kelland Road in Plaistow E13; regular trading on Tuesday, Thursday, Friday and Saturday.",
+          "locator": "Additional markets; Kelland Road Market"
+        }
+      ],
+      "reason": "No feature name containing Kelland in targeted scan of GLA artifact; exact pitch footprint and licensed point unresolved."
+    },
+    {
+      "eventId": "actonGeneralMarket",
+      "location": "The Mount, King Street, Acton, London W3 9NW",
+      "missingOccurrencesAtCheckpoint": 188,
+      "sourceObjectIds": [
+        149
+      ],
+      "observations": [
+        {
+          "url": "https://www.actonmarket.co.uk/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Action West London operates the market on The Mount, King Street, adjacent to Morrisons. Homepage main description includes Saturday; lower paragraph lists Wednesday to Friday. Winter break described as late December to late January.",
+          "locator": "Home; Who operates Acton Market; winter break"
+        }
+      ],
+      "reason": "GLA Acton Market is a plausible alias, not a verified point. Do not use supermarket point; reconcile conflicting days before changing schedules."
+    },
+    {
+      "eventId": "leadenhallStreetFoodLunch",
+      "location": "The Leadenhall Building, City of London",
+      "missingOccurrencesAtCheckpoint": 156,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.tandtmarkets.com/leadenhallbuilding",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "T&T lists the lunch street food market at the Leadenhall Building Tuesday to Thursday, 11:30–14:30.",
+          "locator": "Street food lunchtimes"
+        }
+      ],
+      "reason": "GLA object 146 names Leadenhall Market, a different venue; do not reuse its point for the Leadenhall Building. Exact trading space and licensed point unresolved."
+    },
+    {
+      "eventId": "deptfordMarket",
+      "location": "Deptford High Street and Douglas Way, London",
+      "missingOccurrencesAtCheckpoint": 155,
+      "sourceObjectIds": [
+        200,
+        209
+      ],
+      "observations": [
+        {
+          "url": "https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council distinguishes the High Street section selling general goods and Douglas Way section selling second-hand goods; page published 4 November 2026.",
+          "locator": "Deptford Market; What you'll find; publication date"
+        }
+      ],
+      "reason": "GLA objects 200 and 209 are separate component leads; object 259 is Deptford Market Yard, not established as part of this series. Do not collapse multiple trading areas into an arbitrary point."
+    },
+    {
+      "eventId": "canopyStreetFood",
+      "location": "West Handyside Canopy, King's Cross, London N1C 4BH",
+      "missingOccurrencesAtCheckpoint": 104,
+      "sourceObjectIds": [
+        251
+      ],
+      "observations": [
+        {
+          "url": "https://www.kingscross.co.uk/event/canopy-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary estate",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Estate identifies Lunchtimes & Lates as a Wednesday/Thursday food-only edition at West Handyside Canopy; weekend full market runs Friday–Sunday.",
+          "locator": "Canopy Market; Where? When?"
+        }
+      ],
+      "reason": "GLA object 251 represents Canopy Market by name; shared venue confirmed, but midweek footprint, source geometry currency and reuse permission not established."
+    },
+    {
+      "eventId": "lfmBloomsburyLunch",
+      "location": "Woburn Square, behind SOAS, WC1H 0AA",
+      "missingOccurrencesAtCheckpoint": 104,
+      "sourceObjectIds": [
+        84
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/bloomsbury/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market temporarily occupies the south end of Woburn Square on a smaller site during works at its usual location; Wednesday and Thursday trading.",
+          "locator": "What's special; opening times"
+        }
+      ],
+      "reason": "Historical Bloomsbury Farmers' Market feature may represent prior site; do not copy what3words or old map point. Confirm return date and independently reusable point."
+    },
+    {
+      "eventId": "camdenPassageMarket",
+      "location": "Camden Passage, Angel, London",
+      "missingOccurrencesAtCheckpoint": 103,
+      "sourceObjectIds": [
+        117
+      ],
+      "observations": [
+        {
+          "url": "https://www.camdenpassageislington.co.uk/markets/camden-passage-market/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "market-area visitor publication",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Outdoor stalls in central Camden Passage; regular Wednesday and Saturday trading; other days subject to short-notice change.",
+          "locator": "Camden Passage Market"
+        }
+      ],
+      "reason": "GLA private-operation label plausible alias; distinguish from nearby covered arcades and do not copy embedded map. Confirm actual footprint."
+    },
+    {
+      "eventId": "hounslowWestMarketCarBoot",
+      "location": "Hounslow West Underground Station car park, Bath Road, Hounslow",
+      "missingOccurrencesAtCheckpoint": 102,
+      "sourceObjectIds": [
+        8,
+        9
+      ],
+      "observations": [
+        {
+          "url": "https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Combined Saturday and Sunday market/car boot at Hounslow West station car park TW3 3DH, 06:00–15:00; published fees apply to sellers.",
+          "locator": "When & Where; Price"
+        }
+      ],
+      "reason": "GLA objects 8 and 9 are two name leads for the market and car boot. Do not substitute station or infer visitor admission from trader fees. Exact market area and reuse permission unresolved."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 1119,
+    "aliasLeadTargets": 6,
+    "newVerifiedCoordinates": 0,
+    "decision": "Keep unknown coordinates; separately reconcile Acton schedule discrepancy, temporary Bloomsbury footprint and component geometry. No licensing conclusion."
+  }
+}
