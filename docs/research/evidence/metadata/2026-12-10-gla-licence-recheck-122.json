@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "GLA licence recheck based on actual web retrieval and independent reproduction of batch 121 artifact comparison",
+  "records": [],
+  "sourceAssessments": [
+    {
+      "observations": [
+        {
+          "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/layers",
+          "field": "layer identity and reuse",
+          "sourceRole": "official GLA GIS",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Layer 27 Street markets; point geometry; service item ID 7fd8045495294f4eaefe78cbc9006231; copyright text blank."
+        },
+        {
+          "url": "https://www.arcgis.com/sharing/rest/content/items/7fd8045495294f4eaefe78cbc9006231?f=json",
+          "field": "item metadata",
+          "sourceRole": "GIS hosting metadata",
+          "consultedOn": "2026-12-10",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null
+        },
+        {
+          "url": "https://data.london.gov.uk/about/frequently-asked-questions",
+          "field": "licence scope",
+          "sourceRole": "official GLA Datastore",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Individual data packages have distinct licence conditions."
+        },
+        {
+          "url": "https://www.london.gov.uk/who-we-are/what-london-assembly-does/questions-mayor/find-an-answer/gla-map-londons-markets",
+          "field": "dataset currency",
+          "sourceRole": "official Mayor response",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "23 May 2022 response confirms original mapping tool developed in 2017 and supports public suggestions."
+        },
+        {
+          "url": "https://www.london.gov.uk/smart-london",
+          "field": "contact",
+          "sourceRole": "official GLA Data for London",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Datastore contact datastore@london.gov.uk."
+        },
+        {
+          "url": "https://data.london.gov.uk/dataset/number-of-fresh-produce-food-markets-in-london-2ogj6",
+          "field": "licence scope",
+          "sourceRole": "official GLA Datastore",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "OGL v3 applies to 2010–2018 fresh produce spreadsheet; no explicit link licensing GIS layer 27."
+        }
+      ],
+      "decision": "Layer-specific permission remains unresolved. Contact GLA; no email sent. Candidate comparison independently reproduced using original downloaded artifacts; 51 exact name leads, 10,135 occurrences."
+    }
+  ]
+}

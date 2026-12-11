@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Recover original FHRS candidates for eight deferred events from actual downloaded historical CI artifact; no production claim changes.",
+  "sourceArtifact": {
+    "runId": 48430571931,
+    "artifactId": 16346557487,
+    "file": "fhrs-candidates.json",
+    "zipSha256": "3f14c3e7727371487a99d36b562bc4ba3ff250dd1d023bc1cf6b53c7f4776c5c",
+    "generatedAt": "2026-12-09T23:27:14.732978+00:00",
+    "totalAuthoritySources": 33,
+    "totalMatchedEventRecords": 37,
+    "recoveredEventRecords": 8,
+    "recoveredPremisesRecords": 29
+  },
+  "attribution": "Contains Food Standards Agency data licensed under the Open Government Licence v3.0. Historical premises candidates, not food hygiene ratings or verified market locations.",
+  "records": [],
+  "candidates": [
+    {
+      "eventId": "guildhallPancakeRaces",
+      "location": "Guildhall Yard, London EC2V 5AE",
+      "boroughId": "E09000001",
+      "status": "review-only",
+      "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS508en-GB.xml",
+      "source": {
+        "authority": "City of London Corporation",
+        "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS508en-GB.xml",
+        "sha256": "103c1a506e52371e74aefd272284d28ba51b21c902f592e8cff874c8dbe98fa2"
+      },
+      "candidates": [
+        {
+          "fhrsId": "1631545",
+          "businessName": "Inigo Business Centres",
+          "businessType": "Other catering premises",
+          "address": [
+            "Blackwell House",
+            "23 Guildhall Yard",
+            "London"
+          ],
+          "postcode": "EC2V 5AE",
+          "point": {
+            "latitude": 51.515293,
+            "longitude": -0.091943
+          },
+          "matchReason": "venue-name-in-premises"
+        }
+      ],
+      "decision": "Preserve original candidate observations; not verified venue points. Earlier deferral stands."
+    },
+    {
+      "eventId": "queensCrescentMarket",
+      "location": "Queen's Crescent, London NW5 4ED",
+      "boroughId": "E09000007",
+      "status": "review-only",
+      "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS506en-GB.xml",
+      "source": {
+        "authority": "Camden",
+        "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS506en-GB.xml",
+        "sha256": "fdf3119919782a90eaf5df2b66e4dfecfda9722ea8cfd3689485ed0e7727df02"
+      },
+      "candidates": [
+        {
+          "fhrsId": "1521843",
+          "businessName": "Tiger Choice",
+          "businessType": "Retailers - other",
+          "address": [
+            "151 Queen's Crescent",
+            "London"
+          ],
+          "postcode": "NW5 4ED",
+          "point": {
+            "latitude": 51.5499245,
+            "longitude": -0.1520023
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "1696823",
+          "businessName": "ZAM'S CHICKEN AND PIZZA",
+          "businessType": "Restaurant/Cafe/Canteen",
+          "address": [
+            "141 Queen's Crescent",
+            "London"
+          ],
+          "postcode": "NW5 4ED",
+          "point": {
+            "latitude": 51.549768,
+            "longitude": -0.1523404
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "424816",
+          "businessName": "The Blue Sea Fish Bar",
+          "businessType": "Pub/bar/nightclub",
+          "address": [
+            "143 Queen's Crescent",
+            "London"
+          ],
+          "postcode": "NW5 4ED",
+          "point": {
+            "latitude": 51.549768,
+            "longitude": -0.1523404
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "425113",
+          "businessName": "Davids Newsagent",
+          "businessType": "Retailers - other",
+          "address": [
+            "147 Queen's Crescent",
+            "London"
+          ],
+          "postcode": "NW5 4ED",
+          "point": {
+            "latitude": 51.5498097,
+            "longitude": -0.1521368
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "425123",
+          "businessName": "The Green Off-Licence",
+          "businessType": "Retailers - other",
+          "address": [
+            "145 Queen's Crescent",
+            "London"
+          ],
+          "postcode": "NW5 4ED",
+          "point": {
+            "latitude": 51.5497841,
+            "longitude": -0.1522244
+          },
+          "matchReason": "venue-name-in-premises"
+        }
+      ],
+      "decision": "Preserve original candidate observations; not verified venue points. Earlier deferral stands."
+    },
+    {
+      "eventId": "newAddingtonMarket",
+      "location": "Central Parade, New Addington, Croydon CR0 0JD",
+      "boroughId": "E09000008",
+      "status": "review-only",
+      "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS507en-GB.xml",
+      "source": {
+        "authority": "Croydon",
+        "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS507en-GB.xml",
+        "sha256": "0065f7e7296cc19f8c6fec9d8c421766fb0785353fbc045419d407a85583a898"
+      },
+      "candidates": [
+        {
+          "fhrsId": "1053370",
+          "businessName": "Domino's Pizza",
+          "businessType": "Takeaway/sandwich shop",
+          "address": [
+            "40 Central Parade",
+            "Croydon"
+          ],
+          "postcode": "CR0 0JD",
+          "point": {
+            "latitude": 51.3413412,
+            "longitude": -0.014208
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "15135",
+          "businessName": "Tropical Essentials",
+          "businessType": "Retailers - other",
+          "address": [
+            "52 Central Parade",
+            "Croydon"
+          ],
+          "postcode": "CR0 0JD",
+          "point": {
+            "latitude": 51.3410415649414,
+            "longitude": -0.0141030000522733
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "1534487",
+          "businessName": "Cafe Dino",
+          "businessType": "Restaurant/Cafe/Canteen",
+          "address": [
+            "38 Central Parade",
+            "Croydon"
+          ],
+          "postcode": "CR0 0JD",
+          "point": {
+            "latitude": 51.3410415649414,
+            "longitude": -0.0141030000522733
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "1613290",
+          "businessName": "Fingers Kebab",
+          "businessType": "Takeaway/sandwich shop",
+          "address": [
+            "55 Central Parade",
+            "Croydon"
+          ],
+          "postcode": "CR0 0JD",
+          "point": {
+            "latitude": 51.3410415649414,
+            "longitude": -0.0141030000522733
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "1775001",
+          "businessName": "Learning Tree Pre-School",
+          "businessType": "Hospitals/Childcare/Caring Premises",
+          "address": [
+            "Calat New Addington Centre",
+            "61 Central Parade",
+            "Croydon"
+          ],
+          "postcode": "CR0 0JD",
+          "point": {
+            "latitude": 51.3402111,
+            "longitude": -0.0133614
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "1795",
+          "businessName": "Central Parade Post Office",
+          "businessType": "Retailers - other",
+          "address": [
+            "39 Central Parade",
+            "Croydon"
+          ],
+          "postcode": "CR0 0JD",
+          "point": {
+            "latitude": 51.3413781,
+            "longitude": -0.0142639
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "1796",
+          "businessName": "China Garden",
+          "businessType": "Takeaway/sandwich shop",
+          "address": [
+            "48 Central Parade",
+            "Croydon"
+          ],
+          "postcode": "CR0 0JD",
+          "point": {
+            "latitude": 51.3410415649414,
+            "longitude": -0.0141030000522733
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "31074",
+          "businessName": "New Addington Food And Wine",
+          "businessType": "Retailers - other",
+          "address": [
+            "60 Central Parade",
+            "Croydon"
+          ],
+          "postcode": "CR0 0JD",
+          "point": {
+            "latitude": 51.3410415649414,
+            "longitude": -0.0141030000522733
+          },
+          "matchReason": "venue-name-in-premises"
+        }
+      ],
+      "decision": "Preserve original candidate observations; not verified venue points. Earlier deferral stands."
+    },
+    {
+      "eventId": "actonGeneralMarket",
+      "location": "The Mount, King Street, Acton, London W3 9NW",
+      "boroughId": "E09000009",
+      "status": "review-only",
+      "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS509en-GB.xml",
+      "source": {
+        "authority": "Ealing",
+        "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS509en-GB.xml",
+        "sha256": "329e5e7f673b0cdaf071fa4f1f12f8f490127043d1e3b9374852282470d4b5ef"
+      },
+      "candidates": [
+        {
+          "fhrsId": "1033101",
+          "businessName": "St Marys Parish Church Hall",
+          "businessType": "Other catering premises",
+          "address": [
+            "St Marys Church",
+            "The Mount",
+            "Acton"
+          ],
+          "postcode": "W3 9NW",
+          "point": {
+            "latitude": 51.5076599121094,
+            "longitude": -0.271971851587296
+          },
+          "matchReason": "venue-name-in-premises"
+        }
+      ],
+      "decision": "Preserve original candidate observations; not verified venue points. Earlier deferral stands."
+    },
+    {
+      "eventId": "artificationXmasMarket",
+      "location": "North Acton Pavilion, Eastfields Road, Acton, W3 0JF",
+      "boroughId": "E09000009",
+      "status": "review-only",
+      "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS509en-GB.xml",
+      "source": {
+        "authority": "Ealing",
+        "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS509en-GB.xml",
+        "sha256": "329e5e7f673b0cdaf071fa4f1f12f8f490127043d1e3b9374852282470d4b5ef"
+      },
+      "candidates": [
+        {
+          "fhrsId": "1711047",
+          "businessName": "Kidwise Group @ North Acton Pavilion",
+          "businessType": "Hospitals/Childcare/Caring Premises",
+          "address": [
+            "Bowls Pavilion",
+            "North Acton Playing Fields",
+            "Eastfields Road",
+            "Acton"
+          ],
+          "postcode": "W3 0JF",
+          "point": {
+            "latitude": 51.5210087,
+            "longitude": -0.2696582
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "1788877",
+          "businessName": "Sport Works @ North Acton Pavilion",
+          "businessType": "Hospitals/Childcare/Caring Premises",
+          "address": [
+            "Bowls Pavilion",
+            "North Acton Playing Fields",
+            "Eastfields Road",
+            "Acton"
+          ],
+          "postcode": "W3 0JF",
+          "point": {
+            "latitude": 51.5210087,
+            "longitude": -0.2696582
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "1939976",
+          "businessName": "ComputerXplorers Southwest London @ North Acton Pavilion",
+          "businessType": "Hospitals/Childcare/Caring Premises",
+          "address": [
+            "Tennis Pavilion North Acton Playing Fields",
+            "Noel Road",
+            "Acton"
+          ],
+          "postcode": "W3 0JF",
+          "point": {
+            "latitude": 51.5200403,
+            "longitude": -0.2710642
+          },
+          "matchReason": "venue-name-in-premises"
+        }
+      ],
+      "decision": "Preserve original candidate observations; not verified venue points. Earlier deferral stands."
+    },
+    {
+      "eventId": "foodiesFestival",
+      "location": "Syon Park, Brentford, London TW8 8JF",
+      "boroughId": "E09000018",
+      "status": "review-only",
+      "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS518en-GB.xml",
+      "source": {
+        "authority": "Hounslow",
+        "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS518en-GB.xml",
+        "sha256": "d3529bd62decd8a5cbdf203c116080016e3e045393a47fd9667c01e8ac26d781"
+      },
+      "candidates": [
+        {
+          "fhrsId": "1794459",
+          "businessName": "Hillier Garden Centre Syon Park",
+          "businessType": "Restaurant/Cafe/Canteen",
+          "address": [
+            "Syon Park London Road"
+          ],
+          "postcode": "TW8 8JF",
+          "point": {
+            "latitude": 51.4778593,
+            "longitude": -0.3136056
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "489966",
+          "businessName": "Snakes and Ladders",
+          "businessType": "Restaurant/Cafe/Canteen",
+          "address": [
+            "Syon Park",
+            "Park Road",
+            "Isleworth"
+          ],
+          "postcode": "TW8 8JF",
+          "point": {
+            "latitude": 51.4776649475098,
+            "longitude": -0.312375992536545
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "490170",
+          "businessName": "Buttercups Nursery",
+          "businessType": "Hospitals/Childcare/Caring Premises",
+          "address": [
+            "Syon Park",
+            "Park Road",
+            "Isleworth"
+          ],
+          "postcode": "TW8 8JF",
+          "point": {
+            "latitude": 51.4776649475098,
+            "longitude": -0.312375992536545
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "490562",
+          "businessName": "London Syon Park Hotel",
+          "businessType": "Hotel/bed & breakfast/guest house",
+          "address": [
+            "Hilton London Syon Park",
+            "London Road",
+            "Brentford"
+          ],
+          "postcode": "TW8 8JF",
+          "point": {
+            "latitude": 51.4776573181152,
+            "longitude": -0.3123419880867
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "861261",
+          "businessName": "Syon Lounge",
+          "businessType": "Restaurant/Cafe/Canteen",
+          "address": [
+            "Hilton London",
+            "Syon Park"
+          ],
+          "postcode": "TW8 8JF",
+          "point": {
+            "latitude": 51.4776649475098,
+            "longitude": -0.312375992536545
+          },
+          "matchReason": "venue-name-in-premises"
+        }
+      ],
+      "decision": "Preserve original candidate observations; not verified venue points. Earlier deferral stands."
+    },
+    {
+      "eventId": "lfmIslington",
+      "location": "Chapel Market, between Penton Street and Baron Street, N1 9PZ",
+      "boroughId": "E09000019",
+      "status": "review-only",
+      "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS519en-GB.xml",
+      "source": {
+        "authority": "Islington",
+        "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS519en-GB.xml",
+        "sha256": "cd863762b5ca054511242009265c848b523b279421a15ef12d4001bd75f0db95"
+      },
+      "candidates": [
+        {
+          "fhrsId": "1706619",
+          "businessName": "The Chapel Market Tavern",
+          "businessType": "Pub/bar/nightclub",
+          "address": [
+            "The Chapel Market Tavern",
+            "Ground Floor",
+            "58 Penton Street",
+            "London"
+          ],
+          "postcode": "N1 9PZ",
+          "point": {
+            "latitude": 51.5334307,
+            "longitude": -0.1112604
+          },
+          "matchReason": "venue-name-in-premises"
+        }
+      ],
+      "decision": "Preserve original candidate observations; not verified venue points. Earlier deferral stands."
+    },
+    {
+      "eventId": "lowerMarshMarket",
+      "location": "Lower Marsh, Waterloo, London SE1 7RG",
+      "boroughId": "E09000022",
+      "status": "review-only",
+      "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS522en-GB.xml",
+      "source": {
+        "authority": "Lambeth",
+        "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS522en-GB.xml",
+        "sha256": "8e7cea41a19c2ac4aef10ffc4dd429e14040b8377e7d2be6621396cd868a833a"
+      },
+      "candidates": [
+        {
+          "fhrsId": "1357989",
+          "businessName": "Frozen River",
+          "businessType": "Restaurant/Cafe/Canteen",
+          "address": [
+            "29 Lower Marsh",
+            "London"
+          ],
+          "postcode": "SE1 7RG",
+          "point": {
+            "latitude": 51.5009639,
+            "longitude": -0.1122001
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "1740404",
+          "businessName": "Love Sushi",
+          "businessType": "Takeaway/sandwich shop",
+          "address": [
+            "32 Lower Marsh",
+            "London"
+          ],
+          "postcode": "SE1 7RG",
+          "point": {
+            "latitude": 51.5010144,
+            "longitude": -0.1119819
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "484291",
+          "businessName": "Cafe Del Marsh",
+          "businessType": "Restaurant/Cafe/Canteen",
+          "address": [
+            "44 Lower Marsh",
+            "London"
+          ],
+          "postcode": "SE1 7RG",
+          "point": {
+            "latitude": 51.501047,
+            "longitude": -0.111846
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "858063",
+          "businessName": "Po Cha",
+          "businessType": "Restaurant/Cafe/Canteen",
+          "address": [
+            "Ground Floor",
+            "30 Lower Marsh",
+            "London"
+          ],
+          "postcode": "SE1 7RG",
+          "point": {
+            "latitude": 51.501047,
+            "longitude": -0.111845
+          },
+          "matchReason": "venue-name-in-premises"
+        },
+        {
+          "fhrsId": "958899",
+          "businessName": "Vaulty Towers Public House",
+          "businessType": "Pub/bar/nightclub",
+          "address": [
+            "Vaulty Towers",
+            "34 Lower Marsh",
+            "London"
+          ],
+          "postcode": "SE1 7RG",
+          "point": {
+            "latitude": 51.501049041748,
+            "longitude": -0.111845999956131
+          },
+          "matchReason": "venue-name-in-premises"
+        }
+      ],
+      "decision": "Preserve original candidate observations; not verified venue points. Earlier deferral stands."
+    }
+  ],
+  "sourceAssessments": [
+    {
+      "observations": [
+        {
+          "url": "https://ratings.food.gov.uk/terms-and-conditions",
+          "field": "reuse",
+          "sourceRole": "official FSA terms",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "FHRS information and services subject to Open Government Licence; rating accuracy and imagery have separate requirements."
+        },
+        {
+          "url": "https://data.food.gov.uk/catalog/datasets/38dd8d6a-5ab1-4f50-b753-ab33288e3200",
+          "field": "licence",
+          "sourceRole": "official FSA catalogue",
+          "consultedOn": "2026-12-10",
+          "outcome": "search-result-excerpt",
+          "observedValue": "FHRS data held for participating local authorities; licence Open Government Licence v3."
+        },
+        {
+          "url": "https://ratings.food.gov.uk/open-data",
+          "field": "dataset currency",
+          "sourceRole": "official FSA open data",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Authority XML data refreshed daily; historical artifact records must retain original observation date."
+        }
+      ],
+      "decision": "Preserve candidate data separately from catalogue. No food hygiene rating or logo reproduced."
+    }
+  ]
+}
