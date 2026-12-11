@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 7: seven ranked previously unreviewed closeout admission targets; five accepted standing claims, two deferred. No schedule changes.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "islingtonSquareSaturdayMarket",
+      "location": "The Boulevard, 116 Upper Street, London N1 1AB",
+      "url": "https://www.islingtonsquare.com/all-events/saturday-market",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.islingtonsquare.com/all-events/saturday-market",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Venue's dated page explicitly describes the regular Saturday Urban Food Fest and states entry is free. Standing venue profile corroborates weekly market; postcode discrepancy retained. Recheck if policy changes."
+      },
+      "corroboratingUrls": [
+        "https://www.islingtonsquare.com/market-in-islington"
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.islingtonsquare.com/all-events/saturday-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12 Dec 2026 listing describes every Saturday 11–5 and explicitly free entry; calendar header lists 11–12.",
+          "locator": "Event description"
+        },
+        {
+          "url": "https://www.islingtonsquare.com/market-in-islington",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue standing profile",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Every Saturday 11–5, Boulevard; address N1 1QP rather than N1 1AB.",
+          "locator": "Saturday Market"
+        }
+      ],
+      "decision": "Accept explicit recurring admission evidence; preserve source scope limitations."
+    },
+    {
+      "eventId": "queensSundayMarket",
+      "location": "Green Street, Upton Park E13 9BA",
+      "url": "https://www.explorelondon.co.uk/markets/queens-market.php",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.explorelondon.co.uk/markets/queens-market.php",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Standing visitor guide explicitly identifies separate Sunday market and free browsing; council corroborates Sunday identity and venue, not tariff."
+      },
+      "corroboratingUrls": [
+        "https://www.newham.gov.uk/community-parks-leisure/newham-markets/4",
+        "https://askgreaterlondon.co.uk/events/745740"
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.explorelondon.co.uk/markets/queens-market.php",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary standing visitor guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday market separately identified, visitor information gives free entry; updated 23 Nov 2026.",
+          "locator": "Visitor Information; FAQ"
+        },
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/4",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday casual market at Green Street E13 9BA, 10–4; published pitch rents are trader fees.",
+          "locator": "Visit; Charges"
+        },
+        {
+          "url": "https://askgreaterlondon.co.uk/events/745740",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "6 Dec 2026 Sunday market free entry.",
+          "locator": "At a glance"
+        }
+      ],
+      "decision": "Accept explicit recurring admission evidence; preserve source scope limitations."
+    },
+    {
+      "eventId": "walthamstowSundaySocialMarket",
+      "location": "High Street, London E17 7JY",
+      "url": "https://www.walthamforest.gov.uk/events/walthamstow-sunday-market",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.walthamforest.gov.uk/events/walthamstow-sunday-market",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Council listing gives weekly frequency and free cost, operator corroborates Sunday High Street market. Council postcode E17 7JX differs from catalogue; no address or schedule edits."
+      },
+      "corroboratingUrls": [
+        "https://walthamstowsundaysocial.com/"
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.walthamforest.gov.uk/events/walthamstow-sunday-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council recurring listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "6 Dec 2026 listing explicitly says every Sunday, cost free, 116 High Street E17 7JX.",
+          "locator": "How often; Cost"
+        },
+        {
+          "url": "https://walthamstowsundaysocial.com/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday High Street market 10–4; separate Saturday market; free trading incentive is not visitor tariff.",
+          "locator": "Walthamstow Sunday Social"
+        }
+      ],
+      "decision": "Accept explicit recurring admission evidence; preserve source scope limitations."
+    },
+    {
+      "eventId": "westernInternationalSundayMarket",
+      "location": "Hayes Road, Southall UB2 5XJ",
+      "url": "https://www.findglocal.com/GB/London/104003744907373/Western-International-Sunday-Market",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.findglocal.com/GB/London/104003744907373/Western-International-Sunday-Market",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Mirror reproduces multiple operator announcements explicitly distinguishing free entry and parking, with standing weekly wording. Primary operator confirms identity, not entry price; published £65 relates to stall. Recheck original social source if accessible."
+      },
+      "corroboratingUrls": [
+        "https://www.braymarkets.co.uk/western-international-sunday-market",
+        "https://carbootsalesnearme.com/greater-london/southall/western-international-market"
+      ],
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.findglocal.com/GB/London/104003744907373/Western-International-Sunday-Market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary mirror of operator social posts",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Repeated April–September 2026 announcements say every Sunday, free entry and free parking, exact address.",
+          "locator": "27 September and 16 August announcements"
+        },
+        {
+          "url": "https://www.braymarkets.co.uk/western-international-sunday-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday 8.30–3, exact site, £65 stall and free Sunday parking; no explicit entry tariff.",
+          "locator": "When & Where"
+        },
+        {
+          "url": "https://carbootsalesnearme.com/greater-london/southall/western-international-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekly market at same site, 8–3; entry fees section empty.",
+          "locator": "Times & Fees"
+        }
+      ],
+      "decision": "Accept explicit recurring admission evidence; preserve source scope limitations."
+    },
+    {
+      "eventId": "stokeNewingtonFarmersMarket",
+      "location": "St Paul's Church, Stoke Newington, London N16 7UY",
+      "url": "https://www.inlondontoday.com/event/RNFR5C/stoke-newington-farmers-market-st-pauls-church",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.inlondontoday.com/event/RNFR5C/stoke-newington-farmers-market-st-pauls-church",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Standing recurring visitor listing marked free and includes 2027 dates. Operator corroborates church and weekly market; secondary postcode N16 7UE differs from operator N16 7UY. No schedule or location edits."
+      },
+      "corroboratingUrls": [
+        "https://growingcommunities.org/market"
+      ],
+      "missingOccurrencesAtCheckpoint": 50,
+      "observations": [
+        {
+          "url": "https://www.inlondontoday.com/event/RNFR5C/stoke-newington-farmers-market-st-pauls-church",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary recurring visitor guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Free; repeats; lists 2027 Saturdays; St Paul's Church N16 7UE.",
+          "locator": "Header; Where"
+        },
+        {
+          "url": "https://growingcommunities.org/market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Every Saturday 10–2.30, St Paul's Church N16 7UY; no explicit visitor tariff.",
+          "locator": "Every Saturday"
+        }
+      ],
+      "decision": "Accept explicit recurring admission evidence; preserve source scope limitations."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "walthamstowSaturdaySocial",
+      "location": "Walthamstow Town Square, London E17",
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://walthamstowsundaysocial.com/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday Town Square food market 11–5, no visitor tariff; free trading incentive is for traders.",
+          "locator": "Saturday Social"
+        }
+      ],
+      "reason": "Separate from Sunday Social and farmers market; no standing visitor tariff established."
+    },
+    {
+      "eventId": "woodgrangeMarket",
+      "location": "Woodgrange Road, London E7",
+      "missingOccurrencesAtCheckpoint": 51,
+      "observations": [
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday community market, Woodgrange Road corner of Serbert Road, 10–4; no visitor tariff.",
+          "locator": "Woodgrange Market"
+        },
+        {
+          "url": "https://roamldn.com/events/free/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary upcoming listings",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed free Saturday event in upcoming collection; standing scope unconfirmed.",
+          "locator": "Search index"
+        }
+      ],
+      "reason": "No standing visitor tariff verified from full retrieved pages."
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48839503783,
+    "sourceArtifact": 16553865654,
+    "zipSha256": "70f33f0412ae48c9587fee6378063fc99bf7dab9c982cae2b899d2ea6c4316be",
+    "priorityJsonSha256": "8ac4eba20dc80f14e3fbb55533c058e0bfa366c9abfed6773b721c9861f474a5",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20541,
+    "estimatedAdditionalAdmissionOccurrences": 254,
+    "estimatedAdmissionAfter": 20795,
+    "coordinateCoverageUnchanged": 7804
+  }
+}
