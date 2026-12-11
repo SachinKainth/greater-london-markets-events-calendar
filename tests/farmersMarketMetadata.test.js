@@ -47,3 +47,7 @@ test("Fulham standing admission is free; unresolved farmers markets remain unkno
   expect(matchAdmission(eventCatalog[id].admission).status).toBe("unknown");
  }
 });
+
+test("Stoke Newington standing market admission is free",()=>{
+ expect(matchAdmission(eventCatalog.stokeNewingtonFarmersMarket.admission).status).toBe("free");
+});
