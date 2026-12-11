@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only next eight unmatched priority targets; locally retained original ZIPs and relevant JSON digests recomputed. Targeted case-insensitive GLA name/attribute scan for walthamstow|west hampstead|wimbledon|primrose|ridley|augustine|stepney|telegraph. Four plausible aliases (including ambiguous Walthamstow pair and Stepney), one weak historical lead, one shared street identity excluded from distinct match, two no distinct lead. Directly retrieved all eight primary venue sources plus Stepney venue directions. No raw geometry or production claims promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "lfmWalthamstow",
+      "location": "Town Square by 17 & Central, off High Street, E17 7JN",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        90,
+        194
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/walthamstow/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday 10:00–14:00 at Town Square near the shopping centre, on a public site.",
+          "locator": "Address; Opening times; Other info"
+        }
+      ],
+      "reason": "Two identical GLA farmers-market names (90,194); 90 lacks opening hours, 194 lists Sunday hours. Both remain candidates; do not use main street market 54 or Sunday Social 168 as substitute."
+    },
+    {
+      "eventId": "lfmWestHampstead",
+      "location": "West Hampstead Thameslink station forecourt, Iverson Road, NW6 1PF",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        50
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/westhampstead/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 10:00–14:00 in Thameslink station forecourt on Iverson Road.",
+          "locator": "Address; Opening times"
+        },
+        {
+          "url": "https://www.lfm.org.uk/markets/westhampstead/",
+          "consultedOn": "2026-12-11",
+          "field": "2026 schedule review",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Additional Tuesday 22 December 2026 trading 10:00–13:00.",
+          "locator": "Extra pre-Christmas market date"
+        }
+      ],
+      "reason": "Object 50 plausible alias; forecourt distinct from other station buildings. Point accuracy and reuse unresolved."
+    },
+    {
+      "eventId": "lfmWimbledon",
+      "location": "Wimbledon Park Primary School, Havana Road, off Durnsford Road, SW19 8EJ",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        40
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/wimbledon/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 09:00–13:00 on primary school premises; recreation ground behind market.",
+          "locator": "Address; Opening times; Other info"
+        },
+        {
+          "url": "https://www.lfm.org.uk/markets/wimbledon/",
+          "consultedOn": "2026-12-11",
+          "field": "2026 schedule review",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Additional Tuesday 22 December 2026 trading 09:00–12:00.",
+          "locator": "Extra pre-Christmas market date"
+        }
+      ],
+      "reason": "Object 40 plausible alias; school building centroid not established as market point."
+    },
+    {
+      "eventId": "primroseHillFoodMarket",
+      "location": "St Paul's CE school, Elsworthy Road, London",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        254
+      ],
+      "observations": [
+        {
+          "url": "https://www.primrosehillfoodmarket.co.uk/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Trader-run community enterprise launched March 2020; Saturday market in school yard, 09:30–14:30; footer gives NW3 3DS.",
+          "locator": "Homepage introduction; Trade with us; footer"
+        }
+      ],
+      "reason": "Object 254 The Spread Primrose Hill is only a weak historical-name lead; GLA hours differ and operator continuity not proven. Object 73 Primrose Hill Festival Market is a distinct twice-yearly event and excluded."
+    },
+    {
+      "eventId": "ridleyRoadSundayCollective",
+      "location": "Ridley Road, London E8 2NP",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council announcement dated 18 March 2026 identifies Sunday Collective launch on 8 March, recurring Sunday hours 10:00–16:00, rotating independent traders.",
+          "locator": "Publication date; Sunday Collective description"
+        }
+      ],
+      "reason": "Object 162 is shared street identity only; its recorded hours exclude Sunday. Not an independent match for the new Sunday edition; no verified representative point."
+    },
+    {
+      "eventId": "stAugustinesCarBoot",
+      "location": "St Augustine's School, Kilburn, London NW6 5SN",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.londoncarboot.com/shopping/st-augustines-school/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday car boot with both indoor and outdoor trading areas at school NW6 5SN.",
+          "locator": "Venue heading"
+        },
+        {
+          "url": "https://www.londoncarboot.com/shopping/st-augustines-school/",
+          "consultedOn": "2026-12-11",
+          "field": "admission review",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Buyer fees £5 from 07:30 to 10:30; £1 from 10:30 to 14:00.",
+          "locator": "Opening Times and Prices"
+        }
+      ],
+      "reason": "No distinct GLA name lead in targeted scan; need licensed point for trading area, not school centroid. Price observation retained for catalogue comparison."
+    },
+    {
+      "eventId": "stepneyCityFarmFarmersMarket",
+      "location": "Stepney City Farm, Stepney Green, London E1 3DG",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        118
+      ],
+      "observations": [
+        {
+          "url": "https://www.weareccfm.com/our-markets/stepney/",
+          "consultedOn": "2026-12-11",
+          "field": "venue and admission review",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 10:00–15:00 at Stepney City Farm; farm entry free, donations optional.",
+          "locator": "Market overview; Where to find us"
+        },
+        {
+          "url": "https://stepneycityfarm.org/about-the-farm/visit/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Main gate on Stepney Way; additional Stepney Green gate opens on Saturdays for market access. General entry free.",
+          "locator": "Visit; Find us"
+        }
+      ],
+      "reason": "Object 118 Stepney Market is a plausible alias with corresponding Saturday hours but name alone does not confirm the farm. Distinguish two entrances; prior FHRS candidate not revalidated here."
+    },
+    {
+      "eventId": "telegraphHillMarket",
+      "location": "Telegraph Hill Lower Park, Arbuthnot Road and Erlanger Road entrance, London SE14 5LS",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.weareccfm.com/our-markets/telegraph-hill/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekly Saturday 10:00–15:00 in lower park; entrance at Arbuthnot/Erlanger Road junction.",
+          "locator": "Weekly hours; Where to find us"
+        }
+      ],
+      "reason": "No distinct GLA name lead in targeted scan. Lower park location confirmed, not upper park or general park centroid."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 408,
+    "aliasLeadTargets": 4,
+    "weakHistoricalLeadTargets": 1,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates; investigate duplicate and historic names, verify independently licensed points, compare admission and December 2026 special dates against catalogue separately."
+  }
+}
