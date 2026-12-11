@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only eight next priority targets outside exact normalized GLA match set. Locally retained original CI artifact ZIP/JSON SHA-256 values independently recomputed. Targeted feature-name scan for lloyd|princess may|richmond|duck pond|maltby|bermondsey|crystal palace|westminster|alexandra|campsbourne; five targets have plausible alternate-name or component leads. All eight primary venue pages directly retrieved. No raw geometry or production metadata promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "lloydParkMarket",
+      "location": "Forest Road, London E17 4PP",
+      "missingOccurrencesAtCheckpoint": 102,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council page updated 23 July 2026; market at Forest Road E17 4PP, Saturday produce and prepared food, Sunday hot food only.",
+          "locator": "Last updated; opening times; address"
+        }
+      ],
+      "reason": "No Lloyd Park feature in targeted name scan. A park-wide point is not sufficient; independently licensed market location needed."
+    },
+    {
+      "eventId": "princessMayCarBoot",
+      "location": "Princess May School, Stoke Newington, London N16 8DF",
+      "missingOccurrencesAtCheckpoint": 102,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.londoncarboot.com/shopping/princess-may-school/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday and Sunday car boot at Princess May School, N16 8DF, with both indoor and outdoor trading areas.",
+          "locator": "Venue heading; trading days"
+        },
+        {
+          "url": "https://www.londoncarboot.com/shopping/princess-may-school/",
+          "consultedOn": "2026-12-11",
+          "field": "admission review",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Current shopper fees: £5 from 07:30 to 09:00, £1 from 09:00 to 14:00.",
+          "locator": "Opening Times and Prices"
+        }
+      ],
+      "reason": "No Princess May feature in targeted scan. School building centroid does not establish indoor/outdoor trading footprint. Admission observation retained for comparison with existing price metadata; no change."
+    },
+    {
+      "eventId": "richmondDuckPondMarket",
+      "location": "Heron Square, Richmond TW9 1EP",
+      "missingOccurrencesAtCheckpoint": 102,
+      "sourceObjectIds": [
+        36,
+        37
+      ],
+      "observations": [
+        {
+          "url": "https://duckpondmarket.squarespace.com/richmond",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Heron Square between Hill Street, Bridge Street and riverside; weekend market. December 12, 13, 19 and 20 2026 listed 10:30–16:00.",
+          "locator": "Heron Square; dated events"
+        }
+      ],
+      "reason": "Richmond Artisan and Richmond Foodies are potential historical component leads, not confirmed representative points. Dated December hours are not 2027 standing hours."
+    },
+    {
+      "eventId": "maltbyStreetMarket",
+      "location": "Arch 46, Ropewalk, Maltby Street, London SE1 3PA",
+      "missingOccurrencesAtCheckpoint": 100,
+      "sourceObjectIds": [
+        242
+      ],
+      "observations": [
+        {
+          "url": "https://www.maltbystreetmarket.co.uk/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekend market in Ropewalk railway-arch alley, contact address Arch 46, SE1 3PA.",
+          "locator": "Market description; Find us"
+        },
+        {
+          "url": "https://www.maltbystreetmarket.co.uk/",
+          "consultedOn": "2026-12-11",
+          "field": "schedule reconciliation",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Homepage announces last opening 20 December and reopening Saturday 9 January 2027; lists festive Friday hours separately.",
+          "locator": "Homepage notice; Opening hours"
+        }
+      ],
+      "reason": "GLA LASSCO Ropewalk label plausible alias. The arch address does not establish point for the full alley. Check early January exclusions separately; no schedule change."
+    },
+    {
+      "eventId": "bermondseyAntiqueMarket",
+      "location": "11 Bermondsey Square, London SE1 3UN",
+      "missingOccurrencesAtCheckpoint": 52,
+      "sourceObjectIds": [
+        166
+      ],
+      "observations": [
+        {
+          "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/bermondsey",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Friday antiques market at Long Lane and Tower Bridge Road junction; council gives SE1 4QB, unlike existing catalogue address SE1 3UN.",
+          "locator": "Location; Opening times; How to get there"
+        }
+      ],
+      "reason": "Plural Antiques Market is plausible GLA alias. Resolve address/postcode distinction and obtain independently reusable square point."
+    },
+    {
+      "eventId": "crystalPalaceCarBoot",
+      "location": "Crystal Palace Coach Park, off Anerley Hill, London SE19 2GA",
+      "missingOccurrencesAtCheckpoint": 52,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.crystalpalaceboot.co.uk/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Coach Park off Anerley Hill SE19 2GA; separate buyer and seller vehicle gates.",
+          "locator": "Venue; Entrance/Exit"
+        },
+        {
+          "url": "https://www.crystalpalacepark.org.uk/whats-on/crystal-palace-boot-4vv3",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Coach Park off Anerley Hill, nearest entrance Canada Gate; lists 16 December 2026 and 20 and 27 January 2027 sessions 07:00–12:00.",
+          "locator": "Location; Discover dates"
+        },
+        {
+          "url": "https://www.crystalpalacepark.org.uk/whats-on/crystal-palace-boot-4vv3",
+          "consultedOn": "2026-12-11",
+          "field": "admission review",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Buyer admission starts at £1; no advance booking.",
+          "locator": "Good to know"
+        }
+      ],
+      "reason": "No distinct car boot feature in targeted name scan; Crystal Palace Food Market object 140 is a different event. Do not copy third-party map or proprietary location reference. January schedule and admission evidence retained for reconciliation."
+    },
+    {
+      "eventId": "lfmWestminsterBridgeLunch",
+      "location": "St Thomas' Hospital Gardens, Westminster Bridge Road, SE1 7EP",
+      "missingOccurrencesAtCheckpoint": 52,
+      "sourceObjectIds": [
+        68
+      ],
+      "observations": [
+        {
+          "url": "https://www.lfm.org.uk/markets/westminster/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Thursday lunch market at St Thomas' Hospital Gardens SE1 7EP, accessed from Westminster Bridge.",
+          "locator": "Market address; What's special; Other info"
+        }
+      ],
+      "reason": "GLA Westminster Bridge Farmers' Market plausible alias; hospital building or bridge point does not represent the garden trading area."
+    },
+    {
+      "eventId": "alexandraPalaceFarmersMarket",
+      "location": "Alexandra Palace Park or Campsbourne School, London (check venue before visiting)",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        17,
+        105
+      ],
+      "observations": [
+        {
+          "url": "https://www.weareccfm.com/our-markets/alexandra-palace/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Alternating Sunday venues: park near lower Muswell Hill entrance N10 3TG and Campsbourne School, Nightingale Lane N8 7AF. Published site-specific dates shown for 2026.",
+          "locator": "Alexandra Palace Park Location; Campsbourne School Location; upcoming dates"
+        }
+      ],
+      "reason": "GLA Location 1 and Location 2 are component leads; do not infer which is which without point evidence. 2027 occurrence-specific venue assignment requires dated programme; no single default point."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 613,
+    "aliasLeadTargets": 5,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates. Reconcile Maltby January reopening, Crystal Palace dated sessions and admission observations, Bermondsey postcode discrepancy and Alexandra Palace venue-specific dates separately."
+  }
+}
