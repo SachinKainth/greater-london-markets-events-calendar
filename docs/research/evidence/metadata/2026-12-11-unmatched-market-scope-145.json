@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only original 2027 coordinate priority indexes 171–178 inclusive. Recomputed both original ZIP and both relevant JSON SHA-256 digests from downloaded bytes. Targeted case-insensitive GLA feature name and market_name scan for alexandra|hampton|hyde park|winter wonderland|excel|ex cel|artillery|concours|gallery weekend|mind body|move it|card show|fresh art returned only Alexandra Palace market objects 17 and 105, neither matching these exhibitions. All eight have directly retrieved primary venue or organiser evidence. Record inaccessible URLs and indexed versus direct ticket discrepancies. No geometry or production metadata promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "freshArtFair",
+      "location": "West Hall, Alexandra Palace, Alexandra Palace Way, London N22 7AY",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "West Hall, public fair 29–31 January 2027, private view 28 January. Children under 16 free; ordinary ticket prices not published on page.",
+          "locator": "Where; When; Tickets"
+        }
+      ],
+      "reason": "GLA Alexandra Palace market features 17 and 105 are separate events. Independently reusable hall point unresolved."
+    },
+    {
+      "eventId": "hamptonCourtFoodFestival",
+      "location": "Hampton Court Palace, East Molesey, Greater London",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.hrpfestivals.com/hampton-court-palace/whats-on/eating-and-drinking",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Returns on August bank holiday weekend in 2027; historical exhibitors explicitly from 2026.",
+          "locator": "Eating and Drinking"
+        },
+        {
+          "url": "https://www.hrpfestivals.com/hampton-court-palace/whats-on/shopping",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2027 festival in palace gardens, over August bank holiday weekend.",
+          "locator": "Shopping"
+        }
+      ],
+      "reason": "No distinct GLA match. Specific 2027 garden footprint, daily hours and admission not established; calendar-derived 28–30 August not explicit numeric dates on these pages."
+    },
+    {
+      "eventId": "hydeParkWinterWonderland",
+      "location": "Hyde Park, London",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.royalparks.org.uk/whats-on/hyde-park-winter-wonderland-0",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "19 November 2026–3 January 2027; classified as paid.",
+          "locator": "Key information"
+        },
+        {
+          "url": "https://hydeparkwinterwonderland.com/getting-here/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same season dates; multiple entrance gates and separate event map.",
+          "locator": "Season banner; Getting Here; Entrance Gates"
+        },
+        {
+          "url": "https://hydeparkwinterwonderland.com/getting-here/?dm_i=3W8U%2C1TR3E%2CAV3J42%2C7A74L%2C1%2C0%2CALRR",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Tracked URL direct open failed"
+        }
+      ],
+      "reason": "No distinct GLA match. Seasonal footprint and multiple access points require reusable location evidence; park centroid inappropriate. Paid label does not establish all ticket tiers."
+    },
+    {
+      "eventId": "londonCardShowXL",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://londoncardshow.co.uk/lcs-xl-info/",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "16–18 April 2027 at Excel E16 1XL; page also contains a historical May 2025 block.",
+          "locator": "More about the show; historical block"
+        },
+        {
+          "url": "https://www.excel-london.co.uk/visitor/whats-on/london-card-show-xl",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open returned internal error"
+        }
+      ],
+      "reason": "No distinct GLA match. Current organiser dates confirmed, but hall and entrance not established. Avoid historical floorplan assumptions."
+    },
+    {
+      "eventId": "londonConcours",
+      "location": "Honourable Artillery Company, Armoury House, City Road, London EC1Y 2BQ",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://londonconcours.co.uk/event/venue/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Artillery Gardens at Armoury House, City Road, EC1Y 2BQ; outdoor lawns.",
+          "locator": "Venue; Getting there"
+        },
+        {
+          "url": "https://londonconcours.co.uk/tickets/",
+          "consultedOn": "2026-12-11",
+          "field": "schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Directly retrieved 2027 ticket page: 8–10 June; adult day £72, afternoon £51, evening £41.",
+          "locator": "Tickets Prices 2027"
+        },
+        {
+          "url": "https://londonconcours.co.uk/tickets/",
+          "consultedOn": "2026-12-11",
+          "field": "admission reconciliation",
+          "sourceRole": "primary organiser",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed older version displayed adult day £65, afternoon £45, evening £35.",
+          "locator": "Search result cached text"
+        }
+      ],
+      "reason": "No distinct GLA match. Venue gardens not headquarters building point. Prefer current direct ticket page to indexed prices; preserve discrepancy."
+    },
+    {
+      "eventId": "londonGalleryWeekend",
+      "location": "Participating galleries across London",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://londongalleryweekend.art/about/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "4–6 June 2027, free to attend; Friday/Saturday 11:00–18:00, Sunday 12:00–17:00. Different area focus each day.",
+          "locator": "About; public opening hours"
+        }
+      ],
+      "reason": "No distinct GLA match. Distributed programme needs gallery-specific evidence; do not assign arbitrary London centre point."
+    },
+    {
+      "eventId": "mindBodySoulExperience",
+      "location": "Alexandra Palace, Alexandra Palace Way, London N22 7AY",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.mindbodysoul.show/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "22–24 October 2027 at Alexandra Palace; one-day £20, two-day £30, three-day £40 passes cover three co-located shows. 2027 guide pending; 2026 floorplans explicitly historical.",
+          "locator": "Choose your show pass; Countdown; 2026 archive"
+        }
+      ],
+      "reason": "GLA Alexandra Palace market features 17 and 105 unrelated. Specific 2027 hall and entrance not established; no prior floorplan promotion."
+    },
+    {
+      "eventId": "moveIt",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.excel.london/visitor/getting-here/air-travel/visitor/whats-on/move-it-2027",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "19–21 March 2027, Friday/Saturday 10:00–18:15, Sunday 10:00–17:00. Travel section lists Prince Regent DLR and west entrance; verify these directions before using entrance as precise point.",
+          "locator": "Opening dates and times; Getting here"
+        },
+        {
+          "url": "https://www.excel-london.co.uk/visitor/whats-on/move-it-2027",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open failed"
+        },
+        {
+          "url": "https://www.moveitdance.co.uk/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open failed"
+        },
+        {
+          "url": "https://www.immediatelive.com/live-events/move-it/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open failed"
+        }
+      ],
+      "reason": "No distinct GLA match. Alternate venue URL provided direct evidence; organiser pages inaccessible. Specific hall and entrance consistency unresolved."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 24,
+    "aliasLeadTargets": 0,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates; independently verify reusable venue-specific points, distributed locations and admission scope. Reconcile direct and indexed Concours prices separately."
+  }
+}
