@@ -1,0 +1,31 @@
+# Hosted staging and privacy review (#31)
+
+Checked 2026-12-11 UTC. This is evidence of the disabled non-production preview, not production or enabled-postcode approval.
+
+| Evidence | Run / artifact | GitHub-reported ZIP SHA-256 |
+|---|---|---|
+| Initial hosted failure, PR #635 | [48896837277](https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48896837277) / 16580696130 | 157974f6629fb3ce1c8913e213236dd574cfade37ac853b7650565a82cf14415 |
+| Read-only Cloudflare configuration audit | [48900437387](https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48900437387) / 16584520166 | cbe4ab9a539ed32fdad175ca456a3cb4e3fa9f4e31b7fec10b34fc825974e61d |
+| Preview-only migration | [48901439974](https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48901439974) / 16584871183 | c6af1a5a5a5b442e1042a28b901c4c5e379af744a3e7b2151f3febf4fc11bd42 |
+| Actual disabled hosted staged preview, PR #639 | [48901632397](https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48901632397) / 16584951809 | e63caefe6c2156b0bb97257db69a4e0a91098ece607c38f4a7b6da1486eceb50 |
+
+Values above are from GitHub artifact metadata and workflow logs, not independently recomputed ZIP hashes. Artifacts have limited retention.
+
+- Initial preview returned development build identity and HTTP 200 for README, staging Python script and internal architecture file.
+- API audit confirmed main branch, matching repository, previews enabled, empty build commands, production `npx wrangler deploy`, preview `npx wrangler preview`.
+- Migration verified only preview base deploy command changed to `python3 scripts/metadata/stage_cloudflare_site.py preview`; production, repository and other preview settings unchanged. Rollback command: `npx wrangler preview` (would restore unsafe checkout-root asset serving, so do not use casually).
+- Fresh preview of commit `5412418de073e1d8c59dc4fc740b303cf124e945` at 2026-12-11 23:57:28 UTC returned exact SHA, HTTP 200 homepage and build meta, HTTP 404 for README.md, scripts/metadata/stage_public_site.py and docs/architecture/postcode-published-lock.json. Both desktop and mobile passed disabled gate, snapshot absence, no external requests or page errors, serious/critical axe and overflow assertions. Active year 2026. This supersedes the disabled-preview blocker in the earlier acceptance review; it does not certify enabled mode.
+
+## Host privacy evidence and limitations
+
+The local immutable-snapshot tests establish browser-side full postcode processing and outward-district shard retrieval only. Hosting receives the district asset path when a shard is fetched, plus ordinary connection metadata (including visitor IP address). This is not anonymous or a zero-network lookup. A district and network identifier could be associated by a provider. Do not store full postcodes, coordinates, search strings or user identifiers in new application telemetry.
+
+Official provider sources consulted 2026-12-11:
+
+- Cloudflare static assets: https://developers.cloudflare.com/workers/static-assets/ — matched files are normally served without invoking Worker code. This project has an assets-only Wrangler config (no main script). This is not proof that Cloudflare infrastructure does not log HTTP traffic.
+- Cloudflare Workers Logs: https://developers.cloudflare.com/workers/observability/logs/workers-logs/ — invocation logs can include request URLs and metadata; documented maximum Workers Logs retention seven days. The repository currently sets observability.enabled true. Invocation log retention does not establish retention for other platform logs or external exports.
+- Cloudflare script settings API: https://developers.cloudflare.com/api/workers/legacy/scripts/settings/methods/get/ — read-only configuration inspection is possible; actual deployed observability/export settings still need review.
+- GitHub Pages: https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages — explicitly logs and stores visitor IP addresses for security. No specific retention period is established by this page.
+- GitHub privacy statement: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement — provider may collect usage/network information. Do not assume that asset paths are excluded from provider logs.
+
+Before approving enabled preview, confirm actual host settings and document the accepted residual district/IP disclosure and provider retention uncertainty; consider disabling application-level request logging for the staged assets-only deployment, without claiming this eliminates infrastructure logs. Do not activate production until privacy messaging accurately reflects the data flow. The user must explicitly accept GB-only scope or extend the dataset to Northern Ireland before certifying the UK requirement. No enabled preview or production activation in this change.
