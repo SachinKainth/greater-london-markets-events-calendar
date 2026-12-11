@@ -1949,7 +1949,30 @@
       "date": "2027-02-05",
       "eventId": "listedPropertyShow",
       "overrides": {
-        "time": "09:00–17:00"
+        "time": "09:00–17:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Advertised public admission from £25",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "from",
+                "minPence": 2500
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Venue dates and advertised starting tariff, not a guaranteed day-specific price or fee-inclusive total. Organiser advertises two complimentary tickets for joining the club; membership requirement means not unrestricted free admission. Free consultations are not general entry."
+        }
       }
     },
     {
@@ -2039,7 +2062,30 @@
       "date": "2027-02-06",
       "eventId": "listedPropertyShow",
       "overrides": {
-        "time": "09:00–16:00 (check organiser)"
+        "time": "09:00–16:00 (check organiser)",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Advertised public admission from £25",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "from",
+                "minPence": 2500
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Venue dates and advertised starting tariff, not a guaranteed day-specific price or fee-inclusive total. Organiser advertises two complimentary tickets for joining the club; membership requirement means not unrestricted free admission. Free consultations are not general entry."
+        }
       }
     },
     {
@@ -7275,7 +7321,41 @@
       "date": "2027-08-14",
       "eventId": "londonFilmComicCon",
       "overrides": {
-        "time": "09:00–19:00"
+        "time": "09:00–19:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Saturday adult admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 3000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Child aged 4–12",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2200
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://londonfilmandcomiccon.com/ticket-info/",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Current organiser homepage identifies 14–15 August 2027 and links its tariff page. Tariff page is undated and says both booking fees extra and £1 per ticket charge; relationship between the charge and booking fees unclear, so mandatory fee total not asserted. Dated organiser Eventbrite page confirms matching date but does not expose prices. Family, weekend and Gold Pass not individual day tickets. Recheck at checkout."
+        }
       }
     },
     {
@@ -7322,7 +7402,41 @@
       "date": "2027-08-15",
       "eventId": "londonFilmComicCon",
       "overrides": {
-        "time": "09:00–18:00"
+        "time": "09:00–18:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Sunday adult admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2800
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Child aged 4–12",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 2200
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://londonfilmandcomiccon.com/ticket-info/",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Current organiser homepage identifies 14–15 August 2027 and links its tariff page. Tariff page is undated and says both booking fees extra and £1 per ticket charge; relationship between the charge and booking fees unclear, so mandatory fee total not asserted. Dated organiser Eventbrite page confirms matching date but does not expose prices. Family, weekend and Gold Pass not individual day tickets. Recheck at checkout."
+        }
       }
     },
     {
