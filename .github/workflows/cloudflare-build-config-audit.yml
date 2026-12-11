@@ -1,0 +1,108 @@
+name: Cloudflare build configuration audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cloudflare-build-config-audit.yml'
+permissions:
+  contents: read
+jobs:
+  inspect:
+    if: github.ref == 'refs/heads/main' && github.repository == 'SachinKainth/greater-london-markets-events-calendar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read Cloudflare build configuration (GET only)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os, re, urllib.request, urllib.error
+          from pathlib import Path
+
+          account = "1e56a052f57d3fa14654726d1c9684ee"
+          worker = "greater-london-markets-events-calendar"
+          token = os.environ.get("CLOUDFLARE_API_TOKEN", "")
+          report = {"schemaVersion": 1, "checkedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                    "worker": worker, "scope": "GET only; allowlisted output; no raw responses, token, variable values or headers", "status": "failed"}
+          class AuditError(Exception):
+              pass
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+          opener = urllib.request.build_opener(NoRedirect())
+          def get(path, label):
+              req = urllib.request.Request("https://api.cloudflare.com/client/v4/accounts/" + account + path,
+                                           headers={"Authorization": "Bearer " + token, "Accept": "application/json"}, method="GET")
+              try:
+                  with opener.open(req, timeout=25) as res:
+                      data = json.load(res)
+              except urllib.error.HTTPError as exc:
+                  raise AuditError(label + ": HTTP " + str(exc.code)) from None
+              except Exception:
+                  raise AuditError(label + ": request or JSON parsing failed") from None
+              if not isinstance(data, dict) or data.get("success") is not True:
+                  codes = [e.get("code") for e in data.get("errors", []) if isinstance(e, dict) and isinstance(e.get("code"), int)] if isinstance(data, dict) else []
+                  raise AuditError(label + ": API failure; numeric codes " + str(codes))
+              return data.get("result")
+          # Only known literal commands are safe to emit. Unknown commands may contain credentials.
+          known = {"", "npm ci", "npm install", "npm run build", "npx wrangler deploy",
+                   "npx wrangler versions upload", "npx wrangler preview", "npx cf previews deploy",
+                   "python3 scripts/metadata/stage_cloudflare_site.py preview",
+                   "python3 scripts/metadata/stage_cloudflare_site.py deploy"}
+          def command(value):
+              if value is None:
+                  return None
+              return value if isinstance(value, str) and value in known else "[non-allowlisted command withheld]"
+          def settings(obj):
+              if not isinstance(obj, dict):
+                  return None
+              root = obj.get("root_directory")
+              return {"buildCommand": command(obj.get("build_command")),
+                      "deployCommand": command(obj.get("deploy_command")),
+                      "proposedDeployCommand": command(obj.get("proposed_deploy_command")),
+                      "rootIsRepository": root in ("", ".", "/", None),
+                      "cachingEnabled": obj.get("build_caching_enabled") is True,
+                      "environmentVariableCount": len(obj["environment_variables"]) if isinstance(obj.get("environment_variables"), dict) else None,
+                      "legacyMigrationProposed": "proposed_deploy_command" in obj}
+          try:
+              if not token:
+                  raise AuditError("CLOUDFLARE_API_TOKEN is missing")
+              scripts = get("/workers/scripts", "list worker scripts")
+              if not isinstance(scripts, list):
+                  raise AuditError("unexpected worker list schema")
+              matches = [s for s in scripts if isinstance(s, dict) and s.get("id") == worker]
+              if len(matches) != 1:
+                  raise AuditError("expected exactly one named worker")
+              tag = matches[0].get("tag")
+              if not isinstance(tag, str) or not re.fullmatch(r"[a-fA-F0-9]{32}", tag):
+                  raise AuditError("worker tag missing or malformed")
+              config = get("/builds/workers/" + tag, "get build configuration")
+              if not isinstance(config, dict) or config.get("script_tag") != tag:
+                  raise AuditError("configuration identity mismatch")
+              repo = config.get("git_repository") or {}
+              report.update({"status": "success", "repositoryMatches": str(repo.get("repo_id")) == "1187438579" or (repo.get("repo_name") == worker and str(repo.get("provider_account_name", "")).lower() == "sachinkainth"),
+                             "productionBranchIsMain": repo.get("branch") == "main",
+                             "previewsEnabled": config.get("previews_enabled"),
+                             "production": settings(config.get("production_settings")),
+                             "previewBase": settings(config.get("previews_base_config"))})
+          except AuditError as exc:
+              report["error"] = str(exc)
+          except Exception:
+              report["error"] = "Unexpected configuration schema or local processing failure"
+          out = Path(os.environ["RUNNER_TEMP"]) / "cloudflare-config-audit.json"
+          out.write_text(json.dumps(report, indent=2) + "\n")
+          print(json.dumps(report, indent=2))
+          if report["status"] != "success":
+              raise SystemExit(1)
+          PY
+      - name: Retain sanitized configuration audit
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: cloudflare-build-config-audit
+          path: ${{ runner.temp }}/cloudflare-config-audit.json
+          if-no-files-found: error
+          retention-days: 14
