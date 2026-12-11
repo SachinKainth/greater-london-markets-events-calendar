@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only venue scope for eight more exact normalized GLA name leads. IDs and counts transcribed from committed batch 121 comparison; original artifacts not re-downloaded. Direct page retrieval distinguished from search excerpt and blocked retrieval. No production claims promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "coventGardenEastColonnadeMarket",
+      "sourceObjectIds": [
+        159
+      ],
+      "missingOccurrencesAtCheckpoint": 362,
+      "observations": [
+        {
+          "url": "https://www.coventgarden.london/Shop/markets",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary estate visitor site",
+          "outcome": "retrieved-page-text",
+          "observedValue": "East Colonnade market occupies the east-facing part of the Market Building, towards East Piazza; Apple Market and Jubilee Market described separately.",
+          "locator": "East Colonnade Market; Apple Market; Jubilee Market"
+        }
+      ],
+      "reason": "Do not substitute a general Covent Garden or Apple Market point; exact licensed point unresolved."
+    },
+    {
+      "eventId": "ridleyRoadMarket",
+      "sourceObjectIds": [
+        162
+      ],
+      "missingOccurrencesAtCheckpoint": 305,
+      "observations": [
+        {
+          "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Ridley Road E8 2NP near Dalston Kingsland; the council gives a separate office address at 51–63 Ridley Road.",
+          "locator": "Location; Markets Service address"
+        },
+        {
+          "url": "https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays",
+          "consultedOn": "2026-12-11",
+          "field": "venue currency and schedule discrepancy",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday Collective launched on 8 March; 2023 public space upgrade completed. The regular directory still describes Monday–Saturday trading.",
+          "locator": "Sunday Collective; upgrade description"
+        },
+        {
+          "url": "https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays",
+          "consultedOn": "2026-12-11",
+          "field": "schedule reconciliation",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "News dated 18 March 2026 confirms launch on 8 March 2026 and a recurring Sunday Collective 10:00–16:00 with rotating independent traders. Distinct from the general market directory.",
+          "locator": "Publication date; Sunday Collective launch and closing paragraph"
+        },
+        {
+          "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+          "consultedOn": "2026-12-11",
+          "field": "schedule reconciliation",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "General market directory still lists Monday–Saturday 09:30–16:00; public holidays excluded except Good Friday. Separate Sunday offer requires event-specific reconciliation before updating 2027.",
+          "locator": "Opening times; Bank holiday opening"
+        }
+      ],
+      "reason": "Station and market service office are not representative market points. Sunday Collective requires separate schedule reconciliation; no schedule change here."
+    },
+    {
+      "eventId": "lowerMarshMarket",
+      "sourceObjectIds": [
+        116
+      ],
+      "missingOccurrencesAtCheckpoint": 260,
+      "observations": [
+        {
+          "url": "https://wearewaterloo.co.uk/what-we-do/lower-marsh-market/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator BID",
+          "outcome": "retrieved-page-text",
+          "observedValue": "BID manages street market running alongside Waterloo station; page footer gives BID office at 203 Westminster Bridge Road.",
+          "locator": "Lower Marsh Market; footer"
+        }
+      ],
+      "reason": "Do not use BID office or station point; precise market extent unresolved."
+    },
+    {
+      "eventId": "walthamstowMarket",
+      "sourceObjectIds": [
+        54
+      ],
+      "missingOccurrencesAtCheckpoint": 259,
+      "observations": [
+        {
+          "url": "https://www.walthamforest.gov.uk/regeneration-and-growth/regeneration-projects-and-developments/regeneration-walthamstow/about-walthamstow",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council describes over 350 pitches between Town Square and St James Street; page updated 28 August 2026.",
+          "locator": "About Walthamstow"
+        },
+        {
+          "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-farmers-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday farmers market is a separate offering at the Town Square end of High Street E17 7JN.",
+          "locator": "Walthamstow Farmers' Market"
+        }
+      ],
+      "reason": "Long street footprint; do not replace with farmers market or shopping centre point."
+    },
+    {
+      "eventId": "barkingMarket",
+      "sourceObjectIds": [
+        224
+      ],
+      "missingOccurrencesAtCheckpoint": 252,
+      "observations": [
+        {
+          "url": "https://www.redbridge.gov.uk/discover/directory/barking-market/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "neighbouring council visitor directory",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Barking Town Centre Market is on East Street IG11 8EU; directory describes around 80 stalls and a food court.",
+          "locator": "Barking Market; location"
+        }
+      ],
+      "reason": "Current operating borough's exact trading footprint and licensed point still required; do not use station coordinates."
+    },
+    {
+      "eventId": "bromleyCharterMarket",
+      "sourceObjectIds": [
+        216
+      ],
+      "missingOccurrencesAtCheckpoint": 155,
+      "observations": [
+        {
+          "url": "https://www.bromley.gov.uk/markets/bromley-charter-market/2",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Trading takes place on the northern pedestrian section of High Street between Market Square and Churchill Theatre. Council manages and licenses the market.",
+          "locator": "Information for traders; Market responsibilities"
+        }
+      ],
+      "reason": "Street endpoints provide scope but not a verified representative point. Trader fees are not visitor admission."
+    },
+    {
+      "eventId": "enfieldMarket",
+      "sourceObjectIds": [
+        141
+      ],
+      "missingOccurrencesAtCheckpoint": 155,
+      "observations": [
+        {
+          "url": "https://enfieldmarket.co.uk/about-enfield-market/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Enfield Market Place is adjacent to St Andrew's Church and Kings Head pub; page describes a revised stall layout and food court.",
+          "locator": "A historic market in Enfield; layout"
+        },
+        {
+          "url": "https://enfieldmarket.co.uk/visit/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Search excerpt identifies Church Street in Enfield Town; direct open returned an interstitial.",
+          "locator": "Visit; search result"
+        },
+        {
+          "url": "https://enfieldmarket.co.uk/visit/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval attempt: One moment, please..."
+        }
+      ],
+      "reason": "Do not assign church or pub coordinates; confirm current layout and independently licensed point."
+    },
+    {
+      "eventId": "romfordMarket",
+      "sourceObjectIds": [
+        87,
+        241
+      ],
+      "missingOccurrencesAtCheckpoint": 155,
+      "observations": [
+        {
+          "url": "https://www.havering.gov.uk/business-havering/romford-market-1",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Stalls occupy Market Place RM1 3ER; council lists multiple access routes and links to a third-party map.",
+          "locator": "The current space; Opening times and location"
+        }
+      ],
+      "reason": "Two GLA source objects have identical normalized names. Current venue evidence cannot establish which object represents the market; both retained without geometry. Free occasional events do not establish ordinary admission."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 1903,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinate values; current venue scope does not establish GLA point currency or layer-specific reuse permission."
+  }
+}
