@@ -908,7 +908,32 @@
     },
     {
       "date": "2027-01-16",
-      "eventId": "oldMaryleboneWeddingShowcase"
+      "eventId": "oldMaryleboneWeddingShowcase",
+      "overrides": {
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Advance public registration",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://suppliermatch.co.uk/wedding-fayres/new-year-wedding-showcase-2027--466b",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Free registration; request one ticket per attendee. Dated secondary sources corroborate zero price; organiser ticket listing confirms registration and edition but does not expose price."
+        }
+      }
     },
     {
       "date": "2027-01-16",
@@ -2313,7 +2338,31 @@
       "date": "2027-02-06",
       "eventId": "samiNationalDay",
       "overrides": {
-        "time": "12:00–18:30 (programme; check individual sessions)"
+        "time": "12:00–18:30 (programme; check individual sessions)",
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Public film screenings (drop-in)",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0,
+              "session": "12:00–16:30"
+            }
+          ],
+          "evidence": {
+            "url": "https://www.somersethouse.org.uk/whats-on/s%C3%A1mi-national-day-film-screenings",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Free public film screenings only; programme also includes separately ticketed curator tour (£8/£6) and workshop (£15/£12). Those activities are not general admission and not included in numeric admission matching. No claim that entire programme is free."
+        }
       }
     },
     {
@@ -9120,7 +9169,30 @@
       "date": "2027-09-29",
       "eventId": "parched",
       "overrides": {
-        "time": "18:00–20:30 (consumer session)"
+        "time": "18:00–20:30 (consumer session)",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Advertised consumer admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "from",
+                "minPence": 2000
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://whatsgoingon.london/events/s/c7cc80d3",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Advertised from £20 including booking fees in dated secondary directory. Primary booking listing corroborates event, 18+ restriction and consumer session but does not expose tariff. Venue postcode conflicts between sources; no location change."
+        }
       }
     },
     {
@@ -9852,7 +9924,32 @@
     },
     {
       "date": "2027-11-13",
-      "eventId": "lordMayorsShow"
+      "eventId": "lordMayorsShow",
+      "overrides": {
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Public street spectator admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://procession.lordmayorsshow.london/",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Standing organiser free-to-all policy corroborated by City of London guidance; 2027 date separately confirmed. Route and any reserved seating arrangements not confirmed."
+        }
+      }
     },
     {
       "date": "2027-11-19",
