@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only eight next unmatched priority targets, selected from retained original priority artifact entries at zero-based indexes 102,105,106,107,108,109,111,112; previously reviewed exact-name entries skipped. Both original ZIP and relevant JSON SHA-256 values recalculated. Targeted case-insensitive GLA name scan for tufnell|yerbury|walthamstow|western international|southall|woodgrange|forest gate|chiswick|dukes|pimlico|capital car|kew|orchid. Four plausible aliases; no distinct match for four others. All eight have directly retrieved current source pages. No source geometry or production metadata promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "tufnellParkMarket",
+      "location": "Yerbury Primary School, London",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://tufnellparkmarket.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday trading 10:00–14:00 at Yerbury School, Foxham Road N19 4RR; homepage also lists a 5 December Christmas fair.",
+          "locator": "Header; school directions; dated notice"
+        }
+      ],
+      "reason": "No Tufnell or Yerbury name in original GLA scan. School site needs independently licensed trading point."
+    },
+    {
+      "eventId": "walthamstowSaturdaySocial",
+      "location": "Walthamstow Town Square, London E17",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://walthamstowsundaysocial.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday food market in Town Square, 11:00–17:00.",
+          "locator": "Walthamstow Saturday Social"
+        },
+        {
+          "url": "https://walthamstowsundaysocial.com/sunday-market/",
+          "consultedOn": "2026-12-11",
+          "field": "schedule reconciliation",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Trader application page headed Sunday Market includes Saturday Town Square trading 11:00–18:00.",
+          "locator": "Stall Options & Fees"
+        }
+      ],
+      "reason": "No distinct Saturday Social feature found in targeted scan. Do not substitute Sunday Social 168 or farmers market records; closing hour discrepancy unresolved."
+    },
+    {
+      "eventId": "walthamstowSundaySocialMarket",
+      "location": "High Street, London E17 7JY",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        168
+      ],
+      "observations": [
+        {
+          "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-sunday-social-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council update 25 September 2026 lists High Street E17 7JY and Sunday hours 10:00–16:00.",
+          "locator": "Address; opening times; last updated"
+        },
+        {
+          "url": "https://walthamstowsundaysocial.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday market is on High Street, 10:00–16:00; separate Saturday Town Square food market.",
+          "locator": "Sunday and Saturday Social sections"
+        }
+      ],
+      "reason": "Object 168 plausible alias with matching recorded hours. Distinct from main street market and farmers market; precise point and reuse terms unresolved."
+    },
+    {
+      "eventId": "westernInternationalSundayMarket",
+      "location": "Hayes Road, Southall UB2 5XJ",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        62
+      ],
+      "observations": [
+        {
+          "url": "https://www.braymarkets.co.uk/western-international-sunday-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday 08:30–15:00 at Hayes Road UB2 5XJ. Parking free on Sundays; £65 applies to 10ft seller stall.",
+          "locator": "When & Where; Price; Parking"
+        },
+        {
+          "url": "https://westerninternational.co.uk/faqs/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Wholesale market closed Sundays; Sunday market operates in its car park.",
+          "locator": "Sunday opening FAQ"
+        },
+        {
+          "url": "https://westerninternational.co.uk/sunday-market/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday market operates separately from wholesale fruit and vegetable business.",
+          "locator": "Sunday market notice"
+        }
+      ],
+      "reason": "Object 62 plausible alias, historical recorded hours 06:00–16:30 differ from operator. Car park footprint not wholesale building. Free parking is not proof of free admission."
+    },
+    {
+      "eventId": "woodgrangeMarket",
+      "location": "Woodgrange Road, London E7",
+      "missingOccurrencesAtCheckpoint": 51,
+      "sourceObjectIds": [
+        226
+      ],
+      "observations": [
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Community market at Woodgrange Road corner with road spelled Serbert on council page, E7; Saturdays 10:00–16:00.",
+          "locator": "Additional markets; Woodgrange Market"
+        }
+      ],
+      "reason": "Object 226 Woodgrange Market Place plausible alias with corresponding hours. Road spelling and independently licensed point require reconciliation."
+    },
+    {
+      "eventId": "foodMarket",
+      "location": "Pavilion, Market Drive",
+      "missingOccurrencesAtCheckpoint": 50,
+      "sourceObjectIds": [
+        38
+      ],
+      "observations": [
+        {
+          "url": "https://dukesmeadowstrust.org/food-market-chiswick/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue trust",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Sunday 10:00–14:00 in former Grove Park Farm House farmyard beside play area; address Pavilion, Market Drive W4 2RX.",
+          "locator": "Market description; Directions"
+        }
+      ],
+      "reason": "Object 38 The Food Market Chiswick plausible alias with corresponding hours. Farmyard distinct from broader Dukes Meadows park."
+    },
+    {
+      "eventId": "capitalCarbootSunday",
+      "location": "Pimlico Academy, Chichester Street entrance, Lupus Street, London SW1V 3AT",
+      "missingOccurrencesAtCheckpoint": 41,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.capitalcarboot.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Indoor and outdoor market at Pimlico Academy via Chichester Street; Sundays and first two Saturdays each month, holiday exceptions subject to availability.",
+          "locator": "When; Where; holiday footnote"
+        },
+        {
+          "url": "https://www.capitalcarboot.com/",
+          "consultedOn": "2026-12-11",
+          "field": "admission review",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Current buyer admission £7 online at 10:00 or at door 10:15–11:00; £5 11:00–11:30; £1 11:30–14:30; under 16 free.",
+          "locator": "I'm buying"
+        }
+      ],
+      "reason": "No distinct GLA Capital Carboot or relevant Pimlico name in scan. Entrance and school trading footprint need independent point; date-specific holiday exclusions and admission comparison separate."
+    },
+    {
+      "eventId": "kewOrchids",
+      "location": "Princess of Wales Conservatory, Kew Gardens, Richmond",
+      "missingOccurrencesAtCheckpoint": 37,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.kew.org/kew-gardens/whats-on/orchids",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary venue and organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Festival 6 February–14 March 2027, public sessions from 10:30, inside Princess of Wales Conservatory; included with garden admission and mandatory booked slot.",
+          "locator": "Date; Time; Location; Prices"
+        },
+        {
+          "url": "https://www.kew.org/about-us/press-media/2027-lookahead",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue press release",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2027 programme confirms conservatory, same dates and advance booking requirement.",
+          "locator": "Orchids paragraph; at-a-glance listing"
+        }
+      ],
+      "reason": "Not a street market; no relevant GLA feature. Garden admission required, not standalone free event. Need reusable point for specific conservatory, not gardens centroid."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 383,
+    "aliasLeadTargets": 4,
+    "newVerifiedCoordinates": 0,
+    "decision": "Keep unknown coordinates pending independent point and licensing evidence; reconcile Walthamstow Saturday hours, Western historical hours, Capital admission and holiday exceptions, and Kew included-with-admission conditions separately."
+  }
+}
