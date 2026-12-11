@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 18: six unreviewed targets, ten dated admission records and two deferred. No schedule or coordinate changes.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "ageExchangeBookSale",
+      "date": "2027-01-09",
+      "location": "Bakehouse, Age Exchange, 11 Blackheath Village, London SE3 9LA",
+      "url": "https://blackheathandgreenwich.uk/whats-on/monthly-pre-loved-book-sale-2026-12-05",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General book sale admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://blackheathandgreenwich.uk/whats-on/monthly-pre-loved-book-sale-2026-12-05",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Local event listing explicitly states free entry for the December–February series, including 9 January and 6 February 2027; primary organiser confirms both dates and Bakehouse venue. Purchases separate. Secondary listing placeholder time 00:00 not used."
+      },
+      "observations": [
+        {
+          "url": "https://blackheathandgreenwich.uk/whats-on/monthly-pre-loved-book-sale-2026-12-05",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary local event directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Free admission, individual books priced; upcoming dates 9 January and 6 February 2027; 11 Blackheath Village; placeholder times 00:00.",
+          "locator": "Event details and upcoming dates, lines 47–75"
+        },
+        {
+          "url": "https://www.age-exchange.org.uk/hub-cafe/book-sales/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Bakehouse recurring book sale; 9 January and 6 February 2027 confirmed; no tariff stated.",
+          "locator": "Sale Dates, lines 30–44"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.age-exchange.org.uk/hub-cafe/book-sales/"
+      ],
+      "decision": "Accept dated public admission option only, preserving source scope and limitations."
+    },
+    {
+      "eventId": "ageExchangeBookSale",
+      "date": "2027-02-06",
+      "location": "Bakehouse, Age Exchange, 11 Blackheath Village, London SE3 9LA",
+      "url": "https://blackheathandgreenwich.uk/whats-on/monthly-pre-loved-book-sale-2026-12-05",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General book sale admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://blackheathandgreenwich.uk/whats-on/monthly-pre-loved-book-sale-2026-12-05",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Local event listing explicitly states free entry for the December–February series, including 9 January and 6 February 2027; primary organiser confirms both dates and Bakehouse venue. Purchases separate. Secondary listing placeholder time 00:00 not used."
+      },
+      "observations": [
+        {
+          "url": "https://blackheathandgreenwich.uk/whats-on/monthly-pre-loved-book-sale-2026-12-05",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary local event directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Free admission, individual books priced; upcoming dates 9 January and 6 February 2027; 11 Blackheath Village; placeholder times 00:00.",
+          "locator": "Event details and upcoming dates, lines 47–75"
+        },
+        {
+          "url": "https://www.age-exchange.org.uk/hub-cafe/book-sales/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Bakehouse recurring book sale; 9 January and 6 February 2027 confirmed; no tariff stated.",
+          "locator": "Sale Dates, lines 30–44"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.age-exchange.org.uk/hub-cafe/book-sales/"
+      ],
+      "decision": "Accept dated public admission option only, preserving source scope and limitations."
+    },
+    {
+      "eventId": "wowLondonFestival",
+      "date": "2027-03-05",
+      "location": "Southbank Centre, London SE1",
+      "url": "https://www.southbankcentre.co.uk/whats-on/friday-wow-festival-day-pass/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General festival day pass from £50",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "from",
+              "minPence": 5000
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.southbankcentre.co.uk/whats-on/friday-wow-festival-day-pass/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Price is for the day's general programme pass, not a blanket entrance charge to the whole venue or every festival activity. Evening events are separately ticketed and some free activities are advertised without day-specific scope. Mandatory fees not established."
+      },
+      "observations": [
+        {
+          "url": "https://www.southbankcentre.co.uk/whats-on/friday-wow-festival-day-pass/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue dated ticket page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2027-03-05, day pass from £50, 10am, Royal Festival Hall.",
+          "locator": "Dates and tickets; Standard entry"
+        },
+        {
+          "url": "https://thewowfoundation.com/festivals/wow-london-2027/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary festival organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "5–7 March 2027; day passes on sale, separately ticketed events, free activities also mentioned but no date-specific free pass.",
+          "locator": "Festival overview; How festival tickets work, lines 36–57"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://thewowfoundation.com/festivals/wow-london-2027/"
+      ],
+      "decision": "Accept dated public admission option only, preserving source scope and limitations."
+    },
+    {
+      "eventId": "wowLondonFestival",
+      "date": "2027-03-06",
+      "location": "Southbank Centre, London SE1",
+      "url": "https://www.southbankcentre.co.uk/whats-on/saturday-wow-festival-day-pass/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General festival day pass from £50",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "from",
+              "minPence": 5000
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.southbankcentre.co.uk/whats-on/saturday-wow-festival-day-pass/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Price is for the day's general programme pass, not a blanket entrance charge to the whole venue or every festival activity. Evening events are separately ticketed and some free activities are advertised without day-specific scope. Mandatory fees not established."
+      },
+      "observations": [
+        {
+          "url": "https://www.southbankcentre.co.uk/whats-on/saturday-wow-festival-day-pass/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue dated ticket page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2027-03-06, day pass from £50, 10am, Royal Festival Hall.",
+          "locator": "Dates and tickets; Standard entry"
+        },
+        {
+          "url": "https://thewowfoundation.com/festivals/wow-london-2027/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary festival organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "5–7 March 2027; day passes on sale, separately ticketed events, free activities also mentioned but no date-specific free pass.",
+          "locator": "Festival overview; How festival tickets work, lines 36–57"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://thewowfoundation.com/festivals/wow-london-2027/"
+      ],
+      "decision": "Accept dated public admission option only, preserving source scope and limitations."
+    },
+    {
+      "eventId": "wowLondonFestival",
+      "date": "2027-03-07",
+      "location": "Southbank Centre, London SE1",
+      "url": "https://www.southbankcentre.co.uk/whats-on/sunday-wow-festival-day-pass/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General festival day pass from £50",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "from",
+              "minPence": 5000
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.southbankcentre.co.uk/whats-on/sunday-wow-festival-day-pass/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Price is for the day's general programme pass, not a blanket entrance charge to the whole venue or every festival activity. Evening events are separately ticketed and some free activities are advertised without day-specific scope. Mandatory fees not established."
+      },
+      "observations": [
+        {
+          "url": "https://www.southbankcentre.co.uk/whats-on/sunday-wow-festival-day-pass/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue dated ticket page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2027-03-07, day pass from £50, 10am, Royal Festival Hall.",
+          "locator": "Dates and tickets; Standard entry"
+        },
+        {
+          "url": "https://thewowfoundation.com/festivals/wow-london-2027/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary festival organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "5–7 March 2027; day passes on sale, separately ticketed events, free activities also mentioned but no date-specific free pass.",
+          "locator": "Festival overview; How festival tickets work, lines 36–57"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://thewowfoundation.com/festivals/wow-london-2027/"
+      ],
+      "decision": "Accept dated public admission option only, preserving source scope and limitations."
+    },
+    {
+      "eventId": "crouchEndOpenStudios",
+      "date": "2027-05-15",
+      "location": "Multiple art trail venues, Crouch End, London",
+      "url": "https://artscalendar.co.uk/open-studios/crouch-end-open-studios-2027/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General art trail admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://artscalendar.co.uk/open-studios/crouch-end-open-studios-2027/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Secondary 2027 open-studios listing explicitly describes free entry; organiser confirms 15–16 May dates and historic 2026 free trail. 2027 studio list is not yet published; review as programme develops. No price assertion for separate workshops or purchases."
+      },
+      "observations": [
+        {
+          "url": "https://artscalendar.co.uk/open-studios/crouch-end-open-studios-2027/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated arts directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "15–16 May 2027 trail listing explicitly states free entry; studio list not announced; description includes historical 2026 context.",
+          "locator": "When; About this open studios, lines 28–45"
+        },
+        {
+          "url": "https://crouchendopenstudios.org.uk/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Next art trail on 15–16 May 2027; no tariff stated.",
+          "locator": "Homepage, lines 12–16"
+        },
+        {
+          "url": "https://crouchendopenstudios.org.uk/whats-on/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser historical programme",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2026 art trail 9–10 May explicitly free; historic corroboration only.",
+          "locator": "What's On, lines 14–21"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://crouchendopenstudios.org.uk/",
+        "https://crouchendopenstudios.org.uk/whats-on/"
+      ],
+      "decision": "Accept dated public admission option only, preserving source scope and limitations."
+    },
+    {
+      "eventId": "crouchEndOpenStudios",
+      "date": "2027-05-16",
+      "location": "Multiple art trail venues, Crouch End, London",
+      "url": "https://artscalendar.co.uk/open-studios/crouch-end-open-studios-2027/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General art trail admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://artscalendar.co.uk/open-studios/crouch-end-open-studios-2027/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Secondary 2027 open-studios listing explicitly describes free entry; organiser confirms 15–16 May dates and historic 2026 free trail. 2027 studio list is not yet published; review as programme develops. No price assertion for separate workshops or purchases."
+      },
+      "observations": [
+        {
+          "url": "https://artscalendar.co.uk/open-studios/crouch-end-open-studios-2027/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated arts directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "15–16 May 2027 trail listing explicitly states free entry; studio list not announced; description includes historical 2026 context.",
+          "locator": "When; About this open studios, lines 28–45"
+        },
+        {
+          "url": "https://crouchendopenstudios.org.uk/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Next art trail on 15–16 May 2027; no tariff stated.",
+          "locator": "Homepage, lines 12–16"
+        },
+        {
+          "url": "https://crouchendopenstudios.org.uk/whats-on/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser historical programme",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2026 art trail 9–10 May explicitly free; historic corroboration only.",
+          "locator": "What's On, lines 14–21"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://crouchendopenstudios.org.uk/",
+        "https://crouchendopenstudios.org.uk/whats-on/"
+      ],
+      "decision": "Accept dated public admission option only, preserving source scope and limitations."
+    },
+    {
+      "eventId": "whiskyShowLondon",
+      "date": "2027-10-01",
+      "location": "Old Billingsgate, 1 Old Billingsgate Walk, London EC3R 6DX",
+      "url": "https://whiskyshow.com/london/tickets/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Early-bird day admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 8500
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://whiskyshow.com/london/tickets/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "2027 dated day ticket; Friday and Sunday early-bird availability may change. Weekend £210 and three-day £275 tickets are multi-day products, excluded from daily prices. Mandatory fees unconfirmed because booking interface only returned loading text."
+      },
+      "observations": [
+        {
+          "url": "https://whiskyshow.com/london/tickets/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser ticket page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "1 October £85 early bird, 2 October £130, 3 October £100 early bird. Weekend £210 and three-day £275 early bird.",
+          "locator": "Day tickets, lines 35–90"
+        },
+        {
+          "url": "https://www.thewhiskyexchange.com/events/16729/whisky-show",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser retail event listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "1–3 October 2027 Old Billingsgate; advertised price from £85.",
+          "locator": "Event header, lines 147–153"
+        },
+        {
+          "url": "https://tickets.whiskyshow.com/london/buy/g-49/select",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "linked booking interface",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Only loading text; no selected ticket total exposed.",
+          "locator": "Lines 0–4"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.thewhiskyexchange.com/events/16729/whisky-show",
+        "https://tickets.whiskyshow.com/london/buy/g-49/select"
+      ],
+      "decision": "Accept dated public admission option only, preserving source scope and limitations."
+    },
+    {
+      "eventId": "whiskyShowLondon",
+      "date": "2027-10-02",
+      "location": "Old Billingsgate, 1 Old Billingsgate Walk, London EC3R 6DX",
+      "url": "https://whiskyshow.com/london/tickets/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Saturday day admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 13000
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://whiskyshow.com/london/tickets/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "2027 dated day ticket; Friday and Sunday early-bird availability may change. Weekend £210 and three-day £275 tickets are multi-day products, excluded from daily prices. Mandatory fees unconfirmed because booking interface only returned loading text."
+      },
+      "observations": [
+        {
+          "url": "https://whiskyshow.com/london/tickets/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser ticket page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "1 October £85 early bird, 2 October £130, 3 October £100 early bird. Weekend £210 and three-day £275 early bird.",
+          "locator": "Day tickets, lines 35–90"
+        },
+        {
+          "url": "https://www.thewhiskyexchange.com/events/16729/whisky-show",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser retail event listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "1–3 October 2027 Old Billingsgate; advertised price from £85.",
+          "locator": "Event header, lines 147–153"
+        },
+        {
+          "url": "https://tickets.whiskyshow.com/london/buy/g-49/select",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "linked booking interface",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Only loading text; no selected ticket total exposed.",
+          "locator": "Lines 0–4"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.thewhiskyexchange.com/events/16729/whisky-show",
+        "https://tickets.whiskyshow.com/london/buy/g-49/select"
+      ],
+      "decision": "Accept dated public admission option only, preserving source scope and limitations."
+    },
+    {
+      "eventId": "whiskyShowLondon",
+      "date": "2027-10-03",
+      "location": "Old Billingsgate, 1 Old Billingsgate Walk, London EC3R 6DX",
+      "url": "https://whiskyshow.com/london/tickets/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Early-bird day admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 10000
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://whiskyshow.com/london/tickets/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "2027 dated day ticket; Friday and Sunday early-bird availability may change. Weekend £210 and three-day £275 tickets are multi-day products, excluded from daily prices. Mandatory fees unconfirmed because booking interface only returned loading text."
+      },
+      "observations": [
+        {
+          "url": "https://whiskyshow.com/london/tickets/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser ticket page",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "1 October £85 early bird, 2 October £130, 3 October £100 early bird. Weekend £210 and three-day £275 early bird.",
+          "locator": "Day tickets, lines 35–90"
+        },
+        {
+          "url": "https://www.thewhiskyexchange.com/events/16729/whisky-show",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser retail event listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "1–3 October 2027 Old Billingsgate; advertised price from £85.",
+          "locator": "Event header, lines 147–153"
+        },
+        {
+          "url": "https://tickets.whiskyshow.com/london/buy/g-49/select",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "linked booking interface",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Only loading text; no selected ticket total exposed.",
+          "locator": "Lines 0–4"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.thewhiskyexchange.com/events/16729/whisky-show",
+        "https://tickets.whiskyshow.com/london/buy/g-49/select"
+      ],
+      "decision": "Accept dated public admission option only, preserving source scope and limitations."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "chelseaRareBookFair",
+      "location": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "missingOccurrencesAtCheckpoint": 2,
+      "reason": "Official general information body states 2026 admission, and ticket page labels prices 2025. Secondary 2027 listing repeats historic tariff; do not promote without current corroboration.",
+      "observations": [
+        {
+          "url": "https://www.chelseabookfair.com/about/general-information",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2027 header but 2026 body; Friday £10 and Saturday free are explicitly associated with older edition.",
+          "locator": "General Information, lines 4–26"
+        },
+        {
+          "url": "https://www.chelseabookfair.com/about/tickets",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2026 header; price rows labelled 30–31 October 2025, £10 and free respectively.",
+          "locator": "Event Details, lines 18–26"
+        },
+        {
+          "url": "https://find.london/whats-on/aba-chelsea-rare-book-fair/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "29–30 Oct 2027, Friday £10 and Saturday free; description references 2026 stock and links organiser with legacy prices.",
+          "locator": "Event description, lines 39–55"
+        }
+      ]
+    },
+    {
+      "eventId": "classicCarBootKingsCross",
+      "location": "King's Cross, London",
+      "missingOccurrencesAtCheckpoint": 2,
+      "reason": "April 2027 dates confirmed; ticket page expressly says forthcoming, no current admission price.",
+      "observations": [
+        {
+          "url": "https://www.classiccarbootsale.co.uk/about/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "24–25 April 2027 King's Cross dates confirmed.",
+          "locator": "When is the Classic Car Boot Sale, lines 27–30"
+        },
+        {
+          "url": "https://www.classiccarbootsale.co.uk/tickets/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Next year's tickets coming soon; no tariff.",
+          "locator": "Line 14"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48856336433,
+    "sourceArtifact": 16561715388,
+    "zipSha256": "7fa63a3be2e995d6f665160cd94f334e63ef4082c646de86afdd138044572a54",
+    "priorityJsonSha256": "50b70cc237cec368a873daf2b8f7669acf2c696b88c71b6bdc8a05b3f3b2503a",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20907,
+    "estimatedAdditionalAdmissionOccurrences": 10,
+    "notes": "Main audit predates merged PR617 (+3). Branch PR617 audit independently verified but predates PR616; combined projected total 20920."
+  }
+}
