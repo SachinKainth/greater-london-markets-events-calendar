@@ -15,8 +15,8 @@
     "occurrences": 16933
   },
   "method": {
-    "early": "Actual batch 123–129 files fetched at pinned merged snapshot; compare eventId and count with unique original priority entries. Location copied from original priority artifact, not inferred from source observation. Historical files left unchanged.",
-    "later": "Expected groups obtained from original artifact after excluding the 51 unique early event IDs, preserving priority order, 8 per batch through 151, 10 in batch 152. For each group compare FNV-1a 64-bit fingerprint of UTF-8 bytes of lexicographically sorted eventId NUL location NUL decimal occurrenceCount tuples joined by LF without trailing LF. Independently calculated expected from mounted artifact and observed from fetched repository files at final batch head. SHA-256 verified original artifact; fingerprints noncryptographic, not substitute for direct exact-key comparison.",
+    "early": "Actual batch 123–129 files fetched at pinned merged snapshot; compare eventId and count with unique original priority entries. Location copied from original priority artifact, not inferred from source observation. Historical files left unchanged. Independently checked the original artifact has 237 unique event-and-location pairs and 233 unique event IDs; each of the 51 associated IDs occurs exactly once. The 51 association index, ID, location and count fingerprint matched the mounted artifact (FNV-1a 64-bit; sorted tuples with NUL separators, LF between tuples): fcaa95a23423b644.",
+    "later": "Expected groups obtained from original artifact after excluding the 51 unique early event IDs, preserving priority order, 8 per batch through 151, 10 in batch 152. For each group compare FNV-1a 64-bit fingerprint of UTF-8 bytes of lexicographically sorted eventId NUL location NUL decimal occurrenceCount tuples joined by LF without trailing LF. Independently calculated expected from mounted artifact and observed from fetched repository files at final batch head. SHA-256 verified original artifact; fingerprints noncryptographic, not substitute for direct exact-key comparison. Subsequently retrieved all 23 files again at merged snapshot 8130d52273996a1c60593816c560495b3072c6ad and directly compared sorted full eventId|occurrenceCount|location strings with the extracted original tuples, including duplicate-row and missing/extra checks. All 23 passed.",
     "observationCounts": "Count recorded outcome retrieved-page-text only; no re-fetching external source pages in this audit."
   },
   "summary": {
@@ -29,7 +29,20 @@
     "totalAccountedOccurrences": 16933,
     "newVerifiedCoordinates": 0,
     "unaccountedByCheckpointMethod": 0,
-    "exactPairAuditStatus": "pending deterministic exact tuple comparison; 51 earlier records lack explicit location fields"
+    "exactPairAuditStatus": "Complete for 186 explicit pairs; 51 uniquely associated via ID/count and original artifact location, not direct historical location fields.",
+    "exactExplicitPairMatchedTargets": 186,
+    "exactExplicitPairMatchedOccurrences": 6798,
+    "originalDistinctPairs": 237,
+    "originalDistinctEventIds": 233,
+    "missingExplicitTuples": 0,
+    "extraExplicitTuples": 0,
+    "duplicateExplicitTuples": 0,
+    "duplicateEventIdsAtDistinctLocations": [
+      "affordableArtFair",
+      "localMakers",
+      "babyShowLondon",
+      "nottingHillCarnival"
+    ]
   },
   "earlyAssociations": [
     {
@@ -550,7 +563,11 @@
       "occurrences": 2435,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "162bd804e9bcea20",
-      "observedFingerprint": "162bd804e9bcea20"
+      "observedFingerprint": "162bd804e9bcea20",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 131,
@@ -560,7 +577,11 @@
       "occurrences": 1119,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "ebecd4e2bdd230eb",
-      "observedFingerprint": "ebecd4e2bdd230eb"
+      "observedFingerprint": "ebecd4e2bdd230eb",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 132,
@@ -570,7 +591,11 @@
       "occurrences": 613,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "9a34aa6bcd77647a",
-      "observedFingerprint": "9a34aa6bcd77647a"
+      "observedFingerprint": "9a34aa6bcd77647a",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 133,
@@ -580,7 +605,11 @@
       "occurrences": 408,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "20efcd0e3d8863fd",
-      "observedFingerprint": "20efcd0e3d8863fd"
+      "observedFingerprint": "20efcd0e3d8863fd",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 134,
@@ -590,7 +619,11 @@
       "occurrences": 408,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "f859b36cb5cfe3a2",
-      "observedFingerprint": "f859b36cb5cfe3a2"
+      "observedFingerprint": "f859b36cb5cfe3a2",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 135,
@@ -600,7 +633,11 @@
       "occurrences": 408,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "263b636e369b2249",
-      "observedFingerprint": "263b636e369b2249"
+      "observedFingerprint": "263b636e369b2249",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 136,
@@ -610,7 +647,11 @@
       "occurrences": 408,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "65ccc59aac443912",
-      "observedFingerprint": "65ccc59aac443912"
+      "observedFingerprint": "65ccc59aac443912",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 137,
@@ -620,7 +661,11 @@
       "occurrences": 383,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "f32c520f90293d25",
-      "observedFingerprint": "f32c520f90293d25"
+      "observedFingerprint": "f32c520f90293d25",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 138,
@@ -630,7 +675,11 @@
       "occurrences": 164,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "51fdf9f90e9dea4d",
-      "observedFingerprint": "51fdf9f90e9dea4d"
+      "observedFingerprint": "51fdf9f90e9dea4d",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 139,
@@ -640,7 +689,11 @@
       "occurrences": 95,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "6c6e6d20b697d710",
-      "observedFingerprint": "6c6e6d20b697d710"
+      "observedFingerprint": "6c6e6d20b697d710",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 140,
@@ -650,7 +703,11 @@
       "occurrences": 85,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "319b26b5f7a2de73",
-      "observedFingerprint": "319b26b5f7a2de73"
+      "observedFingerprint": "319b26b5f7a2de73",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 141,
@@ -660,7 +717,11 @@
       "occurrences": 55,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "72771be137672d49",
-      "observedFingerprint": "72771be137672d49"
+      "observedFingerprint": "72771be137672d49",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 142,
@@ -670,7 +731,11 @@
       "occurrences": 42,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "851d6ed53bf9f84e",
-      "observedFingerprint": "851d6ed53bf9f84e"
+      "observedFingerprint": "851d6ed53bf9f84e",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 143,
@@ -680,7 +745,11 @@
       "occurrences": 33,
       "recordedDirectObservationTargets": 7,
       "expectedFingerprint": "6f1da667a347b6f8",
-      "observedFingerprint": "6f1da667a347b6f8"
+      "observedFingerprint": "6f1da667a347b6f8",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 144,
@@ -690,7 +759,11 @@
       "occurrences": 26,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "ed3ae856b5572374",
-      "observedFingerprint": "ed3ae856b5572374"
+      "observedFingerprint": "ed3ae856b5572374",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 145,
@@ -700,7 +773,11 @@
       "occurrences": 24,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "81d144a5f54375fa",
-      "observedFingerprint": "81d144a5f54375fa"
+      "observedFingerprint": "81d144a5f54375fa",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 146,
@@ -710,7 +787,11 @@
       "occurrences": 19,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "35bc8625258ed442",
-      "observedFingerprint": "35bc8625258ed442"
+      "observedFingerprint": "35bc8625258ed442",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 147,
@@ -720,7 +801,11 @@
       "occurrences": 16,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "50cb812fca2d12d8",
-      "observedFingerprint": "50cb812fca2d12d8"
+      "observedFingerprint": "50cb812fca2d12d8",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 148,
@@ -730,7 +815,11 @@
       "occurrences": 16,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "9928c6f3d3593788",
-      "observedFingerprint": "9928c6f3d3593788"
+      "observedFingerprint": "9928c6f3d3593788",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 149,
@@ -740,7 +829,11 @@
       "occurrences": 15,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "1b152d5340e0c775",
-      "observedFingerprint": "1b152d5340e0c775"
+      "observedFingerprint": "1b152d5340e0c775",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 150,
@@ -750,7 +843,11 @@
       "occurrences": 8,
       "recordedDirectObservationTargets": 8,
       "expectedFingerprint": "8a10982129fb3a71",
-      "observedFingerprint": "8a10982129fb3a71"
+      "observedFingerprint": "8a10982129fb3a71",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 151,
@@ -760,7 +857,11 @@
       "occurrences": 8,
       "recordedDirectObservationTargets": 7,
       "expectedFingerprint": "116ea2ad01e754d2",
-      "observedFingerprint": "116ea2ad01e754d2"
+      "observedFingerprint": "116ea2ad01e754d2",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     },
     {
       "batch": 152,
@@ -770,20 +871,24 @@
       "occurrences": 10,
       "recordedDirectObservationTargets": 10,
       "expectedFingerprint": "065a8505a14b6979",
-      "observedFingerprint": "065a8505a14b6979"
+      "observedFingerprint": "065a8505a14b6979",
+      "directExactTupleComparison": "pass",
+      "missingTuples": 0,
+      "extraTuples": 0,
+      "duplicateTuples": 0
     }
   ],
   "limitations": [
     "Early locations are checkpoint associations, not independently verified source facts. Do not retroactively change prior observations.",
     "Batch 121 name-match candidates are not counted again.",
-    "Fingerprints are noncryptographic; direct exact tuple comparison is still required before formal closure.",
     "No original source-page consultation claims reverified by this audit.",
     "Two Local Makers venue targets lack recorded directly retrieved page text.",
-    "No geometry or production values added."
+    "No geometry or production values added.",
+    "Noncryptographic fingerprints are supplementary; later exact tuple comparison is independently recorded. Earlier 51 legacy records lack direct location fields; the association manifest preserves that distinction."
   ],
   "next": [
-    "Run exact tuple reconciliation using original artifact, actual evidence and early association manifest; fail on duplicates, omissions, counts or association mismatch.",
-    "Verify independently reusable venue-point sources and permission; promote only validated facts.",
+    "Prioritize actual venue-point validation, especially high-occurrence markets; verify independently reusable sources and permissions.",
+    "Promote only validated coordinate or admission facts; preserve source discrepancies and unknowns.",
     "Recompute actual coordinate/admission coverage and run hosted radius/filter acceptance."
   ]
 }
