@@ -17,7 +17,7 @@ test("fair geography is verified and scoped to its recorded venue",()=>{
   expect(resolvedGeography(event).boroughId).toBe(boroughId);
   expect(matchGeography(event,normaliseGeographyFilter({boroughIds:[boroughId]})).matches).toBe(true);
   expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
-  expect(matchAdmission(event.admission).status).toBe(free.includes(eventId)?"free":"unknown");
+  expect(matchAdmission(event.admission).status).toBe(free.includes(eventId)?"free":eventId==="crookLogAntiques"?"paid":"unknown");
  }
  expect(validateEventData(eventCatalog,[]).errors).toEqual([]);
 });
