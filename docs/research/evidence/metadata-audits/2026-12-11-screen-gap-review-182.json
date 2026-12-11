@@ -1,0 +1,1045 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "baselineCommit": "075ce2b71311789ffc911d1dcb62283d1e582a69",
+  "baselineAuditArtifactId": 16575810065,
+  "scope": "Disposition of all 23 remaining direct-source gaps in FHRS postcode screening. Recomputed original archive and member SHA-256; linked exact rows. No new venue claim or external recertification.",
+  "sourceArtifact": {
+    "runId": 48817373635,
+    "artifactId": 16538477944,
+    "headSha": "4a5985803f87e8027c13d8205250781163d659a7",
+    "zipSha256": "2bc0ebcc7a0eb4609f239ed0be9c7cbdaf6683fdc0878efb3a077dd8e8116ed4",
+    "screenJsonSha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+    "targetedJsonSha256": "44fc4d5315ccf425a2b80fef5992e5b522d609bae8b751e51d32bbcb2ddabbd5",
+    "catalogueInputSha256": "d46859e88dca5420e7859b09db8f3e1442f3ae5cf2d685e3b9d45db03074c926",
+    "verification": "Recomputed ZIP and both member SHA-256 digests from actual downloaded bytes; ZIP matches GitHub digest, targeted digest matches screen input.",
+    "archiveUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+    "verifiedOn": "2026-12-11",
+    "member": "screen.json",
+    "memberPointer": "/existingVerifiedFhrsCatalogueDefaults",
+    "postcodeReleaseId": 477335493,
+    "postcodeArchiveSha256": "f6821b2b5c47177db0a021d39e57a0cf8abff0cbbb45380892dcb5a0a35377d3",
+    "warningThresholdMetres": 5
+  },
+  "reviews": [
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/0",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "alfiesAntiques"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/deferred/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "alfiesAntiques"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/412360"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/0",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "alfiesAntiques",
+        "distanceMetres": 0.069,
+        "status": "near-postcode-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/business/412360"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic near result; replacement or withdrawal is documented in the original ledger. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/1",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "antiqueDollBearToy"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "antiqueDollBearToy"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/api/open-data-files/FHRS520en-GB.xml"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/1",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "antiqueDollBearToy",
+        "distanceMetres": 61.127,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS520en-GB.xml"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/2",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "blueMarket"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "blueMarket"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/1857596"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/2",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "blueMarket",
+        "distanceMetres": 26.427,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/business/1857596"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/3",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "calthorpeFleaMarket"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "calthorpeFleaMarket"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/api/open-data-files/FHRS506en-GB.xml"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/3",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "calthorpeFleaMarket",
+        "distanceMetres": 128.173,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS506en-GB.xml"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/4",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "frockMeKensington"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "frockMeKensington"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/api/open-data-files/FHRS520en-GB.xml"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/4",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "frockMeKensington",
+        "distanceMetres": 61.127,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS520en-GB.xml"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/5",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "hampsteadCommunityMarket"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "hampsteadCommunityMarket"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/964217"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/5",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "hampsteadCommunityMarket",
+        "distanceMetres": 12.145,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/business/964217"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/6",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "hampsteadSaturdayIndoorMarket"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "hampsteadSaturdayIndoorMarket"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/964217"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/6",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "hampsteadSaturdayIndoorMarket",
+        "distanceMetres": 12.145,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/business/964217"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/7",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "huggletsBearFest"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "huggletsBearFest"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/api/open-data-files/FHRS520en-GB.xml"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/7",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "huggletsBearFest",
+        "distanceMetres": 61.127,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS520en-GB.xml"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/8",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "kensingtonAntiques"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "kensingtonAntiques"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/api/open-data-files/FHRS520en-GB.xml"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/8",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "kensingtonAntiques",
+        "distanceMetres": 61.127,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS520en-GB.xml"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/9",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "loanhoodBarkingClothesSwap"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "loanhoodBarkingClothesSwap"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/1700568"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/9",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "loanhoodBarkingClothesSwap",
+        "distanceMetres": 10.112,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/business/1700568"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/10",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "londonAnimeGamingCon"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/records/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "londonAnimeGamingCon"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/api/open-data-files/FHRS513en-GB.xml"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/10",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "londonAnimeGamingCon",
+        "distanceMetres": 2.434,
+        "status": "near-postcode-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS513en-GB.xml"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic near result; replacement or withdrawal is documented in the original ledger. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/11",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "londonCoinFair"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/records/1",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "londonCoinFair"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/api/open-data-files/FHRS513en-GB.xml"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/11",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "londonCoinFair",
+        "distanceMetres": 2.434,
+        "status": "near-postcode-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS513en-GB.xml"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic near result; replacement or withdrawal is documented in the original ledger. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/12",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "nagsHeadIndoorMarket"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "nagsHeadIndoorMarket"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/1439877"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/12",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "nagsHeadIndoorMarket",
+        "distanceMetres": 5.816,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/business/1439877"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/13",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "netilMarket"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "netilMarket"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/1691749"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/13",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "netilMarket",
+        "distanceMetres": 27.125,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/business/1691749"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/14",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "ryeLaneIndoorMarket"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "ryeLaneIndoorMarket"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/1796394"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/14",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "ryeLaneIndoorMarket",
+        "distanceMetres": 38.284,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/business/1796394"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/15",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "saladDaysSampleSale"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "saladDaysSampleSale"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/1813228"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/15",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "saladDaysSampleSale",
+        "distanceMetres": 90.976,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/business/1813228"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/16",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "southHarrowIndoorMarket"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "southHarrowIndoorMarket"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/1958181"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/16",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "southHarrowIndoorMarket",
+        "distanceMetres": 11.369,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/business/1958181"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/17",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "veganFestivalKingston"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "veganFestivalKingston"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/1532154"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/17",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "veganFestivalKingston",
+        "distanceMetres": 26.617,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/business/1532154"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/18",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "veganFestivalWalthamstow"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "veganFestivalWalthamstow"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/api/open-data-files/FHRS531en-GB.xml"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/18",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "veganFestivalWalthamstow",
+        "distanceMetres": 159.526,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS531en-GB.xml"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/19",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "vipRecordWembley"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/deferred/1",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "vipRecordWembley"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/1095527"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/19",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "vipRecordWembley",
+        "distanceMetres": 0.039,
+        "status": "near-postcode-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/business/1095527"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic near result; replacement or withdrawal is documented in the original ledger. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/20",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "walthamstowFlea"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "walthamstowFlea"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/api/open-data-files/FHRS531en-GB.xml"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/20",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "walthamstowFlea",
+        "distanceMetres": 159.526,
+        "status": "not-near-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS531en-GB.xml"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic non-near result only; not independent venue-point verification. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/21",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "welcomeToWhisky"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/deferred/3",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "welcomeToWhisky"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/421390"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/21",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "welcomeToWhisky",
+        "distanceMetres": null,
+        "status": "missing-or-ambiguous-postcode",
+        "sourceUrl": "https://ratings.food.gov.uk/business/421390"
+      },
+      "note": "Exact historical artifact row linked to the original summary. No explicit catalogue postcode; separate targeted result and withdrawal remain recorded in original ledger. No change to live data."
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+        "pointer": "/existingScreen/22",
+        "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+      },
+      "eventIds": [
+        "wimbledonArtFair"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceArtifact",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/sourceAssessments/0",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-11-fhrs-screen-disposition-156.json",
+          "pointer": "/deferred/2",
+          "commit": "075ce2b71311789ffc911d1dcb62283d1e582a69"
+        }
+      ],
+      "recoveredBulkEvidence": {
+        "sourceUrl": "https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/48817373635/artifacts/16538477944",
+        "sha256": "aa494d6dffafb43ddc8fe467d14631f0c4ba6905036492dbbfdf54c90fc8b655",
+        "recordIds": [
+          "wimbledonArtFair"
+        ],
+        "recordUrls": [
+          "https://ratings.food.gov.uk/business/1958403"
+        ],
+        "member": "screen.json",
+        "pointer": "/existingVerifiedFhrsCatalogueDefaults/22",
+        "artifactId": 16538477944
+      },
+      "screenResult": {
+        "eventId": "wimbledonArtFair",
+        "distanceMetres": 0.453,
+        "status": "near-postcode-reference",
+        "sourceUrl": "https://ratings.food.gov.uk/business/1958403"
+      },
+      "note": "Exact historical artifact row linked to the original summary. Diagnostic near result; replacement or withdrawal is documented in the original ledger. No change to live data."
+    }
+  ]
+}

@@ -33,7 +33,9 @@ test("explicit supersession preserves history while using the latest disposition
 test("all current follow-up dispositions can be applied without duplicate or stale reviews",()=>{
  const reviews=readGapReviews(process.cwd()),{gaps}=metadataHistorySummary(readMetadataHistory(process.cwd()));
  const summary=summarizeGapReviews(gaps,reviews);
- expect(summary.reviewed).toBe(50);
+ expect(summary.reviewed).toBe(73);
+ expect(summary.linkedOrDispositioned).toBe(72);
+ expect(summary.unreviewed).toBe(0);
  expect(summary.stale).toEqual([]);
  expect(summary.historicalLookupIncomplete).toBe(reviews.some(r=>r.disposition==="original-bulk-evidence-recovered"&&r.eventIds.includes("hackneyFlea"))?1:2);
 });
