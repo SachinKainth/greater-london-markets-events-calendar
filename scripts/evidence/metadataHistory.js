@@ -259,6 +259,18 @@ export function metadataHistoricalReferenceDispositions(entries,classification=m
       /^\/(?:url|sourceRecord|urls\/\d+)$/.test(ref.pointer)){
     historicalDisposition="historical-deferral-narrative-recorded";narrativePointer="/reason";
    }
+   // A historical unknown admission record may carry its own conflicting
+   // source and reason. Preserve that deferral even when later evidence exists.
+   if(historicalDisposition==="manual-review-required"&&ref.pointer==="/admission/url"&&
+      record.admission?.status==="not-established"&&record.admission.url===ref.url&&nonblank(record.admission.reason)){
+    historicalDisposition="historical-deferral-narrative-recorded";narrativePointer="/admission/reason";
+   }
+   // Reconciliation rows explicitly document a retained or rejected lead.
+   // A rejected/not-selected source is NOT an established consultation.
+   if(historicalDisposition==="manual-review-required"&&entry.section==="reconciliation"&&
+      ref.pointer==="/source"&&record.source===ref.url&&nonblank(record.decision)){
+    historicalDisposition="historical-reconciliation-lead-retained";narrativePointer="/decision";
+   }
    return {...ref,historicalDisposition,recordedBatchDate:entry.recordedBatchDate,
     ...(narrativePointer?{narrativePointer}:{}),...(linkedClaimPointer?{linkedClaimPointer}:{})};
   });
