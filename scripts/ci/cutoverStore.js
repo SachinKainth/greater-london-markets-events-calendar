@@ -3,6 +3,7 @@
 // function, serialize release writers, and reconcile external side effects.
 import {Buffer} from "node:buffer";
 import {createHash} from "node:crypto";
+import {validatePersistedLedger} from "./cutoverLedgerIntegrity.js";
 export const STATE_BRANCH="ops/calendar-2027-cutover-state";
 export const STATE_PATH="cutover-state/2027.json";
 const endpoint="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar/contents/"+STATE_PATH;
@@ -10,10 +11,7 @@ const shaPattern=/^[a-f0-9]{40}$/;
 const maxBytes=128*1024;
 const blobSha=bytes=>createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex");
 function checked(condition,message){if(!condition)throw new Error(message);}
-function validate(ledger){
- checked(ledger?.schemaVersion===1&&ledger.release==="calendar-2027","Wrong release ledger");
- checked(Number.isSafeInteger(ledger.revision)&&ledger.revision>=0&&Array.isArray(ledger.history)&&ledger.history.length===ledger.revision,"Invalid ledger revision");
-}
+const validate=validatePersistedLedger;
 function encode(ledger){
  validate(ledger);
  const bytes=Buffer.from(JSON.stringify(ledger,null,2)+"\n","utf8");
