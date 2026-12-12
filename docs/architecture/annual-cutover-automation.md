@@ -19,3 +19,9 @@ CI runs read-only simulations on real repository config/lock/data; normal data v
 - Manual screen-reader verification remains #31. Record evidence, including the enabled hosted verification, at release; do not mark current disabled production as proof of enabled release.
 
 No live calendar year or postcode configuration changed by this tranche.
+
+## Protected merge readiness — 2026-12-12
+
+Owner enabled auto-merge and configured temporary repository-scoped ADMIN_TOKEN. Read-only audit #658, run 48981186983, artifact 16619568021, ZIP SHA256 9e59f23483e87e832ef31c17984e7d0d05fbc1e85d8ec7093c18a00acb66b352 confirmed repository ruleset 28251953, active default-branch target, deletion/non-fast-forward protections, zero bypass actors; classic protection 404; auto-merge and squash true.
+
+#659 merged as 89b673519c34d3023aa6e3710f1d2203b072c032. One-time mutation run 48982146883, job 150657251844, artifact 16620590764, GitHub-reported ZIP SHA256 24c39bbc227e5603c4da2590917866a27fbe7303f11b4eb82350fecac23bb8c2, status success, changed true, effectiveOnMain true. Required checks build-test-lint and annual-metadata-provenance now enforced, bound to verified GitHub Actions integration 15368, strict up-to-date policy true, existing deletion/non_fast_forward preserved, bypass count zero. Retire one-time write workflow and script; historical source retained in #659. Conditional browser and cutover planner checks are not universally required; cutover-specific orchestration must independently require their exact successful results before merging. No automation identity or email configured yet. ADMIN_TOKEN remains temporary and must be revoked after administrative tasks; never use it for unattended cutover.
