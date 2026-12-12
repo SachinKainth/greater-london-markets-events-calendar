@@ -90,8 +90,7 @@ try{
     if(first){
      await jump.focus();await page.keyboard.press("Enter");
      assert.equal(await page.evaluate(()=>document.activeElement.closest(".day")?.dataset.date),first.date);
-     const entry=page.locator(".event").filter({hasText:first.event.name});
-     assert(await entry.count()>0,"Matching calendar entry is rendered after jump");
+     assert.equal(await page.evaluate(()=>document.activeElement.dataset.occurrenceId),first.id,"Actual matching card is focused immediately after jump");
     }
     assert.equal(new URL(page.url()).hash,"#month5");
     assert.equal(new URL(page.url()).searchParams.get("keep"),"yes");
