@@ -1,0 +1,37 @@
+name: Enforce cutover required status checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/enforce-cutover-required-checks.yml'
+      - 'scripts/ci/enforce-cutover-required-checks.mjs'
+permissions:
+  contents: read
+  checks: read
+concurrency:
+  group: cutover-ruleset-administration
+  cancel-in-progress: false
+jobs:
+  enforce:
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Strengthen exact existing ruleset
+        env:
+          ADMIN_TOKEN: ${{ secrets.ADMIN_TOKEN }}
+          CHECKS_READ_TOKEN: ${{ github.token }}
+        run: node scripts/ci/enforce-cutover-required-checks.mjs "$RUNNER_TEMP/ruleset-readback.json"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: ruleset-readback
+          path: ${{ runner.temp }}/ruleset-readback.json
+          if-no-files-found: error
+          retention-days: 14
