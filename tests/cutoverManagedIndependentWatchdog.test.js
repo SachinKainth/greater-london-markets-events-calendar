@@ -35,5 +35,5 @@ test("pre-window polling does not assert completion",async()=>{
 });
 test("requires independent release expectation and valid separate signal URLs",()=>{
  expect(()=>managedIndependentWatchdog({env:{...env,CUTOVER_WATCHDOG_EXPECTED:""}})).toThrow("expectation");
- expect(()=>managedIndependentWatchdog({env:{...env,CUTOVER_WATCHDOG_HEALTH_URL:heartbeat}})).toThrow("separate");
+ expect(()=>managedIndependentWatchdog({env:{...env,CUTOVER_WATCHDOG_HEALTH_URL:heartbeat},fetchImpl:async()=>{throw Error("Unexpected network");}})).toThrow("separate");
 });
