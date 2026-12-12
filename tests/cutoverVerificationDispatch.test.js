@@ -76,7 +76,7 @@ test("reject incomplete listing or malformed request identity",async()=>{
 
 test.each([false,true])("bounded exact-run visibility retry without duplicate dispatch (permanently missing=%s)",async missing=>{
  let now=start,reads=0,posts=0;
- const fetchImpl=async(url,opts)=>{
+ const fetchImpl=async(url)=>{
   const reply=(data,status=200)=>({status,json:async()=>data});
   if(url.endsWith("/branches/main"))return reply({commit:{sha}});
   if(url.endsWith("/dispatches")){posts++;return reply({workflow_run_id:17,run_url:api+"/actions/runs/17"});}
