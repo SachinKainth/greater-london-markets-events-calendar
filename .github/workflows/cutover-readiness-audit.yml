@@ -1,0 +1,36 @@
+name: Annual cutover readiness audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cutover-readiness-audit.yml'
+      - 'scripts/ci/audit-cutover-readiness.mjs'
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Read repository settings (no writes)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CUTOVER_APP_ID: ${{ vars.CUTOVER_APP_ID }}
+          CUTOVER_APP_KEY_PRESENT: ${{ secrets.CUTOVER_APP_PRIVATE_KEY != '' }}
+          CUTOVER_EMAIL_PRESENT: ${{ secrets.CUTOVER_EMAIL_TO != '' }}
+        run: node scripts/ci/audit-cutover-readiness.mjs "$RUNNER_TEMP/cutover-readiness.json"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: cutover-readiness
+          path: ${{ runner.temp }}/cutover-readiness.json
+          if-no-files-found: error
+          retention-days: 14
