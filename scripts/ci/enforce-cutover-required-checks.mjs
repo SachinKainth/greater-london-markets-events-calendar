@@ -7,8 +7,8 @@ const id=28251953, path="/rulesets/"+id;
 const names=["annual-metadata-provenance","build-test-lint"];
 const token=process.env.ADMIN_TOKEN;
 const report={schemaVersion:1,checkedAt:new Date().toISOString(),rulesetId:id,status:"failed",writeAttempted:false};
-async function api(route,method="GET",body){
- const res=await fetch("https://api.github.com/repos/"+repo+route,{method,headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","Content-Type":"application/json"},...(body?{body:JSON.stringify(body)}:{}),redirect:"error",signal:AbortSignal.timeout(15000)});
+async function api(route,method="GET",body,credential=token){
+ const res=await fetch("https://api.github.com/repos/"+repo+route,{method,headers:{Authorization:"Bearer "+credential,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","Content-Type":"application/json"},...(body?{body:JSON.stringify(body)}:{}),redirect:"error",signal:AbortSignal.timeout(15000)});
  if(!res.ok)throw new Error(method+" "+route+" returned HTTP "+res.status);
  return res.json();
 }
@@ -30,7 +30,8 @@ try{
  assert.equal(process.env.GITHUB_REF,"refs/heads/main");
  const d=await api(path);validate(d);
  // Identify the GitHub Actions integration from actual successful checks on reviewed PR #658.
- const runs=await api("/commits/a4d9b5a5052d56ef4df9876ce0d07bf178a64957/check-runs?per_page=100");
+ assert(process.env.CHECKS_READ_TOKEN,"Missing separate checks-read credential");
+ const runs=await api("/commits/a4d9b5a5052d56ef4df9876ce0d07bf178a64957/check-runs?per_page=100","GET",undefined,process.env.CHECKS_READ_TOKEN);
  const required=names.map(context=>{
   const candidates=(runs.check_runs??[]).filter(c=>c.name===context&&c.conclusion==="success"&&c.app?.slug==="github-actions"&&Number.isSafeInteger(c.app.id));
   assert(candidates.length>0,"No successful Actions check found for "+context);
