@@ -19,6 +19,9 @@ def prepare(repo, work, stage=stage_site):
         raise ValueError("Review changed Wrangler configuration before staging")
     config.pop("$schema", None)
     config["assets"]["directory"] = "./site"
+    # This static-only site needs no Worker invocation logs or traces.
+    # Provider infrastructure/security logs are outside this setting.
+    config["observability"] = {"enabled": False}
     config_path = work / "wrangler.json"
     config_path.write_text(json.dumps(config, indent=2) + "\n", encoding="utf-8")
     sha = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=repo, text=True).strip()
