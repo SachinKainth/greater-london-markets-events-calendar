@@ -18,9 +18,11 @@ function encode(ledger){
  checked(bytes.length<=maxBytes,"Ledger too large");
  return bytes;
 }
-export function createCutoverStore({token,fetchImpl=globalThis.fetch}){
+export function createCutoverStore({token,fetchImpl=globalThis.fetch,drillBranch=null}){
  checked(typeof token==="string"&&token.length>0,"Missing release storage credential");
  checked(typeof fetchImpl==="function","Missing transport");
+ checked(drillBranch===null||(/^ops\/cutover-storage-drill-[1-9][0-9]*-[1-9][0-9]*$/).test(drillBranch),"Invalid isolated drill branch");
+ const branch=drillBranch??STATE_BRANCH;
  async function request(method,url,body){
   let response;
   try{
@@ -33,7 +35,7 @@ export function createCutoverStore({token,fetchImpl=globalThis.fetch}){
   try{return await response.json();}catch{throw new Error("Ledger "+method+" invalid response");}
  }
  async function read(){
-  const result=await request("GET",endpoint+"?ref="+encodeURIComponent(STATE_BRANCH));
+  const result=await request("GET",endpoint+"?ref="+encodeURIComponent(branch));
   checked(result?.type==="file"&&result.path===STATE_PATH&&result.encoding==="base64"&&typeof result.content==="string"&&shaPattern.test(result.sha??""),"Invalid ledger file response");
   const bytes=Buffer.from(result.content,"base64");
   checked(bytes.length<=maxBytes&&bytes.length===result.size&&blobSha(bytes)===result.sha,"Ledger content integrity mismatch");
@@ -53,7 +55,7 @@ export function createCutoverStore({token,fetchImpl=globalThis.fetch}){
   // Never retry a PUT blindly. A lost response may mean the write succeeded.
   let writeError=null;
   try{
-   await request("PUT",endpoint,{message:"Record 2027 cutover revision "+next.revision,branch:STATE_BRANCH,sha:before.blobSha,content:bytes.toString("base64")});
+   await request("PUT",endpoint,{message:"Record 2027 cutover revision "+next.revision,branch,sha:before.blobSha,content:bytes.toString("base64")});
   }catch(error){writeError=error;}
   const after=await read();
   if(after.blobSha===wanted&&after.ledger.revision===next.revision)
