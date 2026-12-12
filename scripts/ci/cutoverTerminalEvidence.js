@@ -10,6 +10,8 @@ const need=(ok,msg)=>{if(!ok)throw Error(msg);};
 const sha=v=>typeof v==="string"&&/^[a-f0-9]{40}$/.test(v);
 const id=v=>Number.isSafeInteger(v)&&v>0;
 const states=["verified","unconfirmed"];
+const diagnosticStates=["checks-passed-in-failed-run","checks-incomplete"];
+const artifactValid=(a,commit)=>["production","privacy"].includes(a?.kind)&&id(a.runId)&&id(a.runAttempt)&&id(a.artifactId)&&a.workflowSha===commit&&/^sha256:[a-f0-9]{64}$/.test(a.digest??"");
 export function terminalEvidenceLines(ledger,records){
  validatePersistedLedger(ledger);
  need(isTerminal(ledger)&&Array.isArray(records),"Missing terminal evidence context");
@@ -17,13 +19,22 @@ export function terminalEvidenceLines(ledger,records){
  const phases=[["Baseline",ledger.baselineSha,ledger.history.find(e=>e.type==="baseline-verified")],["Activation",ledger.activationSha,ledger.history.find(e=>e.type==="activation-merged")],["Rollback",ledger.rollbackSha,ledger.history.find(e=>e.type==="rollback-merged")]];
  const lines=[];
  for(const [label,commit,entry] of phases){
-  if(!sha(commit)||!entry)continue;
-  const boundary=label==="Baseline"?entry.revision-1:entry.revision;
-  const selected=records.filter(r=>r.commit===commit&&r.revision===boundary&&Date.parse(r.at)<=Date.parse(terminal.at)).sort((a,b)=>Date.parse(b.at)-Date.parse(a.at)||b.digest.localeCompare(a.digest))[0];
+  const failedBaseline=label==="Baseline"&&!entry&&terminal.revision===1&&terminal.state==="premerge-failed";
+  if(!failedBaseline&&(!sha(commit)||!entry))continue;
+  const boundary=failedBaseline?0:label==="Baseline"?entry.revision-1:entry.revision;
+  const candidates=records.filter(r=>(failedBaseline||r.commit===commit)&&r.revision===boundary&&Date.parse(r.at)<=Date.parse(terminal.at));
+  if(failedBaseline&&new Set(candidates.map(r=>r.commit)).size>1){lines.push("Baseline diagnostic identity ambiguous; review ledger evidence manually");continue;}
+  const selected=candidates.sort((a,b)=>Date.parse(b.at)-Date.parse(a.at)||b.digest.localeCompare(a.digest))[0];
   if(!selected){lines.push(label+" detailed verification: not recorded");continue;}
+  if(failedBaseline)lines.push("Attempted baseline SHA (not authorized): "+selected.commit);
   lines.push(label+" verification ("+selected.at+"): GitHub Pages "+selected.hosts["github-pages"]+"; Cloudflare "+selected.hosts["cloudflare-production"]+"; privacy "+selected.privacy);
   lines.push(label+" evidence digest: "+selected.digest);
   for(const a of selected.artifacts)lines.push(label+" "+a.kind+" evidence: "+root+"/actions/runs/"+a.runId+" (attempt "+a.runAttempt+", artifact "+a.artifactId+")");
+  if(selected.diagnostics){
+   const d=selected.diagnostics,a=d.artifact;
+   lines.push(label+" failed-run diagnostics (not release proof): GitHub Pages "+d.hosts["github-pages"]+"; Cloudflare "+d.hosts["cloudflare-production"]);
+   lines.push(label+" diagnostic artifact: "+root+"/actions/runs/"+a.runId+" (attempt "+a.runAttempt+", artifact "+a.artifactId+")");
+  }
  }
  return lines;
 }
@@ -51,8 +62,12 @@ export function createTerminalEvidenceReader({token,fetchImpl=globalThis.fetch})
    need(bytes.length<=16384&&bytes.length===file.size&&digest+".json"===f.name&&createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex")===f.sha,"Evidence integrity mismatch");
    const r=JSON.parse(bytes.toString("utf8"));
    need(r.schemaVersion===1&&r.release==="calendar-2027"&&sha(r.commit)&&Number.isSafeInteger(r.revision)&&r.revision>=0&&id(r.attempt)&&typeof r.at==="string"&&Number.isFinite(Date.parse(r.at))&&new Date(r.at).toISOString()===r.at&&states.includes(r.hosts?.["github-pages"])&&states.includes(r.hosts?.["cloudflare-production"])&&states.includes(r.privacy)&&Array.isArray(r.artifacts)&&r.artifacts.length<=2,"Invalid evidence record");
-   need(r.artifacts.every(a=>["production","privacy"].includes(a.kind)&&id(a.runId)&&id(a.runAttempt)&&id(a.artifactId)&&a.workflowSha===r.commit&&/^sha256:[a-f0-9]{64}$/.test(a.digest??"")),"Invalid evidence artifact");
-   records.push({commit:r.commit,revision:r.revision,at:r.at,hosts:r.hosts,privacy:r.privacy,artifacts:r.artifacts,digest:"sha256:"+digest});
+   need(r.artifacts.every(a=>artifactValid(a,r.commit))&&new Set(r.artifacts.map(a=>a.kind)).size===r.artifacts.length,"Invalid evidence artifact");
+   if(r.diagnostics!==undefined){
+    const d=r.diagnostics,a=d?.artifact;
+    need(diagnosticStates.includes(d?.hosts?.["github-pages"])&&diagnosticStates.includes(d?.hosts?.["cloudflare-production"])&&a?.kind==="production"&&artifactValid(a,r.commit)&&!r.artifacts.some(x=>x.kind==="production"||x.runId===a.runId||x.artifactId===a.artifactId)&&Object.values(r.hosts).every(v=>v==="unconfirmed"),"Invalid diagnostic evidence");
+   }
+   records.push({commit:r.commit,revision:r.revision,at:r.at,hosts:r.hosts,privacy:r.privacy,artifacts:r.artifacts,...(r.diagnostics?{diagnostics:r.diagnostics}:{}),digest:"sha256:"+digest});
   }
   return records;
  };
