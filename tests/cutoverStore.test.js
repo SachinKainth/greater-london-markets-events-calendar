@@ -93,3 +93,29 @@ test("default fetch transport can be constructed explicitly without network requ
  try{globalThis.fetch=async()=>{throw new Error("unexpected request");};expect(typeof createCutoverStore({token:"test"}).read).toBe("function");}
  finally{if(previous===undefined)delete globalThis.fetch;else globalThis.fetch=previous;}
 });
+
+test("reject a different coherent transition before writing",async()=>{
+ const {store,calls}=fake(),before=await store.read();
+ await expect(store.advance({expectedBlobSha:before.blobSha,expectedRevision:0,event,transition:l=>nextLedger(l,{...event,type:"premerge-failed"},0)})).rejects.toThrow("preserve the exact prior history");
+ expect(calls.every(c=>c.method==="GET")).toBe(true);
+});
+test("competing writers cannot overwrite a different successful transition",async()=>{
+ const {store,calls}=fake(),before=await store.read();
+ const first={expectedBlobSha:before.blobSha,expectedRevision:0,event,transition};
+ const second={...first,event:{...event,type:"premerge-failed"}};
+ const results=await Promise.allSettled([store.advance(first),store.advance(second)]);
+ expect(results.filter(x=>x.status==="fulfilled")).toHaveLength(1);
+ expect(results.filter(x=>x.status==="rejected")).toHaveLength(1);
+ const after=await store.read();
+ expect(after.ledger.revision).toBe(1);
+ expect(["blocked","premerge-failed"]).toContain(after.ledger.state);
+ expect(calls.filter(c=>c.method==="PUT").length).toBeLessThanOrEqual(2);
+});
+
+test("reject in-place mutation of existing coherent history",async()=>{
+ const {store,calls}=fake(),before=await store.read();
+ const first=await store.advance({expectedBlobSha:before.blobSha,expectedRevision:0,event,transition});
+ const notify={...event,type:"notification-failed"};
+ await expect(store.advance({expectedBlobSha:first.blobSha,expectedRevision:1,event:notify,transition:l=>{l.history[0].runId="456";l.lastRun="456";return nextLedger(l,notify,1);}})).rejects.toThrow("preserve the exact prior history");
+ expect(calls.filter(c=>c.method==="PUT")).toHaveLength(1);
+});

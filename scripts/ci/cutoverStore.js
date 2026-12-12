@@ -3,6 +3,8 @@
 // function, serialize release writers, and reconcile external side effects.
 import {Buffer} from "node:buffer";
 import {createHash} from "node:crypto";
+import {isDeepStrictEqual} from "node:util";
+import {nextLedger} from "./cutoverLedger.js";
 import {validatePersistedLedger} from "./cutoverLedgerIntegrity.js";
 export const STATE_BRANCH="ops/calendar-2027-cutover-state";
 export const STATE_PATH="cutover-state/2027.json";
@@ -48,9 +50,13 @@ export function createCutoverStore({token,fetchImpl=globalThis.fetch,drillBranch
   checked(shaPattern.test(expectedBlobSha??"")&&Number.isSafeInteger(expectedRevision)&&typeof transition==="function","Missing expected ledger identity");
   const before=await read();
   checked(before.blobSha===expectedBlobSha&&before.ledger.revision===expectedRevision,"Stale ledger identity");
+  const canonical=JSON.parse(JSON.stringify(nextLedger(before.ledger,event,expectedRevision)));
   const next=transition(before.ledger,event,expectedRevision);
   const bytes=encode(next);
   checked(next.revision===expectedRevision+1,"Transition must advance exactly one revision");
+  // Replay alone cannot prevent a caller from supplying a different coherent
+  // history. Require the exact canonical extension of the prior state.
+  checked(isDeepStrictEqual(next,canonical),"Transition must preserve the exact prior history");
   const wanted=blobSha(bytes);
   // Never retry a PUT blindly. A lost response may mean the write succeeded.
   let writeError=null;
