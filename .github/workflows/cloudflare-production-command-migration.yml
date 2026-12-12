@@ -1,0 +1,108 @@
+name: Migrate Cloudflare production command to staged assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cloudflare-production-command-migration.yml'
+permissions:
+  contents: read
+concurrency:
+  group: cloudflare-build-configuration-mutation
+  cancel-in-progress: false
+jobs:
+  migrate:
+    if: github.ref == 'refs/heads/main' && github.repository == 'SachinKainth/greater-london-markets-events-calendar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Guarded production-only update
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os, re, urllib.request, urllib.error
+          from pathlib import Path
+          account = "1e56a052f57d3fa14654726d1c9684ee"
+          worker = "greater-london-markets-events-calendar"
+          old = "npx wrangler deploy"
+          new = "python3 scripts/metadata/stage_cloudflare_site.py deploy"
+          token = os.environ.get("CLOUDFLARE_API_TOKEN", "")
+          report = {"schemaVersion": 1, "checkedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                    "worker": worker, "scope": "production deploy command only; no preview settings patched; no build explicitly triggered",
+                    "status": "failed", "patchAttempted": False, "rollbackCommand": old}
+          class AuditError(Exception):
+              pass
+          def require(condition, message):
+              if not condition:
+                  raise AuditError(message)
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+          opener = urllib.request.build_opener(NoRedirect())
+          def request(path, label, method="GET", payload=None):
+              req = urllib.request.Request("https://api.cloudflare.com/client/v4/accounts/" + account + path,
+                      headers={"Authorization": "Bearer " + token, "Accept": "application/json", "Content-Type": "application/json"},
+                      data=json.dumps(payload).encode() if payload is not None else None, method=method)
+              try:
+                  with opener.open(req, timeout=25) as res:
+                      data = json.load(res)
+              except urllib.error.HTTPError as exc:
+                  raise AuditError(label + ": HTTP " + str(exc.code)) from None
+              except Exception:
+                  raise AuditError(label + ": request or JSON parsing failed") from None
+              require(isinstance(data, dict) and data.get("success") is True, label + ": API failure")
+              return data.get("result")
+          try:
+              require(bool(token), "API secret missing")
+              scripts = request("/workers/scripts", "list scripts")
+              require(isinstance(scripts, list), "unexpected scripts schema")
+              matches = [s for s in scripts if isinstance(s, dict) and s.get("id") == worker]
+              require(len(matches) == 1, "worker identity not unique")
+              tag = matches[0].get("tag")
+              require(isinstance(tag, str) and re.fullmatch(r"[a-fA-F0-9]{32}", tag), "worker tag invalid")
+              path = "/builds/workers/" + tag
+              before = request(path, "get before")
+              require(isinstance(before, dict) and before.get("script_tag") == tag, "worker configuration mismatch")
+              repo = before.get("git_repository") or {}
+              require(str(repo.get("repo_id")) == "1187438579" and repo.get("branch") == "main", "repository or branch drift")
+              require(before.get("previews_enabled") is True, "previews not enabled")
+              production = before.get("production_settings")
+              preview = before.get("previews_base_config")
+              require(isinstance(production, dict) and isinstance(preview, dict), "missing build configuration")
+              require(production.get("build_command") == "" and production.get("root_directory") in ("", ".", "/", None), "production baseline drift")
+              require(preview.get("build_command") == "" and preview.get("deploy_command") == "python3 scripts/metadata/stage_cloudflare_site.py preview", "verified preview configuration drift")
+              require("proposed_deploy_command" not in preview, "legacy preview migration detected")
+              require(production.get("deploy_command") in (old, new), "unexpected production command; stop")
+              report["beforeProductionCommand"] = production["deploy_command"]
+              if production["deploy_command"] == old:
+                  report["patchAttempted"] = True
+                  request(path, "patch production settings", "PATCH", {"production_settings": {"deploy_command": new}})
+              after = request(path, "get after")
+              require(isinstance(after, dict) and after.get("script_tag") == tag, "readback identity mismatch")
+              report["previewUnchanged"] = after.get("previews_base_config") == preview
+              report["repositoryUnchanged"] = after.get("git_repository") == repo
+              report["previewEnabledUnchanged"] = after.get("previews_enabled") == before.get("previews_enabled")
+              expected = dict(production, deploy_command=new)
+              report["productionMatchesExpected"] = after.get("production_settings") == expected
+              require(all(report[k] for k in ("previewUnchanged", "repositoryUnchanged", "previewEnabledUnchanged", "productionMatchesExpected")), "unexpected configuration drift after update; inspect before further changes")
+              report["afterProductionCommand"] = new
+              report["status"] = "success"
+          except AuditError as exc:
+              report["error"] = str(exc)
+          except Exception:
+              report["error"] = "Unexpected schema or local processing failure"
+          out = Path(os.environ["RUNNER_TEMP"]) / "cloudflare-production-command-migration.json"
+          out.write_text(json.dumps(report, indent=2) + "\n")
+          print(json.dumps(report, indent=2))
+          if report["status"] != "success":
+              raise SystemExit(1)
+          PY
+      - name: Retain sanitized mutation audit
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: cloudflare-production-command-migration
+          path: ${{ runner.temp }}/cloudflare-production-command-migration.json
+          if-no-files-found: error
+          retention-days: 14
