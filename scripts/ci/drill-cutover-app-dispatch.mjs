@@ -15,12 +15,12 @@ try{
  const dispatcher=createVerificationDispatcher({token:env.GH_TOKEN}),reader=createArtifactReader({token:env.GH_TOKEN});
  const intent={kind:"privacy",workflowSha:env.GITHUB_SHA,requestId};
  report.stage="dispatch";report.requestId=requestId;report.actorId=actorId;
+ const notBefore=new Date(Math.floor(Date.now()/1000)*1000).toISOString();
  let ticket;
  try{ticket=await dispatcher.dispatch(intent);}catch{
   // Never repeat a POST after an uncertain acknowledgement. Recover only
   // the exact new request and configured App identity.
   report.stage="dispatch-readback";
-  const notBefore=new Date(Math.floor(Date.now()/1000)*1000-30000).toISOString();
   for(const delay of [0,1000,2000,4000,8000]){
    if(delay)await sleep(delay);
    ticket=await dispatcher.recover({...intent,actorId,notBefore});if(ticket)break;
