@@ -1,5 +1,6 @@
 import {mountCalendarSearch} from "../js/core/calendarSearch.js";
 import {getCalendarData} from "../js/data/index.js";
+import {selectOccurrenceMatches} from "../js/core/filterState.js";
 let controller;
 beforeEach(()=>{
  document.body.innerHTML='<div id="filters"></div><p id="results"></p><p id="coverage"></p><div id="calendar"></div>';
@@ -51,4 +52,37 @@ test("price certainty and source links appear on matched records; names render s
  expect(card.textContent).toContain("<img");
  expect([...card.querySelectorAll("a")].some(a=>a.href==="https://example.com/price")).toBe(true);
  expect(card.dataset.occurrenceId).toBeTruthy();
+});
+
+test("filtered results can jump to their first actual calendar entry and hide the jump on reset",async()=>{
+ mount(await getCalendarData(2026));
+ const jump=document.querySelector(".filter-first-match");
+ expect(jump.hidden).toBe(true);
+ query("Duck Pond Christmas Market");
+ const first=selectOccurrenceMatches(controller.index,controller.getState())[0].occurrence;
+ expect(jump.hidden).toBe(false);
+ jump.click();
+ expect(document.activeElement.dataset.occurrenceId).toBe(first.id);
+ expect(document.activeElement.closest(".day").dataset.date).toBe(first.date);
+ query("no-such-event-abcdef");expect(jump.hidden).toBe(true);
+ controller.clear();expect(jump.hidden).toBe(true);
+ controller.dispose();expect(document.querySelector(".filter-first-match")).toBeNull();
+ controller=undefined;
+});
+test("first-match jump opens a lazy regular market group and immediately focuses its actual card",async()=>{
+ mount(await getCalendarData(2027));
+ const normal=controller.index.occurrences.find(o=>o.kind==="normal");
+ window.history.replaceState(null,"","/?q="+encodeURIComponent(normal.event.name)+"&from="+normal.date+"&to="+normal.date);
+ window.dispatchEvent(new PopStateEvent("popstate"));
+ const first=selectOccurrenceMatches(controller.index,controller.getState())[0].occurrence;
+ expect(first.kind).toBe("normal");
+ const jump=document.querySelector(".filter-first-match");expect(jump.hidden).toBe(false);
+ jump.click();
+ const group=document.activeElement.closest(".normal-schedules");
+ expect(group.open).toBe(true);
+ expect(document.activeElement.dataset.occurrenceId).toBe(first.id);
+ expect(document.activeElement.closest(".day").dataset.date).toBe(first.date);
+ const before=group.querySelectorAll(".event").length;
+ group.dispatchEvent(new Event("toggle"));
+ expect(group.querySelectorAll(".event")).toHaveLength(before);
 });

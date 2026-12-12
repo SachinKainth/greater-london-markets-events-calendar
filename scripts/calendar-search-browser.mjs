@@ -85,6 +85,13 @@ try{
      assert.equal(await query.evaluate(node=>document.activeElement===node),true);
     }
     await query.fill("art");await expectMatches(reduceFilters(initial,{type:"query",value:"art"}));
+    const jump=page.getByRole("button",{name:"Jump to first matching event",exact:true});
+    const first=selectOccurrenceMatches(index,reduceFilters(initial,{type:"query",value:"art"}))[0]?.occurrence;
+    if(first){
+     await jump.focus();await page.keyboard.press("Enter");
+     assert.equal(await page.evaluate(()=>document.activeElement.closest(".day")?.dataset.date),first.date);
+     assert.equal(await page.evaluate(()=>document.activeElement.dataset.occurrenceId),first.id,"Actual matching card is focused immediately after jump");
+    }
     assert.equal(new URL(page.url()).hash,"#month5");
     assert.equal(new URL(page.url()).searchParams.get("keep"),"yes");
     await page.reload();await query.waitFor();assert.equal(await query.inputValue(),"art");
