@@ -4,6 +4,7 @@
 import {Buffer} from "node:buffer";
 import {createHash} from "node:crypto";
 import {isDeepStrictEqual} from "node:util";
+import {setTimeout as sleep} from "node:timers/promises";
 import {nextLedger} from "./cutoverLedger.js";
 import {validatePersistedLedger} from "./cutoverLedgerIntegrity.js";
 export const STATE_BRANCH="ops/calendar-2027-cutover-state";
@@ -20,7 +21,7 @@ function encode(ledger){
  checked(bytes.length<=maxBytes,"Ledger too large");
  return bytes;
 }
-export function createCutoverStore({token,fetchImpl=globalThis.fetch,drillBranch=null}){
+export function createCutoverStore({token,fetchImpl=globalThis.fetch,drillBranch=null,delay=sleep}){
  checked(typeof token==="string"&&token.length>0,"Missing release storage credential");
  checked(typeof fetchImpl==="function","Missing transport");
  checked(drillBranch===null||(/^ops\/cutover-storage-drill-[1-9][0-9]*-[1-9][0-9]*$/).test(drillBranch),"Invalid isolated drill branch");
@@ -63,7 +64,14 @@ export function createCutoverStore({token,fetchImpl=globalThis.fetch,drillBranch
   try{
    await request("PUT",endpoint,{message:"Record 2027 cutover revision "+next.revision,branch,sha:before.blobSha,content:bytes.toString("base64")});
   }catch(error){writeError=error;}
-  const after=await read();
+  // Contents API readback can temporarily lag a successful write. Retry only
+  // reads of the unchanged prior blob; never repeat PUT or accept another state.
+  let after=await read();
+  for(const ms of [250,500,1000,2000,4000]){
+   if(after.blobSha!==before.blobSha)break;
+   await delay(ms);
+   after=await read();
+  }
   if(after.blobSha===wanted&&after.ledger.revision===next.revision)
    return {...after,reconciled:writeError!==null};
   if(writeError)throw writeError;

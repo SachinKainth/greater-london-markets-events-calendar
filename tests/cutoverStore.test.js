@@ -10,7 +10,8 @@ const file=ledger=>{
  return {type:"file",path:STATE_PATH,encoding:"base64",content:b.toString("base64"),size:b.length,sha:digest(b)};
 };
 function fake(mode="normal",drillBranch=null){
- let stored=file(initial());
+ let stored=file(initial()),prior=null,lag=0;
+ const delays=[];
  const calls=[];
  const fetchImpl=async(url,options)=>{
   calls.push({url,method:options.method,body:options.body?JSON.parse(options.body):null});
@@ -21,16 +22,18 @@ function fake(mode="normal",drillBranch=null){
    if(mode==="invalid-json"){const bytes=Buffer.from("not JSON");return reply(200,{...stored,content:bytes.toString("base64"),size:bytes.length,sha:digest(bytes)});}
    if(mode==="missing-sha")return reply(200,{...stored,sha:undefined});
    if(mode==="corrupt")return reply(200,{...stored,sha:"a".repeat(40)});
+   if(lag>0){lag--;return reply(200,prior);}
    return reply(200,stored);
   }
   const body=JSON.parse(options.body);
   if(mode==="conflict"||body.sha!==stored.sha)return reply(409,{});
   const bytes=Buffer.from(body.content,"base64");
+  if(mode==="lagged-lost-response"){prior=stored;lag=2;}
   if(mode!=="no-write")stored={...stored,sha:digest(bytes),content:body.content,size:bytes.length};
-  if(mode==="lost-response")throw new Error("secret transport detail");
+  if(mode==="lost-response"||mode==="lagged-lost-response")throw new Error("secret transport detail");
   return reply(200,{});
  };
- return {store:createCutoverStore({token:"test",fetchImpl,drillBranch}),calls};
+ return {store:createCutoverStore({token:"test",fetchImpl,drillBranch,delay:async ms=>{delays.push(ms);}}),calls,delays};
 }
 test("advance exact prior blob and read back committed state on dedicated branch",async()=>{
  const {store,calls}=fake(),before=await store.read();
@@ -117,5 +120,20 @@ test("reject in-place mutation of existing coherent history",async()=>{
  const first=await store.advance({expectedBlobSha:before.blobSha,expectedRevision:0,event,transition});
  const notify={...event,type:"notification-failed"};
  await expect(store.advance({expectedBlobSha:first.blobSha,expectedRevision:1,event:notify,transition:l=>{l.history[0].runId="456";l.lastRun="456";return nextLedger(l,notify,1);}})).rejects.toThrow("preserve the exact prior history");
+ expect(calls.filter(c=>c.method==="PUT")).toHaveLength(1);
+});
+
+test("reconcile lost successful write after two stale reads without retrying PUT",async()=>{
+ const {store,calls,delays}=fake("lagged-lost-response"),before=await store.read();
+ const result=await store.advance({expectedBlobSha:before.blobSha,expectedRevision:0,event,transition});
+ expect(result.reconciled).toBe(true);
+ expect(result.ledger.revision).toBe(1);
+ expect(delays).toEqual([250,500]);
+ expect(calls.filter(c=>c.method==="PUT")).toHaveLength(1);
+});
+test("bound stale read retries and preserve original write failure",async()=>{
+ const {store,calls,delays}=fake("conflict"),before=await store.read();
+ await expect(store.advance({expectedBlobSha:before.blobSha,expectedRevision:0,event,transition})).rejects.toThrow("HTTP 409");
+ expect(delays).toEqual([250,500,1000,2000,4000]);
  expect(calls.filter(c=>c.method==="PUT")).toHaveLength(1);
 });
