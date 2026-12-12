@@ -4,6 +4,7 @@ import {writeFile} from "node:fs/promises";
 import {CUTOVER} from "./cutoverPlan.js";
 import {createCutoverStore} from "./cutoverStore.js";
 import {runCutoverBatch} from "./cutoverRunner.js";
+import {createNotificationOutbox} from "./cutoverNotificationOutbox.js";
 import {createTerminalNotifier} from "./cutoverNotification.js";
 import {createCutoverOperations} from "./cutoverOperations.js";
 import {createVerificationJournal} from "./cutoverVerificationJournal.js";
@@ -26,7 +27,7 @@ try{
   const record=createDeploymentEvidenceStore({token});
   const send=createCutoverEmailTransport({endpoint:env.CUTOVER_EMAIL_ENDPOINT,token:env.CUTOVER_EMAIL_TOKEN,recipient:env.CUTOVER_EMAIL_RECIPIENT});
   const readEvidence=createTerminalEvidenceReader({token});
-  const notify=createTerminalNotifier({store,send,readEvidence:async ledger=>terminalEvidenceLines(ledger,await readEvidence())});
+  const notify=createTerminalNotifier({store,send,prepareEmail:createNotificationOutbox({token}),readEvidence:async ledger=>terminalEvidenceLines(ledger,await readEvidence())});
   const makeOps=async({ledger})=>createCutoverOperations({token,verificationContext:{journal,actorId:config.actorId,revision:ledger.revision},recordProduction:async({intent,result})=>{
    const evidence=await record({commit:intent.sha,year:intent.year,enabled:intent.enabled,revision:ledger.revision,attempt:1,at:new Date().toISOString(),result});
    console.log("Deployment evidence:",evidence.digest);
