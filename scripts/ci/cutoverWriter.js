@@ -118,5 +118,50 @@ export function createCutoverWriter({token,fetchImpl=globalThis.fetch,clock=Date
   await assertMain(merged.sha);
   return {prNumber,sha:merged.sha};
  }
- return {open,merge};
+ // Reconciliation intentionally remains available after the activation window.
+ // Only recorded PRs, or the deterministic activation PR during expiry, qualify.
+ function reconcileIntent({mode,baseSha,headSha,prNumber,ledger},expiry=false){
+  need(["activate","rollback"].includes(mode)&&sha(baseSha)&&sha(headSha)&&id(prNumber),"Invalid reconciliation intent");
+  need(ledger?.schemaVersion===1&&ledger.release==="calendar-"+CUTOVER.targetYear,"Missing release ledger");
+  const activate=mode==="activate";
+  need(ledger[activate?"baselineSha":"activationSha"]===baseSha,"Reconciliation base not recorded");
+  if(expiry)need(activate&&ledger.state==="baseline-verified"&&clock()>=Date.parse(CUTOVER.end),"Expiry not authorized");
+  else need(ledger.state===(activate?"activation-pr-open":"rollback-pr-open")&&ledger[activate?"activationPr":"rollbackPr"]===prNumber&&ledger[activate?"activationHead":"rollbackHead"]===headSha,"Reconciliation PR not recorded");
+ }
+ async function inspectIdentity(intent,expiry=false){
+  reconcileIntent(intent,expiry);
+  const {mode,baseSha,headSha,prNumber}=intent;
+  const p=await get("/pulls/"+prNumber);
+  need(p.number===prNumber&&p.draft===false&&p.head?.ref===branchFor(mode)&&p.head.sha===headSha&&p.base?.ref==="main"&&p.head.repo?.full_name===repo&&p.base.repo?.full_name===repo&&typeof p.body==="string"&&p.body.includes(marker(mode)),"Reconciliation PR identity mismatch");
+  const wanted=buildCandidate(mode,await configAt(baseSha));
+  await validateHead(baseSha,headSha,wanted);
+  if(p.merged===true){
+   need(p.state==="closed"&&sha(p.merge_commit_sha),"Uncertain merged PR status");
+   await validateHead(baseSha,p.merge_commit_sha,wanted);
+   return {status:"merged",headSha,sha:p.merge_commit_sha,parentSha:baseSha};
+  }
+  need(p.merged===false&&["open","closed"].includes(p.state),"Uncertain PR status");
+  return {status:p.state,headSha};
+ }
+ async function inspect(intent){return inspectIdentity(intent);}
+ async function closeIdentity(intent,expiry=false){
+  const before=await inspectIdentity(intent,expiry);
+  if(before.status==="closed")return true;
+  need(before.status==="open","PR already merged; reconcile before closure");
+  // No conditional close endpoint: re-read and reject any merge/identity change.
+  await request("PATCH","/pulls/"+intent.prNumber,{state:"closed"});
+  const after=await inspectIdentity(intent,expiry);
+  need(after.status==="closed","PR closure not confirmed");
+  return true;
+ }
+ async function closeUnmerged(intent){return closeIdentity(intent);}
+ async function expireActivation(ledger){
+  need(ledger?.schemaVersion===1&&ledger.release==="calendar-"+CUTOVER.targetYear&&ledger.state==="baseline-verified"&&sha(ledger.baselineSha)&&clock()>=Date.parse(CUTOVER.end),"Expiry not authorized");
+  const prs=await get("/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branchFor("activate"))+"&base=main&per_page=100");
+  need(Array.isArray(prs)&&prs.length<=1,"Ambiguous activation expiry");
+  if(!prs.length)return true; // Branch-only interruption cannot merge itself.
+  const p=prs[0];
+  return closeIdentity({mode:"activate",baseSha:ledger.baselineSha,headSha:p.head?.sha,prNumber:p.number,ledger},true);
+ }
+ return {open,merge,inspect,closeUnmerged,expireActivation};
 }
