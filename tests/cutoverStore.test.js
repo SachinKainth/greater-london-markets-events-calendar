@@ -111,3 +111,11 @@ test("competing writers cannot overwrite a different successful transition",asyn
  expect(["blocked","premerge-failed"]).toContain(after.ledger.state);
  expect(calls.filter(c=>c.method==="PUT").length).toBeLessThanOrEqual(2);
 });
+
+test("reject in-place mutation of existing coherent history",async()=>{
+ const {store,calls}=fake(),before=await store.read();
+ const first=await store.advance({expectedBlobSha:before.blobSha,expectedRevision:0,event,transition});
+ const notify={...event,type:"notification-failed"};
+ await expect(store.advance({expectedBlobSha:first.blobSha,expectedRevision:1,event:notify,transition:l=>{l.history[0].runId="456";l.lastRun="456";return nextLedger(l,notify,1);}})).rejects.toThrow("preserve the exact prior history");
+ expect(calls.filter(c=>c.method==="PUT")).toHaveLength(1);
+});
