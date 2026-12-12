@@ -31,3 +31,28 @@ The state branch holds the replayable ledger, verification request reservations 
 - [ ] Final protected-main review and explicit owner arming decision.
 
 No automatic 2028 publication policy is established by this design.
+
+## Owner setup order — actionable checklist
+
+Do not enter secrets in chat, source files, issues or PR comments. Use the repository Settings → Secrets and variables → Actions UI.
+
+| Setting | Location | Value |
+| --- | --- | --- |
+| CUTOVER_APP_CLIENT_ID | Variable | Dedicated App client ID |
+| CUTOVER_APP_PRIVATE_KEY | Secret | Generated App private key PEM |
+| CUTOVER_APP_ACTOR_ID | Variable | Verified numeric bot user ID, not App ID |
+| CUTOVER_EMAIL_ENDPOINT | Variable | Reviewed HTTPS idempotent gateway |
+| CUTOVER_EMAIL_TOKEN | Secret | Gateway-specific credential |
+| CUTOVER_EMAIL_RECIPIENT | Secret | Owner-selected inbox |
+| CUTOVER_ARMED | Variable | **Leave absent** until explicit final approval |
+
+- [ ] Create and install dedicated App on the production repository only; grant the permissions above, with no bypass.
+- [ ] Configure App variables and private key, then run App preflight and the dedicated App rehearsal once the workflow is merged. Verify the artifacts and actor ID.
+- [ ] Choose an isolated protected merge rehearsal target. Review the procedure in annual-cutover-protected-merge-rehearsal.md; do not weaken production protections.
+- [ ] Choose actual email gateway/provider and independent watchdog host. Configure secrets, verify idempotency and real inbox delivery; test watchdog delivery when the primary transport is unavailable.
+- [ ] Run isolated journal, verification and rollback rehearsals and review every outcome; do not initialize actual state until separately approved.
+- [ ] Run manual state initialization with exact confirmation only after approval. Verify state branch and canonical revision zero.
+- [ ] Repeat live read/verification against final approved main, ensure both hosts and privacy pass, and review all issue #38 acceptance criteria.
+- [ ] Only then set CUTOVER_ARMED to calendar-2027. No arming by CI or during drills.
+
+Terminal notification payloads are reserved on the state branch before sending. Retries reuse the same stored payload and idempotency key. A failed verification artifact is diagnostic only; it is never authoritative proof. Existing 100% per-module thresholds for ledger/controller/store/integrity remain enforced; coverage collection includes all cutover JS modules, and additional gates should be based on measured results.
