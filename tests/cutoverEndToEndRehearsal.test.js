@@ -1,7 +1,7 @@
 import {runCutoverBatch} from "../scripts/ci/cutoverRunner.js";
 import {createTerminalNotifier} from "../scripts/ci/cutoverNotification.js";
 import {assessCutoverWatchdog} from "../scripts/ci/cutoverWatchdog.js";
-import {newLedger,nextLedger} from "../scripts/ci/cutoverLedger.js";
+import {newLedger} from "../scripts/ci/cutoverLedger.js";
 import {CUTOVER} from "../scripts/ci/cutoverPlan.js";
 const base="a".repeat(40),head="b".repeat(40),activeSha="c".repeat(40),rollbackHead="d".repeat(40),rollbackSha="e".repeat(40);
 const old={enabled:false,snapshotSha256:null},active={enabled:true,snapshotSha256:CUTOVER.snapshot};
