@@ -44,15 +44,28 @@ report.checks.classicProtection={http:protection.http,requiredChecks:contexts(p?
  strict:bool(p?.required_status_checks?.strict),enforceAdmins:bool(p?.enforce_admins?.enabled),
  requiredReviews:p?.required_pull_request_reviews?.required_approving_review_count??null,
  forcePushes:bool(p?.allow_force_pushes?.enabled),deletions:bool(p?.allow_deletions?.enabled)};
-report.checks.configuration={appIdConfigured:Boolean(process.env.CUTOVER_APP_ID),appKeyConfigured:process.env.CUTOVER_APP_KEY_PRESENT==="true",emailConfigured:process.env.CUTOVER_EMAIL_PRESENT==="true"};
+report.checks.configuration={appIdConfigured:Boolean(process.env.CUTOVER_APP_CLIENT_ID),appKeyConfigured:process.env.CUTOVER_APP_KEY_PRESENT==="true",emailConfigured:process.env.CUTOVER_EMAIL_PRESENT==="true"};
 check("repository-main-unverified",report.checks.repository.defaultBranch);
 check("auto-merge-disabled",report.checks.repository.autoMerge===true);
 check("squash-merge-disabled",report.checks.repository.squashMerge===true);
 check("main-protection-unverified",report.checks.branch.protected===true);
 check("active-rules-unavailable",active!==null);
 check("repository-ruleset-details-incomplete",report.checks.repositoryRulesets.complete&&report.checks.repositoryRulesets.items.every(x=>x.http===200));
-check("classic-protection-unavailable-or-absent",protection.http===200);
-check("required-checks-unverified",report.checks.activeRules.requiredChecks.length+report.checks.classicProtection.requiredChecks.length>0);
+// This repository uses an active ruleset, not classic branch protection.
+const requiredContexts=["build-test-lint","annual-metadata-provenance"];
+const verifiedRuleset=report.checks.repositoryRulesets.items.some(item=>
+ item.id===28251953&&item.http===200&&item.enforcement==="active"&&item.target==="branch"&&
+ item.include.includes("~DEFAULT_BRANCH")&&item.exclude.length===0&&item.bypassActorCount===0&&
+ item.ruleTypes?.includes("deletion")&&item.ruleTypes?.includes("non_fast_forward")&&
+ item.requiredStatusChecks?.some(rule=>rule.strict===true&&requiredContexts.every(context=>
+ rule.checks.some(c=>c.context===context&&c.integrationId===15368))));
+const verifiedEffective=active?.some(r=>r.type==="required_status_checks"&&
+ r.parameters?.strict_required_status_checks_policy===true&&requiredContexts.every(context=>
+ r.parameters.required_status_checks?.some(c=>c.context===context&&c.integration_id===15368)));
+report.checks.rulesetProtectionVerified=verifiedRuleset&&verifiedEffective===true;
+check("required-ruleset-protection-unverified",report.checks.rulesetProtectionVerified);
+check("classic-protection-status-unexpected",protection.http===404||protection.http===200);
+check("unexpected-required-review-policy",(report.checks.activeRules.pullRequestReviews??[]).every(r=>r.count===0&&r.codeOwners!==true&&r.lastPushApproval!==true));
 check("automation-app-not-configured",report.checks.configuration.appIdConfigured&&report.checks.configuration.appKeyConfigured);
 check("notification-not-configured",report.checks.configuration.emailConfigured);
 // Even a completely green inventory is not authorization: review exact check identities,
