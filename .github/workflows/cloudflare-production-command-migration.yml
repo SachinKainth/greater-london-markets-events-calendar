@@ -15,6 +15,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Require disabled postcode gate for production migration
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          config = Path("config/postcode.config.js").read_text()
+          value = "\n".join(line for line in config.splitlines() if line.strip() and not line.lstrip().startswith("//"))
+          if value != "export const POSTCODE_RELEASE = Object.freeze({enabled:false,snapshotSha256:null});":
+              raise SystemExit("Production staging migration requires disabled postcode gate")
+          PY
       - name: Guarded production-only update
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
