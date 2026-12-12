@@ -21,7 +21,7 @@ PR #633 CI job 150359787659 logged 219/219 suites and 1,212/1,212 tests passed. 
 | 1 | Prompt search across supported year | calendarSearch.test.js, filterControls.test.js, occurrenceIndex.js; local Chromium 2026/2027 desktop/mobile, sampled search updates 9–198 ms; no latency SLA or hosted performance claimed. Local evidence. |
 | 2 | Combined search/filter groups | filterState.js, geographyFilter.test.js, admissionFilter.test.js; common index and AND matching. Local evidence; hosted radius pending. |
 | 3 | Multi-borough OR | geographyFilter.test.js, multiBoroughMetadata.test.js, filterControls.test.js; canonical 33 identifiers. Local evidence. |
-| 4 | UK postcode and radius | Static lookup and distance implemented, actual immutable GB snapshot exercised locally. **Blocked:** public gate off; Northern Ireland explicitly unsupported (GB is narrower than UK); confirm intended supported scope with owner rather than silently certify UK-wide. |
+| 4 | UK postcode and radius | Static lookup and distance implemented, actual immutable GB snapshot exercised locally. **Public gate off.** Owner clarified 2026-12-12 that Greater London event discovery, not UK-wide postcode coverage, is required. The verified GB snapshot exceeds the needed coverage; Northern Ireland is out of scope and is explicitly reported unsupported. Hosted enabled verification remains pending. |
 | 5 | Borough/radius intersection and disclosure | geographyFilter.test.js, local real-snapshot ui.json; hosted gate pending. |
 | 6 | Postcode normalization/errors | postcodeLookup.test.js, staticPostcodeLookup.test.js, postcodeControls.test.js; local real-snapshot invalid, absent, null and unsupported cases pass; hosted pending. |
 | 7 | Missing coordinate handling | geographyFilter.test.js, local search report coverage text; no invented distance. 2026 has no verified coordinates, so no strict radius matches; 2027 partial. Follow-up #628. |
@@ -44,10 +44,10 @@ Final artifact confirms 2,331/2,331 event-linked queued references dispositioned
 
 ## Remaining release sequence
 
-- Run **Hosted static postcode preview verification** in disabled mode on a confirmed non-production staged preview at exact deployed SHA. No hosted run confirmed as of review.
+- Run **Hosted static postcode preview verification** in disabled mode on a confirmed non-production staged preview at exact deployed SHA. Historical review superseded by the successful PR #639 disabled hosted run; see cloudflare-hosted-evidence.md. Recheck after logging mitigation.
 - Confirm Cloudflare preview command and public allowlist, host privacy/logging/retention (including network identifiers). See cloudflare-staged-site.md.
-- After disabled preview and privacy review pass, approve dedicated enabled preview; run hosted workflow against actual immutable snapshot; test final controls and date/navigation/accessibility gaps. Verify GB-only scope explicitly or address Northern Ireland support.
+- After disabled preview and privacy review pass, approve dedicated enabled preview; run hosted workflow against actual immutable snapshot; test final controls and date/navigation/accessibility gaps. Geographical scope resolved by owner on 2026-12-12: existing GB coverage is sufficient for Greater London event discovery.
 - Separate reviewed production activation PR and GitHub Pages / Cloudflare verification, including rollback to disabled gate. No automatic year change.
 - Record live evidence and final criterion decisions in #31 before closing. Missing coordinate and tariff work remains tracked separately.
 
-The live workflow requires manual dispatch; the connected GitHub tools do not expose dispatch. Do not substitute local or mocked tests for hosted verification.
+The manual live workflow requires dispatch; temporary diagnostic PRs have successfully exercised the same script on fresh Cloudflare previews without dispatch. Do not substitute local or mocked tests for hosted verification.
