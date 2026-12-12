@@ -8,7 +8,7 @@ const run = v => typeof v==="string"&&/^[1-9][0-9]*$/.test(v);
 function require(condition,message){if(!condition)throw new Error(message);}
 export function newLedger(){
  return {schemaVersion:1,release:"calendar-"+CUTOVER.targetYear,revision:0,state:"planned",
-  baselineSha:null,activationPr:null,activationSha:null,rollbackPr:null,rollbackSha:null,
+  baselineSha:null,baselineEvidence:null,activationPr:null,activationHead:null,activationSha:null,rollbackPr:null,rollbackHead:null,rollbackSha:null,
   lastRun:null,notification:"pending",history:[]};
 }
 export function isTerminal(ledger){return terminal.has(ledger.state);}
@@ -32,10 +32,18 @@ export function nextLedger(ledger,event,expectedRevision){
   switch(event.type){
    case "baseline-verified":
     require(ledger.state==="planned"&&sha(event.sha),"Invalid baseline");
-    next.baselineSha=event.sha;next.state="baseline-verified";break;
+    next.baselineSha=event.sha;
+    if(event.evidence!==undefined){
+     require(Array.isArray(event.evidence)&&event.evidence.length===2&&["production","privacy"].every(kind=>event.evidence.filter(e=>e.kind===kind).length===1),"Invalid baseline evidence");
+     next.baselineEvidence=event.evidence.map(e=>{
+      require(pr(e.runId)&&pr(e.runAttempt)&&pr(e.artifactId)&&e.workflowSha===event.sha&&/^sha256:[a-f0-9]{64}$/.test(e.digest??""),"Invalid baseline artifact identity");
+      return {kind:e.kind,runId:e.runId,runAttempt:e.runAttempt,artifactId:e.artifactId,workflowSha:e.workflowSha,digest:e.digest};
+     });
+    }
+    next.state="baseline-verified";break;
    case "activation-pr-opened":
     require(ledger.state==="baseline-verified"&&pr(event.pr),"Invalid activation PR");
-    next.activationPr=event.pr;next.state="activation-pr-open";break;
+    next.activationPr=event.pr;if(event.headSha!==undefined){require(sha(event.headSha)&&event.headSha!==ledger.baselineSha,"Invalid activation head");next.activationHead=event.headSha;}next.state="activation-pr-open";break;
    case "activation-merged":
     require(ledger.state==="activation-pr-open"&&event.pr===ledger.activationPr&&sha(event.sha)&&event.sha!==ledger.baselineSha,"Invalid activation merge identity");
     next.activationSha=event.sha;next.state="activation-merged";break;
@@ -47,7 +55,7 @@ export function nextLedger(ledger,event,expectedRevision){
     next.state="premerge-failed";break;
    case "rollback-pr-opened":
     require(ledger.state==="activation-merged"&&pr(event.pr)&&event.pr!==ledger.activationPr,"Invalid rollback PR");
-    next.rollbackPr=event.pr;next.state="rollback-pr-open";break;
+    next.rollbackPr=event.pr;if(event.headSha!==undefined){require(sha(event.headSha)&&event.headSha!==ledger.activationSha,"Invalid rollback head");next.rollbackHead=event.headSha;}next.state="rollback-pr-open";break;
    case "rollback-merged":
     require(ledger.state==="rollback-pr-open"&&event.pr===ledger.rollbackPr&&sha(event.sha)&&event.sha!==ledger.activationSha&&event.sha!==ledger.baselineSha,"Invalid rollback merge identity");
     next.rollbackSha=event.sha;next.state="rollback-merged";break;

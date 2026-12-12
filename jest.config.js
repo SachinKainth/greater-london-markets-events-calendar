@@ -3,7 +3,10 @@ export default {
   collectCoverage: true,
   collectCoverageFrom: [
     "js/core/**/*.js",
-    "!js/core/**/*.test.js"
+    "!js/core/**/*.test.js",
+    "scripts/ci/cutoverLedger.js",
+    "scripts/ci/cutoverStore.js",
+    "scripts/ci/cutoverController.js"
   ],
   coverageDirectory: "coverage",
   coverageReporters: ["text", "lcov", "json-summary"]
