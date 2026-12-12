@@ -111,6 +111,39 @@ jobs:
               except AuditError as exc:
                   report["runtimeSettingsRead"] = False
                   report["runtimeSettingsError"] = str(exc)
+              # Preview configuration is independent of production. Pin the known
+              # deployed diagnostic branch and verify its deployment identity.
+              try:
+                  slug = "diagnostic-31-privacy-st"
+                  deployment_id = "88ef5d6a-d2d6-4afe-9093-4f9aee8c0c46"
+                  base = "/workers/workers/" + worker + "/previews"
+                  rows = get(base + "?slug=" + slug + "&per_page=100", "list matching previews")
+                  matches = [p for p in rows if isinstance(p, dict) and p.get("slug") == slug] if isinstance(rows, list) else []
+                  if len(matches) != 1:
+                      raise AuditError("expected one exact diagnostic preview")
+                  preview_id = matches[0].get("id")
+                  if not isinstance(preview_id, str) or not re.fullmatch(r"[a-f0-9]{32}", preview_id):
+                      raise AuditError("invalid preview ID")
+                  preview = get(base + "/" + preview_id, "get preview settings")
+                  if not isinstance(preview, dict) or preview.get("id") != preview_id or preview.get("slug") != slug:
+                      raise AuditError("preview identity mismatch")
+                  deployment = get(base + "/" + preview_id + "/deployments/" + deployment_id, "verify exact preview deployment")
+                  if not isinstance(deployment, dict) or deployment.get("id") != deployment_id:
+                      raise AuditError("deployment identity mismatch")
+                  obs = preview.get("observability") or {}
+                  def block(key):
+                      value = obs.get(key) or {}
+                      return {"enabled": value.get("enabled") if isinstance(value.get("enabled"), bool) else None,
+                              "destinations": len(value["destinations"]) if isinstance(value.get("destinations"), list) else None}
+                  report["diagnosticPreview"] = {"slug": slug, "deploymentId": deployment_id,
+                      "observabilityEnabled": obs.get("enabled") if isinstance(obs.get("enabled"), bool) else None,
+                      "logs": block("logs"), "traces": block("traces"),
+                      "logpush": preview.get("logpush") if isinstance(preview.get("logpush"), bool) else None,
+                      "tailConsumerCount": len(preview["tail_consumers"]) if isinstance(preview.get("tail_consumers"), list) else None}
+                  report["previewSettingsRead"] = True
+              except AuditError as exc:
+                  report["previewSettingsRead"] = False
+                  report["previewSettingsError"] = str(exc)
           except AuditError as exc:
               report["error"] = str(exc)
           except Exception:
