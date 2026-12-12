@@ -88,6 +88,29 @@ jobs:
                              "previewsEnabled": config.get("previews_enabled"),
                              "production": settings(config.get("production_settings")),
                              "previewBase": settings(config.get("previews_base_config"))})
+              # Inspect only allowlisted booleans, sampling rates and destination counts.
+              # No log records, binding values, or destination names are retrieved or emitted.
+              try:
+                  runtime = get("/workers/scripts/" + worker + "/script-settings", "get script settings")
+                  obs = runtime.get("observability") if isinstance(runtime, dict) else None
+                  def obs_fields(obj):
+                      if not isinstance(obj, dict):
+                          return None
+                      return {k: obj[k] for k in ("enabled", "invocation_logs", "persist", "head_sampling_rate")
+                              if k in obj and isinstance(obj[k], (bool, int, float))}
+                  if isinstance(obs, dict):
+                      report["runtimeObservability"] = obs_fields(obs)
+                      for key in ("logs", "traces"):
+                          block = obs.get(key)
+                          report["runtimeObservability"][key] = obs_fields(block)
+                          if isinstance(block, dict) and isinstance(block.get("destinations"), list):
+                              report["runtimeObservability"][key]["destinationCount"] = len(block["destinations"])
+                  else:
+                      report["runtimeObservability"] = None
+                  report["runtimeSettingsRead"] = True
+              except AuditError as exc:
+                  report["runtimeSettingsRead"] = False
+                  report["runtimeSettingsError"] = str(exc)
           except AuditError as exc:
               report["error"] = str(exc)
           except Exception:
