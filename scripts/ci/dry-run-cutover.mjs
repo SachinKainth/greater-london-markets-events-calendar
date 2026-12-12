@@ -25,4 +25,7 @@ for(const [time,expected] of [
 }
 console.log(JSON.stringify(report,null,2));
 if(process.argv[2])await writeFile(process.argv[2],JSON.stringify(report,null,2)+"\n");
-assert.notEqual(report.actual.status,"blocked","Actual configuration blocked; review cutover plan");
+// An expired activation window is a valid planning result, not a configuration
+// defect. CI must still permit a narrowly scoped rollback after the deadline.
+// The execution workflow independently refuses activation outside the window.
+assert(report.actual.status!=="blocked"||report.actual.reason==="approved-window-expired","Actual configuration blocked; review cutover plan");

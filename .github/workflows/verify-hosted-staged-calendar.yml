@@ -2,6 +2,11 @@ name: Verify hosted staged calendar
 on:
   workflow_dispatch:
     inputs:
+      strict_production:
+        description: 'Verify both canonical production hosts against this exact main commit'
+        required: false
+        type: boolean
+        default: false
       cloudflare_url:
         description: "Verified production Workers URL; optional override"
         required: false
@@ -36,14 +41,15 @@ permissions:
   contents: read
 jobs:
   verify:
+    if: github.event_name != 'workflow_dispatch' || !inputs.strict_production || (github.ref == 'refs/heads/main' && github.repository == 'SachinKainth/greater-london-markets-events-calendar')
     runs-on: ubuntu-latest
     timeout-minutes: 18
     env:
-      CLOUDFLARE_URL: ${{ github.event_name != 'push' && (inputs.cloudflare_url || vars.CALENDAR_CLOUDFLARE_URL) || '' }}
-      REQUIRE_CLOUDFLARE: ${{ github.event_name == 'push' || inputs.require_cloudflare || false }}
-      EXPECTED_PRODUCTION_SHA: ${{ github.event_name == 'push' && github.sha || '' }}
-      PREVIEW_URL: ${{ inputs.cloudflare_preview_url || '' }}
-      PREVIEW_SHA: ${{ inputs.expected_preview_sha || '' }}
+      CLOUDFLARE_URL: ${{ github.event_name != 'push' && !inputs.strict_production && (inputs.cloudflare_url || vars.CALENDAR_CLOUDFLARE_URL) || '' }}
+      REQUIRE_CLOUDFLARE: ${{ github.event_name == 'push' || inputs.strict_production || inputs.require_cloudflare || false }}
+      EXPECTED_PRODUCTION_SHA: ${{ (github.event_name == 'push' || inputs.strict_production) && github.sha || '' }}
+      PREVIEW_URL: ${{ !inputs.strict_production && inputs.cloudflare_preview_url || '' }}
+      PREVIEW_SHA: ${{ !inputs.strict_production && inputs.expected_preview_sha || '' }}
     steps:
       - uses: actions/checkout@v7
         with:
