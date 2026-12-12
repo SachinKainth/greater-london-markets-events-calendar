@@ -1,0 +1,33 @@
+import {createVerificationDispatcher} from "../scripts/ci/cutoverVerificationDispatch.js";
+const sha="a".repeat(40),repoId=1187438579,api="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar";
+const start=Date.parse("2027-01-01T00:00:00Z");
+function fixture(mode="valid"){
+ let now=start,reads=0,mainReads=0;const calls=[];
+ const fetchImpl=async(url,opts)=>{
+  calls.push({url,method:opts.method,body:opts.body?JSON.parse(opts.body):null});
+  const reply=(data,status=200)=>({status,json:async()=>data});
+  if(url.endsWith("/branches/main")){mainReads++;return reply({commit:{sha:mode==="main-changed"&&mainReads>1?"b".repeat(40):sha}});}
+  if(url.endsWith("/dispatches"))return reply({workflow_run_id:17,run_url:api+"/actions/runs/17"},mode==="old-api"?204:200);
+  reads++;
+  return reply({id:17,repository:{id:repoId},head_repository:{id:repoId},head_sha:mode==="stale"?"b".repeat(40):sha,head_branch:"main",event:"workflow_dispatch",path:".github/workflows/verify-hosted-staged-calendar.yml",created_at:new Date(start).toISOString(),status:mode==="timeout"||reads===1?"in_progress":"completed",conclusion:mode==="failure"?"failure":"success"});
+ };
+ return {calls,d:createVerificationDispatcher({token:"test",fetchImpl,clock:()=>now,delay:async ms=>{now+=ms;}})};
+}
+test("dispatch exact main verification and wait for returned run ID",async()=>{
+ const {d,calls}=fixture();
+ const ticket=await d.dispatch({kind:"production",workflowSha:sha});
+ expect(ticket).toMatchObject({runId:17,workflowSha:sha,notBefore:new Date(start).toISOString()});
+ expect(await d.wait(ticket)).toEqual(ticket);
+ expect(calls.filter(c=>c.method==="POST")).toEqual([{url:api+"/actions/workflows/verify-hosted-staged-calendar.yml/dispatches",method:"POST",body:{ref:"main",inputs:{strict_production:true}}}]);
+});
+test.each([["stale","identity mismatch"],["failure","did not succeed"],["timeout","timed out"],["main-changed","Main changed"]])("fail closed on %s",async(mode,message)=>{
+ const {d,calls}=fixture(mode),t=await d.dispatch({kind:"production",workflowSha:sha});
+ await expect(d.wait(t,{timeoutMs:3000,pollMs:1000})).rejects.toThrow(message);
+ expect(calls.filter(c=>c.method==="POST")).toHaveLength(1);
+});
+test("do not retry uncertain dispatch or use arbitrary preview URL",async()=>{
+ const {d,calls}=fixture("old-api");
+ await expect(d.dispatch({kind:"production",workflowSha:sha})).rejects.toThrow("HTTP 204");
+ await expect(d.dispatch({kind:"preview",workflowSha:sha,preview:{url:"https://example.com/",sha,mode:"enabled"}})).rejects.toThrow();
+ expect(calls.filter(c=>c.method==="POST")).toHaveLength(1);
+});
