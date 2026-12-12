@@ -28,13 +28,16 @@ const server=createServer(async(req,res)=>{
   if(!file.startsWith(resolve(root)+sep))throw Error("path");
   let body=await readFile(file);
   if(route[2]==="config/calendar.config.js")body=Buffer.from(body.toString().replace(/ACTIVE_YEAR = \d{4}/,"ACTIVE_YEAR = "+route[1]));
+  // The baseline local browser suite always uses a disabled gate; fixture cases
+  // independently replace it. Never fetch a real release in this local harness.
+  if(route[2]==="config/postcode.config.js")body=Buffer.from("export const POSTCODE_RELEASE = Object.freeze({enabled:false,snapshotSha256:null});\n");
   res.writeHead(200,{"Content-Type":mime[extname(file)]??"application/octet-stream"});res.end(body);
  }catch{res.writeHead(404);res.end();}
 });
 await new Promise(r=>server.listen(0,"127.0.0.1",r));
 const origin="http://127.0.0.1:"+server.address().port;
 const browser=await chromium.launch();
-const report={schemaVersion:1,node:process.version,scope:"local Chromium; response-only year selection, real annual data, no production deployment or external postcode calls",cases:[],failureCases:[],postcodeCases:[]};
+const report={schemaVersion:1,node:process.version,scope:"local Chromium; response-only year selection and disabled baseline gate, real annual data, isolated enabled fixture, no production deployment or external postcode calls",cases:[],failureCases:[],postcodeCases:[]};
 try{
  for(const year of [2026,2027]){
   const index=buildOccurrenceIndex(await getCalendarData(year));
