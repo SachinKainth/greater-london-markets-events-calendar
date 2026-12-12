@@ -97,6 +97,8 @@ function renderNormalSchedules(events, expanded = false) {
     details.appendChild(renderEvents(events));
   };
   details.addEventListener("toggle", expand);
+  // A direct result jump must materialise cards synchronously before focusing.
+  details.addEventListener("calendar:reveal", () => { details.open=true;expand(); });
   if(expanded){details.open=true;expand();}
   return details;
 }
