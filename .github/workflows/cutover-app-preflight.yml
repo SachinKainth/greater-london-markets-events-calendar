@@ -1,0 +1,37 @@
+name: Annual cutover GitHub App preflight
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preflight:
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - uses: actions/create-github-app-token@v3
+        id: app
+        with:
+          client-id: ${{ vars.CUTOVER_APP_CLIENT_ID }}
+          private-key: ${{ secrets.CUTOVER_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+          permission-actions: write
+          permission-checks: read
+      - name: Verify single-repository token and active main protections
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: node scripts/ci/preflight-cutover-app.mjs "$RUNNER_TEMP/cutover-app-preflight.json"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: cutover-app-preflight
+          path: ${{ runner.temp }}/cutover-app-preflight.json
+          if-no-files-found: warn
+          retention-days: 14
