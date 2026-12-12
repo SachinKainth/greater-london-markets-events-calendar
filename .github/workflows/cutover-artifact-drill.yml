@@ -8,14 +8,15 @@ on:
       - 'scripts/ci/drill-cutover-artifacts.mjs'
       - 'scripts/ci/cutoverArtifactReader.js'
       - 'scripts/ci/cutoverHostedEvidence.js'
+      - 'scripts/ci/cutoverVerificationDispatch.js'
 permissions:
   contents: read
-  actions: read
+  actions: write
 jobs:
   drill:
     if: github.ref == 'refs/heads/main' && github.repository == 'SachinKainth/greater-london-markets-events-calendar'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 32
     steps:
       - uses: actions/checkout@v7
         with:
@@ -23,7 +24,7 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: '24'
-      - name: Validate historical production and privacy artifacts
+      - name: Dispatch and authenticate fresh production and privacy verification
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/ci/drill-cutover-artifacts.mjs "$RUNNER_TEMP/cutover-artifact-drill.json"
