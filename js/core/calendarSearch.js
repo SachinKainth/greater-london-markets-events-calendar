@@ -42,10 +42,8 @@ export function mountCalendarSearch(calendarData,{root,status,coverage,now=()=>n
     if(!entry&&firstMatch.kind==="normal"){
       const group=day.querySelector(".normal-schedules");
       if(group){
-        group.open=true;
-        // The normal schedule builds its cards on the native toggle event.
-        // Focus the group summary immediately; the matching cards then appear.
-        entry=group.querySelector("summary");
+        group.dispatchEvent(new browser.Event("calendar:reveal"));
+        entry=findEntry();
       }
     }
     const target=entry??day;
