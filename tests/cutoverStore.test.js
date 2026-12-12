@@ -9,7 +9,7 @@ const file=ledger=>{
  const b=Buffer.from(JSON.stringify(ledger,null,2)+"\n");
  return {type:"file",path:STATE_PATH,encoding:"base64",content:b.toString("base64"),size:b.length,sha:digest(b)};
 };
-function fake(mode="normal"){
+function fake(mode="normal",drillBranch=null){
  let stored=file(initial());
  const calls=[];
  const fetchImpl=async(url,options)=>{
@@ -17,6 +17,9 @@ function fake(mode="normal"){
   const reply=(status,data)=>({ok:status>=200&&status<300,status,json:async()=>data});
   if(options.method==="GET"){
    if(mode==="missing")return reply(404,{});
+   if(mode==="invalid-response")return {ok:true,status:200,json:async()=>{throw new Error("private detail");}};
+   if(mode==="invalid-json"){const bytes=Buffer.from("not JSON");return reply(200,{...stored,content:bytes.toString("base64"),size:bytes.length,sha:digest(bytes)});}
+   if(mode==="missing-sha")return reply(200,{...stored,sha:undefined});
    if(mode==="corrupt")return reply(200,{...stored,sha:"a".repeat(40)});
    return reply(200,stored);
   }
@@ -27,7 +30,7 @@ function fake(mode="normal"){
   if(mode==="lost-response")throw new Error("secret transport detail");
   return reply(200,{});
  };
- return {store:createCutoverStore({token:"test",fetchImpl}),calls};
+ return {store:createCutoverStore({token:"test",fetchImpl,drillBranch}),calls};
 }
 test("advance exact prior blob and read back committed state on dedicated branch",async()=>{
  const {store,calls}=fake(),before=await store.read();
@@ -65,4 +68,28 @@ test("invalid revision transition cannot write",async()=>{
  const {store,calls}=fake(),before=await store.read();
  await expect(store.advance({expectedBlobSha:before.blobSha,expectedRevision:0,event,transition:l=>l})).rejects.toThrow("exactly one revision");
  expect(calls.every(c=>c.method==="GET")).toBe(true);
+});
+
+test.each([["invalid-response","invalid response"],["invalid-json","Invalid ledger JSON"],["missing-sha","Invalid ledger file response"]])("reject %s before any write",async(mode,message)=>{
+ const {store,calls}=fake(mode);await expect(store.read()).rejects.toThrow(message);
+ expect(calls.every(c=>c.method==="GET")).toBe(true);
+});
+test("reject missing expected identity and invalid store configuration",async()=>{
+ const {store,calls}=fake();
+ await expect(store.advance({expectedRevision:0,event,transition})).rejects.toThrow("Missing expected ledger identity");
+ expect(calls).toHaveLength(0);
+ expect(()=>createCutoverStore({token:"",fetchImpl:async()=>{}})).toThrow("Missing release storage credential");
+ expect(()=>createCutoverStore({token:"test",fetchImpl:null})).toThrow("Missing transport");
+ for(const branch of ["main",STATE_BRANCH,"ops/cutover-storage-drill-0-1","ops/cutover-storage-drill-1-1/other"])expect(()=>createCutoverStore({token:"test",fetchImpl:async()=>{},drillBranch:branch})).toThrow("Invalid isolated drill branch");
+});
+test("isolated drill uses only its dedicated branch",async()=>{
+ const branch="ops/cutover-storage-drill-123-1",{store,calls}=fake("normal",branch),before=await store.read();
+ await store.advance({expectedBlobSha:before.blobSha,expectedRevision:0,event,transition});
+ expect(calls.filter(c=>c.method==="GET").every(c=>c.url.endsWith("?ref="+encodeURIComponent(branch)))).toBe(true);
+ expect(calls.find(c=>c.method==="PUT").body.branch).toBe(branch);
+});
+test("default fetch transport can be constructed explicitly without network requests",()=>{
+ const previous=globalThis.fetch;
+ try{globalThis.fetch=async()=>{throw new Error("unexpected request");};expect(typeof createCutoverStore({token:"test"}).read).toBe("function");}
+ finally{if(previous===undefined)delete globalThis.fetch;else globalThis.fetch=previous;}
 });
