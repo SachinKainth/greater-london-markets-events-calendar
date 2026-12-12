@@ -22,7 +22,8 @@ jobs:
           node-version: '24'
       - name: Read repository settings (no writes)
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.ADMIN_TOKEN }}
+          REQUIRE_ADMIN_TOKEN: "true"
           CUTOVER_APP_ID: ${{ vars.CUTOVER_APP_ID }}
           CUTOVER_APP_KEY_PRESENT: ${{ secrets.CUTOVER_APP_PRIVATE_KEY != '' }}
           CUTOVER_EMAIL_PRESENT: ${{ secrets.CUTOVER_EMAIL_TO != '' }}
