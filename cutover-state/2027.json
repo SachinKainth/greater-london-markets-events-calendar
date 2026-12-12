@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "release": "calendar-2027",
-  "revision": 1,
+  "revision": 2,
   "state": "blocked",
   "baselineSha": null,
   "baselineEvidence": null,
@@ -12,13 +12,20 @@
   "rollbackHead": null,
   "rollbackSha": null,
   "lastRun": "48995156038",
-  "notification": "pending",
+  "notification": "failed",
   "history": [
     {
       "revision": 1,
       "at": "2026-12-12T16:03:39.003Z",
       "runId": "48995156038",
       "type": "blocked",
+      "state": "blocked"
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-12T16:03:40.640Z",
+      "runId": "48995156038",
+      "type": "notification-failed",
       "state": "blocked"
     }
   ]
