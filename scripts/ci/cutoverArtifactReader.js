@@ -38,7 +38,14 @@ export function createArtifactReader({token,fetchImpl=globalThis.fetch}){
   need(spec&&id(runId)&&sha(workflowSha)&&Number.isFinite(date(notBefore))&&now instanceof Date&&Number.isFinite(now.getTime())&&date(notBefore)<=now.getTime(),"Invalid artifact request identity");
   const run=await json("/actions/runs/"+runId);
   need(run.id===runId&&run.repository?.id===repoId&&run.head_repository?.id===repoId&&run.head_sha===workflowSha&&run.head_branch==="main"&&run.path===".github/workflows/"+spec.path&&spec.events.includes(run.event)&&run.status==="completed"&&run.conclusion==="success"&&id(run.run_attempt),"Untrusted or unsuccessful evidence workflow");
-  need(date(run.run_started_at)>=date(notBefore)&&date(run.updated_at)>=date(run.run_started_at)&&date(run.updated_at)<=now.getTime(),"Evidence workflow not fresh");
+  // Compare whole-second timestamps. Preserve the exact run/commit/attempt
+  // checks, and distinguish malformed, stale and future metadata in diagnostics.
+  const earliest=Math.floor(date(notBefore)/1000)*1000;
+  const started=date(run.run_started_at),updated=date(run.updated_at);
+  need(Number.isFinite(started)&&Number.isFinite(updated),"Invalid evidence workflow timestamps");
+  need(started>=earliest,"Evidence workflow not fresh: started before dispatch second");
+  need(updated>=started,"Evidence workflow not fresh: completion precedes start");
+  need(updated<=now.getTime(),"Evidence workflow not fresh: completion is in the future");
   const jobs=await json("/actions/runs/"+runId+"/attempts/"+run.run_attempt+"/jobs?per_page=100");
   need(Array.isArray(jobs.jobs)&&jobs.total_count===jobs.jobs.length,"Incomplete artifact job evidence");
   const matches=jobs.jobs.filter(j=>j.name===spec.job);

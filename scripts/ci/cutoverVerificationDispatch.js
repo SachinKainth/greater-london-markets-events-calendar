@@ -27,7 +27,9 @@ export function createVerificationDispatcher({token,fetchImpl=globalThis.fetch,c
   const inputs=kind==="preview"?(()=>{const t=hostedStaticPreviewTarget(preview?.url,preview?.sha,preview?.mode);return {preview_url:t.url,expected_sha:t.sha,mode:t.mode};})():{strict_production:true};
   await assertMain(workflowSha);
   // API 2026-03-10 returns the exact run ID; never guess via a recent-run search.
-  const notBefore=new Date(clock()).toISOString();
+  // GitHub REST timestamps have whole-second resolution. Round down only
+  // the lower boundary; exact returned run ID and SHA remain mandatory.
+  const notBefore=new Date(Math.floor(clock()/1000)*1000).toISOString();
   const result=await request("/actions/workflows/"+paths[kind]+"/dispatches",{ref:"main",inputs});
   need(isId(result.workflow_run_id)&&result.run_url===api+"/actions/runs/"+result.workflow_run_id,"Dispatch run identity missing");
   return {kind,runId:result.workflow_run_id,workflowSha,notBefore};
@@ -38,7 +40,7 @@ export function createVerificationDispatcher({token,fetchImpl=globalThis.fetch,c
   const deadline=clock()+timeoutMs;
   while(clock()<deadline){
    const run=await request("/actions/runs/"+ticket.runId);
-   need(run.id===ticket.runId&&run.repository?.id===repoId&&run.head_repository?.id===repoId&&run.head_sha===ticket.workflowSha&&run.head_branch==="main"&&run.event==="workflow_dispatch"&&run.path===".github/workflows/"+paths[ticket.kind]&&Date.parse(run.created_at)>=Date.parse(ticket.notBefore)-1000,"Dispatched run identity mismatch");
+   need(run.id===ticket.runId&&run.repository?.id===repoId&&run.head_repository?.id===repoId&&run.head_sha===ticket.workflowSha&&run.head_branch==="main"&&run.event==="workflow_dispatch"&&run.path===".github/workflows/"+paths[ticket.kind]&&Date.parse(run.created_at)>=Date.parse(ticket.notBefore),"Dispatched run identity mismatch");
    if(run.status==="completed"){
     need(run.conclusion==="success","Verification workflow did not succeed");
     await assertMain(ticket.workflowSha);
