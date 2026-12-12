@@ -31,3 +31,9 @@ test("do not retry uncertain dispatch or use arbitrary preview URL",async()=>{
  await expect(d.dispatch({kind:"preview",workflowSha:sha,preview:{url:"https://example.com/",sha,mode:"enabled"}})).rejects.toThrow();
  expect(calls.filter(c=>c.method==="POST")).toHaveLength(1);
 });
+
+test("dispatch boundary uses API whole-second precision",async()=>{
+ const {d}=fixture();
+ const ticket=await d.dispatch({kind:"production",workflowSha:sha});
+ expect(Date.parse(ticket.notBefore)%1000).toBe(0);
+});

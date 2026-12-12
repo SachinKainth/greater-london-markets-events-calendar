@@ -43,3 +43,9 @@ test.each([
 test("reject invalid input before requests",async()=>{
  const {reader,calls}=fixture();await expect(reader.read({...request,workflowSha:"short"})).rejects.toThrow("Invalid artifact request identity");expect(calls).toHaveLength(0);
 });
+
+test("accept exact dispatch run in same whole second, reject genuinely older runs",async()=>{
+ const {reader}=fixture();
+ await expect(reader.read({...request,notBefore:"2027-01-01T00:00:00.076Z"})).resolves.toMatchObject({report:{ok:true}});
+ await expect(reader.read({...request,notBefore:"2027-01-01T00:00:01.000Z"})).rejects.toThrow("started before dispatch second");
+});
