@@ -69,7 +69,7 @@ test("filtered results can jump to their first actual calendar entry and hide th
  controller.dispose();expect(document.querySelector(".filter-first-match")).toBeNull();
  controller=undefined;
 });
-test("first-match jump opens a lazy regular market group and focuses its summary",async()=>{
+test("first-match jump opens a lazy regular market group and immediately focuses its actual card",async()=>{
  mount(await getCalendarData(2027));
  const normal=controller.index.occurrences.find(o=>o.kind==="normal");
  window.history.replaceState(null,"","/?q="+encodeURIComponent(normal.event.name)+"&from="+normal.date+"&to="+normal.date);
@@ -80,7 +80,9 @@ test("first-match jump opens a lazy regular market group and focuses its summary
  jump.click();
  const group=document.activeElement.closest(".normal-schedules");
  expect(group.open).toBe(true);
- expect(document.activeElement.tagName).toBe("SUMMARY");
+ expect(document.activeElement.dataset.occurrenceId).toBe(first.id);
+ expect(document.activeElement.closest(".day").dataset.date).toBe(first.date);
+ const before=group.querySelectorAll(".event").length;
  group.dispatchEvent(new Event("toggle"));
- expect([...group.querySelectorAll(".event")].some(node=>node.dataset.occurrenceId===first.id)).toBe(true);
+ expect(group.querySelectorAll(".event")).toHaveLength(before);
 });
