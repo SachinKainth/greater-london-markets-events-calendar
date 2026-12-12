@@ -9,6 +9,10 @@ export default {
     "scripts/ci/cutoverStore.js",
     "scripts/ci/cutoverController.js"
   ],
+  coverageThreshold: {
+    "./scripts/ci/cutoverLedger.js": {branches: 100, functions: 100, lines: 100, statements: 100},
+    "./scripts/ci/cutoverLedgerIntegrity.js": {branches: 100, functions: 100, lines: 100, statements: 100}
+  },
   coverageDirectory: "coverage",
   coverageReporters: ["text", "lcov", "json-summary"]
 };
