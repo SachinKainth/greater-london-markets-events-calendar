@@ -17,7 +17,7 @@ class CloudflareStageTests(unittest.TestCase):
         self.work = self.root / "work"
         self.work.mkdir()
         self.config = self.repo / "wrangler.jsonc"
-        self.config.write_text(json.dumps({"name": "calendar", "assets": {"directory": "."}, "previews": {}}))
+        self.config.write_text(json.dumps({"name": "calendar", "assets": {"directory": "."}, "previews": {}, "observability": {"enabled": True, "logs": {"invocation_logs": True}}}))
         self.sha = "a" * 40
 
     def fake_stage(self, repo, site):
@@ -32,6 +32,8 @@ class CloudflareStageTests(unittest.TestCase):
             config, report = prepare(self.repo, self.work, self.fake_stage)
         self.assertEqual(json.loads(config.read_text())["assets"]["directory"], "./site")
         self.assertEqual(json.loads(self.config.read_text())["assets"]["directory"], ".")
+        self.assertEqual(json.loads(config.read_text())["observability"], {"enabled": False})
+        self.assertEqual(json.loads(self.config.read_text())["observability"], {"enabled": True, "logs": {"invocation_logs": True}})
         self.assertEqual((self.work / "site/index.html").read_text(), self.sha)
         self.assertIn(self.sha, (self.work / "site/js/build-meta.js").read_text())
         self.assertEqual(report["mode"], "postcode disabled")
