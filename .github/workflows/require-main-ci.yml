@@ -1,0 +1,35 @@
+name: Apply mandatory main CI checks (one-time)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/require-main-ci.yml'
+      - 'scripts/ci/require-main-ci.mjs'
+permissions:
+  contents: read
+concurrency:
+  group: repository-administration
+  cancel-in-progress: false
+jobs:
+  strengthen:
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Apply and independently verify the two required checks
+        env:
+          ADMIN_TOKEN: ${{ secrets.ADMIN_TOKEN }}
+        run: node scripts/ci/require-main-ci.mjs "$RUNNER_TEMP/main-ci-ruleset.json"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: main-ci-ruleset
+          path: ${{ runner.temp }}/main-ci-ruleset.json
+          if-no-files-found: error
+          retention-days: 14
