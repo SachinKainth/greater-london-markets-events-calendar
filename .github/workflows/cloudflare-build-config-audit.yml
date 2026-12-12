@@ -1,6 +1,10 @@
 name: Cloudflare build configuration audit
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ['Verify hosted staged calendar']
+    branches: [main]
+    types: [completed]
   push:
     branches: [main]
     paths:
@@ -9,13 +13,14 @@ permissions:
   contents: read
 jobs:
   inspect:
-    if: github.ref == 'refs/heads/main' && github.repository == 'SachinKainth/greater-london-markets-events-calendar'
+    if: github.ref == 'refs/heads/main' && github.repository == 'SachinKainth/greater-london-markets-events-calendar' && (github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'push' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - name: Read Cloudflare build configuration (GET only)
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          EXPECTED_DEPLOYED_SHA: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || '' }}
         shell: bash
         run: |
           python3 - <<'PY'
@@ -47,6 +52,20 @@ jobs:
                   codes = [e.get("code") for e in data.get("errors", []) if isinstance(e, dict) and isinstance(e.get("code"), int)] if isinstance(data, dict) else []
                   raise AuditError(label + ": API failure; numeric codes " + str(codes))
               return data.get("result")
+          expected_sha = os.environ.get("EXPECTED_DEPLOYED_SHA", "")
+          def verify_production_identity():
+              if not re.fullmatch(r"[a-f0-9]{40}", expected_sha):
+                  raise AuditError("missing exact production commit")
+              # Deliberately separate unauthenticated public request; never pass API token.
+              url = "https://greater-london-markets-events-calendar.sachinkainth.workers.dev/js/build-meta.js?verify=" + expected_sha
+              try:
+                  with opener.open(urllib.request.Request(url, headers={"Cache-Control": "no-cache"}), timeout=15) as res:
+                      body = res.read(8192).decode("utf-8")
+                  match = re.fullmatch(r"\s*(?:globalThis|window)\.CALENDAR_BUILD_INFO\s*=\s*(\{.*\})\s*;?\s*", body, re.S)
+                  if not match or json.loads(match.group(1)).get("sha") != expected_sha:
+                      raise ValueError("identity mismatch")
+              except Exception:
+                  raise AuditError("public production build identity check failed") from None
           # Only known literal commands are safe to emit. Unknown commands may contain credentials.
           known = {"", "npm ci", "npm install", "npm run build", "npx wrangler deploy",
                    "npx wrangler versions upload", "npx wrangler preview", "npx cf previews deploy",
@@ -88,6 +107,9 @@ jobs:
                              "previewsEnabled": config.get("previews_enabled"),
                              "production": settings(config.get("production_settings")),
                              "previewBase": settings(config.get("previews_base_config"))})
+              if expected_sha:
+                  verify_production_identity()
+                  report["expectedProductionSha"] = expected_sha
               # Inspect only allowlisted booleans, sampling rates and destination counts.
               # No log records, binding values, or destination names are retrieved or emitted.
               try:
@@ -107,10 +129,27 @@ jobs:
                               report["runtimeObservability"][key]["destinationCount"] = len(block["destinations"])
                   else:
                       report["runtimeObservability"] = None
+                  report["runtimeLogpush"] = runtime.get("logpush") if isinstance(runtime.get("logpush"), bool) else None
+                  report["runtimeTailConsumerCount"] = len(runtime["tail_consumers"]) if isinstance(runtime.get("tail_consumers"), list) else None
                   report["runtimeSettingsRead"] = True
               except AuditError as exc:
                   report["runtimeSettingsRead"] = False
                   report["runtimeSettingsError"] = str(exc)
+              if expected_sha:
+                  verify_production_identity()
+                  o = report.get("runtimeObservability") or {}
+                  report["productionPrivacyGatePassed"] = (
+                      report.get("runtimeSettingsRead") is True and
+                      report["production"]["deployCommand"] == "python3 scripts/metadata/stage_cloudflare_site.py deploy" and
+                      o.get("enabled") is False and
+                      (o.get("logs") or {}).get("enabled") is not True and
+                      (o.get("traces") or {}).get("enabled") is not True and
+                      (o.get("logs") or {}).get("destinationCount", 0) == 0 and
+                      (o.get("traces") or {}).get("destinationCount", 0) == 0 and
+                      report.get("runtimeLogpush") is not True and
+                      report.get("runtimeTailConsumerCount") in (None, 0))
+                  if not report["productionPrivacyGatePassed"]:
+                      raise AuditError("production privacy gate failed")
               # Preview configuration is independent of production. Pin the known
               # deployed diagnostic branch and verify its deployment identity.
               try:
@@ -145,8 +184,10 @@ jobs:
                   report["previewSettingsRead"] = False
                   report["previewSettingsError"] = str(exc)
           except AuditError as exc:
+              report["status"] = "failed"
               report["error"] = str(exc)
           except Exception:
+              report["status"] = "failed"
               report["error"] = "Unexpected configuration schema or local processing failure"
           out = Path(os.environ["RUNNER_TEMP"]) / "cloudflare-config-audit.json"
           out.write_text(json.dumps(report, indent=2) + "\n")
