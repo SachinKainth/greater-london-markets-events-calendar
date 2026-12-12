@@ -5,6 +5,7 @@ export default {
     "js/core/**/*.js",
     "!js/core/**/*.test.js",
     "scripts/ci/cutoverLedger.js",
+    "scripts/ci/cutoverLedgerIntegrity.js",
     "scripts/ci/cutoverStore.js",
     "scripts/ci/cutoverController.js"
   ],

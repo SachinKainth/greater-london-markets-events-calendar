@@ -71,6 +71,24 @@ export function nextLedger(ledger,event,expectedRevision){
   }
  }
  // Allowlisted fields only. Never persist arbitrary event bodies, tokens or email addresses.
- next.history=[...ledger.history,{revision:next.revision,at:event.at,runId:event.runId,type:event.type,state:next.state}];
+ const entry={revision:next.revision,at:event.at,runId:event.runId,type:event.type,state:next.state};
+ // Retain only identities needed to replay the state, not arbitrary payloads.
+ switch(event.type){
+  case "baseline-verified":
+   entry.sha=next.baselineSha;entry.evidence=next.baselineEvidence;break;
+  case "activation-pr-opened":
+   entry.pr=next.activationPr;entry.headSha=next.activationHead;break;
+  case "activation-merged":
+   entry.pr=next.activationPr;entry.sha=next.activationSha;break;
+  case "activation-verified":
+   entry.sha=next.activationSha;break;
+  case "rollback-pr-opened":
+   entry.pr=next.rollbackPr;entry.headSha=next.rollbackHead;break;
+  case "rollback-merged":
+   entry.pr=next.rollbackPr;entry.sha=next.rollbackSha;break;
+  case "rollback-verified":
+   entry.sha=next.rollbackSha;break;
+ }
+ next.history=[...ledger.history,entry];
  return next;
 }
