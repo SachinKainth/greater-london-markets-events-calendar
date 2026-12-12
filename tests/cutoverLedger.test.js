@@ -115,3 +115,8 @@ test("reject invalid transition identities in each nonterminal state",()=>{
  expect(step(rollback,"rollback-failed").state).toBe("rollback-failed");
  expect(step(restored,"rollback-failed").state).toBe("rollback-failed");
 });
+
+test("reject missing artifact digest rather than accepting incomplete evidence",()=>{
+ const e=evidence();delete e[0].digest;
+ expect(()=>step(newLedger(),"baseline-verified",{sha:a,evidence:e})).toThrow("Invalid baseline artifact identity");
+});
