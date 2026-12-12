@@ -1,6 +1,7 @@
 // Compose the live controller operations, but do not invoke them or arm a release.
 // All repository reads use exact commit references, never executable remote JS.
 import {Buffer} from "node:buffer";
+import {TextDecoder} from "node:util";
 import {CUTOVER} from "./cutoverPlan.js";
 import {createCutoverWriter} from "./cutoverWriter.js";
 import {createCutoverVerification} from "./cutoverVerification.js";
