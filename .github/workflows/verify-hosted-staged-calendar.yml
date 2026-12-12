@@ -23,6 +23,9 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/cloudflare-build-config-audit.yml'
+      - 'config/calendar.config.js'
+      - 'config/postcode.config.js'
+      - 'docs/architecture/postcode-published-lock.json'
       - '.github/workflows/verify-hosted-staged-calendar.yml'
       - 'scripts/metadata/verify-hosted-staged-calendar.mjs'
   pull_request:
@@ -51,7 +54,7 @@ jobs:
       - name: Install isolated browser tooling
         run: |
           echo "CALENDAR_BROWSER_TOOLS=$RUNNER_TEMP/hosted-tools" >> "$GITHUB_ENV"
-          npm install --prefix "$RUNNER_TEMP/hosted-tools" --no-audit --no-fund playwright@1.65.2
+          npm install --prefix "$RUNNER_TEMP/hosted-tools" --no-audit --no-fund playwright@1.65.2 @axe-core/playwright@4.11.1
           "$RUNNER_TEMP/hosted-tools/node_modules/.bin/playwright" install --with-deps chromium
       - name: Read-only hosted verification
         run: |
