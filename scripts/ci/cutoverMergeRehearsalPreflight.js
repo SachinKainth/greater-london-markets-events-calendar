@@ -15,7 +15,7 @@ function verifyBypass(ruleset,attestation){
   need(Array.isArray(ruleset.bypass_actors)&&ruleset.bypass_actors.length===0,"Ruleset bypass evidence unavailable");
   return "live";
  }
- need(attestation.id===ruleset.id&&attestation.updatedAt===ruleset.updated_at,"Owner-verified ruleset revision changed");
+ need(attestation.id===ruleset.id&&Number.isFinite(Date.parse(attestation.updatedAt))&&Date.parse(attestation.updatedAt)===Date.parse(ruleset.updated_at),"Owner-verified ruleset revision changed");
  need(ruleset.bypass_actors===undefined||(Array.isArray(ruleset.bypass_actors)&&ruleset.bypass_actors.length===0),"Ruleset has bypass actors");
  return ruleset.bypass_actors===undefined?"owner-attested-revision":"live";
 }
@@ -32,7 +32,7 @@ export function createMergeRehearsalPreflight({token,rulesetId,ownerAttestation=
   let res;
   try{res=await fetchImpl(api+path,{method:"GET",redirect:"error",signal:AbortSignal.timeout(15000),headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"}});}
   catch{throw new RehearsalPreflightError("Rehearsal API read failed");}
-  need(res.ok,"Rehearsal API HTTP "+res.status);
+  need(res.ok,"Rehearsal API HTTP "+res.status+" at "+path.split("?")[0]);
   need(!res.headers?.get("link")?.includes('rel="next"'),"Rehearsal API evidence incomplete");
   return res.json();
  }
@@ -60,9 +60,11 @@ export function createMergeRehearsalPreflight({token,rulesetId,ownerAttestation=
    get("/rulesets/"+rulesetId),get("/rulesets/28251953")
   ]);
   need(main.name==="main"&&main.protected===true&&main.commit?.sha===expectedMain,"Production main changed or unprotected");
-  need(mainRules.id===28251953&&mainRules.enforcement==="active"&&mainRules.source===REHEARSAL_REPO&&mainRules.conditions?.ref_name?.include?.length===1&&mainRules.conditions.ref_name.include[0]==="~DEFAULT_BRANCH","Production ruleset identity changed");
+  need(mainRules.id===28251953&&mainRules.target==="branch"&&mainRules.enforcement==="active"&&mainRules.source===REHEARSAL_REPO&&mainRules.conditions?.ref_name?.include?.length===1&&mainRules.conditions.ref_name.include[0]==="~DEFAULT_BRANCH"&&mainRules.conditions.ref_name.exclude?.length===0,"Production ruleset identity changed");
   need(ruleset.id===rulesetId,"Unexpected rehearsal ruleset ID");
   const mainBypass=verifyBypass(mainRules,ownerAttestation?.main);
+  try{assertRehearsalRules({branch:{...main,name:REHEARSAL_BASE},rules:mainRules.rules,ruleset:{...mainRules,bypass_actors:[],conditions:{ref_name:{include:["refs/heads/"+REHEARSAL_BASE],exclude:[]}}}});}
+  catch(error){throw new RehearsalPreflightError("Main protection mismatch: "+error.message);}
   const rehearsalBypass=verifyBypass(ruleset,ownerAttestation?.rehearsal);
   // The pure guard requires an explicit empty array. It is supplied only
   // after verifying the matching owner-inspected revision above.
