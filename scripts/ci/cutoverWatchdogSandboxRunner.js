@@ -45,10 +45,12 @@ export async function runSandbox({read,flips,deploy,clock=Date.now,wait=ms=>new 
   throw Error("Timed out: "+description);
  };
  const apply=async(scenario,health)=>{
+  report.stage="pre-deploy-"+scenario;
   const before=await sample();
   attempted=true;
   await deploy(scenario);
   const after=clock();
+  report.stage="verify-"+scenario;
   const pair=await poll(p=>freshPair(p,before,after,health),scenario+" fresh signals");
   results.push({scenario,status:"passed",at:iso(clock()),heartbeat:pair[0].status,health:pair[1].status,heartbeatPing:iso(pair[0].ping),healthPing:iso(pair[1].ping)});
   log(scenario+": passed");
@@ -59,6 +61,7 @@ export async function runSandbox({read,flips,deploy,clock=Date.now,wait=ms=>new 
   for(const scenario of failures){
    const {pair,after}=await apply(scenario,"down");
    if(scenario==="missed"){
+    report.stage="verify-duplicate-failure";
     const repeated=await poll(p=>freshPair(p,pair,after,"down"),"repeated failure signals");
     const count=assertSingleDown(await flips(pair[1].key),after,clock());
     results.push({scenario:"duplicate-failure",status:"passed",at:iso(clock()),...count,healthPing:iso(repeated[1].ping)});
@@ -66,9 +69,11 @@ export async function runSandbox({read,flips,deploy,clock=Date.now,wait=ms=>new 
    }
    await apply("observing","up");
   }
+  report.stage="pre-deploy-delivery-unavailable";
   const before=await sample();
   attempted=true;
   await deploy("delivery-unavailable");
+  report.stage="verify-delivery-unavailable";
   // Allow an in-flight invocation from the previous version to finish.
   await wait(30000);
   const last=await sample();
@@ -77,7 +82,8 @@ export async function runSandbox({read,flips,deploy,clock=Date.now,wait=ms=>new 
   results.push({scenario:"delivery-unavailable",status:"passed",at:iso(clock()),heartbeat:"down",health:"down",injected:true});
   log("delivery-unavailable: passed (injected 503)");
  }catch{
-  report.failure="Scenario failed or evidence unavailable; inspect last reported stage";
+  report.failedStage=report.stage;
+  report.failure="Scenario failed or evidence unavailable at "+report.stage;
  }finally{
   if(attempted){
    try{await apply("observing","up");report.restoration="passed";}
