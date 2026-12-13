@@ -37,6 +37,6 @@ test("runs all scenarios, injected outage and restoration",async()=>{
 });
 test("stops on failure, restores healthy scenario, omits raw exception",async()=>{
  const f=simulation({fail:true});await f.run();
- expect(f.report.failure).toBeDefined();expect(f.report.restoration).toBe("passed");
+ expect(f.report.failure).toContain("pre-deploy-cancelled");expect(f.report.failedStage).toBe("pre-deploy-cancelled");expect(f.report.restoration).toBe("passed");
  expect(f.deployed.at(-1)).toBe("observing");expect(JSON.stringify(f.report)).not.toContain("secret");
 });
