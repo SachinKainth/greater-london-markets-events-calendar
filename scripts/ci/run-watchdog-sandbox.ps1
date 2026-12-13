@@ -4,7 +4,7 @@ $key = Read-Host 'Healthchecks.io project READ-ONLY API key' -AsSecureString
 $ptr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($key)
 try {
     $env:CUTOVER_SANDBOX_READ_KEY = [Runtime.InteropServices.Marshal]::PtrToStringBSTR($ptr)
-    node scripts/ci/cutoverWatchdogSandboxRunner.js
+    node scripts/ci/cutoverWatchdogSandboxCli.js
     $runnerExit = $LASTEXITCODE
 } finally {
     Remove-Item Env:CUTOVER_SANDBOX_READ_KEY -ErrorAction SilentlyContinue
