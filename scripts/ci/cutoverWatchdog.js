@@ -19,6 +19,7 @@ export function assessCutoverWatchdog({now,armed,ledger,runs,heartbeatMs=45*60*1
   return {status:"terminal",state:ledger.state};
  }
  if(independentDeadlines&&now>=Date.parse(WATCHDOG_COMPLETION_DEADLINE))return alert("cutover-completion-overdue","completion:"+ledger.revision);
+ if(independentDeadlines&&now>=end&&["planned","baseline-verified","activation-pr-open"].includes(ledger.state))return alert("activation-window-expired");
  if(!Array.isArray(runs))return alert("workflow-evidence-unavailable");
  const eligible=runs.filter(r=>Number.isSafeInteger(r.id)&&r.id>0&&Number.isFinite(Date.parse(r.created_at))&&Date.parse(r.created_at)>=start&&Date.parse(r.created_at)<=now);
  const latest=eligible.sort((a,b)=>Date.parse(b.created_at)-Date.parse(a.created_at)||b.id-a.id)[0];
