@@ -1,0 +1,22 @@
+name: One-off production watchdog dry run
+on:
+  push:
+    branches: [ops/watchdog-production-dry-run]
+permissions:
+  contents: read
+jobs:
+  dry-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: 5c218ed39e535227c50c405645a864a6b5202d05
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Verify pinned commit
+        run: test "$(git rev-parse HEAD)" = "5c218ed39e535227c50c405645a864a6b5202d05"
+      - name: Dry run only (no deployment or Cloudflare credentials)
+        run: npx --yes wrangler@4.173.1 deploy --dry-run --config scripts/ci/watchdog-production.wrangler.jsonc
