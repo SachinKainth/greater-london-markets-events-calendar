@@ -1,11 +1,13 @@
 name: One-off production watchdog dry run
 on:
-  push:
-    branches: [ops/watchdog-production-dry-run]
+  pull_request:
+    branches: [main]
+    paths: ['.github/workflows/watchdog-one-off-dry-run.yml']
 permissions:
   contents: read
 jobs:
   dry-run:
+    if: github.head_ref == 'ops/watchdog-production-dry-run'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
