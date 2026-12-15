@@ -34,6 +34,8 @@ export default {
   }catch(error){
    // Avoid leaking provider details, URLs, credentials or response bodies.
    const diagnostic=safeFailureMessages.has(error?.message)?": "+error.message:"";
+   // Do not attach an untrusted cause: platform logs may expose its contents.
+   // eslint-disable-next-line preserve-caught-error
    throw Error("Production watchdog tick failed"+diagnostic);
   }
  }
