@@ -54,7 +54,16 @@ test.each([
  ["CUTOVER_WATCHDOG_HEALTH_URL",heartbeat,"Managed checks must be separate"]
 ])("scheduled configuration diagnostics identify %s without leaking its value",async(binding,value,reason)=>{
  const e={...env,CUTOVER_WATCHDOG_DELIVERY_MODE:"approved-transition-only",[binding]:value};
- await expect(worker.scheduled({cron:"*/5 * * * *"},e)).rejects.toThrow("Production watchdog tick failed: "+reason);
+ const originalFetch=globalThis.fetch;
+ const f=fixture();
+ try{
+  globalThis.fetch=f.fetchImpl;
+  await expect(worker.scheduled({cron:"*/5 * * * *"},e)).rejects.toThrow("Production watchdog tick failed: "+reason);
+  expect(f.calls).toHaveLength(0);
+ }finally{
+  if(originalFetch===undefined)delete globalThis.fetch;
+  else globalThis.fetch=originalFetch;
+ }
 });
 test("scheduled handler identifies rejected health and heartbeat signals without logging response bodies",async()=>{
  const old=globalThis.fetch;
