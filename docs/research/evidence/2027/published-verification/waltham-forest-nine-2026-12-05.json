@@ -210,6 +210,19 @@
       "outcome": "retrieved-page-text",
       "locator": "13–30",
       "facts": "Page last updated 25 September 2026; ordinary Sunday 10:00–16:00 on High Street. Links to operator; no Boxing Day 2027 exception stated."
+    },
+    {
+      "id": "published:2026-12-16:860:wood-street-operator-final",
+      "sourceId": "source:https://woodstreetindoormarket.co.uk/visit.html",
+      "url": "https://woodstreetindoormarket.co.uk/visit.html",
+      "publisher": "Wood Street Indoor Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-16",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "21–50",
+      "facts": "Ordinary Tue–Sat 10:00–17:30. Special closure table explicitly lists Thu 24 Dec, Fri 25 Dec, Sat 26 Dec, Thu 31 Dec and Fri 1 Jan. Weekdays identify the 2026/27 festive period; 1 January 2027 closure is confirmed, 25 December 2027 is not. Individual shop hours vary."
     }
   ],
   "checks": [
@@ -841,9 +854,10 @@
         "published:2026-12-05:waltham-forest-nine:wood",
         "published:2026-12-06:policy-sweep:wf-link",
         "published:2026-12-06:policy-sweep:wf-conditions",
-        "published:2026-12-06:market-specific-late:woodstreet"
+        "published:2026-12-06:market-specific-late:woodstreet",
+        "published:2026-12-16:860:wood-street-operator-final"
       ],
-      "rationale": "Weekday-labelled holiday notice establishes Jan 1 2027 closure but Dec 25/26 refer to 2026, not 2027. Later December closures unconfirmed. Current linked licence conditions lack an exact blanket closure rule; applicability to independently operated markets not assumed. Fresh operator text confirms the January closure, not the later Christmas date. Removed only non-operative dates (outside the normal rule's weekdays or bounds): 2027-12-26. Remaining dates are not promoted.",
+      "rationale": "Weekday-labelled holiday notice establishes Jan 1 2027 closure but Dec 25/26 refer to 2026, not 2027. Later December closures unconfirmed. Current linked licence conditions lack an exact blanket closure rule; applicability to independently operated markets not assumed. Fresh operator text confirms the January closure, not the later Christmas date. Removed only non-operative dates (outside the normal rule's weekdays or bounds): 2027-12-26. Remaining dates are not promoted. Operator's directly retrieved dated-by-weekday festive table confirms 1 January 2027, not 25 December 2027. Aggregate exact exclusion remains unestablished.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -876,10 +890,27 @@
             "published:2026-12-06:policy-sweep:wf-conditions"
           ],
           "rationale": "Weekday-labelled holiday notice establishes Jan 1 2027 closure but Dec 25/26 refer to 2026, not 2027. Later December closures unconfirmed. Current linked licence conditions lack an exact blanket closure rule; applicability to independently operated markets not assumed."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:waltham-forest-nine:wood",
+            "published:2026-12-06:policy-sweep:wf-link",
+            "published:2026-12-06:policy-sweep:wf-conditions",
+            "published:2026-12-06:market-specific-late:woodstreet"
+          ],
+          "rationale": "Weekday-labelled holiday notice establishes Jan 1 2027 closure but Dec 25/26 refer to 2026, not 2027. Later December closures unconfirmed. Current linked licence conditions lack an exact blanket closure rule; applicability to independently operated markets not assumed. Fresh operator text confirms the January closure, not the later Christmas date. Removed only non-operative dates (outside the normal rule's weekdays or bounds): 2027-12-26. Remaining dates are not promoted."
         }
       ],
-      "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
+      "reviewedOn": "2026-12-16",
+      "nextReviewTrigger": "Retain confirmed 1 January; seek December 2027 operator timetable or applicable explicit standing policy."
     },
     {
       "productionId": "woodStreetIndoorMarket",
