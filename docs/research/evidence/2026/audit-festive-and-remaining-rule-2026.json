@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "year": 2026,
   "migratedOn": "2026-12-16",
-  "purpose": "Reconcile remaining festive dates, regular identity exception, and FoodSt historical standing rule. Reuse existing observations rather than creating duplicate source records.",
+  "purpose": "Reconcile remaining festive dates, regular identity exception, and FoodSt historical standing rule. Reuse existing observations rather than creating duplicate source records. Also recover the two remaining standing-hours summaries with explicitly unknown source/date.",
   "archive": {
     "path": "docs/event-audit-2026-2027.md",
     "commit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
@@ -87,6 +87,50 @@
         "lineEnd": 75
       },
       "sourceGap": "Exact consulted secondary profile URL not retained; official stable destination is not substituted."
+    },
+    {
+      "id": "observation:2026:carboot-historical-hours",
+      "eventId": "carBoot",
+      "sourceId": null,
+      "consultation": {
+        "value": null,
+        "precision": "unknown",
+        "basis": "historical audit summary, individual consultation date not preserved"
+      },
+      "recordedOutcome": "historical-reported-summary",
+      "facts": {
+        "hours": {
+          "opens": "06:30",
+          "closes": "12:30"
+        }
+      },
+      "evidenceRef": {
+        "lineStart": 55,
+        "lineEnd": 55
+      },
+      "sourceGap": "Schedule summary records hours but does not identify the exact consulted hours source; organiser URL is a lead, not a separate consultation."
+    },
+    {
+      "id": "observation:2026:antiques-historical-hours",
+      "eventId": "antiques",
+      "sourceId": null,
+      "consultation": {
+        "value": null,
+        "precision": "unknown",
+        "basis": "historical audit summary, individual consultation date not preserved"
+      },
+      "recordedOutcome": "historical-reported-summary",
+      "facts": {
+        "hours": {
+          "opens": "09:00",
+          "closes": "15:00"
+        }
+      },
+      "evidenceRef": {
+        "lineStart": 56,
+        "lineEnd": 56
+      },
+      "sourceGap": "Schedule summary records hours but does not establish the exact source of those hours; stable secondary profile is a recurrence reference."
     }
   ],
   "claims": [
@@ -255,6 +299,42 @@
         "observation:2026:foodst-standing-summary"
       ],
       "verificationState": "curated-historical-not-fresh"
+    },
+    {
+      "id": "claim:2026:carboot-historical-hours",
+      "eventId": "carBoot",
+      "scope": {
+        "year": 2026,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "normalizedValue": {
+        "opens": "06:30",
+        "closes": "12:30"
+      },
+      "relation": "supports",
+      "observationIds": [
+        "observation:2026:carboot-historical-hours"
+      ],
+      "verificationState": "curated-historical-not-fresh"
+    },
+    {
+      "id": "claim:2026:antiques-historical-hours",
+      "eventId": "antiques",
+      "scope": {
+        "year": 2026,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "normalizedValue": {
+        "opens": "09:00",
+        "closes": "15:00"
+      },
+      "relation": "supports",
+      "observationIds": [
+        "observation:2026:antiques-historical-hours"
+      ],
+      "verificationState": "curated-historical-not-fresh"
     }
   ],
   "decisions": [
@@ -407,6 +487,56 @@
         "lineEnd": 75
       },
       "nextReview": "Recover original profile evidence if available."
+    },
+    {
+      "id": "decision:2026:carboot-historical-hours",
+      "eventId": "carBoot",
+      "scope": {
+        "year": 2026,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "06:30",
+        "closes": "12:30"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:2026:carboot-historical-hours"
+      ],
+      "rationale": "Original audit's hours summary reconstructed; exact source and consultation date remain unknown.",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh",
+      "evidenceRef": {
+        "lineStart": 55,
+        "lineEnd": 55
+      },
+      "nextReview": "Recover precise historical hours evidence if available."
+    },
+    {
+      "id": "decision:2026:antiques-historical-hours",
+      "eventId": "antiques",
+      "scope": {
+        "year": 2026,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "09:00",
+        "closes": "15:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:2026:antiques-historical-hours"
+      ],
+      "rationale": "Original audit's hours summary reconstructed; exact source and consultation date remain unknown.",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh",
+      "evidenceRef": {
+        "lineStart": 56,
+        "lineEnd": 56
+      },
+      "nextReview": "Recover precise historical hours evidence if available."
     }
   ]
 }

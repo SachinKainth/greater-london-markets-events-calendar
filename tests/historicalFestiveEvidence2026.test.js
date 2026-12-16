@@ -32,3 +32,15 @@ test("eight festive dates, separate weekday hours and no December duplicate",()=
  expect(calendar.monthlyEvents.find(e=>e.eventId==="duckPond").exclude).toEqual(batch.decisions.find(d=>d.eventId==="duckPond").selectedValue);
  expect(calendar.monthlyEvents.find(e=>e.eventId==="foodSt").sunday).toBe(batch.decisions.find(d=>d.eventId==="foodSt"&&d.field==="recurrence").selectedValue.sunday);
 });
+
+test("remaining car boot and antiques hours are retained without claiming an exact historical source",()=>{
+ for(const [eventId,opens,closes] of [["carBoot","06:30","12:30"],["antiques","09:00","15:00"]]){
+  const d=batch.decisions.find(d=>d.eventId===eventId&&d.field==="hours");
+  expect(d.scope).toEqual({year:2026,kind:"normal-series"});
+  expect(d.selectedValue).toEqual({opens,closes});
+  expect(d.nextReview).toBeTruthy();
+  const c=batch.claims.find(c=>c.id===d.claimIds[0]);
+  const o=batch.observations.find(o=>o.id===c.observationIds[0]);
+  expect(o.sourceId).toBeNull();expect(o.consultation.precision).toBe("unknown");
+ }
+});
