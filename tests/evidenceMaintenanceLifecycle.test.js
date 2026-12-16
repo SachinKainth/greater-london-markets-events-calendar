@@ -17,7 +17,9 @@ test("synthetic maintenance reuses event and source identity while retaining pri
  const after=reviewHistoryIndex([...batches,...additions],residual);
  const event=unifiedEventHistory(db,after,eventId),source=unifiedSourceHistory([],after,url);
  expect(JSON.stringify(before)).toBe(snapshot);
- expect(after.observations.slice(0,before.observations.length)).not.toContainEqual(expect.objectContaining({id:"fixture:outage"}));
+ expect(before.observations.some(o=>o.id==="fixture:outage")).toBe(false);
+ expect(after.observations).toHaveLength(before.observations.length+3);
+ expect(after.observations.filter(o=>o.id==="fixture:outage")).toHaveLength(1);
  for(const original of before.observations)expect(after.observations.find(o=>o.id===original.id)).toEqual(original);
  expect(event.laterReviews.filter(r=>r.status==="synthetic-test-only").map(r=>r.scope.year)).toEqual([2027,2028]);
  expect(source.laterObservations.map(o=>o.id)).toEqual(["fixture:midyear","fixture:outage","fixture:nextyear"]);
