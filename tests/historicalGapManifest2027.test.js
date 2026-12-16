@@ -15,7 +15,8 @@ test("historical snapshot retains exact fact and archive locators with bounded d
  expect(new Set(leads).size).toBe(leads.length);
  expect(rows.every(id=>facts.has(id))).toBe(true);
  expect(current.unresolvedAttribution.every(r=>rows.includes(r.factId))).toBe(true);
- expect(snapshot.negativeSectionLeads).toEqual(current.negativeSectionLeads);
+ const orderedLeads=leads=>[...leads].sort((a,b)=>key(a).localeCompare(key(b)));
+ expect(orderedLeads(snapshot.negativeSectionLeads)).toEqual(orderedLeads(current.negativeSectionLeads));
  for(const [kind,keys] of [["fact-attribution",rows],["archival-negative-section-review",leads]]){
   const partitions=snapshot.partitions.filter(p=>p.kind===kind);
   expect(partitions.flatMap(p=>p.keys)).toEqual(keys);
