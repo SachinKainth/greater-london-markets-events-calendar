@@ -730,6 +730,19 @@
       "outcome": "page-inaccessible-via-retrieval-tool",
       "locator": "Direct retrieval, zero readable lines",
       "facts": "No directly readable page body. No rendered venue verification or cancellation evidence obtained."
+    },
+    {
+      "id": "published:2026-12-17:949:faq-index",
+      "sourceId": "source:https://www.localmakers.uk/faq",
+      "url": "https://www.localmakers.uk/faq",
+      "publisher": "Local Makers Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-17",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "indexed-page-extract",
+      "locator": "FAQ search result crawled three days ago, venues and admission questions",
+      "facts": "FAQ lists Abney and Christchurch Hall among venues, omits Corner Corner, and states visitors never pay entrance fees. Omission is not cancellation; no direct venue confirmation."
     }
   ],
   "checks": [
@@ -2389,7 +2402,8 @@
       "published:2026-12-17:949:direct-0",
       "published:2026-12-17:949:direct-1",
       "published:2026-12-17:949:direct-2",
-      "published:2026-12-17:949:direct-3"
+      "published:2026-12-17:949:direct-3",
+      "published:2026-12-17:949:faq-index"
     ],
     "nextReviewTrigger": "Obtain current rendered Corner Corner venue page or written confirmation from hello@localmakers.uk before cutover. Confirm each of the six dates and whether both venues operate on 3 July; reinstate confirmed occurrences without treating distinct venues as duplicates."
   }
