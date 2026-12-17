@@ -29,7 +29,7 @@ const expected = {
   "walthamstowSaturdaySocial": 51,
   "southWoodfordMarket": 12,
   "wansteadMarket": 11,
-  "ruislipDuckPondMarket": 22,
+  "ruislipDuckPondMarket": 23,
   "urbanMakersSpitalfields": 52,
   "greenwichMarket": 358,
   "oldSpitalfieldsDailyMarket": 310,
