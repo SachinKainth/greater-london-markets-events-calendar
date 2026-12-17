@@ -548,6 +548,19 @@
       "outcome": "page-inaccessible-via-retrieval-tool",
       "locator": "Attempted public WordPress post API; search API and AMP variants also inaccessible",
       "facts": "No readable article body via alternate public retrieval routes; status/cause not established. No fresh confirmation of exact holiday dates."
+    },
+    {
+      "id": "published:2026-12-17:48-operator-escalation:capital-contact",
+      "sourceId": "source:https://www.capitalcarboot.com/contact",
+      "url": "https://www.capitalcarboot.com/contact",
+      "publisher": "Capital Carboot Sale Pimlico",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-17",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "4–29, 46–48",
+      "facts": "Operator provides bookings@capitalcarboot.com and generic year-round Sunday wording; no specific 3 January or 26 December 2027 availability. Homepage lines 94–107 separately qualify ordinary trading with holiday periods."
     }
   ],
   "checks": [
@@ -1105,11 +1118,40 @@
         "published:2026-12-17:48:capital-carboot-map",
         "published:2026-12-17:936:capital-home",
         "published:2026-12-17:936:capital-about",
-        "published:2026-12-17:936:capital-booking"
+        "published:2026-12-17:936:capital-booking",
+        "published:2026-12-17:48-operator-escalation:capital-contact"
       ],
-      "rationale": "Year-round ordinary Sunday recurrence directly supported. Retain previously supported Easter Sunday 28 March and August bank holiday Sunday 29 August exceptions; the historic exact two-date review remains supported. Hold 3 January and 26 December conservatively as unresolved festive exceptions because organiser names holiday periods but not exact dates, and the booking page supplies no readable dates. Neither hold is a confirmed closure; full four-date exclusion key remains not-established. The seven other previously suppressed January/December Sundays are ordinary projections, not confirmed editions.",
+      "rationale": "Year-round ordinary Sunday recurrence directly supported. Retain previously supported Easter Sunday 28 March and August bank holiday Sunday 29 August exceptions; the historic exact two-date review remains supported. Hold 3 January and 26 December conservatively as unresolved festive exceptions because organiser names holiday periods but not exact dates, and the booking page supplies no readable dates. Neither hold is a confirmed closure; full four-date exclusion key remains not-established. The seven other previously suppressed January/December Sundays are ordinary projections, not confirmed editions. Operator provides bookings@capitalcarboot.com and generic year-round Sunday wording; no specific 3 January or 26 December 2027 availability. Homepage lines 94–107 separately qualify ordinary trading with holiday periods. No status promotion; direct enquiry is an escalation route, not evidence of contact or a response.",
       "reviewedOn": "2026-12-17",
-      "nextReviewTrigger": "Check organiser availability and dated January and December 2027 programme, prioritising 3 January before cutover; reassess Christmas period closer to date."
+      "nextReviewTrigger": "Ask bookings@capitalcarboot.com whether 3 January is operating and separately seek 26 December 2027 availability. Preserve previously supported Easter/August exceptions. No new holiday confirmation.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-17",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-03",
+              "2027-03-28",
+              "2027-08-29",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-06:standing-holiday:capital-home",
+            "published:2026-12-06:standing-holiday:capital-about",
+            "published:2026-12-06:standing-holiday:bank-holidays",
+            "published:2026-12-05:carboots-lambeth:capitalCarbootSunday",
+            "published:2026-12-06:evening-operator:capital-home",
+            "published:2026-12-06:evening-operator:capital-about",
+            "published:2026-12-16:856:capital-home",
+            "published:2026-12-17:48:capital-carboot-map",
+            "published:2026-12-17:936:capital-home",
+            "published:2026-12-17:936:capital-about",
+            "published:2026-12-17:936:capital-booking"
+          ],
+          "rationale": "Year-round ordinary Sunday recurrence directly supported. Retain previously supported Easter Sunday 28 March and August bank holiday Sunday 29 August exceptions; the historic exact two-date review remains supported. Hold 3 January and 26 December conservatively as unresolved festive exceptions because organiser names holiday periods but not exact dates, and the booking page supplies no readable dates. Neither hold is a confirmed closure; full four-date exclusion key remains not-established. The seven other previously suppressed January/December Sundays are ordinary projections, not confirmed editions."
+        }
+      ]
     },
     {
       "productionId": "capitalCarbootSunday",
