@@ -53,7 +53,7 @@ test("retired exclusion reviews retain original evidence and do not alter the 20
  expect(report.retiredExclusions).toHaveLength(batch.retirements.length+1);
  expect(report.summary.retiredExclusionClaims).toBe(batch.retirements.length+1);
  expect(report.retiredExclusions.every(r=>r.verification.status==="not-established"&&r.verification.observationIds.length>0)).toBe(true);
- expect(inventory.renderedOccurrences.normal).toBe(24368);
+ expect(inventory.renderedOccurrences.normal).toBe(24369);
  const impact=holidayExclusionImpact();
  for(const r of report.retiredExclusions){
   expect(impact.some(i=>i.productionId===r.productionId)).toBe(false);
@@ -114,4 +114,17 @@ test("Tufnell Park Christmas Day exclusion is supported by market's standing pol
  expect(row.value).toEqual({dates:["2027-12-25"]});
  expect(row.status).toBe("supported");
  expect(row.verification.reviewHistory.some(h=>h.status==="not-established")).toBe(true);
+});
+
+test("Ruislip original month hold is retained and its narrower successor is independently unresolved",()=>{
+ const id="ruislipDuckPondMarket";
+ const historical=report.supersededClaims.find(r=>r.productionId===id&&r.field==="exclusions");
+ expect(historical.value).toEqual({months:[1]});
+ expect(historical.verification.status).toBe("not-established");
+ expect(historical.verification.reviewHistory.length).toBeGreaterThan(0);
+ const row=report.rows.find(r=>r.productionId===id&&r.field==="exclusions");
+ expect(row.value).toEqual({dates:["2027-01-03"]});
+ expect(row.status).toBe("not-established");
+ expect(historical.successor.value).toEqual(row.value);
+ expect(report.retiredExclusions.some(r=>r.productionId===id)).toBe(false);
 });
