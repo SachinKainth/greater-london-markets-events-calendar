@@ -756,6 +756,14 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       return rest;
     });
     const scopeCorrected=correctedRules.map(rule=>{
+      if(rule.eventId==="ruislipDuckPondMarket"){
+        const evidence=json("docs/research/evidence/2027/published-verification/duckpond-local-twelve-2026-12-05.json");
+        const correction=evidence.supersessions.find(x=>x.productionId===rule.eventId&&x.field==="exclusions");
+        expect(correction.disposition).toBe("changed-value");
+        expect(rule.exclude).toEqual(correction.value);
+        expect(correction.successor.value).toEqual({dates:["2027-01-03"]});
+        return {...rule,exclude:correction.successor.value};
+      }
       if(rule.eventId==="chaltonStreetMarket"){
         expect(rule.overrides).toBeUndefined();
         return {...rule,overrides:{name:"Chalton Street Market (Mon/Tue trial — check council)"}};
