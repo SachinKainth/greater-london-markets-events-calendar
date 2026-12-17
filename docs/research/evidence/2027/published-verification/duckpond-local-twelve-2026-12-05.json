@@ -652,6 +652,19 @@
       "outcome": "retrieved-page-text",
       "locator": "8–60, 63–76",
       "facts": "Recurring Sunday listings run from 20 December 2026 through 19 September 2027, including 27 December 2026 and 3 January 2027; guide explicitly warns festive hours may differ. Does not reach 26 December 2027."
+    },
+    {
+      "id": "published:2026-12-17:48:ruislip-correction-recheck",
+      "sourceId": "source:https://duckpondmarket.com/ruislip",
+      "url": "https://duckpondmarket.com/ruislip",
+      "publisher": "Duck Pond Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-17",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "89–145",
+      "facts": "Current organiser advertises first and third Sundays monthly, 10:00–15:00, with no January exception. Individual dated cards show 18–20 December 2026 only. No January 2027 edition confirmed."
     }
   ],
   "checks": [
@@ -1274,9 +1287,14 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "supported",
       "observationIds": [
-        "published:2026-12-05:duckpond-local-twelve:ruislip"
+        "published:2026-12-05:duckpond-local-twelve:ruislip",
+        "published:2026-12-17:48:ruislip-correction-recheck",
+        "published:2026-12-06:weekend-scope:ruislip-council",
+        "published:2026-12-06:weekend-scope:ruislip-2024",
+        "published:2026-12-06:weekend-scope:ruislip-2026"
       ],
-      "rationale": "Current standing pattern supported; not confirmation of each 2027 opening."
+      "rationale": "Current standing pattern supported; not confirmation of each 2027 opening. Rechecked for #895; standing first/third Sunday pattern supports ordinary 17 January projection, not a confirmed edition. First Sunday in January remains subject to review.",
+      "reviewedOn": "2026-12-17"
     },
     {
       "productionId": "ruislipDuckPondMarket",
@@ -1653,6 +1671,60 @@
         "published:2026-12-05:duckpond-local-twelve:victoria"
       ],
       "rationale": "Exact published visitor URL retrieved and identifies event."
+    },
+    {
+      "productionId": "ruislipDuckPondMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-03"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:ruislip",
+        "published:2026-12-06:hackney-public-holiday:ruislip-operator",
+        "published:2026-12-06:hackney-public-holiday:ruislip-trail",
+        "published:2026-12-06:weekend-scope:ruislip-2024",
+        "published:2026-12-06:weekend-scope:ruislip-2026",
+        "published:2026-12-06:weekend-scope:ruislip-council",
+        "published:2026-12-06:weekend-scope:ruislip-current",
+        "published:2026-12-16:859:ruislip-operator-current",
+        "published:2026-12-16:859:ruislip-mrktmap-january",
+        "published:2026-12-16:859:ruislip-aft-current",
+        "published:2026-12-17:48:ruislip-pedddle",
+        "published:2026-12-17:48:ruislip-correction-recheck"
+      ],
+      "rationale": "Editorial correction #895 narrows unsupported blanket January hold to 3 January 2027, retaining caution for the first Sunday immediately after New Year. There is no direct evidence that 3 January is closed; it remains review-only. Restore 17 January as the usual third-Sunday 10:00–15:00 pattern based on current organiser/council wording and historical January third-Sunday listings; secondary 17 January directories corroborate projection, not actual opening. No individual 2027 edition asserted.",
+      "reviewedOn": "2026-12-17",
+      "nextReviewTrigger": "Check organiser's January programme or direct confirmation for 3 January and 17 January before cutover; update if announced."
+    }
+  ],
+  "supersessions": [
+    {
+      "productionId": "ruislipDuckPondMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "months": [
+          1
+        ]
+      },
+      "disposition": "changed-value",
+      "reviewedOn": "2026-12-17",
+      "reason": "#895: blanket month suppression is not supported by organiser's standing pattern, historical third-Sunday January editions, and two third-Sunday directory listings for 17 January 2027. Restore 17 January as a normal projection, not a confirmed edition; retain 3 January as a review-only festive hold pending confirmation. No closure inferred.",
+      "successor": {
+        "productionId": "ruislipDuckPondMarket",
+        "scope": "normal",
+        "field": "exclusions",
+        "value": {
+          "dates": [
+            "2027-01-03"
+          ]
+        }
+      }
     }
   ]
 }
