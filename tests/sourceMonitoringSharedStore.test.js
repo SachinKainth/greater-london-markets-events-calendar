@@ -1,7 +1,7 @@
 /** @jest-environment node */
 import {Buffer} from "node:buffer";
 import {createHash} from "node:crypto";
-import {createSharedMonitoringStore,newSharedMonitoringState,MONITORING_STATE_BRANCH} from "../scripts/evidence/sourceMonitoringSharedStore.js";
+import {createSharedMonitoringStore,newSharedMonitoringState,MONITORING_STATE_BRANCH,createSharedRequestAccounting,createSharedProviderJournal} from "../scripts/evidence/sourceMonitoringSharedStore.js";
 const digest=b=>createHash("sha1").update("blob "+b.length+"\0").update(b).digest("hex");
 const at="2026-12-23T12:00:00.000Z";
 const event={reviewId:"monitoring-review:"+"a".repeat(64),at,type:"reserve",value:"b".repeat(64)};
@@ -89,4 +89,49 @@ test("reject cutover, main and arbitrary file or branch scopes",()=>{
  const {options}=fixture();
  for(const drillBranch of ["main","ops/calendar-2027-cutover-state",MONITORING_STATE_BRANCH,"ops/source-monitoring-storage-drill-1-1/other"])expect(()=>createSharedMonitoringStore({...options,drillBranch})).toThrow("branch");
  expect(()=>createSharedMonitoringStore({...options,kind:"../cutover-state/2027"})).toThrow("kind");
+});
+
+const reservation={runId:"fixture",reservationId:"fixture:0",sourceId:"source:https://example.org/",hostname:"example.org",kind:"robots",at:1000};
+const providerReservation={key:"source-monitoring:"+"a".repeat(64),fingerprint:"b".repeat(64),firstAttemptAt:1000};
+const providerReceipt={...providerReservation,providerId:"12345678-abcd-4321-abcd-123456789abc"};
+test("shared request accounting charges exactly one durable reservation, even across instances",async()=>{
+ const {options,calls}=fixture({kind:"requests"});
+ const ledger=createSharedRequestAccounting(options),before=await ledger.read();
+ const after=await ledger.reserve({expectedBlobSha:before.blobSha,expectedRevision:before.revision,reservation});
+ expect(after.rows).toEqual([reservation]);
+ expect(after.revision).toBe(1);
+ expect(await createSharedRequestAccounting(options).read()).toEqual(after);
+ await expect(ledger.reserve({expectedBlobSha:before.blobSha,expectedRevision:before.revision,reservation})).rejects.toThrow("Stale");
+ await expect(ledger.reserve({expectedBlobSha:after.blobSha,expectedRevision:after.revision,reservation})).rejects.toThrow("ledger");
+ expect(calls.filter(c=>c.method==="PUT")).toHaveLength(1);
+});
+test("request reservation with lost response is confirmed by exact readback only",async()=>{
+ const {options,calls}=fixture({kind:"requests",mode:"lost"});
+ const ledger=createSharedRequestAccounting(options),before=await ledger.read();
+ expect((await ledger.reserve({expectedBlobSha:before.blobSha,expectedRevision:before.revision,reservation})).rows).toEqual([reservation]);
+ expect(calls.filter(c=>c.method==="PUT")).toHaveLength(1);
+});
+test("provider reservation and accepted receipt persist across independent clients; replay is read-only",async()=>{
+ const {options,calls,store}=fixture({kind:"provider"});
+ const first=createSharedProviderJournal(options);
+ expect(await first.reserve(providerReservation)).toEqual(providerReservation);
+ const second=createSharedProviderJournal(options);
+ expect(await second.reserve({...providerReservation,firstAttemptAt:2000})).toEqual(providerReservation);
+ expect(await second.accept(providerReceipt)).toEqual(providerReceipt);
+ expect(await createSharedProviderJournal(options).reserve(providerReservation)).toEqual(providerReceipt);
+ expect(await first.accept(providerReceipt)).toEqual(providerReceipt);
+ expect((await store.read()).state.journal.revision).toBe(2);
+ expect(calls.filter(c=>c.method==="PUT")).toHaveLength(2);
+ expect(calls.every(c=>c.url.includes("/contents/source-monitoring-state/provider.json"))).toBe(true);
+});
+test("provider conflicts and unconfirmed writes cannot authorize a send",async()=>{
+ const {options,calls}=fixture({kind:"provider"});
+ const journal=createSharedProviderJournal(options);
+ await expect(journal.accept(providerReceipt)).rejects.toThrow("Missing");
+ await journal.reserve(providerReservation);
+ await expect(journal.reserve({...providerReservation,fingerprint:"c".repeat(64)})).rejects.toThrow("Conflicting");
+ expect(calls.filter(c=>c.method==="PUT")).toHaveLength(1);
+ const failed=fixture({kind:"provider",mode:"no-write"});
+ await expect(createSharedProviderJournal(failed.options).reserve(providerReservation)).rejects.toThrow("unconfirmed");
+ expect(failed.calls.filter(c=>c.method==="PUT")).toHaveLength(1);
 });
