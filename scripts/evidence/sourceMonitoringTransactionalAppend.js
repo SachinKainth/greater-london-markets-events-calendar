@@ -7,7 +7,9 @@ export function createTransactionalMonitoringAppend({transaction}){
  if(typeof transaction!=="function")throw Error("Missing durable transaction");
  return async amendment=>{
   if(!amendment||typeof amendment!=="object")return false;
-  const snapshot=structuredClone(amendment);
+  // Canonical evidence is JSON data. Rehydrate in the current realm so
+  // strict equality also works with VM-backed callers (including Jest).
+  const snapshot=JSON.parse(JSON.stringify(amendment));
   const result=await transaction(async tx=>{
    if(typeof tx?.readBatches!=="function"||typeof tx?.stageAppend!=="function")
     throw Error("Invalid monitoring transaction");
