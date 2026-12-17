@@ -131,10 +131,17 @@ test.each([["lloydParkMarket",["2027-12-25","2027-12-26"]],["richmondDuckPondMar
  expect(rule.exclude.dates).toEqual(dates);
  expect(calendarData.holidayReviewEventIds).toContain(id);
 });
-test("Ruislip keeps the unresolved January hold but removes non-operative exact dates",()=>{
- const rule=calendarData.normalSchedules.find(r=>r.eventId==="ruislipDuckPondMarket");
- expect(rule.exclude).toEqual({months:[1]});
- expect(calendarData.holidayReviewEventIds).toContain(rule.eventId);
+test("Ruislip restores the usual third Sunday while retaining first Sunday review-only",()=>{
+ const id="ruislipDuckPondMarket",name="Ruislip Duck Pond Market";
+ const rule=calendarData.normalSchedules.find(r=>r.eventId===id);
+ expect(rule.exclude).toEqual({dates:["2027-01-03"]});
+ expect(calendarData.holidayReviewEventIds).toContain(id);
+ expect(getEventsForDate(date("2027-01-03"),calendarData).some(e=>e.name===name)).toBe(false);
+ expect(getScheduleExceptionReviews(date("2027-01-03"),calendarData).some(e=>e.name===name)).toBe(true);
+ expect(getEventsForDate(date("2027-01-17"),calendarData).filter(e=>e.name===name)).toEqual([expect.objectContaining({time:"10:00–15:00",scheduleStatus:"normal"})]);
+ expect(getScheduleExceptionReviews(date("2027-01-17"),calendarData).some(e=>e.name===name)).toBe(false);
+ expect(calendarData.individualEvents.some(e=>e.eventId===id&&e.date.startsWith("2027-01"))).toBe(false);
+ for(const day of ["2027-02-07","2027-02-21"])expect(getNormalScheduleEvents(date(day),calendarData).find(e=>e.name===name)).toMatchObject({time:"10:00–15:00",scheduleStatus:"normal"});
 });
 
 test("Wanstead keeps unresolved September festival hold but removes three non-operative exact dates",()=>{
