@@ -1,7 +1,7 @@
 /** @jest-environment node */
 import {Buffer} from "node:buffer";
 import {createHash} from "node:crypto";
-import {createSharedMonitoringStore,newSharedMonitoringState,MONITORING_STATE_BRANCH,createSharedRequestAccounting,createSharedProviderJournal} from "../scripts/evidence/sourceMonitoringSharedStore.js";
+import {createSharedMonitoringStore,newSharedMonitoringState,MONITORING_STATE_BRANCH,createSharedRequestAccounting,createSharedProviderJournal,createSharedMonitoringLease} from "../scripts/evidence/sourceMonitoringSharedStore.js";
 const digest=b=>createHash("sha1").update("blob "+b.length+"\0").update(b).digest("hex");
 const at="2026-12-23T12:00:00.000Z";
 const event={reviewId:"monitoring-review:"+"a".repeat(64),at,type:"reserve",value:"b".repeat(64)};
@@ -134,4 +134,52 @@ test("provider conflicts and unconfirmed writes cannot authorize a send",async()
  const failed=fixture({kind:"provider",mode:"no-write"});
  await expect(createSharedProviderJournal(failed.options).reserve(providerReservation)).rejects.toThrow("unconfirmed");
  expect(failed.calls.filter(c=>c.method==="PUT")).toHaveLength(1);
+});
+
+test("shared lease spans awaited work and rejects a competing runner",async()=>{
+ const {options,store,calls}=fixture({kind:"lease"});
+ const first=createSharedMonitoringLease({...options,holder:"workflow:1",clock:()=>1000});
+ const second=createSharedMonitoringLease({...options,holder:"workflow:2",clock:()=>1000});
+ let expired;
+ const result=await first.withLease(async guard=>{
+  expired=guard.assertOwned;
+  await guard.assertOwned();
+  const rival=jest.fn();
+  await expect(second.withLease(rival)).rejects.toThrow("already held");
+  expect(rival).not.toHaveBeenCalled();
+  return "done";
+ });
+ expect(result).toBe("done");
+ await expect(expired()).rejects.toThrow("no longer active");
+ expect((await store.read()).state.journal.events.map(e=>e.type)).toEqual(["acquire","release"]);
+ expect(calls.filter(c=>c.method==="PUT")).toHaveLength(2);
+ expect(await second.withLease(async()=>"next")).toBe("next");
+});
+test("failed or interrupted operation leaves lease held across instances",async()=>{
+ const {options,store}=fixture({kind:"lease"});
+ const first=createSharedMonitoringLease({...options,holder:"workflow:1",clock:()=>1000});
+ await expect(first.withLease(async()=>{throw Error("fixture failure");})).rejects.toThrow("fixture failure");
+ const rival=jest.fn();
+ const second=createSharedMonitoringLease({...options,holder:"workflow:2",clock:()=>1000+86400000});
+ await expect(second.withLease(rival)).rejects.toThrow("already held");
+ expect(rival).not.toHaveBeenCalled();
+ expect((await store.read()).state.journal.events.map(e=>e.type)).toEqual(["acquire"]);
+});
+test("uncertain acquisition never invokes work",async()=>{
+ const {options,calls}=fixture({kind:"lease",mode:"no-write"});
+ const lease=createSharedMonitoringLease({...options,holder:"workflow:1",clock:()=>1000});
+ const work=jest.fn();
+ await expect(lease.withLease(work)).rejects.toThrow("unconfirmed");
+ expect(work).not.toHaveBeenCalled();
+ expect(calls.filter(c=>c.method==="PUT")).toHaveLength(1);
+});
+test("ownership changed by explicit reconciliation fails closed before release",async()=>{
+ const {options,store}=fixture({kind:"lease"});
+ const lease=createSharedMonitoringLease({...options,holder:"workflow:1",clock:()=>1000});
+ await expect(lease.withLease(async guard=>{
+  const current=await store.read();
+  await advance(store,current,{type:"reconcile",holder:"workflow:1",leaseId:guard.leaseId,at:1000,evidenceDigest:"a".repeat(64)});
+  await guard.assertOwned();
+ })).rejects.toThrow("ownership unconfirmed");
+ expect((await store.read()).state.journal.events.map(e=>e.type)).toEqual(["acquire","reconcile"]);
 });
