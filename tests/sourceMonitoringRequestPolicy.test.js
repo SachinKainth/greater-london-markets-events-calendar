@@ -64,3 +64,12 @@ test("deadline and over-permissive configuration fail closed",()=>{
  expect(reserve({runStartedAt:now-599000}).request.timeoutMs).toBe(1000);
  expect(reserve({config:{...config,budget:{...config.budget,maxRequestsPerRolling24Hours:13}}}).reason).toBe("invalid-context");
 });
+
+test("reject all ASCII control characters, spaces, DEL and backslash before URL parsing",()=>{
+ const controls=[...Array.from({length:33},(_,i)=>i),127,92];
+ for(const point of controls){
+  const target="https://example.com/a"+String.fromCharCode(point)+"b";
+  const exactApproval={...approval,url:target,kind:"redirect"};
+  expect(reserve({url:target,kind:"redirect",redirectDepth:1,approvals:[exactApproval]})).toEqual({allowed:false,reason:"unsafe-url"});
+ }
+});

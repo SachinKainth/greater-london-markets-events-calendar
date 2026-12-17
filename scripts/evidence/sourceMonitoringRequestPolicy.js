@@ -30,7 +30,12 @@ export function publicIPv4(address){
 }
 
 function safeUrl(value){
- if(typeof value!=="string"||value.length>2048||/[\u0000-\u0020\u007f\\]/u.test(value))return null;
+ if(typeof value!=="string"||value.length>2048)return null;
+ // Reject ASCII controls, space, DEL and backslash before URL normalization.
+ for(const char of value){
+  const point=char.codePointAt(0);
+  if(point<=32||point===127||point===92)return null;
+ }
  try{
   const u=new URL(value);
   // No literal IP, unusual port, username, fragment, alternate scheme,
