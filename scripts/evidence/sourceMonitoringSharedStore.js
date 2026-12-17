@@ -6,9 +6,40 @@ import {setTimeout as sleep} from "node:timers/promises";
 import {newMonitoringRunJournal,replayMonitoringRunJournal,appendMonitoringRunCheckpoint} from "./sourceMonitoringRunJournal.js";
 import {newMonitoringReviewState,replayMonitoringReviewState,advanceMonitoringReviewState} from "./sourceMonitoringReviewState.js";
 
+import {monitoringRequestState,validateMonitoringRequestState,appendMonitoringReservation} from "./sourceMonitoringLedger.js";
+import {newMonitoringProviderState,validateMonitoringProviderState,transitionMonitoringProviderState} from "./sourceMonitoringProviderJournal.js";
+
 export const MONITORING_STATE_BRANCH="ops/calendar-source-monitoring-state";
 const root="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar/contents/";
+// Wrap existing accounting state with a revision derived from its
+// irreversible transitions, not a second history or arbitrary counter.
+function accountingJournal(state,revision){return {revision,state};}
+function validateAccounting(journal,validateState,revisionFor){
+ need(journal&&Object.keys(journal).sort().join(",")==="revision,state","Invalid accounting journal");
+ const rows=validateState(journal.state);
+ need(Number.isSafeInteger(journal.revision)&&journal.revision===revisionFor(rows),"Invalid accounting revision");
+ return rows;
+}
+const requestRevision=rows=>rows.length;
+const providerRevision=rows=>rows.length+rows.filter(row=>row.providerId!==undefined).length;
 const kinds=Object.freeze({
+ requests:{
+  path:"source-monitoring-state/requests.json",
+  initial:()=>accountingJournal(monitoringRequestState(),0),
+  validate:j=>validateAccounting(j,validateMonitoringRequestState,requestRevision),
+  advance:(j,event)=>accountingJournal(appendMonitoringReservation(j.state,event),j.revision+1)
+ },
+ provider:{
+  path:"source-monitoring-state/provider.json",
+  initial:()=>accountingJournal(newMonitoringProviderState(),0),
+  validate:j=>validateAccounting(j,validateMonitoringProviderState,providerRevision),
+  advance:(j,event)=>{
+   need(event&&Object.keys(event).sort().join(",")==="input,type","Invalid provider transition");
+   const result=transitionMonitoringProviderState(j.state,event.type,event.input);
+   need(result.changed,"Provider transition is already recorded");
+   return accountingJournal(result.state,j.revision+1);
+  }
+ },
  runs:{path:"source-monitoring-state/runs.json",initial:newMonitoringRunJournal,validate:replayMonitoringRunJournal,advance:appendMonitoringRunCheckpoint},
  reviews:{path:"source-monitoring-state/reviews.json",initial:newMonitoringReviewState,validate:replayMonitoringReviewState,advance:advanceMonitoringReviewState}
 });
@@ -101,4 +132,31 @@ export function createSharedMonitoringStore({kind,token,drillBranch=null,fetchIm
   return {...after,reconciled:failed};
  }
  return {read,advance};
+}
+
+// The caller must hold a confirmed whole-operation distributed lease. CAS
+// alone cannot guarantee an exclusive interval spanning external HTTP I/O.
+// A failed or ambiguous reservation must never authorize an HTTP request.
+export function createSharedRequestAccounting(options){
+ const store=createSharedMonitoringStore({...options,kind:"requests"});
+ return {
+  async read(){const before=await store.read();return {rows:before.state.journal.state.rows,blobSha:before.blobSha,revision:before.state.journal.revision};},
+  async reserve({expectedBlobSha,expectedRevision,reservation}){
+   const result=await store.advance({expectedBlobSha,expectedRevision,event:reservation});
+   return {rows:result.state.journal.state.rows,blobSha:result.blobSha,revision:result.state.journal.revision};
+  }
+ };
+}
+export function createSharedProviderJournal(options){
+ const store=createSharedMonitoringStore({...options,kind:"provider"});
+ async function transition(type,input){
+  const before=await store.read(),journal=before.state.journal;
+  const result=transitionMonitoringProviderState(journal.state,type,input);
+  // Replaying a confirmed reservation/receipt is read-only. The caller must
+  // independently hold exclusive ownership of notification execution.
+  if(!result.changed)return result.record;
+  const after=await store.advance({expectedBlobSha:before.blobSha,expectedRevision:journal.revision,event:{type,input}});
+  return after.state.journal.state.records.find(r=>r.key===input.key);
+ }
+ return {reserve:input=>transition("reserve",input),accept:input=>transition("accept",input)};
 }
