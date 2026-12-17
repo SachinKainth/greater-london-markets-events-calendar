@@ -28,7 +28,7 @@ test("resolve exact approved hostname, validate all answers and pass to pinned r
  const reservation=reserveRequest({...context,ledger:[],now,addresses:result.addresses});
  expect(reservation.request.pinnedAddress).toBe("1.1.1.1");
 });
-test.each([[],["127.0.0.1"],["1.1.1.1","10.0.0.1"],["::1"],Array(65).fill("1.1.1.1")])("reject unsafe or excessive answer set %p",async addresses=>{
+test.each([[],["127.0.0.1"],["1.1.1.1","10.0.0.1"],["::1"],Array(65).fill("1.1.1.1")].map(addresses=>[addresses]))("reject unsafe or excessive answer set %p",async addresses=>{
  expect(await call(mock(addresses))).toEqual({allowed:false,reason:"unsafe-dns"});
 });
 test("failure does not fall back or retry",async()=>{
