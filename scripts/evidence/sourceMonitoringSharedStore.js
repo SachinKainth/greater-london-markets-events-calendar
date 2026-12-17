@@ -1,5 +1,5 @@
 // Isolated GitHub-backed CAS for operational monitoring journals. Does not
-// create branches, initialize remote state, acquire leases or publish evidence.
+// create branches, initialize remote state or publish evidence.
 import {Buffer} from "node:buffer";
 import {createHash,randomUUID} from "node:crypto";
 import {setTimeout as sleep} from "node:timers/promises";
@@ -8,6 +8,8 @@ import {newMonitoringReviewState,replayMonitoringReviewState,advanceMonitoringRe
 
 import {monitoringRequestState,validateMonitoringRequestState,appendMonitoringReservation} from "./sourceMonitoringLedger.js";
 import {newMonitoringProviderState,validateMonitoringProviderState,transitionMonitoringProviderState} from "./sourceMonitoringProviderJournal.js";
+
+import {newMonitoringLeaseState,replayMonitoringLeaseState,advanceMonitoringLeaseState} from "./sourceMonitoringLeaseState.js";
 
 export const MONITORING_STATE_BRANCH="ops/calendar-source-monitoring-state";
 const root="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar/contents/";
@@ -23,6 +25,7 @@ function validateAccounting(journal,validateState,revisionFor){
 const requestRevision=rows=>rows.length;
 const providerRevision=rows=>rows.length+rows.filter(row=>row.providerId!==undefined).length;
 const kinds=Object.freeze({
+ lease:{path:"source-monitoring-state/lease.json",initial:newMonitoringLeaseState,validate:replayMonitoringLeaseState,advance:advanceMonitoringLeaseState},
  requests:{
   path:"source-monitoring-state/requests.json",
   initial:()=>accountingJournal(monitoringRequestState(),0),
@@ -159,4 +162,40 @@ export function createSharedProviderJournal(options){
   return after.state.journal.state.records.find(r=>r.key===input.key);
  }
  return {reserve:input=>transition("reserve",input),accept:input=>transition("accept",input)};
+}
+
+// One shared lock spans the entire monitoring operation (including
+// notifications). Only the exact confirmed acquisition authorizes work.
+// A failed callback, interrupted runner or uncertain release is not a
+// takeover signal. Reconciliation belongs to a separate reviewed procedure.
+export function createSharedMonitoringLease({holder,clock=Date.now,...options}){
+ need(typeof holder==="string"&&/^[a-zA-Z0-9][a-zA-Z0-9:._-]{0,199}$/.test(holder)&&typeof clock==="function","Invalid monitoring lease holder");
+ const store=createSharedMonitoringStore({...options,kind:"lease"});
+ let busy=false;
+ async function withLease(work){
+  need(typeof work==="function"&&!busy,"Monitoring lease unavailable");
+  busy=true;
+  try{
+   const before=await store.read();
+   need(replayMonitoringLeaseState(before.state.journal)===null,"Monitoring lease already held");
+   const leaseId=randomUUID(),identity={holder,leaseId};
+   const acquired=await store.advance({expectedBlobSha:before.blobSha,expectedRevision:before.state.journal.revision,event:{...identity,type:"acquire",at:clock()}});
+   let active=true;
+   async function assertOwned(){
+    need(active,"Monitoring lease no longer active");
+    const current=await store.read();
+    const owner=replayMonitoringLeaseState(current.state.journal);
+    need(owner?.holder===holder&&owner.leaseId===leaseId&&current.blobSha===acquired.blobSha,"Monitoring lease ownership unconfirmed");
+    return current;
+   }
+   try{
+    await assertOwned();
+    const result=await work({leaseId,assertOwned});
+    const current=await assertOwned();
+    await store.advance({expectedBlobSha:current.blobSha,expectedRevision:current.state.journal.revision,event:{...identity,type:"release",at:clock()}});
+    return result;
+   }finally{active=false;}
+  }finally{busy=false;}
+ }
+ return {withLease,read:store.read};
 }
