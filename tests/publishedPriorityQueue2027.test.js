@@ -48,3 +48,14 @@ test("fresh operator escalation retains unresolved holiday claims and avoids rep
   expect(after.claims.find(c=>c.claimKey===prior.claimKey).researchState).toBe("ready");
  }
 });
+
+
+test("Ruislip first-Sunday holiday hold remains unresolved pending fresh dated programme",()=>{
+ const inventory=publishedClaimInventory(),batches=readPublishedChecks(process.cwd()),report=auditPublishedClaims(inventory,batches);
+ const deferrals=JSON.parse(readFileSync("docs/research/evidence/2027/priority-deferrals.json","utf8"));
+ const before=publishedPriorityQueue(inventory,report,batches,{deferrals,asOf:"2026-12-22"});
+ const after=publishedPriorityQueue(inventory,report,batches,{deferrals,asOf:"2026-12-23"});
+ const prior=before.claims.find(c=>c.productionId==="ruislipDuckPondMarket"&&c.field==="exclusions");
+ expect(prior).toMatchObject({outstanding:true,status:"not-established",researchState:"awaiting-evidence",value:{dates:["2027-01-03"]}});
+ expect(after.claims.find(c=>c.claimKey===prior.claimKey).researchState).toBe("ready");
+});
