@@ -138,3 +138,12 @@ test("Local Makers July Abney dates are supported while Corner Corner is held wi
  expect(hold.heldOccurrences.map(e=>e.date)).toEqual(historical.verification.dates);
  expect(hold.heldOccurrences.every(e=>e.status==="disputed-not-cancelled")).toBe(true);
 });
+
+test("Local Makers rendered venue page-not-found is retained as non-confirmatory evidence",()=>{
+ const batch=batches.find(b=>b.programmeReconciliation?.issue===949);
+ const observation=batch.observations.find(o=>o.id==="published:2026-12-17:949:corner-owner-browser-404");
+ expect(observation).toMatchObject({outcome:"page-not-found",url:"https://localmakers.uk/market-locations/corner-corner"});
+ expect(batch.programmeReconciliation.observationIds).toContain(observation.id);
+ expect(batch.programmeReconciliation.heldOccurrences.every(e=>e.status==="disputed-not-cancelled")).toBe(true);
+ expect(report.rows.filter(r=>r.verification?.observationIds.includes(observation.id))).toEqual([]);
+});

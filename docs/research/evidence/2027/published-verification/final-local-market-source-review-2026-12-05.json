@@ -743,6 +743,19 @@
       "outcome": "indexed-page-extract",
       "locator": "FAQ search result crawled three days ago, venues and admission questions",
       "facts": "FAQ lists Abney and Christchurch Hall among venues, omits Corner Corner, and states visitors never pay entrance fees. Omission is not cancellation; no direct venue confirmation."
+    },
+    {
+      "id": "published:2026-12-17:949:corner-owner-browser-404",
+      "sourceId": "source:https://localmakers.uk/market-locations/corner-corner",
+      "url": "https://localmakers.uk/market-locations/corner-corner",
+      "publisher": "Local Makers Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-17",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-not-found",
+      "locator": "Owner browser screenshot supplied in response to requested exact venue URL; address bar shows localmakers.uk only; on-screen message 404 Page Not Found. HTTP response status and redirect chain not captured.",
+      "facts": "Rendered browser shows 404 Page Not Found and a router error. The old venue listing is not accessible in this browser check. Combined with current visitor programme omitting Corner Corner and newer trader application omitting it, supports withholding the six historical listings; does not prove individual events cancelled."
     }
   ],
   "checks": [
@@ -1988,8 +2001,8 @@
         "published:2026-12-17:937:makers-owner-browser"
       ],
       "reviewedOn": "2026-12-17",
-      "rationale": "Owner-rendered visitor programme supports the seven published London dates; latest indexed visitor programme corroborates. Six conflicting Corner Corner dates held pending operator or rendered venue confirmation, not declared cancelled.",
-      "nextReviewTrigger": "Before 2027 cutover: obtain current rendered Corner Corner venue programme or written operator confirmation; reconcile any reinstated dates including simultaneous venues."
+      "rationale": "Owner-rendered visitor programme supports the seven published London dates; latest indexed visitor programme corroborates. Six conflicting Corner Corner dates held pending operator or rendered venue confirmation, not declared cancelled. Owner-assisted venue route now renders a page-not-found message; the older index is not a current accessible visitor listing. This supports the editorial hold, not a cancellation finding.",
+      "nextReviewTrigger": "Seek written operator confirmation from hello@localmakers.uk or a newly accessible current venue programme; review all six held dates before the first disputed edition, and reinstate only on affirmative evidence. Do not classify absence or rendered 404 as cancellation."
     }
   ],
   "supersessions": [
@@ -2403,8 +2416,10 @@
       "published:2026-12-17:949:direct-1",
       "published:2026-12-17:949:direct-2",
       "published:2026-12-17:949:direct-3",
-      "published:2026-12-17:949:faq-index"
+      "published:2026-12-17:949:faq-index",
+      "published:2026-12-17:949:corner-owner-browser-404"
     ],
-    "nextReviewTrigger": "Obtain current rendered Corner Corner venue page or written confirmation from hello@localmakers.uk before cutover. Confirm each of the six dates and whether both venues operate on 3 July; reinstate confirmed occurrences without treating distinct venues as duplicates."
+    "nextReviewTrigger": "Seek written operator confirmation from hello@localmakers.uk or a newly accessible current venue programme; review all six held dates before the first disputed edition, and reinstate only on affirmative evidence. Do not classify absence or rendered 404 as cancellation.",
+    "publicationDecision": "Publish seven dates in the current visitor programme; withhold the six older Corner Corner entries as disputed-not-cancelled. Owner browser now shows a rendered 404 page at the requested venue route. Current programme evidence is sufficient for editorial selection; cancellation remains unconfirmed."
   }
 }
