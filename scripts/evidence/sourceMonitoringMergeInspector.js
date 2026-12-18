@@ -45,7 +45,8 @@ export function createMonitoringMergeInspector({token,requiredChecks,fetchImpl=g
   const matches=await get("/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&base=main&per_page=100");
   // List entries do not necessarily include the merged boolean.
   need(Array.isArray(matches)&&matches.length===1&&matches[0].number===prNumber&&matches[0].head?.sha===headCommit&&matches[0].head.ref===branch&&matches[0].head.repo?.full_name===repo&&matches[0].base?.ref==="main"&&matches[0].base.repo?.full_name===repo&&matches[0].state==="closed"&&matches[0].merged_at===null&&matches[0].closed_at===pr.closed_at,"Ambiguous abandoned publication PR history");
-  need(exact(await get("/pulls/"+prNumber)),"Publication PR changed during inspection");
+  const confirmed=await get("/pulls/"+prNumber);
+  need(exact(confirmed)&&confirmed.closed_at===pr.closed_at,"Publication PR changed during inspection");
   return {prNumber,headCommit,closedAt:pr.closed_at};
  }
  async function isAncestor(ancestor,head){
