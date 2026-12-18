@@ -1,0 +1,172 @@
+name: Source monitoring Cloudflare usage diagnostic
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/source-monitoring-cloudflare-usage.yml'
+permissions: {}
+concurrency:
+  group: source-monitoring-cloudflare-usage
+  cancel-in-progress: false
+jobs:
+  inspect:
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read subscription classification and historical invocation aggregates
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import datetime, json, math, os, urllib.request, urllib.error
+          from pathlib import Path
+
+          account = "1e56a052f57d3fa14654726d1c9684ee"
+          token = os.environ.get("CLOUDFLARE_API_TOKEN", "")
+          utc = datetime.timezone.utc
+          now = datetime.datetime.now(utc)
+          report = {"schemaVersion": 1, "checkedAt": now.isoformat(), "apiCalls": 0,
+                    "accountPlanVerified": False, "dailyRequestHeadroomVerified": False,
+                    "liveActivationApproved": False, "freeDailyRequestReference": 100000,
+                    "planningDailyReservation": 192, "planningThreshold": 80000}
+          class AuditError(Exception):
+              pass
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+          opener = urllib.request.build_opener(NoRedirect())
+          def request(path, body=None):
+              if report["apiCalls"] >= 8:
+                  raise AuditError("API call budget exhausted")
+              if not token:
+                  raise AuditError("missing existing Cloudflare token")
+              report["apiCalls"] += 1
+              headers = {"Authorization": "Bearer " + token, "Accept": "application/json"}
+              data = None
+              if body is not None:
+                  headers["Content-Type"] = "application/json"
+                  data = json.dumps(body).encode()
+              req = urllib.request.Request("https://api.cloudflare.com/client/v4" + path,
+                    data=data, headers=headers, method="POST" if data is not None else "GET")
+              try:
+                  with opener.open(req, timeout=15) as res:
+                      raw = res.read(2 * 1024 * 1024 + 1)
+                  if len(raw) > 2 * 1024 * 1024:
+                      raise AuditError("response exceeds size bound")
+                  payload = json.loads(raw)
+              except urllib.error.HTTPError as exc:
+                  raise AuditError("HTTP " + str(exc.code)) from None
+              except AuditError:
+                  raise
+              except Exception:
+                  raise AuditError("request or JSON parsing failed") from None
+              if not isinstance(payload, dict):
+                  raise AuditError("unexpected response")
+              return payload
+
+          def classify_subscriptions(payload):
+              if payload.get("success") is not True or not isinstance(payload.get("result"), list):
+                  raise AuditError("subscription listing unavailable")
+              rows = payload["result"]
+              info = payload.get("result_info")
+              complete = isinstance(info, dict) and type(info.get("total_count")) is int and info["total_count"] == len(rows)
+              if len(rows) > 100:
+                  raise AuditError("subscription response exceeds count bound")
+              matches = []
+              for row in rows:
+                  if not isinstance(row, dict) or not isinstance(row.get("rate_plan"), dict):
+                      raise AuditError("subscription schema unexpected")
+                  plan = row["rate_plan"]
+                  name = plan.get("public_name")
+                  if name == "Workers Free" and row.get("price") == 0 and not isinstance(row.get("price"), bool):
+                      matches.append("explicit-free")
+                  elif name in ("Workers Paid", "Workers Unbound", "Workers Bundled"):
+                      matches.append("paid-plan-indicated")
+              return {"visibleSubscriptionListCompleteByCount": complete,
+                      "classification": matches[0] if len(matches) == 1 else "unknown-or-ambiguous"}
+
+          # Fixed query only, no mutations, no script/zone/customer identity
+          # dimensions. One aggregate for each complete UTC calendar day.
+          query = """query SourceMonitoringUsage($accountTag: string!, $start: Time!, $end: Time!) {
+            viewer { accounts(filter: {accountTag: $accountTag}) {
+              workersInvocationsAdaptive(limit: 1, filter: {datetime_geq: $start, datetime_leq: $end}) {
+                sum { requests }
+              }
+            } }
+          }"""
+          def count(payload):
+              if payload.get("errors"):
+                  raise AuditError("GraphQL query rejected or incomplete")
+              try:
+                  accounts = payload["data"]["viewer"]["accounts"]
+                  if not isinstance(accounts, list) or len(accounts) != 1:
+                      raise AuditError("account result not unique")
+                  rows = accounts[0]["workersInvocationsAdaptive"]
+                  if not isinstance(rows, list) or len(rows) != 1:
+                      raise AuditError("daily aggregate absent or not unique")
+                  number = rows[0]["sum"]["requests"]
+              except (KeyError, TypeError, IndexError):
+                  raise AuditError("analytics schema unexpected") from None
+              if type(number) not in (int, float) or not math.isfinite(number) or number < 0:
+                  raise AuditError("invalid daily invocation count")
+              return number
+
+          def count_fixture(n):
+              return {"data": {"viewer": {"accounts": [{"workersInvocationsAdaptive": [{"sum": {"requests": n}}]}]}}}
+          assert count(count_fixture(12)) == 12
+          for invalid in (count_fixture(-1), count_fixture(True), {"errors": [{"message": "example"}]}, {}):
+              try:
+                  count(invalid)
+              except AuditError:
+                  continue
+              raise AssertionError("invalid aggregate accepted")
+          assert classify_subscriptions({"success": True, "result": []})["classification"] == "unknown-or-ambiguous"
+          assert classify_subscriptions({"success": True, "result": [{"rate_plan": {"public_name": "Workers Free"}, "price": 0}]})["classification"] == "explicit-free"
+
+          try:
+              report["subscription"] = classify_subscriptions(request("/accounts/" + account + "/subscriptions"))
+          except AuditError as exc:
+              report["subscription"] = {"classification": "unknown", "error": str(exc)}
+          except Exception:
+              report["subscription"] = {"classification": "unknown", "error": "unexpected subscription schema"}
+
+          midnight = now.replace(hour=0, minute=0, second=0, microsecond=0)
+          observed = []
+          try:
+              for distance in range(7, 0, -1):
+                  start = midnight - datetime.timedelta(days=distance)
+                  end = start + datetime.timedelta(days=1) - datetime.timedelta(milliseconds=1)
+                  body = {"query": query, "variables": {"accountTag": account,
+                          "start": start.isoformat(timespec="milliseconds").replace("+00:00", "Z"),
+                          "end": end.isoformat(timespec="milliseconds").replace("+00:00", "Z")}}
+                  observed.append(count(request("/graphql", body)))
+              peak = max(observed)
+              # Publish only a coarse band, not daily traffic, unrelated
+              # billing details, account identifiers or raw API responses.
+              band = "below-10000" if peak < 10000 else "10000-to-below-50000" if peak < 50000 else "50000-to-below-80000" if peak < 80000 else "80000-to-below-100000" if peak < 100000 else "at-or-above-100000"
+              report["analytics"] = {"completeDaysObserved": len(observed), "peakInvocationBand": band,
+                    "firstUtcDate": (midnight - datetime.timedelta(days=7)).date().isoformat(),
+                    "lastUtcDate": (midnight - datetime.timedelta(days=1)).date().isoformat(),
+                    "historicalEstimateFitsPlanningThreshold": peak + report["planningDailyReservation"] <= report["planningThreshold"],
+                    "adaptiveAnalyticsNotBillingProof": True}
+          except AuditError as exc:
+              report["analytics"] = {"completeDaysObserved": len(observed), "error": str(exc)}
+          except Exception:
+              report["analytics"] = {"completeDaysObserved": len(observed), "error": "unexpected analytics schema"}
+          output = Path(os.environ["RUNNER_TEMP"]) / "source-monitoring-cloudflare-usage.json"
+          output.write_text(json.dumps(report, indent=2) + "\n")
+          print(json.dumps(report, indent=2))
+          if report["subscription"]["classification"] != "explicit-free" or len(observed) != 7:
+              raise SystemExit(1)
+          PY
+      - name: Retain sanitized diagnostic
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: source-monitoring-cloudflare-usage
+          path: ${{ runner.temp }}/source-monitoring-cloudflare-usage.json
+          if-no-files-found: error
+          retention-days: 14
