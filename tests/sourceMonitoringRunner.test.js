@@ -6,7 +6,7 @@ import {join} from "node:path";
 import {createHash} from "node:crypto";
 import {newSharedMonitoringState,createSharedMonitoringLease} from "../scripts/evidence/sourceMonitoringSharedStore.js";
 import {executeSharedMonitoringOperation} from "../scripts/evidence/sourceMonitoringSharedExecution.js";
-import {executeProtectedMonitoringOperation,executeProtectedMonitoringUnderLease} from "../scripts/evidence/sourceMonitoringProtectedExecution.js";
+import {executeSharedPublicationMonitoring,executeSharedPublicationMonitoringUnderLease} from "../scripts/evidence/sourceMonitoringSharedPublicationExecution.js";
 import {EventEmitter} from "node:events";
 import {initializeMonitoringRunJournal,createMonitoringRunJournal,replayMonitoringRunJournal} from "../scripts/evidence/sourceMonitoringRunJournal.js";
 import {executeMonitoringRun} from "../scripts/evidence/sourceMonitoringRunner.js";
@@ -222,7 +222,7 @@ function protectedFixture(){
   append:async change=>{pending=change.batches;return true;}
  })};
  const execute=(overrides={})=>createSharedMonitoringLease({...f.args.storage,holder:f.args.holder,clock:f.args.clock}).withLease(({assertOwned})=>
-  executeProtectedMonitoringUnderLease({...f.args,controls,readContext,assertOwned,...overrides}));
+  executeSharedPublicationMonitoringUnderLease({...f.args,controls,readContext,assertOwned,...overrides}));
  return {...f,controls,readContext,init,execute,publish:()=>{canonical=pending;head=merged;advance.mockResolvedValueOnce({status:"published"});}};
 }
 test("protected shared execution defers email until canonical publication is confirmed",async()=>{
@@ -251,6 +251,14 @@ test("protected execution rejects stale context before source activity",async()=
 });
 test("protected entry point is inert unless explicitly enabled",async()=>{
  const fetchImpl=jest.fn();
- expect(await executeProtectedMonitoringOperation({storage:{fetchImpl}})).toEqual({status:"disabled"});
+ expect(await executeSharedPublicationMonitoring({storage:{fetchImpl}})).toEqual({status:"disabled"});
  expect(fetchImpl).not.toHaveBeenCalled();
+});
+test("publication recovery cannot proceed with an unresolved run",async()=>{
+ const f=protectedFixture();await f.init();
+ await expect(executeSharedMonitoringOperation({...f.args,appendEvidence:async()=>false})).rejects.toThrow("execution unconfirmed");
+ const assertOwned=jest.fn(async()=>{});
+ await expect(executeSharedPublicationMonitoringUnderLease({...f.args,controls:f.controls,readContext:f.readContext,assertOwned})).rejects.toThrow("Prior monitoring run unresolved");
+ expect(f.controls.advance).not.toHaveBeenCalled();
+ expect(f.mail).not.toHaveBeenCalled();
 });
