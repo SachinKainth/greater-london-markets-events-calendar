@@ -62,22 +62,69 @@ jobs:
                   raise AuditError(label + ": API failure")
               return data
 
+          def pagination(rows, info, page, previous_total):
+              if not isinstance(rows, list) or not isinstance(info, dict):
+                  raise AuditError("worker inventory pagination unavailable")
+              # Cloudflare documents the pagination fields as optional. Missing
+              # total_pages can be derived from total_count; absent totals
+              # never establish completeness. Record only numeric diagnostics.
+              fields = ("count", "page", "per_page", "total_count", "total_pages")
+              report["lastPagination"] = {"requestedPage": page, "returnedRows": len(rows)}
+              for key in fields:
+                  value = info.get(key)
+                  report["lastPagination"][key] = value if type(value) is int and 0 <= value <= 1000000 else None
+                  if value is not None and (type(value) is not int or value < 0):
+                      raise AuditError("invalid pagination metadata")
+              total = info.get("total_count")
+              if total is None:
+                  raise AuditError("worker inventory total_count unavailable")
+              if total > 100 or (previous_total is not None and previous_total != total):
+                  raise AuditError("worker inventory count exceeds limit or changed")
+              size = info.get("per_page")
+              if size is None and page == 1 and total == len(rows):
+                  size = 20
+              if type(size) is not int or size < 1 or size > 100:
+                  raise AuditError("worker inventory page size unavailable or invalid")
+              pages = max(1, (total + size - 1) // size)
+              expected_rows = min(size, max(0, total - (page - 1) * size))
+              if (page > pages or pages > 10 or
+                  info.get("page", page) != page or
+                  info.get("count", len(rows)) not in (len(rows), total) or
+                  info.get("total_pages", pages) not in (pages, 0 if total == 0 else pages) or
+                  len(rows) != expected_rows):
+                  raise AuditError("worker inventory pagination incomplete or changed")
+              return total, pages, size
+
+          def pagination_regressions():
+              assert pagination([{}] * 3, {"total_count": 3, "per_page": 20}, 1, None) == (3, 1, 20)
+              assert pagination([{}] * 3, {"total_count": 3}, 1, None) == (3, 1, 20)
+              assert pagination([{}] * 20, {"total_count": 23, "per_page": 20, "page": 1}, 1, None) == (23, 2, 20)
+              assert pagination([{}] * 3, {"total_count": 23, "per_page": 20, "page": 2, "count": 3}, 2, 23) == (23, 2, 20)
+              for rows, info, page, prior in [
+                  ([{}], {"per_page": 20}, 1, None),
+                  ([{}], {"total_count": 3, "per_page": 20}, 1, None),
+                  ([{}] * 20, {"total_count": 23, "per_page": 20, "total_pages": 1}, 1, None),
+                  ([{}] * 3, {"total_count": 23, "per_page": 20}, 2, 24),
+                  ([{}], {"total_count": True}, 1, None),
+              ]:
+                  try:
+                      pagination(rows, info, page, prior)
+                  except AuditError:
+                      continue
+                  raise AssertionError("malformed pagination accepted")
+              report.pop("lastPagination", None)
+
           def workers():
               names = set()
               total = None
+              previous_size = None
               for page in range(1, 11):
                   data = get("/workers/workers?page=" + str(page) + "&per_page=20", "list workers")
                   rows, info = data.get("result"), data.get("result_info")
-                  if not isinstance(rows, list) or not isinstance(info, dict):
-                      raise AuditError("worker inventory pagination unavailable")
-                  count, pages = info.get("total_count"), info.get("total_pages")
-                  if (type(count) is not int or type(pages) is not int or count < 0 or
-                      pages < 1 or pages > 10 or info.get("page") != page or
-                      info.get("count") != len(rows) or (total is not None and total != count)):
-                      raise AuditError("worker inventory pagination incomplete or changed")
-                  total = count
-                  if total > 100:
-                      raise AuditError("worker count exceeds free-plan limit")
+                  total, pages, size = pagination(rows, info, page, total)
+                  if previous_size is not None and previous_size != size:
+                      raise AuditError("worker inventory page size changed")
+                  previous_size = size
                   for row in rows:
                       name = row.get("name") if isinstance(row, dict) else None
                       if not isinstance(name, str) or not re.fullmatch(r"[A-Za-z0-9_-]{1,128}", name) or name in names:
@@ -102,6 +149,7 @@ jobs:
               return count
 
           try:
+              pagination_regressions()
               names = workers()
               triggers = cron_count(names)
               if names != workers():
