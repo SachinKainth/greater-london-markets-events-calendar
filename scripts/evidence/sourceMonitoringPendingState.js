@@ -7,15 +7,19 @@ const need=(ok,message)=>{if(!ok)throw Error(message);};
 const sha=v=>typeof v==="string"&&/^[a-f0-9]{40}$/.test(v);
 const keys=(v,k)=>v&&Object.keys(v).sort().join(",")===k;
 const pathPattern=/^docs\/research\/evidence\/2027\/published-verification\/[a-zA-Z0-9][a-zA-Z0-9._-]*\.json$/;
-function make(revision,baseCommit,records){
- const payload={schemaVersion:1,revision,baseCommit,records};
+function make(revision,baseCommit,records,lastRebase){
+ const payload={schemaVersion:1,revision,baseCommit,records,...(lastRebase?{lastRebase}: {})};
  return {...payload,checksum:hash(payload)};
 }
 export function newMonitoringPendingState(){return make(0,null,[]);}
 export function validateMonitoringPendingState(state){
- need(keys(state,"baseCommit,checksum,records,revision,schemaVersion")&&state.schemaVersion===1&&Number.isSafeInteger(state.revision)&&state.revision>=0&&Array.isArray(state.records)&&state.records.length<=12,"Invalid pending evidence state");
+ need((keys(state,"baseCommit,checksum,records,revision,schemaVersion")||keys(state,"baseCommit,checksum,lastRebase,records,revision,schemaVersion"))&&state.schemaVersion===1&&Number.isSafeInteger(state.revision)&&state.revision>=0&&Array.isArray(state.records)&&state.records.length<=12,"Invalid pending evidence state");
  const {checksum,...payload}=state;
  need(checksum===hash(payload)&&(state.records.length?sha(state.baseCommit):state.baseCommit===null),"Invalid pending evidence integrity");
+ if(Object.hasOwn(state,"lastRebase")){
+  const proof=state.lastRebase;
+  need(state.records.length>0&&state.revision>0&&keys(proof,"evidenceDigest,fromCommit,toCommit")&&sha(proof.fromCommit)&&sha(proof.toCommit)&&proof.fromCommit!==proof.toCommit&&proof.toCommit===state.baseCommit&&typeof proof.evidenceDigest==="string"&&/^[a-f0-9]{64}$/.test(proof.evidenceDigest),"Invalid pending rebase proof");
+ }
  const ids=new Set();
  for(const record of state.records){
   need(keys(record,"observation,path")&&typeof record.path==="string"&&pathPattern.test(record.path)&&record.observation?.monitoring&&!validatePublishedObservation(record.observation)&&!ids.has(record.observation.id),"Invalid pending observation");
@@ -27,7 +31,12 @@ export function advanceMonitoringPendingState(state,event){
  validateMonitoringPendingState(state);
  if(event?.type==="append"){
   need(keys(event,"baseCommit,record,type")&&sha(event.baseCommit)&&(!state.records.length||state.baseCommit===event.baseCommit),"Pending evidence base mismatch");
-  const next=make(state.revision+1,event.baseCommit,[...state.records,JSON.parse(JSON.stringify(event.record))]);
+  const next=make(state.revision+1,event.baseCommit,[...state.records,JSON.parse(JSON.stringify(event.record))],state.lastRebase);
+  validateMonitoringPendingState(next);return next;
+ }
+ if(event?.type==="rebase"){
+  need(keys(event,"evidenceDigest,fromCommit,observationIds,toCommit,type")&&state.records.length>0&&event.fromCommit===state.baseCommit&&sha(event.toCommit)&&event.toCommit!==state.baseCommit&&typeof event.evidenceDigest==="string"&&/^[a-f0-9]{64}$/.test(event.evidenceDigest)&&JSON.stringify(event.observationIds)===JSON.stringify(state.records.map(r=>r.observation.id)),"Pending evidence rebase mismatch");
+  const next=make(state.revision+1,event.toCommit,state.records,{fromCommit:event.fromCommit,toCommit:event.toCommit,evidenceDigest:event.evidenceDigest});
   validateMonitoringPendingState(next);return next;
  }
  need(event?.type==="clear-published"&&keys(event,"mergeCommit,observationIds,type")&&sha(event.mergeCommit)&&state.records.length>0&&Array.isArray(event.observationIds)&&JSON.stringify(event.observationIds)===JSON.stringify(state.records.map(r=>r.observation.id)),"Pending evidence publication mismatch");
