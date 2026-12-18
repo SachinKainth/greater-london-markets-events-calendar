@@ -10,6 +10,7 @@ const positive=v=>Number.isSafeInteger(v)&&v>0;
 const sha=v=>typeof v==="string"&&/^[a-f0-9]{64}$/.test(v);
 const states=new Set(["queued","in_progress","waiting","pending","requested","completed"]);
 const terminal=new Set(["success","failure","cancelled","timed_out","action_required","neutral","skipped","stale","startup_failure"]);
+const outcomes=new Set(["finished","published","submitted","pending","held","disabled"]);
 const knownReasons=new Set(["lease-held","run-unresolved","pending-observations","publication-unresolved","notification-uncertain","provider-review-reconciliation"]);
 const result=(status,reason)=>({status,reason});
 const alert=reason=>result("alert",reason);
@@ -20,7 +21,7 @@ function slots(now){
 function validRun(r,now){
  return r&&positive(r.runId)&&positive(r.attempt)&&["schedule","workflow_dispatch"].includes(r.event)&&validTime(r.createdAt)&&r.createdAt<=now&&states.has(r.status)&&
  (r.status==="completed"?terminal.has(r.conclusion):r.conclusion===null)&&
- (r.monitorJob===null||r.monitorJob&&states.has(r.monitorJob.status)&&(r.monitorJob.status==="completed"?terminal.has(r.monitorJob.conclusion):r.monitorJob.conclusion===null));
+ (r.monitorJob===null||r.monitorJob&&states.has(r.monitorJob.status)&&(r.monitorJob.status==="completed"?terminal.has(r.monitorJob.conclusion):r.monitorJob.conclusion===null)&&(r.monitorJob.result===null||outcomes.has(r.monitorJob.result)));
 }
 function validRecovery(r,now){
  return r&&["review-required","no-observed-blocker"].includes(r.status)&&sha(r.snapshotDigest)&&Array.isArray(r.reasons)&&new Set(r.reasons).size===r.reasons.length&&r.reasons.every(x=>knownReasons.has(x))&&
@@ -59,7 +60,7 @@ export function assessMonitoringHealth({enabled=false,now,armedAt,runs,recovery}
    return result("observing","workflow-in-progress");
   }
   if(r.conclusion!=="success")return alert("workflow-"+(r.conclusion==="cancelled"?"cancelled":"failed"));
-  if(r.monitorJob?.status!=="completed"||r.monitorJob.conclusion!=="success")return alert("monitor-job-unconfirmed");
+  if(r.monitorJob?.status!=="completed"||r.monitorJob.conclusion!=="success"||!["finished","published","submitted","pending"].includes(r.monitorJob.result))return alert("monitor-job-unconfirmed");
  }
  if(lease||latestRun?.status==="running")return result("observing","operation-in-progress");
  if(pending.observationIds.length||reasons.includes("publication-unresolved"))return result("observing","publication-pending");
