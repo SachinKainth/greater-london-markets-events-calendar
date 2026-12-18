@@ -27,8 +27,8 @@ function fixture({checkpoint=true,buffer=true,published=false}={}){
  states.requests.journal={revision:1,state:monitoringRequestState([{runId,reservationId:runId+":0",at:now+500,hostname:new URL(sourceId.slice(7)).hostname,sourceId,kind:"source"}])};
  if(buffer)states.pending.journal=advanceMonitoringPendingState(states.pending.journal,{type:"append",baseCommit,record:{path,observation}});
  const advance=jest.fn();
- const makeStore=jest.fn(({kind})=>({advance,read:async()=>({state:structuredClone(states[kind]),blobSha:createHash("sha1").update(JSON.stringify(states[kind])).digest("hex")})}));
- const reader={mainHead:jest.fn(async()=>mainCommit),snapshot:jest.fn(async commitSha=>({commitSha,files:[{path,batch:commitSha===mainCommit&&published?amendment.batches[0]:initial[0]}]}))};
+ const makeStore=jest.fn(({kind})=>({advance,read:async()=>({state:JSON.parse(JSON.stringify(states[kind])),blobSha:createHash("sha1").update(JSON.stringify(states[kind])).digest("hex")})}));
+ const reader={mainHead:jest.fn(async()=>mainCommit),snapshot:jest.fn(async commitSha=>JSON.parse(JSON.stringify({commitSha,files:[{path,batch:commitSha===mainCommit&&published?amendment.batches[0]:initial[0]}]})))};
  const makeReader=jest.fn(()=>reader);
  return {states,advance,makeStore,reader,makeReader,inspect:overrides=>inspectInterruptedMonitoringEvidence({enabled:true,storage:{token:"fixture"},makeStore,makeReader,...overrides})};
 }
@@ -51,5 +51,19 @@ test("does not fabricate a completion for an uncheckpointed pending observation"
 test("rejects a moving main instead of approving recovery",async()=>{
  const f=fixture();f.reader.mainHead.mockResolvedValueOnce(mainCommit).mockResolvedValueOnce("c".repeat(40));
  await expect(f.inspect()).rejects.toThrow("Main advanced");
+ expect(f.advance).not.toHaveBeenCalled();
+});
+
+// Both APIs return parsed JSON. A matching observation in a different
+// canonical batch is still a real conflict, not a harmless replay.
+test("rejects matching observation identity in a different canonical file",async()=>{
+ const f=fixture({published:true});
+ const original=f.reader.snapshot.getMockImplementation();
+ f.reader.snapshot.mockImplementation(async commit=>{
+  const result=await original(commit);
+  if(commit===mainCommit)result.files[0].path=path.replace("fixture.json","other.json");
+  return result;
+ });
+ await expect(f.inspect()).rejects.toThrow("Pending evidence conflicts with canonical observation");
  expect(f.advance).not.toHaveBeenCalled();
 });
