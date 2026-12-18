@@ -5,7 +5,7 @@ const [disabled,monitor]=workflow.split("\n  monitor:");
 test("monitoring is scheduled and manually dispatchable only behind main and explicit opt-in",()=>{
  expect(workflow).toContain("cron: '17 6,18 * * *'");
  expect(workflow).toContain("workflow_dispatch:");
- expect(workflow).not.toMatch(/\n  (push|pull_request|pull_request_target|workflow_run):/);
+ expect(workflow).not.toMatch(/\n {2}(push|pull_request|pull_request_target|workflow_run):/);
  for(const job of [disabled,monitor]){
   expect(job).toContain("github.repository == 'SachinKainth/greater-london-markets-events-calendar'");
   expect(job).toContain("github.ref == 'refs/heads/main'");
