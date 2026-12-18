@@ -1,0 +1,137 @@
+name: Source monitoring Cloudflare capacity inventory
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/source-monitoring-cloudflare-capacity.yml'
+permissions: {}
+concurrency:
+  group: source-monitoring-cloudflare-capacity
+  cancel-in-progress: false
+jobs:
+  inventory:
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Inspect visible Workers and Cron Triggers (GET only)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os, re, urllib.request, urllib.error, urllib.parse
+          from pathlib import Path
+
+          account = "1e56a052f57d3fa14654726d1c9684ee"
+          token = os.environ.get("CLOUDFLARE_API_TOKEN", "")
+          report = {"schemaVersion": 1, "checkedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                    "status": "unknown", "apiReads": 0, "freePlanWorkerLimit": 100,
+                    "freePlanCronLimit": 5, "plannedAdditionalWorkers": 2, "plannedAdditionalCronTriggers": 2,
+                    "accountPlanVerified": False, "accountWideCapacityVerified": False,
+                    "dailyRequestHeadroomVerified": False, "liveActivationApproved": False}
+          class AuditError(Exception):
+              pass
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+          opener = urllib.request.build_opener(NoRedirect())
+          def get(path, label):
+              if report["apiReads"] >= 120:
+                  raise AuditError("read budget exhausted")
+              report["apiReads"] += 1
+              if not token:
+                  raise AuditError("missing existing Cloudflare token")
+              url = "https://api.cloudflare.com/client/v4/accounts/" + account + path
+              request = urllib.request.Request(url, headers={"Authorization": "Bearer " + token,
+                  "Accept": "application/json"}, method="GET")
+              try:
+                  with opener.open(request, timeout=8) as response:
+                      raw = response.read(16 * 1024 * 1024 + 1)
+                  if len(raw) > 16 * 1024 * 1024:
+                      raise AuditError(label + ": response size limit")
+                  data = json.loads(raw)
+              except urllib.error.HTTPError as exc:
+                  raise AuditError(label + ": HTTP " + str(exc.code)) from None
+              except AuditError:
+                  raise
+              except Exception:
+                  raise AuditError(label + ": request or parsing error") from None
+              if not isinstance(data, dict) or data.get("success") is not True:
+                  raise AuditError(label + ": API failure")
+              return data
+
+          def workers():
+              names = set()
+              total = None
+              for page in range(1, 11):
+                  data = get("/workers/workers?page=" + str(page) + "&per_page=20", "list workers")
+                  rows, info = data.get("result"), data.get("result_info")
+                  if not isinstance(rows, list) or not isinstance(info, dict):
+                      raise AuditError("worker inventory pagination unavailable")
+                  count, pages = info.get("total_count"), info.get("total_pages")
+                  if (type(count) is not int or type(pages) is not int or count < 0 or
+                      pages < 1 or pages > 10 or info.get("page") != page or
+                      info.get("count") != len(rows) or (total is not None and total != count)):
+                      raise AuditError("worker inventory pagination incomplete or changed")
+                  total = count
+                  if total > 100:
+                      raise AuditError("worker count exceeds free-plan limit")
+                  for row in rows:
+                      name = row.get("name") if isinstance(row, dict) else None
+                      if not isinstance(name, str) or not re.fullmatch(r"[A-Za-z0-9_-]{1,128}", name) or name in names:
+                          raise AuditError("worker inventory identity invalid or duplicate")
+                      names.add(name)
+                  if page == pages:
+                      if len(names) != total:
+                          raise AuditError("worker inventory count mismatch")
+                      return names
+              raise AuditError("worker inventory page limit")
+
+          def cron_count(names):
+              count = 0
+              for name in sorted(names):
+                  result = get("/workers/scripts/" + urllib.parse.quote(name, safe="") + "/schedules",
+                               "read schedules").get("result")
+                  schedules = result.get("schedules") if isinstance(result, dict) else None
+                  if not isinstance(schedules, list) or any(not isinstance(s, dict) or
+                         not isinstance(s.get("cron"), str) or not s["cron"] for s in schedules):
+                      raise AuditError("schedule inventory schema invalid")
+                  count += len(schedules)
+              return count
+
+          try:
+              names = workers()
+              triggers = cron_count(names)
+              if names != workers():
+                  raise AuditError("worker inventory changed during scan")
+              planned = {"calendar-source-monitoring-watchdog", "calendar-source-monitoring-watchdog-sandbox"}
+              existing_planned = len(names & planned)
+              report.update({"status": "observed", "visibleWorkers": len(names),
+                  "visibleCronTriggers": triggers, "existingPlannedWorkers": existing_planned,
+                  "workerSlotsRemainingAgainstFreeLimit": 100 - len(names),
+                  "cronSlotsRemainingAgainstFreeLimit": 5 - triggers,
+                  "conservativeWorkerSlotsFit": len(names) + 2 <= 100,
+                  "conservativeCronSlotsFit": triggers + 2 <= 5})
+          except AuditError as exc:
+              report["error"] = str(exc)
+          except Exception:
+              report["error"] = "unexpected API schema or local processing failure"
+          # Never emit raw responses, identifiers for unrelated workers, schedule expressions,
+          # credentials or arbitrary plan metadata. Inventory alone cannot establish scope,
+          # subscription status, daily request usage or permission to deploy.
+          output = Path(os.environ["RUNNER_TEMP"]) / "source-monitoring-cloudflare-capacity.json"
+          output.write_text(json.dumps(report, indent=2) + "\n")
+          print(json.dumps(report, indent=2))
+          if report["status"] != "observed":
+              raise SystemExit(1)
+          PY
+      - name: Retain sanitized inventory
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: source-monitoring-cloudflare-capacity
+          path: ${{ runner.temp }}/source-monitoring-cloudflare-capacity.json
+          if-no-files-found: error
+          retention-days: 14
