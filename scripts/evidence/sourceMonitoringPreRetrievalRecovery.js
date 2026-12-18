@@ -43,7 +43,8 @@ async function recover({enabled=false,storage,workerVerification,publication,app
   need(!before.pending.observationIds.length||before.pending.baseCommit===evidence.mainCommit,"Pending evidence base requires separate reconciliation");
  }
  const stableEvidence=report=>{
-  const {snapshotDigest,evidenceDigest,...facts}=report;
+  const facts={...report};
+  delete facts.snapshotDigest;delete facts.evidenceDigest;
   return hash(facts);
  };
  const verify=makeVerifier(workerVerification);
