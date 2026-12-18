@@ -84,7 +84,7 @@ test("worker termination verification and main stability are mandatory",async()=
 function abandonedFixture(){
  const f=fixture(),headCommit="d".repeat(40),candidate={commitSha:headCommit,files:[{path,batch:amendment.batches[0]}]};
  const proof=verifyMonitoringEvidenceProposal({base:f.previous,candidate,changedPaths:[path]});
- let journal=advanceMonitoringPublicationJournal(f.states.publication.journal,{type:"prepared",at:1000,baseCommit,headCommit,proposalDigest:proof.proposalDigest,observationIds:proof.observationIds});
+ const journal=advanceMonitoringPublicationJournal(f.states.publication.journal,{type:"prepared",at:1000,baseCommit,headCommit,proposalDigest:proof.proposalDigest,observationIds:proof.observationIds});
  f.states.publication.journal=advanceMonitoringPublicationJournal(journal,{type:"submitted",at:1001,proposalDigest:proof.proposalDigest,prNumber:42});
  f.reader.snapshot.mockImplementation(async commit=>clone(commit===headCommit?candidate:commit===baseCommit?f.previous:f.current));
  f.reader.changedPaths=jest.fn(async()=>[path]);
