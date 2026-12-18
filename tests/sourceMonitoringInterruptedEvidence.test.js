@@ -7,6 +7,9 @@ import {appendMonitoringRunCheckpoint} from "../scripts/evidence/sourceMonitorin
 import {advanceMonitoringPendingState} from "../scripts/evidence/sourceMonitoringPendingState.js";
 import {monitoringRequestState} from "../scripts/evidence/sourceMonitoringLedger.js";
 import {prepareMonitoringEvidence} from "../scripts/evidence/sourceMonitoringEvidence.js";
+import {rebaseReviewedMonitoringPending} from "../scripts/evidence/sourceMonitoringPendingRebase.js";
+import {inspectMonitoringRecovery} from "../scripts/evidence/sourceMonitoringRecoveryReport.js";
+import {advanceMonitoringPublicationJournal} from "../scripts/evidence/sourceMonitoringPublicationJournal.js";
 import {inspectInterruptedMonitoringEvidence} from "../scripts/evidence/sourceMonitoringInterruptedEvidence.js";
 const config=JSON.parse(readFileSync("docs/architecture/source-monitoring-pilot.json","utf8"));
 const {sourceId,anchorObservationId}=config.sources[0];
@@ -65,5 +68,55 @@ test("rejects matching observation identity in a different canonical file",async
   return result;
  });
  await expect(f.inspect()).rejects.toThrow("Pending evidence conflicts with canonical observation");
+ expect(f.advance).not.toHaveBeenCalled();
+});
+
+function rebaseFixture(options={}){
+ const f=fixture(options),storage={token:"fixture"};
+ const verify=jest.fn(async()=>({holder:runId,leaseId,conclusion:"failure"}));
+ const isAncestor=jest.fn(async()=>true);
+ const controls={enabled:true,storage,makeStore:f.makeStore,makeReader:f.makeReader,makeVerifier:()=>verify,makeMergeInspector:()=>({isAncestor})};
+ const approve=async()=>({exclusiveRecoveryConfirmed:true,snapshotDigest:(await inspectMonitoringRecovery({enabled:true,storage,makeStore:f.makeStore})).snapshotDigest,mainCommit,evidenceDigest:"d".repeat(64),evidenceRef:"review/rebase"});
+ f.advance.mockImplementation(async({expectedBlobSha,expectedRevision,event})=>{
+  const state=f.states.pending;
+  if(expectedBlobSha!==createHash("sha1").update(JSON.stringify(state)).digest("hex")||expectedRevision!==state.journal.revision)throw Error("Stale pending write");
+  state.journal=advanceMonitoringPendingState(state.journal,event);
+  return {state:JSON.parse(JSON.stringify(state)),blobSha:createHash("sha1").update(JSON.stringify(state)).digest("hex")};
+ });
+ return {...f,verify,isAncestor,controls,approve};
+}
+test("reviewed stale buffer rebase preserves exact records and persists proof",async()=>{
+ const f=rebaseFixture(),records=JSON.stringify(f.states.pending.journal.records),approval=await f.approve();
+ const result=await rebaseReviewedMonitoringPending({...f.controls,approval});
+ expect(result).toMatchObject({status:"rebased",baseCommit:mainCommit,observationIds:[observation.id],leaseReleased:false});
+ expect(f.states.pending.journal).toMatchObject({baseCommit:mainCommit,revision:2,lastRebase:{fromCommit:baseCommit,toCommit:mainCommit,evidenceDigest:result.evidenceDigest}});
+ expect(JSON.stringify(f.states.pending.journal.records)).toBe(records);
+ expect(f.advance).toHaveBeenCalledTimes(1);
+ expect(f.isAncestor).toHaveBeenCalledWith(baseCommit,mainCommit);
+});
+test("stale approval and non-ancestor base prevent writes",async()=>{
+ const f=rebaseFixture(),approval=await f.approve();
+ await expect(rebaseReviewedMonitoringPending({...f.controls,approval:{...approval,snapshotDigest:"f".repeat(64)}})).rejects.toThrow("snapshot is stale");
+ f.isAncestor.mockResolvedValue(false);
+ await expect(rebaseReviewedMonitoringPending({...f.controls,approval})).rejects.toThrow("not an ancestor");
+ expect(f.advance).not.toHaveBeenCalled();
+});
+test("rebase refuses an active publication proposal",async()=>{
+ const f=rebaseFixture();
+ f.states.publication.journal=advanceMonitoringPublicationJournal(f.states.publication.journal,{type:"prepared",at:now,proposalDigest:"d".repeat(64),baseCommit,headCommit:"e".repeat(40),observationIds:[observation.id]});
+ await expect(rebaseReviewedMonitoringPending({...f.controls,approval:await f.approve()})).rejects.toThrow("without active publication");
+ expect(f.advance).not.toHaveBeenCalled();
+});
+test("rebase refuses observations already present on current main",async()=>{
+ const f=rebaseFixture({published:true});
+ await expect(rebaseReviewedMonitoringPending({...f.controls,approval:await f.approve()})).rejects.toThrow();
+ expect(f.advance).not.toHaveBeenCalled();
+});
+test("moving main or changing worker proof prevents rebase",async()=>{
+ const f=rebaseFixture(),approval=await f.approve();
+ f.reader.mainHead.mockResolvedValueOnce(mainCommit).mockResolvedValueOnce("c".repeat(40));
+ await expect(rebaseReviewedMonitoringPending({...f.controls,approval})).rejects.toThrow("Main advanced");
+ f.verify.mockResolvedValueOnce({holder:runId,leaseId,conclusion:"failure"}).mockResolvedValueOnce({holder:runId,leaseId,conclusion:"cancelled"});
+ await expect(rebaseReviewedMonitoringPending({...f.controls,approval})).rejects.toThrow("Worker termination proof changed");
  expect(f.advance).not.toHaveBeenCalled();
 });
