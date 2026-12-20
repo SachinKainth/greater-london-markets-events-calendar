@@ -9,7 +9,7 @@ const workflow=readFileSync(".github/workflows/source-monitoring-watchdog-bundle
 const live="source-monitoring-watchdog.wrangler.jsonc",sandbox="source-monitoring-watchdog-sandbox.wrangler.jsonc";
 const files=[live,sandbox];
 const original=Object.fromEntries(files.map(file=>[file,JSON.parse(readFileSync("scripts/evidence/"+file,"utf8"))]));
-const scripts=[...workflow.matchAll(/          node --input-type=module <<'JS'\n([\s\S]*?)\n          JS/g)].map(m=>m[1].replace(/^ {10}/gm,""));
+const scripts=[...workflow.matchAll(/ {10}node --input-type=module <<'JS'\n([\s\S]*?)\n {10}JS/g)].map(m=>m[1].replace(/^ {10}/gm,""));
 const execute=(script,cwd,env=process.env)=>spawnSync(process.execPath,["--input-type=module"],{input:script,cwd,env,encoding:"utf8",timeout:5000});
 
 test("watchdog bundle workflow has no credentials, activation or schedule and both commands are dry runs",()=>{
