@@ -42,6 +42,24 @@ The job records the Wrangler deployment version, checks the active 100% version,
 
 Only after reviewing the CPU-only evidence proceed to the separately provisioned Healthchecks scenario rehearsal below. No deployed resource, scheduled run or hosted CPU measurement is claimed by the code change itself.
 
+
+### Offline hosted CPU evidence gate
+
+After the run has reached a successful terminal conclusion and its exact version's Cron is verified stopped, collect **provider invocation records and the matching CPU-only console records**; never infer these measurements from the GitHub workflow's elapsed time. Run the offline validator:
+
+```sh
+node scripts/evidence/validate-source-monitoring-hosted-cpu-evidence.js /path/to/local-evidence.json
+```
+
+Keep the input local and outside the published repository (raw provider response, request identifiers or credentials must never be published). Construct a JSON object with these fields:
+
+- `schemaVersion: 1`, `expected` containing the independently reviewed run's `commit`, `runId` and `attempt` (decimal strings), and `versionId` (the recorded deployment UUID).
+- `workflowConclusion` is the actual terminal conclusion of the reviewed run, not a guess; the gate requires `success`.
+- `deployment` and `stop`: the sanitized JSON records from the deployment and stop artifacts of the same verified run/version. The stop record must confirm `stopped` or `already-stopped`.
+- `invocations`: one entry for each actual sample-window invocation, including duplicate deliveries. Transcribe `worker`, `versionId`, `cron`, `outcome`, `cpuMs`, `wallMs` and `invocationRequestId` from the provider invocation record; `consoleRequestId`, `scheduledTime` (epoch milliseconds), `scenario`, `status`, `reason` and `mockSignalPosts` from its matching console record. Record provider-reported whole milliseconds without rounding up or down a second time. Use the same exact request identifier from both records, not a constructed placeholder. Do not omit failed invocations or replace unavailable timing with zero. Do not include the pre-start/expired disabled ticks in the sample-window input; retain those separately as evidence of the bounded guard if present.
+
+The gate matches commit/run/attempt/version, a quarter-hour-aligned one-hour window, exact stopped version, successful invocation outcome, console status and scenario, and all four expected slots. Distinct duplicate deliveries are evaluated individually; repeated request IDs, incomplete log correlation, extra/out-of-window samples, any unsuccessful sample or reported CPU above 8 ms block the pass. It accepts at most 16 correlated sample invocations; an unexpected volume is a review blocker. The output contains per-slot and overall maximum reported CPU/wall milliseconds and count (no raw request IDs), and explicitly does not approve live activation. Only retain the sanitized output after independent review of the original logs. A passing synthetically populated test fixture is not hosted evidence. A failed/canceled workflow or manual recovery stop requires separate review rather than silently overriding the gate.
+
 ## Separate provider-signal rehearsal
 
 Provision only two separately named temporary Healthchecks checks, with 15-minute period and suitable grace, if free-tier capacity is confirmed. Supply their ping URLs as local Worker secrets `SOURCE_MONITORING_SANDBOX_HEALTH_URL` and `SOURCE_MONITORING_SANDBOX_HEARTBEAT_URL`; never record the URLs in the repository. Explicitly set the sandbox enabled variable to true only for the reviewed rehearsal. Select one scenario at a time. Record the reviewed SHA, Worker version, actual CPU/wall time, invocation outcome and health/heartbeat transitions; verify email delivery separately. Restore healthy between failures to demonstrate actual recovery; do not force artificial success signals in production. Signal-unavailable injects a synthetic HTTP 503 and makes no provider calls. Pause/delete the temporary checks and remove the sandbox Worker after retaining the evidence.
