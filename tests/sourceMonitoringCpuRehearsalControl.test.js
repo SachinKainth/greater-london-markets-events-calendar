@@ -84,7 +84,7 @@ test("Cloudflare transport is GET-only except clearing the exact sandbox schedul
  expect(f).toHaveBeenCalledTimes(2);
 });
 
-test("manual workflow has no scheduled deploy and only bounded control steps receive the existing token",()=>{
+test("manual workflow has no scheduled deploy and only bounded control steps receive the dedicated temporary token",()=>{
  const workflow=readFileSync(".github/workflows/source-monitoring-cpu-rehearsal.yml","utf8");
  expect(workflow).toContain("workflow_dispatch:");
  expect(workflow).not.toMatch(/\n\s+(push|pull_request|schedule|pull_request_target):|id-token:|:\s+write$/m);
@@ -93,8 +93,9 @@ test("manual workflow has no scheduled deploy and only bounded control steps rec
  expect(workflow).toContain("github.actor == 'SachinKainth'");
  expect(workflow).toContain("timeout-minutes: 110");
  expect(workflow).toContain("persist-credentials: false");
+ expect(workflow).not.toContain("secrets.CLOUDFLARE_API_TOKEN");
  expect(workflow).toContain("wrangler@4.173.1 deploy --dry-run --config "+CONFIG);
- expect([...workflow.matchAll(/secrets\.([A-Z_]+)/g)].map(m=>m[1])).toEqual(Array(3).fill("CLOUDFLARE_API_TOKEN"));
+ expect([...workflow.matchAll(/secrets\.([A-Z_]+)/g)].map(m=>m[1])).toEqual(Array(3).fill("CLOUDFLARE_CPU_REHEARSAL_API_TOKEN"));
  for(const operation of ["deploy","wait","stop-automatic","stop-manual"])expect(workflow).toContain("node scripts/ci/run-source-monitoring-cpu-rehearsal.js "+operation);
  expect(workflow).toContain("if: always() && inputs.operation == 'run' && steps.deploy.outcome != 'skipped'");
 });
