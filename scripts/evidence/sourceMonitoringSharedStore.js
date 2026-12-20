@@ -2,6 +2,7 @@ import {newMonitoringPendingState,validateMonitoringPendingState,advanceMonitori
 // Isolated GitHub-backed CAS for operational monitoring journals. Does not
 // create branches, initialize remote state or publish evidence.
 import {Buffer} from "node:buffer";
+import {monitoringStorageApiRoot} from "./sourceMonitoringStorageTarget.js";
 import {createHash,randomUUID} from "node:crypto";
 import {setTimeout as sleep} from "node:timers/promises";
 import {newMonitoringRunJournal,replayMonitoringRunJournal,appendMonitoringRunCheckpoint} from "./sourceMonitoringRunJournal.js";
@@ -15,7 +16,6 @@ import {newMonitoringLeaseState,replayMonitoringLeaseState,advanceMonitoringLeas
 import {newMonitoringPublicationJournal,replayMonitoringPublicationJournal,advanceMonitoringPublicationJournal} from "./sourceMonitoringPublicationJournal.js";
 
 export const MONITORING_STATE_BRANCH="ops/calendar-source-monitoring-state";
-const root="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar/contents/";
 // Wrap existing accounting state with a revision derived from its
 // irreversible transitions, not a second history or arbitrary counter.
 function accountingJournal(state,revision){return {revision,state};}
@@ -97,12 +97,12 @@ async function readJson(response){
   return JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(Buffer.concat(chunks)));
  }finally{await reader.cancel().catch(()=>{});reader.releaseLock();}
 }
-export function createSharedMonitoringStore({kind,token,drillBranch=null,fetchImpl=globalThis.fetch,delay=sleep}={}){
+export function createSharedMonitoringStore({kind,token,drillBranch=null,drillRepository=null,fetchImpl=globalThis.fetch,delay=sleep}={}){
  const info=kindInfo(kind);
  need(typeof token==="string"&&token.length>0&&token.length<=2048&&!/\s/.test(token)&&typeof fetchImpl==="function"&&typeof delay==="function","Invalid monitoring storage configuration");
  need(drillBranch===null||typeof drillBranch==="string"&&/^ops\/source-monitoring-storage-drill-[1-9][0-9]*-[1-9][0-9]*$/.test(drillBranch),"Invalid isolated monitoring branch");
  const branch=drillBranch??MONITORING_STATE_BRANCH;
- const endpoint=root+info.path;
+ const endpoint=monitoringStorageApiRoot({drillBranch,drillRepository})+"/contents/"+info.path;
  async function request(method,url,body){
   let response;
   try{response=await fetchImpl(url,{method,redirect:"error",signal:AbortSignal.timeout(15000),headers:{

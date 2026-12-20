@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       approve_isolated_drill:
-        description: 'Approve creation of a new synthetic drill branch; confirm deployment exclusion and free-tier headroom'
+        description: 'Approve a synthetic journal branch in the verified private sandbox only'
         type: boolean
         required: true
         default: false
@@ -17,11 +17,11 @@ concurrency:
 
 jobs:
   rehearsal:
-    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main' && inputs.approve_isolated_drill && vars.SOURCE_MONITORING_DRILL_DEPLOY_EXCLUDED == 'true'
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main' && inputs.approve_isolated_drill && vars.SOURCE_MONITORING_ISOLATED_DRILL_VERIFIED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
-      contents: write
+      contents: read
     steps:
       - name: Checkout exact reviewed main commit
         uses: actions/checkout@v7
@@ -38,6 +38,7 @@ jobs:
       - name: Rehearse isolated storage
         env:
           SOURCE_MONITORING_DRILL_APPROVED: 'true'
-          SOURCE_MONITORING_DRILL_DEPLOY_EXCLUDED: ${{ vars.SOURCE_MONITORING_DRILL_DEPLOY_EXCLUDED }}
-          SOURCE_MONITORING_DRILL_TOKEN: ${{ github.token }}
+          SOURCE_MONITORING_ISOLATED_DRILL_VERIFIED: ${{ vars.SOURCE_MONITORING_ISOLATED_DRILL_VERIFIED }}
+          SOURCE_MONITORING_ISOLATED_DRILL_REPOSITORY_ID: ${{ vars.SOURCE_MONITORING_ISOLATED_DRILL_REPOSITORY_ID }}
+          SOURCE_MONITORING_ISOLATED_DRILL_TOKEN: ${{ secrets.SOURCE_MONITORING_ISOLATED_DRILL_TOKEN }}
         run: node scripts/evidence/run-source-monitoring-storage-rehearsal.js
