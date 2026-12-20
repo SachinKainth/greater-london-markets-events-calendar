@@ -6,6 +6,7 @@ import {Buffer} from "node:buffer";
 import {initialSharedMonitoringFiles,MONITORING_STATE_BRANCH} from "./sourceMonitoringSharedStore.js";
 import {monitoringRequestState} from "./sourceMonitoringLedger.js";
 import {createIndependentMonitoringWatchdog} from "./sourceMonitoringIndependentWatchdog.js";
+import {CPU_REHEARSAL_INTERVAL_MS as interval,cpuRehearsalSlotStart} from "./sourceMonitoringCpuRehearsalWindow.js";
 const root="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar/";
 const now=Date.parse("2026-12-26T08:00:00Z"),armedAt="2026-12-26T00:00:00.000Z";
 const token="synthetic-no-credential";
@@ -66,7 +67,6 @@ export function createSyntheticMonitoringWatchdog({env={},fetchImpl=globalThis.f
 // Four scheduled samples (two healthy, two loaded) with all external I/O
 // replaced by in-memory responses. Expiry stops the work, not the cron;
 // the temporary Worker must still be removed by the operator after the drill.
-const interval=15*60*1000;
 const cpuScenarios=["healthy","loaded","healthy","loaded"];
 const cpuHealth="https://hc-ping.com/aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa";
 const cpuHeartbeat="https://hc-ping.com/bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb";
@@ -80,11 +80,12 @@ export async function runCpuOnlyMonitoringWatchdog({env={},scheduledTime,clock=D
  const startText=env.SOURCE_MONITORING_SANDBOX_CPU_START_UTC,start=Date.parse(startText);
  const actual=clock();
  need(typeof startText==="string"&&Number.isSafeInteger(start)&&start>=0&&start%interval===0&&new Date(start).toISOString()===startText,"Invalid CPU-only rehearsal start");
- need(Number.isSafeInteger(scheduledTime)&&scheduledTime>=0&&scheduledTime%interval===0&&Number.isSafeInteger(actual)&&actual>=0,"Invalid scheduled rehearsal time");
+ const slotStart=cpuRehearsalSlotStart(scheduledTime);
+ need(slotStart!==null&&Number.isSafeInteger(actual)&&actual>=0,"Invalid scheduled rehearsal time");
  const end=start+cpuScenarios.length*interval;
- if(scheduledTime<start||scheduledTime>=end||actual<scheduledTime||actual>=scheduledTime+interval||actual>=end)
+ if(slotStart<start||slotStart>=end||actual<scheduledTime||actual>=slotStart+interval||actual>=end)
   return cpuDisabled("outside-cpu-rehearsal-window");
- const scenario=cpuScenarios[(scheduledTime-start)/interval];
+ const scenario=cpuScenarios[(slotStart-start)/interval];
  const posts=[];
  const result=await createSyntheticMonitoringWatchdog({
   env:{SOURCE_MONITORING_SANDBOX_ENABLED:"true",SOURCE_MONITORING_SANDBOX_SCENARIO:scenario,
@@ -96,7 +97,7 @@ export async function runCpuOnlyMonitoringWatchdog({env={},scheduledTime,clock=D
   }
  })();
  need(result.status==="healthy"&&result.reason==="scheduled-operation-confirmed"&&posts.length===2,"CPU-only workload not confirmed");
- return {...result,scenario,scheduledTime,mockSignalPosts:posts.length,externalRequests:0};
+ return {...result,scenario,scheduledTime:slotStart,controllerScheduledTime:scheduledTime,mockSignalPosts:posts.length,externalRequests:0};
 }
 export default {
  async scheduled(controller,env){
@@ -106,7 +107,7 @@ export default {
    need(mode===undefined||mode==="false"||mode==="true","Invalid CPU-only rehearsal mode");
    if(mode==="true"){
     const report=await runCpuOnlyMonitoringWatchdog({env,scheduledTime:controller.scheduledTime});
-    console.log("CPU-only source-monitoring watchdog:",report.scenario??"none",report.status,report.reason,report.scheduledTime??null,report.mockSignalPosts);
+    console.log("CPU-only source-monitoring watchdog:",report.scenario??"none",report.status,report.reason,report.scheduledTime??null,report.mockSignalPosts,report.controllerScheduledTime??null);
     return report;
    }
    const result=await createSyntheticMonitoringWatchdog({env})();
