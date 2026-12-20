@@ -6,8 +6,6 @@ import {Buffer} from "node:buffer";
 import {spawnSync} from "node:child_process";
 import {existsSync,readFileSync,writeFileSync,unlinkSync} from "node:fs";
 import {join,isAbsolute} from "node:path";
-import {pathToFileURL} from "node:url";
-import process from "node:process";
 
 export const TARGET="calendar-source-monitoring-watchdog-sandbox";
 export const CONFIG="scripts/evidence/source-monitoring-watchdog-sandbox.wrangler.jsonc";
@@ -172,17 +170,9 @@ async function stop(env,automatic){
  writeFileSync(join(env.RUNNER_TEMP,"source-monitoring-cpu-rehearsal-stop.json"),JSON.stringify(report,null,2)+"\n");
  console.log(JSON.stringify(report));
 }
-if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
- try{
-  const action=process.argv[2];
-  if(action==="deploy")await deploy(process.env);
-  else if(action==="wait")await waitForExpiry(process.env);
-  else if(action==="stop-automatic"||action==="stop-manual")await stop(process.env,action==="stop-automatic");
-  else throw Error("Unrecognized sandbox control action");
- }catch{
-  // Never emit raw Wrangler/API data or arbitrary exceptions; the deployment
-  // record, when available, permits a guarded recovery stop.
-  console.error("CPU rehearsal control failed; inspect sanitized status and the exact sandbox before retrying.");
-  process.exitCode=1;
- }
+export async function runControl(action,env){
+ if(action==="deploy")await deploy(env);
+ else if(action==="wait")await waitForExpiry(env);
+ else if(action==="stop-automatic"||action==="stop-manual")await stop(env,action==="stop-automatic");
+ else throw Error("Unrecognized sandbox control action");
 }
