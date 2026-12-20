@@ -95,6 +95,6 @@ test("manual workflow has no scheduled deploy and only bounded control steps rec
  expect(workflow).toContain("persist-credentials: false");
  expect(workflow).toContain("wrangler@4.173.1 deploy --dry-run --config "+CONFIG);
  expect([...workflow.matchAll(/secrets\.([A-Z_]+)/g)].map(m=>m[1])).toEqual(Array(3).fill("CLOUDFLARE_API_TOKEN"));
- for(const operation of ["deploy","wait","stop-automatic","stop-manual"])expect(workflow).toContain("node scripts/ci/sourceMonitoringCpuRehearsalControl.js "+operation);
+ for(const operation of ["deploy","wait","stop-automatic","stop-manual"])expect(workflow).toContain("node scripts/ci/run-source-monitoring-cpu-rehearsal.js "+operation);
  expect(workflow).toContain("if: always() && inputs.operation == 'run' && steps.deploy.outcome != 'skipped'");
 });
