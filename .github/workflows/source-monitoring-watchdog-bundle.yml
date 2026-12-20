@@ -1,0 +1,121 @@
+name: Source monitoring watchdog bundle preflight
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/source-monitoring-watchdog-bundle.yml'
+      - 'scripts/evidence/sourceMonitoring*.js'
+      - 'scripts/evidence/source-monitoring-watchdog*.wrangler.jsonc'
+      - 'package.json'
+      - 'package-lock.json'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/source-monitoring-watchdog-bundle.yml'
+      - 'scripts/evidence/sourceMonitoring*.js'
+      - 'scripts/evidence/source-monitoring-watchdog*.wrangler.jsonc'
+      - 'package.json'
+      - 'package-lock.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: source-monitoring-watchdog-bundle-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  bundle:
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && (github.ref == 'refs/heads/main' || github.event_name == 'pull_request')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CI: 'true'
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - name: Checkout exact revision
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install locked dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Validate dedicated disabled configurations
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          const common = {
+            compatibility_date: '2026-11-27',
+            compatibility_flags: ['nodejs_compat', 'fetch_redirect_error'],
+            workers_dev: false,
+            preview_urls: false,
+            observability: {enabled: true},
+            triggers: {crons: ['*/15 * * * *']}
+          };
+          const configs = [
+            ['source-monitoring-watchdog.wrangler.jsonc', {
+              name: 'calendar-source-monitoring-watchdog',
+              main: 'sourceMonitoringWatchdogWorker.js',
+              ...common,
+              vars: {SOURCE_MONITORING_WATCHDOG_EXPECTED: 'calendar-source-monitoring-pilot', SOURCE_MONITORING_WATCHDOG_ENABLED: 'false'}
+            }],
+            ['source-monitoring-watchdog-sandbox.wrangler.jsonc', {
+              name: 'calendar-source-monitoring-watchdog-sandbox',
+              main: 'sourceMonitoringWatchdogSandboxWorker.js',
+              ...common,
+              vars: {SOURCE_MONITORING_SANDBOX_ENABLED: 'false', SOURCE_MONITORING_SANDBOX_SCENARIO: 'healthy'}
+            }]
+          ];
+          for (const [file, expected] of configs) {
+            const actual = JSON.parse(readFileSync('scripts/evidence/' + file, 'utf8'));
+            assert.deepEqual(actual, expected, 'Dedicated disabled Worker configuration changed: ' + file);
+          }
+          JS
+      - name: Bundle dedicated Workers without deploying
+        shell: bash
+        run: |
+          npx --yes wrangler@4.173.1 deploy --dry-run --config scripts/evidence/source-monitoring-watchdog.wrangler.jsonc --outdir "$RUNNER_TEMP/source-monitoring-watchdog-bundle/live"
+          npx --yes wrangler@4.173.1 deploy --dry-run --config scripts/evidence/source-monitoring-watchdog-sandbox.wrangler.jsonc --outdir "$RUNNER_TEMP/source-monitoring-watchdog-bundle/sandbox"
+      - name: Record bundle-only evidence
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readdirSync, statSync, writeFileSync} from 'node:fs';
+          import {join} from 'node:path';
+          import process from 'node:process';
+          const output = join(process.env.RUNNER_TEMP, 'source-monitoring-watchdog-bundle');
+          function summary(dir) {
+            const entries = readdirSync(dir, {recursive: true, withFileTypes: true});
+            const modules = entries.filter(e => e.isFile() && /\.(?:m?js|wasm)$/.test(e.name));
+            assert(modules.length > 0, 'No Worker bundle modules found');
+            const moduleBytes = modules.reduce((total, e) => total + statSync(join(e.parentPath, e.name)).size, 0);
+            assert(moduleBytes > 0, 'Empty Worker bundle');
+            return {moduleCount: modules.length, moduleBytes};
+          }
+          const commit = process.env.GITHUB_SHA;
+          assert(/^[0-9a-f]{40}$/.test(commit), 'Missing exact workflow revision');
+          const report = {
+            schemaVersion: 1, commit, wranglerVersion: '4.173.1', status: 'bundled',
+            live: summary(join(output, 'live')), sandbox: summary(join(output, 'sandbox')),
+            hostedCpuMeasured: false, hostedRuntimeVerified: false, liveActivationApproved: false
+          };
+          writeFileSync(join(output, 'report.json'), JSON.stringify(report, null, 2) + '\n');
+          console.log(JSON.stringify(report));
+          JS
+      - name: Retain bundle-only report
+        uses: actions/upload-artifact@v7
+        with:
+          name: source-monitoring-watchdog-bundle
+          path: ${{ runner.temp }}/source-monitoring-watchdog-bundle/report.json
+          if-no-files-found: error
+          retention-days: 14
