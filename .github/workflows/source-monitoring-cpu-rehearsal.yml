@@ -1,0 +1,96 @@
+name: Source monitoring CPU rehearsal (temporary sandbox)
+
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Run the one-hour sandbox rehearsal, or stop its exact existing version
+        type: choice
+        required: true
+        options: [run, stop]
+        default: run
+      reviewed_sha:
+        description: Exact reviewed main SHA
+        type: string
+        required: true
+      approve_sandbox:
+        description: Approve sandbox only; for run, confirm current Workers Free/account-wide quota headroom
+        type: boolean
+        required: true
+        default: false
+      expected_version:
+        description: For stop only, exact recorded sandbox Worker version UUID
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: source-monitoring-cpu-rehearsal
+  cancel-in-progress: false
+
+jobs:
+  sandbox:
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main' && github.actor == 'SachinKainth' && inputs.approve_sandbox && inputs.reviewed_sha == github.sha
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      CI: 'true'
+      WRANGLER_SEND_METRICS: 'false'
+      REHEARSAL_OPERATION: ${{ inputs.operation }}
+      REHEARSAL_APPROVED: ${{ inputs.approve_sandbox }}
+      REVIEWED_SHA: ${{ inputs.reviewed_sha }}
+      EXPECTED_VERSION: ${{ inputs.expected_version }}
+    steps:
+      - name: Checkout exact reviewed main revision
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install locked dependencies
+        if: inputs.operation == 'run'
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Dry-run exact sandbox bundle and cache Wrangler (no credentials)
+        if: inputs.operation == 'run'
+        run: npx --yes wrangler@4.173.1 deploy --dry-run --config scripts/evidence/source-monitoring-watchdog-sandbox.wrangler.jsonc --outdir "$RUNNER_TEMP/cpu-rehearsal-dry-run"
+      - name: Deploy previously absent sandbox only
+        id: deploy
+        if: inputs.operation == 'run'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: node scripts/ci/sourceMonitoringCpuRehearsalControl.js deploy
+      - name: Retain sanitized deployment window and version
+        if: always() && inputs.operation == 'run' && steps.deploy.outcome != 'skipped'
+        uses: actions/upload-artifact@v7
+        with:
+          name: source-monitoring-cpu-rehearsal-deployment
+          path: ${{ runner.temp }}/source-monitoring-cpu-rehearsal.json
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Wait until bounded sample window ends (no credentials)
+        if: inputs.operation == 'run'
+        run: node scripts/ci/sourceMonitoringCpuRehearsalControl.js wait
+      - name: Stop exact sandbox version's Cron Trigger after run
+        if: always() && inputs.operation == 'run' && steps.deploy.outcome != 'skipped'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: node scripts/ci/sourceMonitoringCpuRehearsalControl.js stop-automatic
+      - name: Manual recovery stop of exact sandbox version
+        if: inputs.operation == 'stop'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: node scripts/ci/sourceMonitoringCpuRehearsalControl.js stop-manual
+      - name: Retain sanitized stop evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: source-monitoring-cpu-rehearsal-stop
+          path: ${{ runner.temp }}/source-monitoring-cpu-rehearsal-stop.json
+          if-no-files-found: warn
+          retention-days: 14
