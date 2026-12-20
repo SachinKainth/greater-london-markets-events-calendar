@@ -1,8 +1,8 @@
 // Validate the manually correlated hosted CPU evidence offline. This gate
 // does not query Cloudflare, mutate resources, or authorize live monitoring.
+import {CPU_REHEARSAL_INTERVAL_MS as INTERVAL,cpuRehearsalSlotStart} from "./sourceMonitoringCpuRehearsalWindow.js";
 const TARGET="calendar-source-monitoring-watchdog-sandbox";
 const CRON="*/15 * * * *";
-const INTERVAL=900000;
 const CPU_MAX_MS=8;
 const SCENARIOS=["healthy","loaded","healthy","loaded"];
 const sha=/^[0-9a-f]{40}$/;
@@ -42,6 +42,13 @@ export function validateHostedCpuRehearsalEvidence(input){
   need(item.versionId===expected.versionId&&item.worker===TARGET&&item.cron===CRON&&item.outcome==="ok","Invocation identity, cron or outcome not confirmed");
   const scheduled=item.scheduledTime,offset=scheduled-start;
   need(Number.isSafeInteger(scheduled)&&offset>=0&&scheduled<end&&offset%INTERVAL===0,"Invocation not in an expected slot");
+  // The controller timestamp is emitted separately from the canonical slot.
+  // Cloudflare invocation logs in this rehearsal reported whole epoch seconds;
+  // also accept the equivalent exact controller milliseconds when present.
+  need(cpuRehearsalSlotStart(item.controllerScheduledTime)===scheduled&&
+   Number.isSafeInteger(item.providerScheduledTime)&&
+   (item.providerScheduledTime===item.controllerScheduledTime||item.providerScheduledTime===Math.floor(item.controllerScheduledTime/1000)),
+  "Provider and console scheduled timestamps not correlated");
   const slot=slots[offset/INTERVAL];
   need(item.scenario===slot.scenario&&item.status==="healthy"&&item.reason==="scheduled-operation-confirmed"&&item.mockSignalPosts===2,
    "CPU-only console sample not confirmed");
