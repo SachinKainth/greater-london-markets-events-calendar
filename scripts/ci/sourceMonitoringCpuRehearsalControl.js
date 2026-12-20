@@ -2,6 +2,7 @@
 // no billing change, and no deletion of Workers. The only mutations are a
 // pinned Wrangler deploy of the previously absent sandbox and its cron stop.
 import assert from "node:assert/strict";
+import {Buffer} from "node:buffer";
 import {spawnSync} from "node:child_process";
 import {existsSync,readFileSync,writeFileSync,unlinkSync} from "node:fs";
 import {join,isAbsolute} from "node:path";
