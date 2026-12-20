@@ -1,6 +1,6 @@
 /** @jest-environment node */
 import {readFileSync} from "node:fs";
-import {TARGET,CONFIG,INVENTORY,SCRIPT,checkConfig,rehearsalWindow,checkDispatch,checkInventory,parseDeployRecord,confirmDeployment,stopSchedule,createApi} from "../scripts/ci/sourceMonitoringCpuRehearsalControl.js";
+import {TARGET,CONFIG,INVENTORY,SCRIPT,checkConfig,rehearsalWindow,checkDispatch,checkInventory,parseDeployRecord,confirmDeployment,stopSchedule,createApi,classifyWranglerResult,pinnedVersionConfirmed} from "../scripts/ci/sourceMonitoringCpuRehearsalControl.js";
 
 const version="a1234567-abcd-1234-abcd-0123456789ab",other="b1234567-abcd-1234-abcd-0123456789ab",commit="c".repeat(40);
 const cfg=JSON.parse(readFileSync(CONFIG,"utf8"));
@@ -97,4 +97,17 @@ test("manual workflow has no scheduled deploy and only bounded control steps rec
  expect([...workflow.matchAll(/secrets\.([A-Z_]+)/g)].map(m=>m[1])).toEqual(Array(3).fill("CLOUDFLARE_API_TOKEN"));
  for(const operation of ["deploy","wait","stop-automatic","stop-manual"])expect(workflow).toContain("node scripts/ci/run-source-monitoring-cpu-rehearsal.js "+operation);
  expect(workflow).toContain("if: always() && inputs.operation == 'run' && steps.deploy.outcome != 'skipped'");
+});
+
+test("Wrangler diagnostics are fixed categories and the credential-free offline probe must confirm the pinned version",()=>{
+ const untrusted="sensitive output must not escape";
+ expect(classifyWranglerResult({status:1,stderr:"npm error code ENOTCACHED "+untrusted})).toEqual({category:"offline-package-cache-miss",exitCode:1});
+ expect(classifyWranglerResult({status:1,stderr:"Authentication error [code: 10000] "+untrusted})).toEqual({category:"authentication-or-permission",exitCode:1});
+ expect(classifyWranglerResult({status:1,stderr:"unknown failure "+untrusted})).toEqual({category:"unclassified-wrangler-failure",exitCode:1});
+ expect(classifyWranglerResult({status:null,error:{code:"ETIMEDOUT",message:untrusted}})).toEqual({category:"subprocess-timeout",exitCode:null});
+ expect(classifyWranglerResult({status:null,error:{code:"ENOENT",message:untrusted}})).toEqual({category:"subprocess-launch-error",exitCode:null});
+ expect(pinnedVersionConfirmed({status:0,stdout:"4.173.1\n"})).toBe(true);
+ expect(pinnedVersionConfirmed({status:0,stdout:"wrangler 4.173.1\n"})).toBe(true);
+ expect(pinnedVersionConfirmed({status:0,stdout:"4.173.10\n"})).toBe(false);
+ expect(pinnedVersionConfirmed({status:1,stdout:"4.173.1\n"})).toBe(false);
 });
