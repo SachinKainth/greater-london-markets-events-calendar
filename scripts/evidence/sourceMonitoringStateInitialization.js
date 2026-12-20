@@ -3,15 +3,16 @@
 import {Buffer} from "node:buffer";
 import {createHash} from "node:crypto";
 import {initialSharedMonitoringFiles} from "./sourceMonitoringSharedStore.js";
-const root="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar";
+import {monitoringStorageApiRoot} from "./sourceMonitoringStorageTarget.js";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
 const sha=v=>typeof v==="string"&&/^[a-f0-9]{40}$/.test(v);
 const drill=v=>typeof v==="string"&&/^ops\/source-monitoring-storage-drill-[1-9][0-9]*-[1-9][0-9]*$/.test(v);
 const blob=content=>createHash("sha1").update("blob "+Buffer.byteLength(content)+"\0").update(content).digest("hex");
 
-export async function initializeMonitoringDrill({enabled=false,branch,token,fetchImpl=globalThis.fetch}={}){
+export async function initializeMonitoringDrill({enabled=false,branch,token,drillRepository=null,fetchImpl=globalThis.fetch}={}){
  if(enabled!==true)return {status:"disabled"};
  need(drill(branch)&&typeof token==="string"&&token.length>0&&token.length<=1024&&!/\s/.test(token)&&typeof fetchImpl==="function","Invalid monitoring initialization controls");
+ const root=monitoringStorageApiRoot({drillBranch:branch,drillRepository});
  async function api(path,method="GET",body,missing=false){
   const response=await fetchImpl(root+path,{method,redirect:"error",signal:AbortSignal.timeout(15000),headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","Content-Type":"application/json","X-GitHub-Api-Version":"2022-11-28"},...(body?{body:JSON.stringify(body)}:{})});
   if(missing&&response.status===404){await response.body?.cancel();return null;}

@@ -3,24 +3,41 @@
 import {initializeMonitoringDrill} from "./sourceMonitoringStateInitialization.js";
 import {createSharedMonitoringStore,createSharedMonitoringLease,initialSharedMonitoringFiles} from "./sourceMonitoringSharedStore.js";
 import {inspectMonitoringRecovery} from "./sourceMonitoringRecoveryReport.js";
-const root="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar";
+import {Buffer} from "node:buffer";
+import {CALENDAR_REPOSITORY,ISOLATED_MONITORING_DRILL_REPOSITORY,monitoringStorageApiRoot} from "./sourceMonitoringStorageTarget.js";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
 const sha=v=>typeof v==="string"&&/^[a-f0-9]{40}$/.test(v);
 const id=v=>typeof v==="string"&&/^[1-9][0-9]{0,15}$/.test(v);
+// Verify the repository identity before even attempting initialization. A
+// private repo without Pages is necessary, not proof of absent webhooks/apps.
+async function verifyRepository(response,expectedId){
+ if(response.status!==200){await response.body?.cancel().catch(()=>{});throw Error("Isolated repository metadata unavailable");}
+ const reader=response.body?.getReader();need(reader,"Missing isolated repository metadata");
+ const chunks=[];let size=0;
+ try{
+  for(;;){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;need(size<=64*1024,"Isolated repository metadata exceeds limit");chunks.push(Buffer.from(value));}
+  const repo=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(Buffer.concat(chunks)));
+  need(Number.isSafeInteger(repo.id)&&String(repo.id)===expectedId&&repo.full_name===ISOLATED_MONITORING_DRILL_REPOSITORY&&repo.private===true&&repo.visibility==="private"&&repo.fork===false&&repo.archived===false&&repo.disabled===false&&repo.has_pages===false&&repo.default_branch==="main","Isolated repository identity or safety checks failed");
+ }finally{await reader.cancel().catch(()=>{});reader.releaseLock();}
+}
 export async function rehearseMonitoringStorage({env={},fetchImpl=globalThis.fetch,clock=Date.now}={}){
- need(env.GITHUB_ACTIONS==="true"&&env.GITHUB_REPOSITORY==="SachinKainth/greater-london-markets-events-calendar"&&env.GITHUB_REF==="refs/heads/main"&&env.GITHUB_EVENT_NAME==="workflow_dispatch"&&sha(env.GITHUB_SHA)&&id(env.GITHUB_RUN_ID)&&id(env.GITHUB_RUN_ATTEMPT),"Untrusted storage rehearsal invocation");
- need(env.SOURCE_MONITORING_DRILL_APPROVED==="true"&&env.SOURCE_MONITORING_DRILL_DEPLOY_EXCLUDED==="true","Explicit isolated branch and deployment exclusion review required");
- const token=env.SOURCE_MONITORING_DRILL_TOKEN;
+ need(env.GITHUB_ACTIONS==="true"&&env.GITHUB_REPOSITORY===CALENDAR_REPOSITORY&&env.GITHUB_REF==="refs/heads/main"&&env.GITHUB_EVENT_NAME==="workflow_dispatch"&&sha(env.GITHUB_SHA)&&id(env.GITHUB_RUN_ID)&&id(env.GITHUB_RUN_ATTEMPT),"Untrusted storage rehearsal invocation");
+ need(env.SOURCE_MONITORING_DRILL_APPROVED==="true"&&env.SOURCE_MONITORING_ISOLATED_DRILL_VERIFIED==="true","Explicit isolated repository and deployment exclusion review required");
+ const expectedId=env.SOURCE_MONITORING_ISOLATED_DRILL_REPOSITORY_ID;
+ need(id(expectedId)&&Number.isSafeInteger(Number(expectedId)),"Missing pinned isolated repository ID");
+ const token=env.SOURCE_MONITORING_ISOLATED_DRILL_TOKEN;
  need(typeof token==="string"&&token.length>0&&token.length<=1024&&!/\s/.test(token),"Missing isolated rehearsal credential");
  const branch="ops/source-monitoring-storage-drill-"+env.GITHUB_RUN_ID+"-"+env.GITHUB_RUN_ATTEMPT;
+ const drillRepository=ISOLATED_MONITORING_DRILL_REPOSITORY;
+ const root=monitoringStorageApiRoot({drillBranch:branch,drillRepository});
  const holder="drill:"+env.GITHUB_RUN_ID+":"+env.GITHUB_RUN_ATTEMPT;
  const files=initialSharedMonitoringFiles(),paths=new Set(files.map(f=>"/contents/"+f.path));
  let calls=0,writes=0,inject=false,lostResponse=false;
  const guarded=async(url,options)=>{
-  need(typeof url==="string"&&url.startsWith(root+"/")&&options?.redirect==="error"&&options.headers?.Authorization==="Bearer "+token,"Disallowed storage rehearsal transport");
+  need(typeof url==="string"&&(url===root||url.startsWith(root+"/"))&&options?.redirect==="error"&&options.headers?.Authorization==="Bearer "+token,"Disallowed storage rehearsal transport");
   const p=url.slice(root.length),method=options.method;
   let allowed=false;
-  if(method==="GET")allowed=p==="/git/ref/heads/"+branch||/^\/git\/commits\/[a-f0-9]{40}$/.test(p)||/^\/git\/trees\/[a-f0-9]{40}\?recursive=1$/.test(p)||[...paths].some(path=>p===path+"?ref="+encodeURIComponent(branch));
+  if(method==="GET")allowed=p===""||p==="/git/ref/heads/"+branch||/^\/git\/commits\/[a-f0-9]{40}$/.test(p)||/^\/git\/trees\/[a-f0-9]{40}\?recursive=1$/.test(p)||[...paths].some(path=>p===path+"?ref="+encodeURIComponent(branch));
   if(method==="POST"){
    const b=JSON.parse(options.body);
    allowed=p==="/git/trees"&&JSON.stringify(b)===JSON.stringify({tree:files.map(f=>({...f,mode:"100644",type:"blob"}))})||
@@ -39,8 +56,10 @@ export async function rehearseMonitoringStorage({env={},fetchImpl=globalThis.fet
   }
   return response;
  };
- const initialized=await initializeMonitoringDrill({enabled:true,branch,token,fetchImpl:guarded});
- const storage={token,drillBranch:branch,fetchImpl:guarded};
+ const metadata=await guarded(root,{method:"GET",redirect:"error",signal:AbortSignal.timeout(15000),headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"}});
+ await verifyRepository(metadata,expectedId);
+ const initialized=await initializeMonitoringDrill({enabled:true,branch,token,drillRepository,fetchImpl:guarded});
+ const storage={token,drillBranch:branch,drillRepository,fetchImpl:guarded};
  const inspect=()=>inspectMonitoringRecovery({enabled:true,storage});
  const initial=await inspect();
  need(initial.status==="no-observed-blocker"&&Object.values(initial.snapshots).every(s=>s.revision===0),"Initial drill journals not empty");
@@ -65,5 +84,5 @@ export async function rehearseMonitoringStorage({env={},fetchImpl=globalThis.fet
  });
  const final=await inspect();
  need(final.status==="no-observed-blocker"&&final.lease===null&&final.counts.requests===1&&final.snapshots.lease.revision===2&&final.snapshots.requests.revision===1&&Object.entries(final.snapshots).every(([k,s])=>["lease","requests"].includes(k)||s.revision===0),"Final drill state unconfirmed");
- return {status:"passed",branch,initialCommit:initialized.commitSha,workflowCommit:env.GITHUB_SHA,checks:["seven-journal-initialization","exclusive-lease","lost-write-acknowledgement","stale-cas-blocked","request-charge-preserved","lease-release"],githubCalls:calls,githubWrites:writes,finalSnapshotDigest:final.snapshotDigest,productionMutated:false,sourceRequests:0,emails:0};
+ return {status:"passed",repository:drillRepository,repositoryId:expectedId,branch,initialCommit:initialized.commitSha,workflowCommit:env.GITHUB_SHA,checks:["seven-journal-initialization","exclusive-lease","lost-write-acknowledgement","stale-cas-blocked","request-charge-preserved","lease-release"],githubCalls:calls,githubWrites:writes,finalSnapshotDigest:final.snapshotDigest,productionMutated:false,sourceRequests:0,emails:0};
 }

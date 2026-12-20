@@ -3,6 +3,7 @@ import {Buffer} from "node:buffer";
 import {createHash} from "node:crypto";
 import {createSharedMonitoringStore,newSharedMonitoringState,MONITORING_STATE_BRANCH,createSharedRequestAccounting,createSharedProviderJournal,createSharedMonitoringLease} from "../scripts/evidence/sourceMonitoringSharedStore.js";
 const digest=b=>createHash("sha1").update("blob "+b.length+"\0").update(b).digest("hex");
+import {ISOLATED_MONITORING_DRILL_REPOSITORY} from "../scripts/evidence/sourceMonitoringStorageTarget.js";
 const at="2026-12-23T12:00:00.000Z";
 const event={reviewId:"monitoring-review:"+"a".repeat(64),at,type:"reserve",value:"b".repeat(64)};
 const file=(kind,state)=>{
@@ -182,4 +183,16 @@ test("ownership changed by explicit reconciliation fails closed before release",
   await guard.assertOwned();
  })).rejects.toThrow("ownership unconfirmed");
  expect((await store.read()).state.journal.events.map(e=>e.type)).toEqual(["acquire","reconcile"]);
+});
+
+test("separate repository is restricted to explicitly named drill branches only",async()=>{
+ const {options,calls}=fixture();
+ const branch="ops/source-monitoring-storage-drill-123-1";
+ expect(()=>createSharedMonitoringStore({...options,drillRepository:ISOLATED_MONITORING_DRILL_REPOSITORY})).toThrow("repository or branch");
+ expect(()=>createSharedMonitoringStore({...options,drillBranch:branch,drillRepository:"other/repository"})).toThrow("repository or branch");
+ expect(calls).toHaveLength(0);
+ const store=createSharedMonitoringStore({...options,drillBranch:branch,drillRepository:ISOLATED_MONITORING_DRILL_REPOSITORY});
+ const before=await store.read();await advance(store,before);
+ expect(calls.every(c=>c.url.startsWith("https://api.github.com/repos/"+ISOLATED_MONITORING_DRILL_REPOSITORY+"/contents/"))).toBe(true);
+ expect(calls.find(c=>c.method==="PUT").body.branch).toBe(branch);
 });
