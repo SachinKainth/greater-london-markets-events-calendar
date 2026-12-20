@@ -64,7 +64,7 @@ jobs:
         if: inputs.operation == 'run'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: node scripts/ci/sourceMonitoringCpuRehearsalControl.js deploy
+        run: node scripts/ci/run-source-monitoring-cpu-rehearsal.js deploy
       - name: Retain sanitized deployment window and version
         if: always() && inputs.operation == 'run' && steps.deploy.outcome != 'skipped'
         uses: actions/upload-artifact@v7
@@ -75,17 +75,17 @@ jobs:
           retention-days: 14
       - name: Wait until bounded sample window ends (no credentials)
         if: inputs.operation == 'run'
-        run: node scripts/ci/sourceMonitoringCpuRehearsalControl.js wait
+        run: node scripts/ci/run-source-monitoring-cpu-rehearsal.js wait
       - name: Stop exact sandbox version's Cron Trigger after run
         if: always() && inputs.operation == 'run' && steps.deploy.outcome != 'skipped'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: node scripts/ci/sourceMonitoringCpuRehearsalControl.js stop-automatic
+        run: node scripts/ci/run-source-monitoring-cpu-rehearsal.js stop-automatic
       - name: Manual recovery stop of exact sandbox version
         if: inputs.operation == 'stop'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: node scripts/ci/sourceMonitoringCpuRehearsalControl.js stop-manual
+        run: node scripts/ci/run-source-monitoring-cpu-rehearsal.js stop-manual
       - name: Retain sanitized stop evidence
         if: always()
         uses: actions/upload-artifact@v7
