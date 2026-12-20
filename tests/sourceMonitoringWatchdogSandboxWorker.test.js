@@ -44,7 +44,7 @@ test.each([[0,"healthy"],[1,"loaded"],[2,"healthy"],[3,"loaded"]])("CPU-only slo
  const fetchSpy=jest.spyOn(globalThis,"fetch").mockRejectedValue(new Error("Unexpected network"));
  try{
   const result=await runCpuOnlyMonitoringWatchdog({env:cpuEnv,scheduledTime,clock:()=>scheduledTime+1000});
-  expect(result).toEqual({status:"healthy",reason:"scheduled-operation-confirmed",scenario,scheduledTime,mockSignalPosts:2,externalRequests:0});
+  expect(result).toEqual({status:"healthy",reason:"scheduled-operation-confirmed",scenario,scheduledTime,controllerScheduledTime:scheduledTime,mockSignalPosts:2,externalRequests:0});
   expect(fetchSpy).not.toHaveBeenCalled();
  }finally{fetchSpy.mockRestore();}
 });
@@ -55,20 +55,29 @@ test.each([[-1,-1],[4,4],[0,1],[0,-1]])("CPU-only expired, early or late invocat
   expect(fetchSpy).not.toHaveBeenCalled();
  }finally{fetchSpy.mockRestore();}
 });
-test("CPU-only mode rejects provider secrets, malformed windows, and non-quarter-hour invocations",async()=>{
+test("CPU-only mode rejects provider secrets, malformed windows, and timestamps outside the first minute",async()=>{
  const invoke=(env,scheduledTime=cpuStart)=>runCpuOnlyMonitoringWatchdog({env,scheduledTime,clock:()=>cpuStart});
  await expect(invoke({...cpuEnv,SOURCE_MONITORING_SANDBOX_HEALTH_URL:health})).rejects.toThrow("must not receive provider credentials");
  await expect(invoke({...cpuEnv,SOURCE_MONITORING_SANDBOX_HEARTBEAT_URL:heartbeat})).rejects.toThrow("must not receive provider credentials");
  await expect(invoke({...cpuEnv,SOURCE_MONITORING_SANDBOX_CPU_START_UTC:"2026-12-20T20:01:00.000Z"})).rejects.toThrow("Invalid CPU-only rehearsal start");
- await expect(invoke(cpuEnv,cpuStart+1)).rejects.toThrow("Invalid scheduled rehearsal time");
+ await expect(invoke(cpuEnv,cpuStart+60000)).rejects.toThrow("Invalid scheduled rehearsal time");
  await expect(invoke({...cpuEnv,SOURCE_MONITORING_SANDBOX_CPU_ONLY:"false"})).rejects.toThrow("CPU-only rehearsal not selected");
  expect(await invoke({...cpuEnv,SOURCE_MONITORING_SANDBOX_ENABLED:"false"})).toEqual({status:"disabled",reason:"not-armed",scenario:null,mockSignalPosts:0,externalRequests:0});
 });
-test("scheduled Worker routes CPU-only mode without provider calls",async()=>{
- const clock=jest.spyOn(Date,"now").mockReturnValue(cpuStart+1000);
+test("scheduled Worker routes CPU-only mode with provider-shaped timestamps without provider calls",async()=>{
+ const clock=jest.spyOn(Date,"now").mockReturnValue(cpuStart+34811);
  const fetchSpy=jest.spyOn(globalThis,"fetch").mockRejectedValue(new Error("Unexpected network"));
  try{
-  expect(await worker.scheduled({cron:"*/15 * * * *",scheduledTime:cpuStart},cpuEnv)).toMatchObject({status:"healthy",scenario:"healthy",externalRequests:0});
+  expect(await worker.scheduled({cron:"*/15 * * * *",scheduledTime:cpuStart+34000},cpuEnv)).toMatchObject({status:"healthy",scenario:"healthy",scheduledTime:cpuStart,controllerScheduledTime:cpuStart+34000,externalRequests:0});
   expect(fetchSpy).not.toHaveBeenCalled();
  }finally{clock.mockRestore();fetchSpy.mockRestore();}
+});
+test.each([[0,34000,"healthy"],[1,34000,"loaded"],[2,59999,"healthy"],[3,34000,"loaded"]])("CPU-only delayed controller slot %i offset %i stays bounded",async(slot,offset,scenario)=>{
+ const scheduledTime=cpuStart+slot*cpuInterval;
+ const controllerScheduledTime=scheduledTime+offset;
+ const result=await runCpuOnlyMonitoringWatchdog({env:cpuEnv,scheduledTime:controllerScheduledTime,clock:()=>controllerScheduledTime+1});
+ expect(result).toMatchObject({status:"healthy",scenario,scheduledTime,controllerScheduledTime,mockSignalPosts:2,externalRequests:0});
+});
+test.each([[-1,34000,-1,35000],[4,34000,4,35000],[0,34000,1,0],[0,34000,0,33000]])("shifted pre-window, expired or stale delivery (%i/%i/%i/%i) does no work",async(slot,offset,actualSlot,actualOffset)=>{
+ expect(await runCpuOnlyMonitoringWatchdog({env:cpuEnv,scheduledTime:cpuStart+slot*cpuInterval+offset,clock:()=>cpuStart+actualSlot*cpuInterval+actualOffset})).toMatchObject({status:"disabled",mockSignalPosts:0,externalRequests:0});
 });

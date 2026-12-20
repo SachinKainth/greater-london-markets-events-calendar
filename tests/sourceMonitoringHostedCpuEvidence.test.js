@@ -10,7 +10,7 @@ const good=()=>({
  stop:{schemaVersion:1,worker,versionId,status:"stopped",workerDeleted:false},
  invocations:["healthy","loaded","healthy","loaded"].map((scenario,i)=>({
   worker,versionId,cron:"*/15 * * * *",outcome:"ok",scenario,status:"healthy",reason:"scheduled-operation-confirmed",mockSignalPosts:2,
-  invocationRequestId:"request-id-"+i,consoleRequestId:"request-id-"+i,scheduledTime:start+i*900000,cpuMs:i%2===0?2:8,wallMs:14
+  invocationRequestId:"request-id-"+i,consoleRequestId:"request-id-"+i,scheduledTime:start+i*900000,controllerScheduledTime:start+i*900000+34000,providerScheduledTime:(start+i*900000+34000)/1000,cpuMs:i%2===0?2:8,wallMs:14
  }))
 });
 test("accepts exactly matched successful CPU-only slots and exact stopped version; report does not expose raw request identifiers",()=>{
@@ -31,7 +31,7 @@ test("distinct duplicate slot deliveries are retained; duplicate or missing samp
  expect(()=>validateHostedCpuRehearsalEvidence(missing)).toThrow("expected slot is missing");
 });
 test("fails closed for missing, mismatched, unsuccessful, out-of-window or over-threshold observations",()=>{
- for(const change of [{cpuMs:undefined},{cpuMs:10},{cpuMs:9},{cpuMs:-1},{cpuMs:0.2},{wallMs:undefined},{consoleRequestId:"different-id"},{versionId:"b1234567-abcd-1234-abcd-0123456789ab"},{worker:"calendar-2027-cutover-watchdog"},{outcome:"exceededCpu"},{cron:"*/5 * * * *"},{scheduledTime:start-900000},{scheduledTime:start+3600000},{scheduledTime:start+1},{scenario:"loaded"},{status:"disabled"},{reason:"outside-cpu-rehearsal-window"},{mockSignalPosts:1}]){
+ for(const change of [{cpuMs:undefined},{cpuMs:10},{cpuMs:9},{cpuMs:-1},{cpuMs:0.2},{wallMs:undefined},{consoleRequestId:"different-id"},{versionId:"b1234567-abcd-1234-abcd-0123456789ab"},{worker:"calendar-2027-cutover-watchdog"},{outcome:"exceededCpu"},{cron:"*/5 * * * *"},{scheduledTime:start-900000},{scheduledTime:start+3600000},{scheduledTime:start+1},{controllerScheduledTime:start+60000},{controllerScheduledTime:undefined},{providerScheduledTime:undefined},{providerScheduledTime:(start+35000)/1000},{scenario:"loaded"},{status:"disabled"},{reason:"outside-cpu-rehearsal-window"},{mockSignalPosts:1}]){
   const input=good();Object.assign(input.invocations[0],change);
   expect(()=>validateHostedCpuRehearsalEvidence(input)).toThrow();
  }
@@ -43,4 +43,15 @@ test("requires reviewed commit, run, attempt, deployment, bounded window, succes
  }
  const already=good();already.stop.status="already-stopped";
  expect(validateHostedCpuRehearsalEvidence(already).cronStopVerified).toBe(true);
+});
+test("accepts matching provider timestamp units but rejects out-of-slot controller data",()=>{
+ const input=good();
+ input.invocations[0].controllerScheduledTime=start+34811;
+ input.invocations[0].providerScheduledTime=Math.floor((start+34811)/1000);
+ expect(validateHostedCpuRehearsalEvidence(input).status).toBe("passed");
+ input.invocations[0].providerScheduledTime=input.invocations[0].controllerScheduledTime;
+ expect(validateHostedCpuRehearsalEvidence(input).status).toBe("passed");
+ input.invocations[0].controllerScheduledTime=start+60000;
+ input.invocations[0].providerScheduledTime=(start+60000)/1000;
+ expect(()=>validateHostedCpuRehearsalEvidence(input)).toThrow("timestamps not correlated");
 });
