@@ -109,6 +109,26 @@ export function createApi(token,fetchImpl=globalThis.fetch){
  }
  return {get:path=>request(path,"GET"),stop:()=>request(SCRIPT+"/schedules","PUT")};
 }
+// Return only fixed categories and bounded exit codes. Never retain arbitrary
+// subprocess output, API responses, token material, or environment values.
+export function classifyWranglerResult(result){
+ const exitCode=Number.isInteger(result?.status)&&result.status>=0&&result.status<=255?result.status:null;
+ if(result?.error?.code==="ETIMEDOUT")return {category:"subprocess-timeout",exitCode};
+ if(result?.error)return {category:"subprocess-launch-error",exitCode};
+ if(exitCode===0)return {category:"success",exitCode};
+ const output=[result?.stdout,result?.stderr].filter(v=>typeof v==="string").join("\n");
+ let category="unclassified-wrangler-failure";
+ if(/\bENOTCACHED\b|cache mode is 'only-if-cached'|no cached response available/i.test(output))category="offline-package-cache-miss";
+ else if(/\[code:\s*(10000|10001|9109)\]|authentication error|unauthorized|invalid api token|permission denied|insufficient permissions|not authorized|\bHTTP\s+(401|403)\b/i.test(output))category="authentication-or-permission";
+ else if(/\bENOTFOUND\b|\bEAI_AGAIN\b|\bECONNREFUSED\b|\bECONNRESET\b|network connection/i.test(output))category="network-error";
+ else if(/\bHTTP\s+429\b|rate limit|quota exceeded/i.test(output))category="rate-or-quota-limit";
+ else if(/configuration file|invalid configuration|unknown argument|unexpected argument/i.test(output))category="wrangler-configuration";
+ return {category,exitCode};
+}
+export function pinnedVersionConfirmed(result){
+ if(classifyWranglerResult(result).category!=="success")return false;
+ return typeof result.stdout==="string"&&result.stdout.split(/\r?\n/).some(line=>line.trim()==="4.173.1"||/\bwrangler\s+4\.173\.1\s*$/i.test(line));
+}
 const reportPath=env=>join(env.RUNNER_TEMP,"source-monitoring-cpu-rehearsal.json");
 const writeReport=(env,report)=>writeFileSync(reportPath(env),JSON.stringify(report,null,2)+"\n");
 async function deploy(env){
@@ -119,21 +139,47 @@ async function deploy(env){
  const inventory=await checkInventory(api);
  const window=rehearsalWindow(Date.now());
  const report={schemaVersion:1,commit:env.GITHUB_SHA,runId:env.GITHUB_RUN_ID,attempt:env.GITHUB_RUN_ATTEMPT,worker:TARGET,
-  ...inventory,...window,status:"deployment-attempted",hostedCpuMeasured:false,liveActivationApproved:false};
+  ...inventory,...window,status:"cache-probe-started",hostedCpuMeasured:false,liveActivationApproved:false};
  const generated="scripts/evidence/.source-monitoring-cpu-"+env.GITHUB_RUN_ID+"-"+env.GITHUB_RUN_ATTEMPT+".jsonc";
  const output=join(env.RUNNER_TEMP,"source-monitoring-cpu-wrangler.ndjson");
  need(!existsSync(reportPath(env))&&!existsSync(output),"Previous deployment record present");
  const effective={...config,vars:{...config.vars,SOURCE_MONITORING_SANDBOX_ENABLED:"true",
   SOURCE_MONITORING_SANDBOX_CPU_ONLY:"true",SOURCE_MONITORING_SANDBOX_CPU_START_UTC:window.startUtc}};
+ writeReport(env,report);
+ const baseEnv={PATH:env.PATH,HOME:env.HOME,CI:"true",WRANGLER_SEND_METRICS:"false"};
+ const args=["exec","--offline","--yes","--package=wrangler@4.173.1","--","wrangler"];
+ const probe=spawnSync("npm",[...args,"--version"],{env:baseEnv,encoding:"utf8",timeout:30000,maxBuffer:2*1024*1024});
+ if(!pinnedVersionConfirmed(probe)){
+  report.status="cache-probe-failed";
+  report.failure=classifyWranglerResult(probe);
+  if(report.failure.category==="success")report.failure.category="unexpected-wrangler-version";
+  writeReport(env,report);
+  console.log(JSON.stringify(report));
+  throw Error("Credential-free cached Wrangler version probe failed");
+ }
+ report.status="cache-probe-passed";
+ writeReport(env,report);
  writeFileSync(generated,JSON.stringify(effective,null,2)+"\n",{flag:"wx"});
  try{
+  report.status="deployment-attempted";
   writeReport(env,report);
-  const childEnv={PATH:env.PATH,HOME:env.HOME,CI:"true",WRANGLER_SEND_METRICS:"false",CLOUDFLARE_ACCOUNT_ID:ACCOUNT,
+  const childEnv={...baseEnv,CLOUDFLARE_ACCOUNT_ID:ACCOUNT,
    CLOUDFLARE_API_TOKEN:env.CLOUDFLARE_API_TOKEN,WRANGLER_OUTPUT_FILE_PATH:output};
-  const result=spawnSync("npm",["exec","--offline","--yes","--package=wrangler@4.173.1","--","wrangler","deploy","--config",generated],
+  const result=spawnSync("npm",[...args,"deploy","--config",generated],
    {env:childEnv,encoding:"utf8",timeout:180000,maxBuffer:2*1024*1024});
-  need(!result.error&&result.status===0,"Sandbox deploy unconfirmed; inspect named target before retry");
-  report.versionId=parseDeployRecord(readFileSync(output,"utf8"));
+  if(classifyWranglerResult(result).category!=="success"){
+   report.failure=classifyWranglerResult(result);
+   writeReport(env,report);
+   console.log(JSON.stringify(report));
+   throw Error("Sandbox deploy unconfirmed; inspect named target before retry");
+  }
+  try{report.versionId=parseDeployRecord(readFileSync(output,"utf8"));}
+  catch{
+   report.failure={category:"deployment-output-unconfirmed",exitCode:0};
+   writeReport(env,report);
+   console.log(JSON.stringify(report));
+   throw Error("Deployment output unconfirmed; inspect named target before retry");
+  }
   report.status="deployment-recorded";
   writeReport(env,report);
   console.log(JSON.stringify(report));
@@ -159,7 +205,9 @@ async function stop(env,automatic){
   need(env.REHEARSAL_OPERATION==="run","Wrong automatic stop operation");
   if(!existsSync(reportPath(env))){console.log("No deployment attempted.");return;}
   const report=JSON.parse(readFileSync(reportPath(env),"utf8"));
-  need(report.commit===env.GITHUB_SHA&&report.runId===env.GITHUB_RUN_ID&&report.attempt===env.GITHUB_RUN_ATTEMPT&&uuid.test(report.versionId),"Deployment identity unavailable; inspect named sandbox manually");
+  need(report.commit===env.GITHUB_SHA&&report.runId===env.GITHUB_RUN_ID&&report.attempt===env.GITHUB_RUN_ATTEMPT,"Deployment record mismatch");
+  if(["cache-probe-started","cache-probe-failed","cache-probe-passed"].includes(report.status)){console.log("No deployment attempted: credential-free probe stage.");return;}
+  need(uuid.test(report.versionId),"Deployment identity unavailable; inspect named sandbox manually");
   version=report.versionId;
  }else{
   need(env.REHEARSAL_OPERATION==="stop","Wrong manual stop operation");
