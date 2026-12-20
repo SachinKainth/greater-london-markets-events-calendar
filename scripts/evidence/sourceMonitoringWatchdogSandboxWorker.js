@@ -63,10 +63,52 @@ export function createSyntheticMonitoringWatchdog({env={},fetchImpl=globalThis.f
   SOURCE_MONITORING_WATCHDOG_READ_TOKEN:token,SOURCE_MONITORING_WATCHDOG_HEALTH_URL:health,SOURCE_MONITORING_WATCHDOG_HEARTBEAT_URL:heartbeat
  },clock:()=>now,fetchImpl:syntheticFetch});
 }
+// Four scheduled samples (two healthy, two loaded) with all external I/O
+// replaced by in-memory responses. Expiry stops the work, not the cron;
+// the temporary Worker must still be removed by the operator after the drill.
+const interval=15*60*1000;
+const cpuScenarios=["healthy","loaded","healthy","loaded"];
+const cpuHealth="https://hc-ping.com/aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa";
+const cpuHeartbeat="https://hc-ping.com/bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb";
+const cpuDisabled=reason=>({status:"disabled",reason,scenario:null,mockSignalPosts:0,externalRequests:0});
+export async function runCpuOnlyMonitoringWatchdog({env={},scheduledTime,clock=Date.now}={}){
+ need(env.SOURCE_MONITORING_SANDBOX_CPU_ONLY==="true","CPU-only rehearsal not selected");
+ const enabled=env.SOURCE_MONITORING_SANDBOX_ENABLED;
+ need(enabled===undefined||enabled==="false"||enabled==="true","Invalid sandbox activation");
+ if(enabled!=="true")return cpuDisabled("not-armed");
+ need(env.SOURCE_MONITORING_SANDBOX_HEALTH_URL===undefined&&env.SOURCE_MONITORING_SANDBOX_HEARTBEAT_URL===undefined,"CPU-only rehearsal must not receive provider credentials");
+ const startText=env.SOURCE_MONITORING_SANDBOX_CPU_START_UTC,start=Date.parse(startText);
+ const actual=clock();
+ need(typeof startText==="string"&&Number.isSafeInteger(start)&&start>=0&&start%interval===0&&new Date(start).toISOString()===startText,"Invalid CPU-only rehearsal start");
+ need(Number.isSafeInteger(scheduledTime)&&scheduledTime>=0&&scheduledTime%interval===0&&Number.isSafeInteger(actual)&&actual>=0,"Invalid scheduled rehearsal time");
+ const end=start+cpuScenarios.length*interval;
+ if(scheduledTime<start||scheduledTime>=end||actual<scheduledTime||actual>=scheduledTime+interval||actual>=end)
+  return cpuDisabled("outside-cpu-rehearsal-window");
+ const scenario=cpuScenarios[(scheduledTime-start)/interval];
+ const posts=[];
+ const result=await createSyntheticMonitoringWatchdog({
+  env:{SOURCE_MONITORING_SANDBOX_ENABLED:"true",SOURCE_MONITORING_SANDBOX_SCENARIO:scenario,
+   SOURCE_MONITORING_SANDBOX_HEALTH_URL:cpuHealth,SOURCE_MONITORING_SANDBOX_HEARTBEAT_URL:cpuHeartbeat},
+  fetchImpl:async(url,options)=>{
+   need(options?.method==="POST"&&options.headers?.Authorization===undefined&&posts.length<2&&url===[cpuHealth,cpuHeartbeat][posts.length],"Unexpected CPU-only mock signal");
+   posts.push(url);
+   return new Response("OK",{status:200});
+  }
+ })();
+ need(result.status==="healthy"&&result.reason==="scheduled-operation-confirmed"&&posts.length===2,"CPU-only workload not confirmed");
+ return {...result,scenario,scheduledTime,mockSignalPosts:posts.length,externalRequests:0};
+}
 export default {
  async scheduled(controller,env){
   need(controller?.cron==="*/15 * * * *","Unexpected synthetic monitoring schedule");
   try{
+   const mode=env?.SOURCE_MONITORING_SANDBOX_CPU_ONLY;
+   need(mode===undefined||mode==="false"||mode==="true","Invalid CPU-only rehearsal mode");
+   if(mode==="true"){
+    const report=await runCpuOnlyMonitoringWatchdog({env,scheduledTime:controller.scheduledTime});
+    console.log("CPU-only source-monitoring watchdog:",report.scenario??"none",report.status,report.reason,report.scheduledTime??null,report.mockSignalPosts);
+    return report;
+   }
    const result=await createSyntheticMonitoringWatchdog({env})();
    console.log("Synthetic source-monitoring watchdog:",result.status,result.reason);
    return result;
