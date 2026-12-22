@@ -196,3 +196,41 @@ test("separate repository is restricted to explicitly named drill branches only"
  expect(calls.every(c=>c.url.startsWith("https://api.github.com/repos/"+ISOLATED_MONITORING_DRILL_REPOSITORY+"/contents/"))).toBe(true);
  expect(calls.find(c=>c.method==="PUT").body.branch).toBe(branch);
 });
+
+test("recovery reads exact bytes twice and reuses only the fully validated snapshot",async()=>{
+ const f=fixture({kind:"requests"});
+ await createSharedRequestAccounting(f.options).reserve({
+  expectedBlobSha:(await f.store.read()).blobSha,expectedRevision:0,reservation
+ });
+ f.calls.length=0;
+ const snapshot=await f.store.readForRecovery();
+ expect(snapshot.validatedJournal).toEqual([reservation]);
+ expect(snapshot.state.journal.revision).toBe(1);
+ await snapshot.confirmUnchanged();
+ expect(f.calls.map(c=>c.method)).toEqual(["GET","GET"]);
+});
+
+test.each(["changed","same-revision","bad-sha","bad-path","missing"])("recovery confirmation rejects %s second read",async mode=>{
+ const kind="reviews",state=newSharedMonitoringState(kind),initial=file(kind,state);
+ let reads=0;
+ const fetchImpl=async()=>{
+  if(++reads===1)return new Response(JSON.stringify(initial));
+  if(mode==="missing")return new Response("{}",{status:404});
+  let response;
+  if(mode==="changed"){
+   const updated={...state,mutationId:"12345678-abcd-4321-abcd-123456789abc"};
+   // A changed blob is unsafe regardless of its journal semantics.
+   response=file(kind,updated);
+  }else if(mode==="same-revision"){
+   const bytes=Buffer.from(JSON.stringify(state,null,2)+"\n");
+   response={...initial,content:bytes.toString("base64"),size:bytes.length,sha:digest(bytes)};
+  }else if(mode==="bad-sha"){
+   response={...initial,sha:"0".repeat(40)};
+  }else response={...initial,path:"source-monitoring-state/lease.json"};
+  return new Response(JSON.stringify(response));
+ };
+ const store=createSharedMonitoringStore({kind,token:"synthetic-token",fetchImpl});
+ const snapshot=await store.readForRecovery();
+ await expect(snapshot.confirmUnchanged()).rejects.toThrow();
+ expect(reads).toBe(2);
+});
