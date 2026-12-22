@@ -48,7 +48,7 @@ export function createIndependentMonitoringWatchdog({env,fetchImpl=globalThis.fe
   };
   const readRecovery=()=>inspectMonitoringRecovery({enabled:true,storage:{token},makeStore:({kind})=>{
    const store=createSharedMonitoringStore({kind,token,fetchImpl:readOnly});
-   return {read:store.read};
+   return {read:store.read,readForRecovery:store.readForRecovery};
   }});
   const readRuns=({now})=>createMonitoringHealthRunReader({token,clock:()=>now,fetchImpl:readOnly})();
   const run=createMonitoringHealthTick({enabled:true,armedAt,readRecovery,readRuns,healthUrl,heartbeatUrl,clock,fetchImpl:signalFetch});
