@@ -63,9 +63,9 @@ function kindInfo(kind){
 function validate(kind,state){
  const info=kindInfo(kind);
  need(state&&Object.keys(state).sort().join(",")==="journal,kind,mutationId,schemaVersion"&&state.schemaVersion===1&&state.kind===kind,"Invalid shared monitoring state");
- info.validate(state.journal);
+ const journal=info.validate(state.journal);
  need(state.journal.revision===0?state.mutationId===null:uuid(state.mutationId),"Invalid shared monitoring mutation identity");
- return state;
+ return journal;
 }
 // Pure initializer for a future separately authorized create-only drill.
 export function newSharedMonitoringState(kind){
@@ -115,13 +115,34 @@ export function createSharedMonitoringStore({kind,token,drillBranch=null,drillRe
    if(method==="GET")return await readJson(response);
   }finally{if(response.body&&!response.body.locked)await response.body.cancel().catch(()=>{});}
  }
- async function read(){
+ async function readBytes(){
   const file=await request("GET",endpoint+"?ref="+encodeURIComponent(branch));
   need(file?.type==="file"&&file.path===info.path&&file.encoding==="base64"&&typeof file.content==="string"&&sha(file.sha)&&Number.isSafeInteger(file.size)&&file.size>=0&&file.size<=maxBytes,"Invalid monitoring state file response");
   const bytes=Buffer.from(file.content,"base64");
   need(bytes.length===file.size&&blob(bytes)===file.sha,"Monitoring state content integrity mismatch");
-  const state=validate(kind,JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes)));
-  return {state,blobSha:file.sha};
+  return {bytes,blobSha:file.sha};
+ }
+ function decodeState(bytes){
+  const state=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes));
+  const validatedJournal=validate(kind,state);
+  return {state,validatedJournal};
+ }
+ async function read(){
+  const {bytes,blobSha}=await readBytes();
+  return {state:decodeState(bytes).state,blobSha};
+ }
+ // Recovery's two sweeps must still issue separate, bounded GETs. Reuse
+ // the first fully validated journal only after checking the entire second
+ // payload (not merely the provider's claimed SHA or revision). No cached
+ // state crosses ticks, and ordinary reads/writes retain their validation.
+ async function readForRecovery(){
+  const {bytes,blobSha}=await readBytes();
+  const {state,validatedJournal}=decodeState(bytes);
+  async function confirmUnchanged(){
+   const after=await readBytes();
+   need(after.blobSha===blobSha&&after.bytes.equals(bytes),"Monitoring recovery snapshot changed during inspection");
+  }
+  return {state,blobSha,validatedJournal,confirmUnchanged};
  }
  async function advance({expectedBlobSha,expectedRevision,event}){
   need(sha(expectedBlobSha)&&Number.isSafeInteger(expectedRevision)&&expectedRevision>=0,"Missing expected monitoring state identity");
@@ -144,7 +165,7 @@ export function createSharedMonitoringStore({kind,token,drillBranch=null,drillRe
   need(after.blobSha===wanted&&after.state.mutationId===next.mutationId,"Monitoring state write unconfirmed or conflicting");
   return {...after,reconciled:failed};
  }
- return {read,advance};
+ return {read,advance,readForRecovery};
 }
 
 // The caller must hold a confirmed whole-operation distributed lease. CAS
