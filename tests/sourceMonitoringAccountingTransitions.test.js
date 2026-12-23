@@ -38,3 +38,23 @@ test("reject provider conflicts, corrupt history and missing reservation",()=>{
  expect(()=>transitionMonitoringProviderState(accepted.state,"accept",{...receipt,providerId:"12345678-abcd-4321-abcd-123456789abd"})).toThrow("Conflicting");
  expect(()=>transitionMonitoringProviderState({...first.state,checksum:"wrong"},"reserve",reservation)).toThrow("journal");
 });
+
+test("request rows accept reordered exact keys and reject missing, extra or combined fields",()=>{
+ const reordered=Object.fromEntries(Object.entries(row).reverse());
+ expect(validateMonitoringRequestState(monitoringRequestState([reordered]))).toEqual([reordered]);
+ const {hostname,kind,...remaining}=row;
+ const combined=Object.assign(Object.create({hostname,kind}),remaining,{"hostname,kind":"not two own fields"});
+ for(const malformed of [remaining,{...row,extra:true},combined]){
+  expect(()=>monitoringRequestState([malformed])).toThrow("Invalid request ledger");
+ }
+ expect(()=>monitoringRequestState(Array(1))).toThrow("Invalid request ledger");
+});
+test("request sequence remains per-run, chronological and duplicate-free",()=>{
+ const b={...row,runId:"other",reservationId:"other:0",at:1001};
+ const a2={...row,reservationId:"fixture:1",at:1002};
+ expect(validateMonitoringRequestState(monitoringRequestState([row,b,a2]))).toEqual([row,b,a2]);
+ expect(()=>monitoringRequestState([row,b,{...a2,reservationId:"fixture:2"}])).toThrow("sequence");
+ expect(()=>monitoringRequestState([row,b,{...a2,at:999}])).toThrow("sequence");
+ expect(()=>monitoringRequestState([row,b,{...a2,reservationId:"fixture:0"}])).toThrow("Invalid request ledger");
+ expect(()=>monitoringRequestState([row,{...b,at:999},null])).toThrow("Invalid request ledger");
+});

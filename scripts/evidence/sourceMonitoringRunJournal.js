@@ -3,10 +3,21 @@ import {createHash} from "node:crypto";
 import {open,unlink} from "node:fs/promises";
 import {dirname} from "node:path";
 import {createMonitoringFileTransaction} from "./sourceMonitoringFileTransaction.js";
+import {exactMonitoringKeys} from "./sourceMonitoringRecordKeys.js";
 
 const hash=value=>createHash("sha256").update(JSON.stringify(value)).digest("hex");
 const need=(ok,message)=>{if(!ok)throw Error(message);};
-const keys=(value,expected)=>value&&Object.keys(value).sort().join(",")===expected;
+const fields=Object.freeze({
+ journal:new Set(["checksum","events","revision","schemaVersion"]),
+ start:new Set(["at","decisions","runId","type"]),
+ decision:new Set(["dueAt","lastReservationAt","reason","sourceId"]),
+ reconciled:new Set(["at","evidenceDigest","runId","type"]),
+ intent:new Set(["at","runId","sourceId","type"]),
+ recorded:new Set(["at","content","observationId","retrieval","runId","sourceId","status","type"]),
+ skipped:new Set(["at","reason","runId","sourceId","status","type"]),
+ failed:new Set(["at","reason","runId","sourceId","type"]),
+ finished:new Set(["at","recorded","runId","skipped","type"])
+});
 const instant=n=>Number.isSafeInteger(n)&&n>=0&&n<=8640000000000000;
 const runId=id=>typeof id==="string"&&id.trim()===id&&id.length>0&&id.length<=200;
 const sourceId=id=>typeof id==="string"&&id.startsWith("source:https://")&&id.length<=2055;
@@ -21,7 +32,7 @@ export function newMonitoringRunJournal(){
  return {schemaVersion:1,revision:0,events:[],checksum:hash([])};
 }
 export function replayMonitoringRunJournal(state){
- need(keys(state,"checksum,events,revision,schemaVersion")&&state.schemaVersion===1&&Array.isArray(state.events)&&
+ need(exactMonitoringKeys(state,fields.journal)&&state.schemaVersion===1&&Array.isArray(state.events)&&
   state.events.length<=maxEvents&&state.revision===state.events.length&&state.checksum===hash(state.events),"Invalid run journal");
  const runs=new Map();
  let current=null,last=-1;
@@ -30,40 +41,55 @@ export function replayMonitoringRunJournal(state){
   last=e.at;
   if(e.type==="run-started"){
    need((!current||["finished","reconciled"].includes(current.status))&&!runs.has(e.runId),"Run already started or prior run unresolved");
-   need(keys(e,"at,decisions,runId,type")&&Array.isArray(e.decisions)&&e.decisions.length<=100&&
-    e.decisions.every(d=>keys(d,"dueAt,lastReservationAt,reason,sourceId")&&sourceId(d.sourceId)&&instant(d.dueAt)&&
-      (d.lastReservationAt===null||instant(d.lastReservationAt)&&d.lastReservationAt<=e.at)&&reasons.has(d.reason))&&
-    new Set(e.decisions.map(d=>d.sourceId)).size===e.decisions.length,"Invalid run selection");
-   const selected=e.decisions.filter(d=>d.reason==="selected").map(d=>d.sourceId);
-   need(selected.length<=4&&e.decisions.filter(d=>d.reason==="selected").every(d=>d.dueAt<=e.at),"Invalid selected sources");
+   need(exactMonitoringKeys(e,fields.start)&&Array.isArray(e.decisions)&&e.decisions.length<=100,"Invalid run selection");
+   const selected=[];
+   if(e.decisions.length){
+    const seen=new Set();
+    let invalidDue=false;
+    for(const d of e.decisions){
+     need(exactMonitoringKeys(d,fields.decision)&&sourceId(d.sourceId)&&instant(d.dueAt)&&
+      (d.lastReservationAt===null||instant(d.lastReservationAt)&&d.lastReservationAt<=e.at)&&reasons.has(d.reason)&&!seen.has(d.sourceId),"Invalid run selection");
+     seen.add(d.sourceId);
+     if(d.reason==="selected"){
+      selected.push(d.sourceId);
+      if(d.dueAt>e.at)invalidDue=true;
+     }
+    }
+    need(selected.length<=4&&!invalidDue,"Invalid selected sources");
+   }
    current={runId:e.runId,status:"running",selected,startedAt:e.at,activeSource:null,outcomes:[],updatedAt:e.at};
    runs.set(e.runId,current);continue;
   }
   need(current&&current.runId===e.runId,"Unknown run checkpoint");
   if(e.type==="run-reconciled"){
-   need(["running","failed"].includes(current.status)&&keys(e,"at,evidenceDigest,runId,type")&&hex(e.evidenceDigest),"Invalid run reconciliation");
+   need(["running","failed"].includes(current.status)&&exactMonitoringKeys(e,fields.reconciled)&&hex(e.evidenceDigest),"Invalid run reconciliation");
    current.status="reconciled";current.reconciliationDigest=e.evidenceDigest;
   }else{
    need(current.status==="running","Run is not running");
    const expected=current.selected[current.outcomes.length];
    if(e.type==="source-started"){
-    need(keys(e,"at,runId,sourceId,type")&&sourceId(e.sourceId)&&expected===e.sourceId&&current.activeSource===null,"Invalid source intent");
+    need(exactMonitoringKeys(e,fields.intent)&&sourceId(e.sourceId)&&expected===e.sourceId&&current.activeSource===null,"Invalid source intent");
     current.activeSource=e.sourceId;
    }else if(e.type==="source-skipped"||e.type==="source-finished"){
     need(sourceId(e.sourceId)&&expected===e.sourceId&&
       (e.type==="source-skipped"?current.activeSource===null&&e.status==="skipped":current.activeSource===e.sourceId),"Invalid source completion");
-    if(e.status==="recorded")need(keys(e,"at,content,observationId,retrieval,runId,sourceId,status,type")&&
+    if(e.status==="recorded")need(exactMonitoringKeys(e,fields.recorded)&&
       observationId(e.observationId)&&retrievals.has(e.retrieval)&&contents.has(e.content)&&
       !current.outcomes.some(o=>o.observationId===e.observationId),"Invalid recorded source outcome");
-    else need(e.status==="skipped"&&keys(e,"at,reason,runId,sourceId,status,type")&&reasons.has(e.reason)&&e.reason!=="selected","Invalid skipped source outcome");
+    else need(e.status==="skipped"&&exactMonitoringKeys(e,fields.skipped)&&reasons.has(e.reason)&&e.reason!=="selected","Invalid skipped source outcome");
     current.outcomes.push({...e});current.activeSource=null;
    }else if(e.type==="run-failed"){
-    need(keys(e,"at,reason,runId,sourceId,type")&&current.activeSource!==null&&current.activeSource===e.sourceId&&
+    need(exactMonitoringKeys(e,fields.failed)&&current.activeSource!==null&&current.activeSource===e.sourceId&&
       e.reason==="source-execution-unconfirmed","Invalid failure checkpoint");
     current.status="failed";
    }else if(e.type==="run-finished"){
-    need(keys(e,"at,recorded,runId,skipped,type")&&current.activeSource===null&&current.outcomes.length===current.selected.length&&
-      e.recorded===current.outcomes.filter(o=>o.status==="recorded").length&&e.skipped===current.outcomes.filter(o=>o.status==="skipped").length,"Incomplete run summary");
+    let recorded=0,skipped=0;
+    for(const outcome of current.outcomes){
+     if(outcome.status==="recorded")recorded++;
+     else if(outcome.status==="skipped")skipped++;
+    }
+    need(exactMonitoringKeys(e,fields.finished)&&current.activeSource===null&&current.outcomes.length===current.selected.length&&
+      e.recorded===recorded&&e.skipped===skipped,"Incomplete run summary");
     current.status="finished";
    }else throw Error("Unknown run checkpoint type");
   }

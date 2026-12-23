@@ -4,10 +4,13 @@
 import {mkdir,open,rename,rmdir,unlink} from "node:fs/promises";
 import {join,dirname,resolve} from "node:path";
 import {randomUUID,createHash} from "node:crypto";
+import {exactMonitoringKeys} from "./sourceMonitoringRecordKeys.js";
 
 const limit=8*1024*1024;
 const checksum=rows=>createHash("sha256").update(JSON.stringify(rows)).digest("hex");
-const validRow=row=>row&&Object.keys(row).sort().join(",")==="at,hostname,kind,reservationId,runId,sourceId"&&
+const rowFields=new Set(["at","hostname","kind","reservationId","runId","sourceId"]);
+const ledgerFields=new Set(["checksum","rows","schemaVersion"]);
+const validRow=row=>exactMonitoringKeys(row,rowFields)&&
  typeof row.runId==="string"&&row.runId.length>0&&row.runId.length<=200&&
  typeof row.reservationId==="string"&&row.reservationId.startsWith(row.runId+":")&&
  Number.isSafeInteger(row.at)&&row.at>=0&&row.at<=8640000000000000&&
@@ -16,16 +19,19 @@ const validRow=row=>row&&Object.keys(row).sort().join(",")==="at,hostname,kind,r
  ["source","redirect","robots"].includes(row.kind);
 
 export function checkedRows(rows){
- if(!Array.isArray(rows)||!rows.every(validRow)||new Set(rows.map(row=>row.reservationId)).size!==rows.length)
-  throw Error("Invalid request ledger");
- const counts=new Map();
- let last=-1;
+ if(!Array.isArray(rows))throw Error("Invalid request ledger");
+ const counts=new Map(),seen=new Set();
+ let last=-1,invalidSequence=false;
  for(const row of rows){
+  if(!validRow(row)||seen.has(row.reservationId))throw Error("Invalid request ledger");
+  seen.add(row.reservationId);
   const count=counts.get(row.runId)??0;
-  if(row.reservationId!==row.runId+":"+count||row.at<last)throw Error("Invalid request ledger sequence");
+  // Preserve schema/duplicate error precedence over a malformed sequence.
+  if(row.reservationId!==row.runId+":"+count||row.at<last)invalidSequence=true;
   counts.set(row.runId,count+1);
   last=row.at;
  }
+ if(invalidSequence)throw Error("Invalid request ledger sequence");
  return rows;
 }
 
@@ -35,7 +41,7 @@ export function monitoringRequestState(rows=[]){
  return {schemaVersion:1,rows,checksum:checksum(rows)};
 }
 export function validateMonitoringRequestState(state){
- if(!state||Object.keys(state).sort().join(",")!=="checksum,rows,schemaVersion"||state.schemaVersion!==1)
+ if(!exactMonitoringKeys(state,ledgerFields)||state.schemaVersion!==1)
   throw Error("Invalid request ledger");
  const rows=checkedRows(state.rows);
  if(state.checksum!==checksum(rows))throw Error("Request ledger checksum mismatch");

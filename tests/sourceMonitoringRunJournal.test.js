@@ -74,3 +74,34 @@ test("records skipped candidates and preserves failed run until reconciliation",
  expect(()=>append(state,start("two"))).toThrow("unresolved");
  expect(replayMonitoringRunJournal(state)[0].status).toBe("failed");
 });
+
+test("run journal accepts reordered exact keys and rejects missing and extra fields",()=>{
+ const reordered=Object.fromEntries(Object.entries(start()).reverse());
+ expect(replayMonitoringRunJournal(append(newMonitoringRunJournal(),reordered))[0].selected).toEqual([sourceId]);
+ const {decisions,...missing}=start();
+ expect(()=>append(newMonitoringRunJournal(),missing)).toThrow("Invalid run selection");
+ expect(()=>append(newMonitoringRunJournal(),{...start(),extra:decisions})).toThrow("Invalid run selection");
+});
+test("single-pass selection keeps distinct schema, duplicate, maximum and due-time guards",()=>{
+ const decision=start().decisions[0];
+ const selections=decisions=>append(newMonitoringRunJournal(),{...start(),decisions});
+ expect(()=>selections([{...decision,extra:"unexpected"}])).toThrow("Invalid run selection");
+ expect(()=>selections([decision,decision])).toThrow("Invalid run selection");
+ expect(()=>selections([{...decision,dueAt:at+1}])).toThrow("Invalid selected sources");
+ expect(()=>selections(Array.from({length:5},(_,i)=>({...decision,sourceId:sourceId+i})))).toThrow("Invalid selected sources");
+ const selected=Array.from({length:4},(_,i)=>({...decision,sourceId:sourceId+i}));
+ const candidate={...decision,sourceId:sourceId+"/manual",dueAt:at+1,reason:"manual-only"};
+ const state=selections([...selected,candidate]);
+ expect(replayMonitoringRunJournal(state)[0].selected).toEqual(selected.map(d=>d.sourceId));
+});
+test("mixed terminal outcome counts remain independently verified",()=>{
+ const secondSource=sourceId+"/second";
+ const s={...start(),decisions:[...start().decisions,{...start().decisions[0],sourceId:secondSource}]};
+ let state=append(newMonitoringRunJournal(),s);
+ state=append(state,intent);
+ state=append(state,finish);
+ state=append(state,event("source-skipped",{sourceId:secondSource,status:"skipped",reason:"disabled"}));
+ expect(()=>append(state,event("run-finished",{recorded:2,skipped:0}))).toThrow("Incomplete run summary");
+ const completed=append(state,event("run-finished",{recorded:1,skipped:1}));
+ expect(replayMonitoringRunJournal(completed)[0]).toMatchObject({status:"finished",selected:[sourceId,secondSource]});
+});
