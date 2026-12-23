@@ -61,3 +61,20 @@ test("per-tick request budget is independent across successive invocations",asyn
  const f=fixture();await f.tick();await f.tick();
  expect(f.fetchImpl.mock.calls.filter(c=>c[0].startsWith(root))).toHaveLength(34);
 });
+
+test("second sweep checks exact returned bytes even when journal revision is unchanged",async()=>{
+ const f=fixture(),lease=root+"contents/source-monitoring-state/lease.json?ref="+encodeURIComponent(MONITORING_STATE_BRANCH);
+ const first=f.routes.get(lease);
+ const original=f.fetchImpl.getMockImplementation();
+ let journalReads=0;
+ f.fetchImpl.mockImplementation(async(url,options)=>{
+  if(url===lease&&++journalReads===2){
+   const bytes=Buffer.from(JSON.stringify(JSON.parse(Buffer.from(first.content,"base64").toString("utf8")),null,2)+"\n");
+   f.routes.set(lease,{...first,content:bytes.toString("base64"),size:bytes.length,sha:createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex")});
+  }
+  return original(url,options);
+ });
+ expect(await f.tick()).toEqual({status:"alert",reason:"journal-evidence-unavailable"});
+ expect(journalReads).toBe(2);
+ expect(f.fetchImpl.mock.calls.filter(c=>!c[0].startsWith(root)).map(c=>c[0])).toEqual([health+"/fail",heartbeat]);
+});

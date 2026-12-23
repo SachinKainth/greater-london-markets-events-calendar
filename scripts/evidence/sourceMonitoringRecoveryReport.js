@@ -19,29 +19,43 @@ export async function inspectMonitoringRecovery({enabled=false,storage,makeStore
  if(enabled!==true)return {status:"disabled"};
  need(storage&&typeof makeStore==="function","Missing recovery inspection controls");
  const stores=Object.fromEntries(kinds.map(kind=>[kind,makeStore({...storage,kind})]));
- async function collect(){
+ const optimized=new Set();
+ async function collect(first){
   const result={};
   for(const kind of kinds){
-   const value=await stores[kind].read();
+   const store=stores[kind],before=first?.[kind];
+   // A real shared store validates the bytes and replays the journal once,
+   // then verifies the exact bytes again in the second sweep. Injected
+   // read-only stores without this capability retain the original path.
+   let value;
+   if(first&&optimized.has(kind)){
+    await before.confirmUnchanged();
+    value=before;
+   }else if(!first&&typeof store.readForRecovery==="function"){
+    value=await store.readForRecovery();
+    need(typeof value?.confirmUnchanged==="function"&&Object.hasOwn(value,"validatedJournal"),"Invalid verified recovery snapshot");
+    optimized.add(kind);
+   }else value=await store.read();
    need(value?.state?.kind===kind&&sha(value.blobSha)&&Number.isSafeInteger(value.state.journal?.revision)&&value.state.journal.revision>=0,"Invalid recovery snapshot");
    result[kind]=value;
   }
   return result;
  }
- const first=await collect(),second=await collect();
+ const first=await collect(),second=await collect(first);
  const identity=values=>Object.fromEntries(kinds.map(kind=>[kind,{blobSha:values[kind].blobSha,revision:values[kind].state.journal.revision}]));
  const snapshots=identity(second);
  // This detects observed movement, not a transactional cross-document
  // snapshot or proof that a worker is quiescent.
  need(JSON.stringify(identity(first))===JSON.stringify(snapshots),"Monitoring recovery snapshot changed during inspection");
  const journal=kind=>second[kind].state.journal;
- const lease=replayMonitoringLeaseState(journal("lease"));
- const latestRun=replayMonitoringRunJournal(journal("runs")).at(-1)??null;
- const pending=validateMonitoringPendingState(journal("pending"));
- const publication=replayMonitoringPublicationJournal(journal("publication")).at(-1)??null;
- const requests=validateMonitoringRequestState(journal("requests").state);
- const reviews=replayMonitoringReviewState(journal("reviews"));
- const providers=validateMonitoringProviderState(journal("provider").state);
+ const checked=(kind,replay)=>optimized.has(kind)?second[kind].validatedJournal:replay(journal(kind));
+ const lease=checked("lease",replayMonitoringLeaseState);
+ const latestRun=checked("runs",replayMonitoringRunJournal).at(-1)??null;
+ const pending=checked("pending",validateMonitoringPendingState);
+ const publication=checked("publication",replayMonitoringPublicationJournal).at(-1)??null;
+ const requests=checked("requests",j=>validateMonitoringRequestState(j.state));
+ const reviews=checked("reviews",replayMonitoringReviewState);
+ const providers=checked("provider",j=>validateMonitoringProviderState(j.state));
  const reviewByKey=new Map(reviews.map(r=>[r.key,r]));
  const providerByKey=new Map(providers.map(p=>[p.key,p]));
  const ambiguousReviews=reviews.filter(r=>["sending","uncertain"].includes(r.delivery)).map(r=>({reviewId:r.reviewId,delivery:r.delivery,attempts:r.attempts,providerReceiptPresent:providerByKey.get(r.key)?.providerId!==undefined}));
