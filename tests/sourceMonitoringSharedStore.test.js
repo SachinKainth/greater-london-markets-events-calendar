@@ -234,3 +234,50 @@ test.each(["changed","same-revision","bad-sha","bad-path","missing"])("recovery 
  await expect(snapshot.confirmUnchanged()).rejects.toThrow();
  expect(reads).toBe(2);
 });
+
+test("recovery confirms identical verified bytes despite a differently wrapped Base64 response",async()=>{
+ const kind="reviews",initial=file(kind,newSharedMonitoringState(kind));
+ let reads=0;
+ const fetchImpl=async()=>{
+  const body=++reads===1?initial:{...initial,content:initial.content.match(/.{1,12}/g).join("\n")};
+  return new Response(JSON.stringify(body));
+ };
+ const snapshot=await createSharedMonitoringStore({kind,token:"synthetic-token",fetchImpl}).readForRecovery();
+ await snapshot.confirmUnchanged();
+ expect(reads).toBe(2);
+});
+test("same claimed SHA and size do not permit different encoded bytes",async()=>{
+ const kind="reviews",initial=file(kind,newSharedMonitoringState(kind));
+ let reads=0;
+ const fetchImpl=async()=>{
+  const body=++reads===1?initial:{...initial,content:(initial.content[0]==="A"?"B":"A")+initial.content.slice(1)};
+  return new Response(JSON.stringify(body));
+ };
+ const snapshot=await createSharedMonitoringStore({kind,token:"synthetic-token",fetchImpl}).readForRecovery();
+ await expect(snapshot.confirmUnchanged()).rejects.toThrow("integrity mismatch");
+ expect(reads).toBe(2);
+});
+function responseChunks(chunks){
+ return new Response(new ReadableStream({start(controller){
+  for(const chunk of chunks)controller.enqueue(chunk);
+  controller.close();
+ }}));
+}
+test("bounded response decoder preserves UTF-8 code points split across chunks",async()=>{
+ const kind="reviews",initial=file(kind,newSharedMonitoringState(kind));
+ const body=Buffer.from(JSON.stringify({...initial,name:"evidence 😊"}));
+ const split=body.indexOf(Buffer.from("😊"));
+ const fetchImpl=async()=>responseChunks([body.subarray(0,split+1),body.subarray(split+1,split+3),body.subarray(split+3)]);
+ const store=createSharedMonitoringStore({kind,token:"synthetic-token",fetchImpl});
+ expect((await store.read()).state).toEqual(newSharedMonitoringState(kind));
+});
+test.each(["invalid UTF-8","truncated UTF-8","oversized"])("bounded response decoder fails closed on %s",async mode=>{
+ const kind="reviews",initial=file(kind,newSharedMonitoringState(kind));
+ const prefix=Buffer.from(JSON.stringify(initial).slice(0,-1)+',"name":"');
+ const suffix=Buffer.from('"}');
+ const chunks=mode==="invalid UTF-8"?[prefix,Buffer.from([255]),suffix]:
+  mode==="truncated UTF-8"?[prefix,Buffer.from([0xf0,0x9f,0x98])]:
+   [prefix,Buffer.alloc(1024*1024,65),suffix];
+ const store=createSharedMonitoringStore({kind,token:"synthetic-token",fetchImpl:async()=>responseChunks(chunks)});
+ await expect(store.read()).rejects.toThrow(mode==="oversized"?"response exceeds limit":undefined);
+});
