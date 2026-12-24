@@ -1,5 +1,7 @@
 /** @jest-environment node */
 import {readFileSync} from "node:fs";
+import {Buffer} from "node:buffer";
+import {createHash} from "node:crypto";
 import worker,{createSyntheticMonitoringWatchdog,runCpuOnlyMonitoringWatchdog} from "../scripts/evidence/sourceMonitoringWatchdogSandboxWorker.js";
 const health="https://hc-ping.com/aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",heartbeat="https://hc-ping.com/bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb";
 const env={SOURCE_MONITORING_SANDBOX_ENABLED:"true",SOURCE_MONITORING_SANDBOX_HEALTH_URL:health,SOURCE_MONITORING_SANDBOX_HEARTBEAT_URL:heartbeat};
@@ -16,6 +18,33 @@ test.each([
  const tick=createSyntheticMonitoringWatchdog({env:{...env,SOURCE_MONITORING_SANDBOX_SCENARIO:scenario},fetchImpl});
  expect(await tick()).toEqual({status,reason});
  expect(fetchImpl.mock.calls.map(c=>c[0])).toEqual([health+(status==="alert"?"/fail":""),heartbeat]);
+});
+test("loaded mock provider serves complete identical bytes through fresh responses on both sweeps",async()=>{
+ const Original=globalThis.Response,reads=[];
+ const spy=jest.spyOn(globalThis,"Response").mockImplementation(function(body,options){
+  const response=new Original(body,options);
+  if(typeof body==="string"&&body.startsWith('{"type":"file"'))reads.push({body,response});
+  return response;
+ });
+ try{
+  const tick=createSyntheticMonitoringWatchdog({env:{...env,SOURCE_MONITORING_SANDBOX_SCENARIO:"loaded"},fetchImpl:async()=>new Original("OK")});
+  expect(await tick()).toEqual({status:"healthy",reason:"scheduled-operation-confirmed"});
+  expect(reads).toHaveLength(14);
+  expect(reads.slice(7).map(r=>r.body)).toEqual(reads.slice(0,7).map(r=>r.body));
+  expect(new Set(reads.map(r=>r.response)).size).toBe(14);
+  const states=reads.slice(0,7).map(({body})=>{
+   const file=JSON.parse(body),bytes=Buffer.from(file.content,"base64");
+   expect(bytes.length).toBe(file.size);
+   expect(createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex")).toBe(file.sha);
+   return JSON.parse(bytes.toString("utf8"));
+  });
+  const requests=states.find(s=>s.kind==="requests").journal,runs=states.find(s=>s.kind==="runs").journal;
+  expect(requests.revision).toBe(1000);
+  expect(requests.state.rows).toHaveLength(1000);
+  expect(runs.revision).toBe(1460);
+  expect(runs.events.filter(e=>e.type==="run-started")).toHaveLength(730);
+  expect(runs.events.filter(e=>e.type==="run-finished")).toHaveLength(730);
+ }finally{spy.mockRestore();}
 });
 test("injected signal outage withholds heartbeat without external calls",async()=>{
  const fetchImpl=jest.fn();
