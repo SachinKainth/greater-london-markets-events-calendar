@@ -7,6 +7,7 @@ on:
     paths:
       - '.github/workflows/source-monitoring-watchdog-bundle.yml'
       - 'scripts/evidence/sourceMonitoring*.js'
+      - 'scripts/evidence/generate-source-monitoring-sandbox-fixtures.js'
       - 'scripts/evidence/source-monitoring-watchdog*.wrangler.jsonc'
       - 'package.json'
       - 'package-lock.json'
@@ -15,6 +16,7 @@ on:
     paths:
       - '.github/workflows/source-monitoring-watchdog-bundle.yml'
       - 'scripts/evidence/sourceMonitoring*.js'
+      - 'scripts/evidence/generate-source-monitoring-sandbox-fixtures.js'
       - 'scripts/evidence/source-monitoring-watchdog*.wrangler.jsonc'
       - 'package.json'
       - 'package-lock.json'
@@ -47,6 +49,11 @@ jobs:
           package-manager-cache: false
       - name: Install locked dependencies
         run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Verify reproducible synthetic provider wire fixtures
+        run: |
+          git ls-files --error-unmatch scripts/evidence/sourceMonitoringSandboxWireFixtures.js
+          node scripts/evidence/generate-source-monitoring-sandbox-fixtures.js
+          git diff --exit-code -- scripts/evidence/sourceMonitoringSandboxWireFixtures.js
       - name: Validate dedicated disabled configurations
         shell: bash
         run: |
