@@ -16,7 +16,7 @@ The Worker exercises the actual independent watchdog composition, shared journal
 | stalled | DOWN | UP |
 | signal-unavailable | No signal | No signal; invocation fails |
 
-Loaded uses 1,000 synthetic request reservations and 730 finished-run histories. These are illustrative stress fixtures, not a full year of genuine matched source activity and not a maximum-capacity proof. CPU measurements include synthetic fixture construction and hashing; they do not establish production network performance.
+Loaded uses 1,000 synthetic request reservations and 730 finished-run histories. These are illustrative stress fixtures, not a full year of genuine matched source activity and not a maximum-capacity proof. The deterministic mock-provider response bodies are now generated offline and checked in as `scripts/evidence/sourceMonitoringSandboxWireFixtures.js`. Regenerate them after schema or fixture changes with `node scripts/evidence/generate-source-monitoring-sandbox-fixtures.js`; tests and bundle preflight reject drift. The fixture contains exactly the same wire payloads and workload as the previous dynamically generated fixtures. Hosted samples no longer include mock-provider fixture construction or its hashes, which would be computed outside a real watchdog by GitHub. They still include response creation/consumption, all independent GETs, real blob and journal validation, schedule reader, and policy/signals. Earlier measurements included the artificial provider-side work; record this methodology distinction when comparing rehearsals. Neither method establishes production network performance.
 
 ## Before running
 
