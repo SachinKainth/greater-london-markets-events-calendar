@@ -3,8 +3,15 @@ import {readFileSync} from "node:fs";
 import {Buffer} from "node:buffer";
 import {createHash} from "node:crypto";
 import worker,{createSyntheticMonitoringWatchdog,runCpuOnlyMonitoringWatchdog} from "../scripts/evidence/sourceMonitoringWatchdogSandboxWorker.js";
+import {renderSyntheticMonitoringFixtures} from "../scripts/evidence/sourceMonitoringSandboxFixtureBuilder.js";
 const health="https://hc-ping.com/aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",heartbeat="https://hc-ping.com/bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb";
 const env={SOURCE_MONITORING_SANDBOX_ENABLED:"true",SOURCE_MONITORING_SANDBOX_HEALTH_URL:health,SOURCE_MONITORING_SANDBOX_HEARTBEAT_URL:heartbeat};
+test("checked-in provider wire fixtures exactly match regenerated current schema",()=>{
+ expect(readFileSync("scripts/evidence/sourceMonitoringSandboxWireFixtures.js","utf8")).toBe(renderSyntheticMonitoringFixtures());
+});
+test.each(["__proto__","constructor","unknown",["healthy"],null])("rejects unknown synthetic scenario %p",scenario=>{
+ expect(()=>createSyntheticMonitoringWatchdog({env:{...env,SOURCE_MONITORING_SANDBOX_SCENARIO:scenario}})).toThrow("Unknown synthetic monitoring scenario");
+});
 test.each([
  ["healthy","healthy","scheduled-operation-confirmed"],["loaded","healthy","scheduled-operation-confirmed"],
  ["missed","alert","scheduled-run-missed"],["cancelled","alert","workflow-cancelled"],
