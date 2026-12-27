@@ -3,7 +3,7 @@ import {mkdtemp,rm,readFile,writeFile,mkdir,unlink} from "node:fs/promises";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
 import {readFileSync} from "node:fs";
-import {createMonitoringLedger,initializeMonitoringLedger} from "../scripts/evidence/sourceMonitoringLedger.js";
+import {checkedRows,createMonitoringLedger,initializeMonitoringLedger} from "../scripts/evidence/sourceMonitoringLedger.js";
 import {reserveRequest} from "../scripts/evidence/sourceMonitoringRequestPolicy.js";
 import {retrieveMonitoringSource} from "../scripts/evidence/sourceMonitoringTransport.js";
 let parent,root;
@@ -104,4 +104,18 @@ test("DNS preflight snapshots survive restart and cannot bypass an active lease"
  snapshot.length=0;
  expect(await restarted.readLedger()).toEqual([row(0)]);
  expect(await restarted.persistReservation(row(1,now+10000))).toBe(false);
+});
+
+
+test("canonical reservations stay unique across interleaved colon-containing run IDs",()=>{
+ const rows=[row(0,now,"run"),row(0,now,"run:0"),row(1,now+1,"run"),row(1,now+2,"run:0")];
+ expect(checkedRows(rows)).toBe(rows);
+});
+test("duplicate reservation IDs retain precedence over invalid sequence and chronology",()=>{
+ const invalid=[row(2),row(0,now-1),row(0,now+1)];
+ expect(()=>checkedRows(invalid)).toThrow(/^Invalid request ledger$/);
+ const overlapping=[row(0,now,"run:0"),{...row(0),reservationId:"run:0:0"}];
+ expect(()=>checkedRows(overlapping)).toThrow(/^Invalid request ledger$/);
+ expect(()=>checkedRows([row(2),row(0,now-1)])).toThrow("Invalid request ledger sequence");
+ expect(()=>checkedRows([row(2),{...row(0),kind:"invalid"}])).toThrow(/^Invalid request ledger$/);
 });
