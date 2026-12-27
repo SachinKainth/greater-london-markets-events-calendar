@@ -16,22 +16,32 @@ const validRow=row=>exactMonitoringKeys(row,rowFields)&&
  Number.isSafeInteger(row.at)&&row.at>=0&&row.at<=8640000000000000&&
  typeof row.hostname==="string"&&row.hostname.length<=253&&/^[a-z0-9.-]+$/.test(row.hostname)&&
  typeof row.sourceId==="string"&&row.sourceId.startsWith("source:https://")&&row.sourceId.length<=2055&&
- ["source","redirect","robots"].includes(row.kind);
+ (row.kind==="source"||row.kind==="redirect"||row.kind==="robots");
 
 export function checkedRows(rows){
  if(!Array.isArray(rows))throw Error("Invalid request ledger");
- const counts=new Map(),seen=new Set();
+ const counts=new Map();
  let last=-1,invalidSequence=false;
  for(const row of rows){
-  if(!validRow(row)||seen.has(row.reservationId))throw Error("Invalid request ledger");
-  seen.add(row.reservationId);
+  if(!validRow(row))throw Error("Invalid request ledger");
   const count=counts.get(row.runId)??0;
   // Preserve schema/duplicate error precedence over a malformed sequence.
   if(row.reservationId!==row.runId+":"+count||row.at<last)invalidSequence=true;
   counts.set(row.runId,count+1);
   last=row.at;
  }
- if(invalidSequence)throw Error("Invalid request ledger sequence");
+ if(invalidSequence){
+  // A canonical runId + ":" + ordinal is unique: the final colon
+  // separates the run ID from its integer ordinal. Only a malformed
+  // sequence can contain duplicate IDs. Check that exceptional path
+  // explicitly to retain the schema/duplicate error precedence.
+  const seen=new Set();
+  for(const row of rows){
+   if(seen.has(row.reservationId))throw Error("Invalid request ledger");
+   seen.add(row.reservationId);
+  }
+  throw Error("Invalid request ledger sequence");
+ }
  return rows;
 }
 
