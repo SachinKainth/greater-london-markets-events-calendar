@@ -281,3 +281,32 @@ test.each(["invalid UTF-8","truncated UTF-8","oversized"])("bounded response dec
  const store=createSharedMonitoringStore({kind,token:"synthetic-token",fetchImpl:async()=>responseChunks(chunks)});
  await expect(store.read()).rejects.toThrow(mode==="oversized"?"response exceeds limit":undefined);
 });
+
+test("recovery accepts equivalent JSON serialization after an independent bounded read",async()=>{
+ const kind="reviews",initial=file(kind,newSharedMonitoringState(kind));
+ let reads=0;
+ const fetchImpl=async()=>{
+  const text=++reads===1?JSON.stringify(initial):JSON.stringify({...initial,name:"updated metadata"},null,2);
+  const bytes=Buffer.from(text);
+  return responseChunks([bytes.subarray(0,17),bytes.subarray(17)]);
+ };
+ const snapshot=await createSharedMonitoringStore({kind,token:"synthetic-token",fetchImpl}).readForRecovery();
+ await snapshot.confirmUnchanged();
+ expect(reads).toBe(2);
+});
+test.each(["invalid JSON","invalid UTF-8","truncated UTF-8","oversized"])("recovery confirmation still rejects %s after a valid first response",async mode=>{
+ const kind="reviews",initial=file(kind,newSharedMonitoringState(kind)),text=JSON.stringify(initial);
+ const prefix=Buffer.from(text.slice(0,-1)+',"name":"');
+ let reads=0;
+ const fetchImpl=async()=>{
+  if(++reads===1)return new Response(text);
+  const chunks=mode==="invalid JSON"?[Buffer.from(text+"!")]:
+   mode==="invalid UTF-8"?[prefix,Buffer.from([255]),Buffer.from('"}')]:
+   mode==="truncated UTF-8"?[prefix,Buffer.from([0xf0,0x9f,0x98])]:
+   [prefix,Buffer.alloc(1024*1024,65),Buffer.from('"}')];
+  return responseChunks(chunks);
+ };
+ const snapshot=await createSharedMonitoringStore({kind,token:"synthetic-token",fetchImpl}).readForRecovery();
+ await expect(snapshot.confirmUnchanged()).rejects.toThrow(mode==="oversized"?"response exceeds limit":undefined);
+ expect(reads).toBe(2);
+});
