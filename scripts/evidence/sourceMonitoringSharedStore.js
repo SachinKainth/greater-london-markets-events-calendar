@@ -82,7 +82,7 @@ function encode(kind,state){
  need(bytes.length<=maxBytes,"Shared monitoring state capacity exceeded");
  return bytes;
 }
-async function readJson(response){
+async function readResponseText(response){
  const reader=response.body?.getReader();
  need(reader,"Missing monitoring storage response");
  let size=0;const chunks=[],decoder=new TextDecoder("utf-8",{fatal:true});
@@ -97,7 +97,7 @@ async function readJson(response){
    chunks.push(decoder.decode(value,{stream:true}));
   }
   chunks.push(decoder.decode());
-  return JSON.parse(chunks.join(""));
+  return chunks.join("");
  }finally{await reader.cancel().catch(()=>{});reader.releaseLock();}
 }
 export function createSharedMonitoringStore({kind,token,drillBranch=null,drillRepository=null,fetchImpl=globalThis.fetch,delay=sleep}={}){
@@ -115,11 +115,12 @@ export function createSharedMonitoringStore({kind,token,drillBranch=null,drillRe
   catch{throw Error("Monitoring storage "+method+" transport unconfirmed");}
   try{
    need(response.ok,"Monitoring storage "+method+" HTTP "+response.status);
-   if(method==="GET")return await readJson(response);
+   if(method==="GET")return await readResponseText(response);
   }finally{if(response.body&&!response.body.locked)await response.body.cancel().catch(()=>{});}
  }
- async function readFile(){
-  const file=await request("GET",endpoint+"?ref="+encodeURIComponent(branch));
+ function readFileText(){return request("GET",endpoint+"?ref="+encodeURIComponent(branch));}
+ function parseFile(text){
+  const file=JSON.parse(text);
   need(file?.type==="file"&&file.path===info.path&&file.encoding==="base64"&&typeof file.content==="string"&&sha(file.sha)&&Number.isSafeInteger(file.size)&&file.size>=0&&file.size<=maxBytes,"Invalid monitoring state file response");
   return file;
  }
@@ -129,7 +130,7 @@ export function createSharedMonitoringStore({kind,token,drillBranch=null,drillRe
   return bytes;
  }
  async function readBytes(){
-  const file=await readFile();
+  const file=parseFile(await readFileText());
   return {bytes:verifiedBytes(file),blobSha:file.sha};
  }
  function decodeState(bytes){
@@ -146,10 +147,15 @@ export function createSharedMonitoringStore({kind,token,drillBranch=null,drillRe
  // payload (not merely the provider's claimed SHA or revision). No cached
  // state crosses ticks, and ordinary reads/writes retain their validation.
  async function readForRecovery(){
-  const file=await readFile(),bytes=verifiedBytes(file);
+  const text=await readFileText(),file=parseFile(text),bytes=verifiedBytes(file);
   const {state,validatedJournal}=decodeState(bytes);
   async function confirmUnchanged(){
-   const after=await readFile();
+   const afterText=await readFileText();
+   // The independent GET must still finish bounded, fatal UTF-8 decoding.
+   // Identical complete JSON text implies identical validated file metadata
+   // and payload; avoid reparsing it. Any difference takes the normal path.
+   if(afterText===text)return;
+   const after=parseFile(afterText);
    need(after.sha===file.sha&&after.size===file.size,"Monitoring recovery snapshot changed during inspection");
    // The entire second Base64 string, SHA and size must match the verified
    // first response. Identical encoded data implies identical decoded bytes
