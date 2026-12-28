@@ -1,0 +1,33 @@
+name: Source monitoring audit (offline only)
+
+# Intentionally no schedule or production-capable path. The live private-state
+# migration, credential review and independent alert rehearsal are still gates.
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: source-monitoring-audit-offline
+  cancel-in-progress: false
+
+jobs:
+  synthetic-audit:
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout exact trusted main commit
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Run offline audit scenarios
+        run: node scripts/ci/run-source-monitoring-audit.mjs
