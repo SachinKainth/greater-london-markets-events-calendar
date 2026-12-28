@@ -57,7 +57,7 @@ test("checkout mismatch and uncertain or noncanonical engine results never pass"
 });
 test("manual workflow separates protected read and write jobs, never grants calendar writes or schedules",()=>{
  const workflow=readFileSync(".github/workflows/source-monitoring-private-initialization.yml","utf8");
- const [prefix,planJob,applyJob]=workflow.split(/\n  (?:plan|apply):\n/);
+ const [prefix,planJob,applyJob]=workflow.split(/\n {2}(?:plan|apply):\n/);
  expect(workflow).toContain("workflow_dispatch:");
  expect(workflow).not.toMatch(/\n {2}(schedule|push|pull_request|pull_request_target|workflow_run):/);
  expect(workflow).not.toMatch(/:\s+write\s*$/m);
