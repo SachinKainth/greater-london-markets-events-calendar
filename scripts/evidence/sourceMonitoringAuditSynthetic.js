@@ -1,4 +1,5 @@
-// Strict offline harness. No provider URL, credentials, or live fetch binding.
+// Synthetic-only GitHub/journal harness. Default signals are offline; an
+// explicitly injected signal capability is reserved for isolated rehearsal.
 import {Buffer} from "node:buffer";
 import {runMonitoringAudit} from "./sourceMonitoringAuditCore.js";
 import {root,now,armedAt,syntheticMonitoringRoutes} from "./sourceMonitoringSandboxWireFixtures.js";
@@ -25,10 +26,10 @@ export const SYNTHETIC_AUDIT_EXPECTATIONS=Object.freeze({
  "oversized-response":["alert","journal-evidence-unavailable"],
  "changed-workflow":["alert","workflow-evidence-unavailable"]
 });
-export async function runSyntheticMonitoringAudit(scenario){
+export async function runSyntheticMonitoringAudit(scenario,{sendIsolatedSignal}={}){
  if(!Object.hasOwn(SYNTHETIC_AUDIT_EXPECTATIONS,scenario))throw Error("Unknown synthetic audit scenario");
  const routes=syntheticMonitoringRoutes[scenario]??syntheticMonitoringRoutes.healthy;
- let bytes=0,workflowReads=0,leaseReads=0;
+ let bytes=0,workflowReads=0,leaseReads=0,externalRequests=0;
  const journalReads={},signals=[];
  const get=path=>{
   const jobMatch=/^actions\/runs\/([1-9][0-9]*)\/attempts\/1\/jobs\?per_page=100$/.exec(path);
@@ -77,10 +78,13 @@ export async function runSyntheticMonitoringAudit(scenario){
  const result=await runMonitoringAudit({enabled:true,armedAt:Date.parse(armedAt),clock:()=>now,
   readCalendar:({endpoint})=>get(endpoint),
   readState:({path,ref})=>get("contents/"+path+"?ref="+encodeURIComponent(ref)),
-  sendSignal:({kind,failed})=>{
+  sendSignal:message=>{
+   const {kind,failed}=message;
    signals.push({kind,failed});
-   return new Response(null,{status:scenario==="signal-unavailable"&&kind==="health"||scenario==="heartbeat-unavailable"&&kind==="heartbeat"?503:200});
+   if(scenario==="signal-unavailable"&&kind==="health"||scenario==="heartbeat-unavailable"&&kind==="heartbeat")return new Response(null,{status:503});
+   if(sendIsolatedSignal!==undefined){externalRequests++;return sendIsolatedSignal(message);}
+   return new Response(null,{status:200});
   }
  });
- return {...result,bytes,journalsReadTwice:Object.values(journalReads).filter(n=>n===2).length,signalOutcomes:signals,externalRequests:0};
+ return {...result,bytes,journalsReadTwice:Object.values(journalReads).filter(n=>n===2).length,signalOutcomes:signals,externalRequests};
 }
