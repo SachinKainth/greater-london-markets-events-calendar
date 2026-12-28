@@ -4,6 +4,7 @@ import process from "node:process";
 import {createHostedMonitoringContext} from "./sourceMonitoringHostedContext.js";
 import {createMonitoringPublicationReader} from "./sourceMonitoringPublicationReader.js";
 import {executeSharedPublicationMonitoring} from "./sourceMonitoringSharedPublicationExecution.js";
+import {createPrivateMonitoringStorage,reviewedPrivateStorageControls} from "./sourceMonitoringPrivateStorage.js";
 const repository="SachinKainth/greater-london-markets-events-calendar";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
 const sha=value=>typeof value==="string"&&/^[a-f0-9]{40}$/.test(value);
@@ -21,8 +22,8 @@ function checkNames(value){
  return checks;
 }
 
-export async function runHostedMonitoring({env=process.env,root=process.cwd(),makeContext=createHostedMonitoringContext,makeReader=createMonitoringPublicationReader,execute=executeSharedPublicationMonitoring}={}){
- if(!flag(env.SOURCE_MONITORING_ENABLED))return {status:"disabled"};
+export async function runHostedMonitoring({env=process.env,root=process.cwd(),makeContext=createHostedMonitoringContext,makeReader=createMonitoringPublicationReader,execute=executeSharedPublicationMonitoring,makeStorage=createPrivateMonitoringStorage,fetchImpl=globalThis.fetch}={}){
+ if(!flag(env.SOURCE_MONITORING_ENABLED)||!flag(env.SOURCE_MONITORING_PRIVATE_STATE_READY))return {status:"disabled"};
  need(env.GITHUB_ACTIONS==="true"&&env.GITHUB_REPOSITORY===repository&&env.GITHUB_REF==="refs/heads/main"&&["schedule","workflow_dispatch"].includes(env.GITHUB_EVENT_NAME)&&sha(env.GITHUB_SHA)&&positiveId(env.GITHUB_RUN_ID)&&positiveId(env.GITHUB_RUN_ATTEMPT),"Untrusted monitoring invocation");
  const readContext=makeContext({root});
  const context=await readContext(env.GITHUB_SHA);
@@ -30,20 +31,22 @@ export async function runHostedMonitoring({env=process.env,root=process.cwd(),ma
  // A disabled or unapproved repository configuration cannot acquire a lease,
  // publish evidence or send mail even when the workflow variable is enabled.
  if(!context.config.enabled||!context.config.approvedForNetwork)return {status:"disabled"};
- const storageToken=env.SOURCE_MONITORING_STORAGE_TOKEN;
+ const storageToken=env.SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN;
  const publicationToken=env.SOURCE_MONITORING_PUBLICATION_TOKEN;
- need(token(storageToken)&&token(publicationToken),"Missing monitoring GitHub credentials");
+ need(token(storageToken)&&token(publicationToken)&&storageToken!==publicationToken,"Separate private state and publication credentials required");
+ const controls=reviewedPrivateStorageControls(env);
  const requiredChecks=checkNames(env.SOURCE_MONITORING_REQUIRED_CHECKS_JSON);
  const notificationsEnabled=flag(env.SOURCE_MONITORING_NOTIFICATIONS_ENABLED);
  let email;
  if(notificationsEnabled){
   email={token:env.SOURCE_MONITORING_RESEND_TOKEN,sender:env.SOURCE_MONITORING_EMAIL_FROM,recipient:env.SOURCE_MONITORING_EMAIL_TO};
-  need(token(email.token)&&address(email.sender)&&address(email.recipient),"Invalid monitoring email configuration");
+  need(token(email.token)&&email.token!==storageToken&&email.token!==publicationToken&&address(email.sender)&&address(email.recipient),"Invalid monitoring email configuration");
  }
+ const binding=makeStorage({...controls,credential:storageToken,mode:"write",fetchImpl});
  const reader=makeReader({token:publicationToken});
  need(await reader.mainHead()===env.GITHUB_SHA,"Hosted monitoring main head changed");
  const runId="github:"+env.GITHUB_RUN_ID+":"+env.GITHUB_RUN_ATTEMPT;
- const result=await execute({enabled:true,holder:runId,runId,readContext,storage:{token:storageToken},publication:{token:publicationToken,requiredChecks},notificationsEnabled,email});
+ const result=await execute({enabled:true,holder:runId,runId,readContext,storage:binding.storage,publication:{token:publicationToken,requiredChecks},notificationsEnabled,email});
  need(["finished","published","submitted","pending","held"].includes(result?.status),"Unconfirmed hosted monitoring result");
  // Only a bounded, non-sensitive status crosses the CLI/log boundary.
  return {status:result.status};
