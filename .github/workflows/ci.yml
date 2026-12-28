@@ -43,6 +43,9 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: node scripts/evidence/newMetadataGateReport.js "$BASE_SHA"
 
+      - name: Verify offline source-monitoring audit
+        run: node scripts/ci/run-source-monitoring-audit.mjs
+
       - name: Run tests with coverage
         run: npm run test:coverage
 
