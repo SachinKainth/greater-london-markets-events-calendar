@@ -7,6 +7,7 @@ import {runSyntheticMonitoringAudit,SYNTHETIC_AUDIT_EXPECTATIONS} from "../evide
 import {runSyntheticGuardedAudit,GUARDED_AUDIT_EXPECTATIONS,runSyntheticScheduledAudit,SCHEDULED_AUDIT_EXPECTATIONS} from "../evidence/sourceMonitoringAuditGuardedSynthetic.js";
 import {runSyntheticPrivateOperator,PRIVATE_OPERATOR_EXPECTATIONS} from "../evidence/sourceMonitoringPrivateOperatorSynthetic.js";
 import {runSyntheticPrivateStorage,PRIVATE_STORAGE_EXPECTATIONS} from "../evidence/sourceMonitoringPrivateStorageSynthetic.js";
+import {runSyntheticPrivateInitialization,PRIVATE_INITIALIZATION_EXPECTATIONS} from "../evidence/sourceMonitoringPrivateInitializationSynthetic.js";
 import {CAPACITY_FIXTURE_LIMITS} from "../evidence/sourceMonitoringAuditCapacitySynthetic.js";
 
 // A future regression that touches ambient fetch must fail even if a reader
@@ -77,7 +78,18 @@ for(const [scenario,expected] of Object.entries(PRIVATE_OPERATOR_EXPECTATIONS)){
  if(["retired-target","missing-state-read","shared-calendar-token","wrong-approval-id","old-approval","not-ready","same-read-write"].includes(scenario))assert.equal(result.calls,0);
  console.log(JSON.stringify({privateOperatorScenario:scenario,...result}));
 }
+for(const [scenario,expected] of Object.entries(PRIVATE_INITIALIZATION_EXPECTATIONS)){
+ const result=await runSyntheticPrivateInitialization(scenario);
+ assert.deepEqual([result.status,result.posts,result.refPosts],expected,scenario);
+ assert.equal(result.violations,0);assert.equal(result.externalRequests,0);
+ assert.equal(result.calls,result.calendarGets+result.stateGets+result.posts);
+ assert.ok(result.calls<=100);
+ if(result.reportedRequests!==null)assert.equal(result.reportedRequests,result.calls);
+ if(scenario==="lost-ref-ack")assert.equal(result.acknowledgementUncertain,true);
+ console.log(JSON.stringify({privateInitializationScenario:scenario,...result}));
+}
 assert.equal(ambientFetchCalls,0);
+console.log("Offline private initialization: "+Object.keys(PRIVATE_INITIALIZATION_EXPECTATIONS).length+" scenarios passed; no live repository or credentials used.");
 console.log("Offline private operator: "+Object.keys(PRIVATE_OPERATOR_EXPECTATIONS).length+" scenarios passed; no live repository or credentials used.");
 console.log("Offline private storage CAS: "+Object.keys(PRIVATE_STORAGE_EXPECTATIONS).length+" scenarios passed; no live repository or credentials used.");
 console.log("Offline scheduled admission: "+Object.keys(SCHEDULED_AUDIT_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
