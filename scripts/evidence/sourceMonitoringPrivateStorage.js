@@ -21,6 +21,18 @@ export const PRIVATE_STORAGE_LIMITS=Object.freeze({maxRequests:1000,quotaReserve
  // possible readbacks (each with its own identity check). Never retry a PUT.
  writeAllowance:12});
 
+
+// Parse canonical reviewed controls without reading environment implicitly.
+// The ready attestation is separate and must not substitute for identity,
+// permission, isolation and capacity review.
+export function reviewedPrivateStorageControls(env={}){
+ const repositoryId=integer(env.SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID);
+ const requestLimit=integer(env.SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT);
+ need(positive(repositoryId)&&repositoryId!==calendarId&&String(repositoryId)===env.SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID&&
+  positive(requestLimit)&&requestLimit<=PRIVATE_STORAGE_LIMITS.maxRequests&&String(requestLimit)===env.SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT,"Missing reviewed private storage controls");
+ return {repositoryId,requestLimit};
+}
+
 async function cancel(response){if(response?.body&&!response.body.locked)await response.body.cancel().catch(()=>{});}
 async function metadata(response){
  const reader=response.body?.getReader();need(reader,"Private storage metadata missing");
