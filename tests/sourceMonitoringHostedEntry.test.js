@@ -2,11 +2,12 @@
 import {runHostedMonitoring} from "../scripts/evidence/sourceMonitoringHostedEntry.js";
 const commit="a".repeat(40);
 function fixture(){
- const env={SOURCE_MONITORING_ENABLED:"true",GITHUB_ACTIONS:"true",GITHUB_REPOSITORY:"SachinKainth/greater-london-markets-events-calendar",GITHUB_REF:"refs/heads/main",GITHUB_EVENT_NAME:"schedule",GITHUB_SHA:commit,GITHUB_RUN_ID:"123",GITHUB_RUN_ATTEMPT:"2",SOURCE_MONITORING_STORAGE_TOKEN:"fixture-storage",SOURCE_MONITORING_PUBLICATION_TOKEN:"fixture-publication",SOURCE_MONITORING_REQUIRED_CHECKS_JSON:'["build-test-lint"]'};
+ const env={SOURCE_MONITORING_ENABLED:"true",GITHUB_ACTIONS:"true",GITHUB_REPOSITORY:"SachinKainth/greater-london-markets-events-calendar",GITHUB_REF:"refs/heads/main",GITHUB_EVENT_NAME:"schedule",GITHUB_SHA:commit,GITHUB_RUN_ID:"123",GITHUB_RUN_ATTEMPT:"2",SOURCE_MONITORING_PRIVATE_STATE_READY:"true",SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:"987654321",SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:"200",SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN:"fixture-storage",SOURCE_MONITORING_PUBLICATION_TOKEN:"fixture-publication",SOURCE_MONITORING_REQUIRED_CHECKS_JSON:'["build-test-lint"]'};
  const context={commitSha:commit,config:{enabled:true,approvedForNetwork:true},sourceReviews:[]};
  const readContext=jest.fn(async()=>context);
+ const storage={token:"internal-private-state-adapter",fetchImpl:jest.fn()},makeStorage=jest.fn(()=>({storage}));
  const makeContext=jest.fn(()=>readContext),mainHead=jest.fn(async()=>commit),makeReader=jest.fn(()=>({mainHead})),execute=jest.fn(async()=>({status:"submitted",privateDetail:"not for logs"}));
- return {env,context,readContext,mainHead,makeContext,makeReader,execute,run:()=>runHostedMonitoring({env,root:"fixture",makeContext,makeReader,execute})};
+ return {env,context,readContext,mainHead,makeContext,makeReader,makeStorage,storage,execute,run:()=>runHostedMonitoring({env,root:"fixture",makeContext,makeReader,makeStorage,execute})};
 }
 test("disabled invocation is inert without credentials or a checkout",async()=>{
  const f=fixture();delete f.env.SOURCE_MONITORING_ENABLED;
@@ -15,7 +16,7 @@ test("disabled invocation is inert without credentials or a checkout",async()=>{
 });
 test.each(["enabled","approvedForNetwork"])("repository %s gate prevents all remote activity",async key=>{
  const f=fixture();f.context.config[key]=false;
- delete f.env.SOURCE_MONITORING_STORAGE_TOKEN;
+ delete f.env.SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN;
  expect(await f.run()).toEqual({status:"disabled"});
  expect(f.makeReader).not.toHaveBeenCalled();expect(f.execute).not.toHaveBeenCalled();
 });
@@ -29,7 +30,8 @@ test("composes the existing engine with immutable context and distinct credentia
  expect(await f.run()).toEqual({status:"submitted"});
  expect(f.readContext).toHaveBeenCalledWith(commit);
  expect(f.makeReader).toHaveBeenCalledWith({token:"fixture-publication"});
- expect(f.execute).toHaveBeenCalledWith({enabled:true,holder:"github:123:2",runId:"github:123:2",readContext:f.readContext,storage:{token:"fixture-storage"},publication:{token:"fixture-publication",requiredChecks:["build-test-lint"]},notificationsEnabled:false,email:undefined});
+ expect(f.makeStorage).toHaveBeenCalledWith({repositoryId:987654321,requestLimit:200,credential:"fixture-storage",mode:"write",fetchImpl:expect.any(Function)});
+ expect(f.execute).toHaveBeenCalledWith({enabled:true,holder:"github:123:2",runId:"github:123:2",readContext:f.readContext,storage:f.storage,publication:{token:"fixture-publication",requiredChecks:["build-test-lint"]},notificationsEnabled:false,email:undefined});
 });
 test("refuses changed remote main or mismatched checkout before invoking the engine",async()=>{
  const f=fixture();f.mainHead.mockResolvedValueOnce("b".repeat(40));
@@ -52,4 +54,15 @@ test("unknown engine outcome fails closed and held status remains explicit",asyn
  const f=fixture();f.execute.mockResolvedValueOnce({status:"unknown"}).mockResolvedValueOnce({status:"held"});
  await expect(f.run()).rejects.toThrow("Unconfirmed hosted monitoring result");
  expect(await f.run()).toEqual({status:"held"});
+});
+
+test("unreviewed private state readiness prevents all composition",async()=>{
+ const f=fixture();delete f.env.SOURCE_MONITORING_PRIVATE_STATE_READY;
+ expect(await f.run()).toEqual({status:"disabled"});
+ expect(f.makeContext).not.toHaveBeenCalled();expect(f.makeStorage).not.toHaveBeenCalled();expect(f.makeReader).not.toHaveBeenCalled();expect(f.execute).not.toHaveBeenCalled();
+});
+test.each([["SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID","1187438579"],["SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID",""],["SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT","1001"],["SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN","fixture-publication"],["SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN",undefined]])("invalid private binding %s never reaches remote composition",async(key,value)=>{
+ const f=fixture();f.env[key]=value;f.env.SOURCE_MONITORING_STORAGE_TOKEN="legacy-fixture";
+ await expect(f.run()).rejects.toThrow();
+ expect(f.makeStorage).not.toHaveBeenCalled();expect(f.makeReader).not.toHaveBeenCalled();expect(f.execute).not.toHaveBeenCalled();
 });
