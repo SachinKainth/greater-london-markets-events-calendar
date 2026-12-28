@@ -2,10 +2,10 @@
 import {createHash} from "node:crypto";
 import {Buffer} from "node:buffer";
 import {inspectMonitoringOperator} from "../scripts/evidence/sourceMonitoringOperatorInspection.js";
-import {initialSharedMonitoringFiles,MONITORING_STATE_BRANCH} from "../scripts/evidence/sourceMonitoringSharedStore.js";
+import {initialSharedMonitoringFiles} from "../scripts/evidence/sourceMonitoringSharedStore.js";
 const root="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar";
-const token="read-only-fixture",env={SOURCE_MONITORING_OPERATOR_READ_TOKEN:token,SOURCE_MONITORING_OPERATOR_TARGET:"production"};
-function fixture(branch=MONITORING_STATE_BRANCH){
+const token="read-only-fixture",env={SOURCE_MONITORING_OPERATOR_READ_TOKEN:token,SOURCE_MONITORING_OPERATOR_TARGET:"ops/source-monitoring-storage-drill-100-1"};
+function fixture(branch=env.SOURCE_MONITORING_OPERATOR_TARGET){
  const files=new Map(initialSharedMonitoringFiles().map(f=>{
   const bytes=Buffer.from(f.content);
   return [root+"/contents/"+f.path+"?ref="+encodeURIComponent(branch),{type:"file",path:f.path,encoding:"base64",content:bytes.toString("base64"),size:bytes.length,sha:createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex")}];
@@ -16,9 +16,9 @@ function fixture(branch=MONITORING_STATE_BRANCH){
  });
  return {files,fetchImpl};
 }
-test("explicit production status reads only seven journals twice, without authority to recover",async()=>{
+test("explicit drill status reads only seven journals twice, without authority to recover",async()=>{
  const f=fixture(),result=await inspectMonitoringOperator({env,fetchImpl:f.fetchImpl});
- expect(result).toMatchObject({mode:"status",target:"production",githubReads:14,report:{status:"no-observed-blocker",recoveryAuthorized:false},recoveryAuthorized:false});
+ expect(result).toMatchObject({mode:"status",target:env.SOURCE_MONITORING_OPERATOR_TARGET,githubReads:14,report:{status:"no-observed-blocker",recoveryAuthorized:false},recoveryAuthorized:false});
  expect(JSON.stringify(result)).not.toContain(token);
  expect(f.fetchImpl).toHaveBeenCalledTimes(14);
 });
@@ -31,7 +31,7 @@ test("unknown mode, implicit target and missing read credential are rejected bef
  const f=fixture();
  await expect(inspectMonitoringOperator({mode:"apply",env,fetchImpl:f.fetchImpl})).rejects.toThrow("Unknown operator inspection mode");
  await expect(inspectMonitoringOperator({env:{SOURCE_MONITORING_OPERATOR_READ_TOKEN:token},fetchImpl:f.fetchImpl})).rejects.toThrow("Explicit operator target");
- await expect(inspectMonitoringOperator({env:{SOURCE_MONITORING_OPERATOR_TARGET:"production"},fetchImpl:f.fetchImpl})).rejects.toThrow("Missing operator read credential");
+ await expect(inspectMonitoringOperator({env:{SOURCE_MONITORING_OPERATOR_TARGET:"ops/source-monitoring-storage-drill-100-1"},fetchImpl:f.fetchImpl})).rejects.toThrow("Missing operator read credential");
  expect(f.fetchImpl).not.toHaveBeenCalled();
 });
 test("unavailable state and absent held worker are not recovery authority",async()=>{
@@ -45,5 +45,11 @@ test("proposal inspection requires explicitly reviewed check names",async()=>{
  for(const mode of ["pending-rebase","abandoned","lost-submission"]){
   await expect(inspectMonitoringOperator({mode,env,fetchImpl:f.fetchImpl})).rejects.toThrow("Missing reviewed required checks");
  }
+ expect(f.fetchImpl).not.toHaveBeenCalled();
+});
+
+test("retired public production operator target cannot read legacy journals",async()=>{
+ const f=fixture();
+ await expect(inspectMonitoringOperator({env:{...env,SOURCE_MONITORING_OPERATOR_TARGET:"production"},fetchImpl:f.fetchImpl})).rejects.toThrow("Explicit operator target");
  expect(f.fetchImpl).not.toHaveBeenCalled();
 });

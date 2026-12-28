@@ -5,16 +5,19 @@ import {inspectInterruptedMonitoringEvidence} from "./sourceMonitoringInterrupte
 import {inspectMonitoringPendingRebase} from "./sourceMonitoringPendingRebase.js";
 import {inspectAbandonedMonitoringPublication,inspectLostMonitoringSubmission} from "./sourceMonitoringPublicationAbandonment.js";
 import {createMonitoringWorkerVerifier} from "./sourceMonitoringWorkerVerification.js";
-import {MONITORING_STATE_BRANCH,createSharedMonitoringStore,initialSharedMonitoringFiles} from "./sourceMonitoringSharedStore.js";
+import {createSharedMonitoringStore,initialSharedMonitoringFiles} from "./sourceMonitoringSharedStore.js";
+import {createPrivateMonitoringStorage,reviewedPrivateStorageControls} from "./sourceMonitoringPrivateStorage.js";
 const root="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
 const modes=new Set(["status","worker","interrupted","pending-rebase","abandoned","lost-submission"]);
 const journalPaths=new Set(initialSharedMonitoringFiles().map(f=>"/contents/"+f.path));
 export const OPERATOR_INSPECTION_MAX_READS=3500;
+export const PRIVATE_OPERATOR_TARGET="private-state";
+export const validOperatorTarget=target=>target===PRIVATE_OPERATOR_TARGET||typeof target==="string"&&/^ops\/source-monitoring-storage-drill-[1-9][0-9]*-[1-9][0-9]*$/.test(target);
 export function isMonitoringOperatorReadAllowed(url,branch){
  if(typeof url!=="string"||!url.startsWith(root+"/"))return false;
  const path=url.slice(root.length).split("?")[0];
- if(journalPaths.has(path))return url===root+path+"?ref="+encodeURIComponent(branch);
+ if(journalPaths.has(path))return typeof branch==="string"&&url===root+path+"?ref="+encodeURIComponent(branch);
  return /^\/git\/(?:commits|blobs)\/[a-f0-9]{40}$/.test(path)&&url===root+path||
  /^\/git\/trees\/[a-f0-9]{40}$/.test(path)&&url===root+path+"?recursive=1"||
  url===root+"/git/ref/heads/main"||
@@ -24,21 +27,32 @@ export function isMonitoringOperatorReadAllowed(url,branch){
  /^\/actions\/runs\/[1-9][0-9]*(?:\/attempts\/[1-9][0-9]*)?$/.test(path)&&url===root+path||
  /^\/actions\/runs\/[1-9][0-9]*\/attempts\/[1-9][0-9]*\/jobs$/.test(path)&&url===root+path+"?per_page=100";
 }
-export async function inspectMonitoringOperator({mode="status",env={},fetchImpl=globalThis.fetch}={}){
+export async function inspectMonitoringOperator({mode="status",env={},fetchImpl=globalThis.fetch,clock=Date.now}={}){
  need(modes.has(mode),"Unknown operator inspection mode");
  const token=env.SOURCE_MONITORING_OPERATOR_READ_TOKEN;
  need(typeof token==="string"&&token.length>0&&token.length<=1024&&!/\s/.test(token)&&typeof fetchImpl==="function","Missing operator read credential");
  // A drill must be explicitly named; no silent fallback to production.
  const target=env.SOURCE_MONITORING_OPERATOR_TARGET;
- need(target==="production"||typeof target==="string"&&/^ops\/source-monitoring-storage-drill-[1-9][0-9]*-[1-9][0-9]*$/.test(target),"Explicit operator target required");
- const branch=target==="production"?MONITORING_STATE_BRANCH:target;
- let reads=0;
+ need(validOperatorTarget(target),"Explicit operator target required");
+ const isPrivate=target===PRIVATE_OPERATOR_TARGET;
+ const branch=isPrivate?null:target;
+ let binding,repositoryId,reads=0,privateRequests=0;
+ if(isPrivate){
+  const controls=reviewedPrivateStorageControls(env);
+  repositoryId=controls.repositoryId;
+  const stateToken=env.SOURCE_MONITORING_OPERATOR_STATE_READ_TOKEN;
+  need(typeof stateToken==="string"&&stateToken!==token,"Separate private operator read credential required");
+  binding=createPrivateMonitoringStorage({...controls,credential:stateToken,mode:"read",clock,fetchImpl:(url,options)=>{
+   need(reads+privateRequests<OPERATOR_INSPECTION_MAX_READS,"Operator inspection read budget exceeded");
+   privateRequests++;return fetchImpl(url,options);
+  }});
+ }
  const readOnly=(url,options)=>{
   need(isMonitoringOperatorReadAllowed(url,branch)&&options?.method==="GET"&&options.redirect==="error"&&options.body===undefined&&options.headers?.Authorization==="Bearer "+token,"Disallowed operator inspection request");
-  need(reads<OPERATOR_INSPECTION_MAX_READS,"Operator inspection read budget exceeded");reads++;
+  need(reads+privateRequests<OPERATOR_INSPECTION_MAX_READS,"Operator inspection read budget exceeded");reads++;
   return fetchImpl(url,options);
  };
- const storage={token,drillBranch:target==="production"?null:branch,fetchImpl:readOnly};
+ const storage=binding?binding.storage:{token,drillBranch:branch,fetchImpl:readOnly};
  const makeStore=options=>{const store=createSharedMonitoringStore(options);return {read:store.read};};
  const opts={enabled:true,storage,makeStore};
  const status=()=>inspectMonitoringRecovery(opts);
@@ -61,5 +75,5 @@ export async function inspectMonitoringOperator({mode="status",env={},fetchImpl=
   const inspect=mode==="interrupted"?inspectInterruptedMonitoringEvidence:mode==="pending-rebase"?inspectMonitoringPendingRebase:mode==="abandoned"?inspectAbandonedMonitoringPublication:inspectLostMonitoringSubmission;
   report=await inspect({...opts,publication});
  }
- return {mode,target,githubReads:reads,report,recoveryAuthorized:false};
+ return {mode,target,...(isPrivate?{stateRepositoryId:repositoryId}:{}),githubReads:reads+(binding?.counters().reads??0),report,recoveryAuthorized:false};
 }

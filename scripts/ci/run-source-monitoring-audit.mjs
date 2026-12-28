@@ -5,6 +5,7 @@ import {performance} from "node:perf_hooks";
 import {runMonitoringAudit,MONITORING_AUDIT_BUDGET} from "../evidence/sourceMonitoringAuditCore.js";
 import {runSyntheticMonitoringAudit,SYNTHETIC_AUDIT_EXPECTATIONS} from "../evidence/sourceMonitoringAuditSynthetic.js";
 import {runSyntheticGuardedAudit,GUARDED_AUDIT_EXPECTATIONS,runSyntheticScheduledAudit,SCHEDULED_AUDIT_EXPECTATIONS} from "../evidence/sourceMonitoringAuditGuardedSynthetic.js";
+import {runSyntheticPrivateOperator,PRIVATE_OPERATOR_EXPECTATIONS} from "../evidence/sourceMonitoringPrivateOperatorSynthetic.js";
 import {runSyntheticPrivateStorage,PRIVATE_STORAGE_EXPECTATIONS} from "../evidence/sourceMonitoringPrivateStorageSynthetic.js";
 import {CAPACITY_FIXTURE_LIMITS} from "../evidence/sourceMonitoringAuditCapacitySynthetic.js";
 
@@ -65,7 +66,19 @@ for(const [scenario,expected] of Object.entries(PRIVATE_STORAGE_EXPECTATIONS)){
  assert.equal(result.work,scenario==="lease"?1:0);
  console.log(JSON.stringify({privateStorageScenario:scenario,status:result.status,calls:result.calls,puts:result.puts,revision:result.revision,checks:result.counters.checks,externalRequests:0}));
 }
+for(const [scenario,expected] of Object.entries(PRIVATE_OPERATOR_EXPECTATIONS)){
+ const result=await runSyntheticPrivateOperator(scenario);
+ assert.deepEqual([result.outcome,result.puts,result.revision],expected,scenario);
+ assert.equal(result.violations,0);assert.equal(result.externalRequests,0);
+ assert.equal(result.calls,result.calendarGets+result.stateGets+result.puts);
+ assert.ok(result.stateGets+result.puts<=200);
+ if(scenario==="inspection"){assert.equal(result.calls,29);assert.equal(result.reportedReads,29);assert.equal(result.calendarGets,0);}
+ if(["recovery","lost-ack"].includes(scenario)){assert.equal(result.calls,162);assert.equal(result.calendarGets,6);assert.equal(result.reportedReads,161);assert.equal(result.reportedWrites,1);}
+ if(["retired-target","missing-state-read","shared-calendar-token","wrong-approval-id","old-approval","not-ready","same-read-write"].includes(scenario))assert.equal(result.calls,0);
+ console.log(JSON.stringify({privateOperatorScenario:scenario,...result}));
+}
 assert.equal(ambientFetchCalls,0);
+console.log("Offline private operator: "+Object.keys(PRIVATE_OPERATOR_EXPECTATIONS).length+" scenarios passed; no live repository or credentials used.");
 console.log("Offline private storage CAS: "+Object.keys(PRIVATE_STORAGE_EXPECTATIONS).length+" scenarios passed; no live repository or credentials used.");
 console.log("Offline scheduled admission: "+Object.keys(SCHEDULED_AUDIT_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
 console.log("Offline guarded private-state audit: "+Object.keys(GUARDED_AUDIT_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
