@@ -1,6 +1,7 @@
 /** @jest-environment node */
 import {runGuardedMonitoringAudit,MONITORING_AUDIT_GUARD_LIMIT} from "../scripts/evidence/sourceMonitoringAuditGuarded.js";
 import {runSyntheticGuardedAudit,GUARDED_AUDIT_EXPECTATIONS} from "../scripts/evidence/sourceMonitoringAuditGuardedSynthetic.js";
+import {CAPACITY_FIXTURE_LIMITS} from "../scripts/evidence/sourceMonitoringAuditCapacitySynthetic.js";
 
 test.each(Object.entries(GUARDED_AUDIT_EXPECTATIONS))("guarded audit: %s",async(scenario,expected)=>{
  const result=await runSyntheticGuardedAudit(scenario);
@@ -16,7 +17,15 @@ test.each(Object.entries(GUARDED_AUDIT_EXPECTATIONS))("guarded audit: %s",async(
   expect(result.branchChecks).toBe(2);
   expect(result.guardGets).toBe(6);
  }
-});
+ if(scenario==="capacity-wire"){
+  expect(result.files).toHaveLength(7);expect(result.journalsReadTwice).toBe(7);
+  expect(result.files.every(f=>f.bytes===CAPACITY_FIXTURE_LIMITS.file&&f.substantiveBytes>=CAPACITY_FIXTURE_LIMITS.file*0.99&&f.wireBytes===CAPACITY_FIXTURE_LIMITS.response)).toBe(true);
+  expect(result.wireBytes).toBeGreaterThanOrEqual(2*7*CAPACITY_FIXTURE_LIMITS.response);
+ }
+ if(scenario==="capacity-settled")expect(result.journalsReadTwice).toBe(7);
+ if(scenario==="capacity-file-over-limit")expect(result.files.find(f=>f.kind==="lease").bytes).toBe(CAPACITY_FIXTURE_LIMITS.file+1);
+ if(scenario==="capacity-response-over-limit")expect(result.files.find(f=>f.kind==="lease").wireBytes).toBe(CAPACITY_FIXTURE_LIMITS.response+1);
+},20000);
 
 test("disabled or invalid controls do not touch clocks, fetches or signals",async()=>{
  const denied=jest.fn(()=>{throw Error("unexpected access");});
