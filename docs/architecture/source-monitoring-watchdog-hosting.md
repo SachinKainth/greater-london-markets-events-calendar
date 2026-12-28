@@ -1,5 +1,7 @@
 # Independent source-monitoring watchdog hosting (#739)
 
+> **Historical design (28 December 2026):** The full Cloudflare watchdog is no longer the selected architecture for #739. See [the read-only Actions audit architecture decision](source-monitoring-audit-architecture.md). Rehearsal #6 failed the CPU gate; do not activate or schedule another Worker CPU rehearsal. The following preserves the original design, constraints and evidence, not a current deployment instruction.
+
 ## Deployment boundary
 
 The dedicated configuration `scripts/evidence/source-monitoring-watchdog.wrangler.jsonc` targets only `calendar-source-monitoring-watchdog`. It defaults to disabled. It does not register a public HTTP handler, routes, preview URLs, site assets, databases or service bindings. The annual cutover watchdog and root calendar website configuration remain unchanged. No deployment or activation is authorized by merging this configuration.

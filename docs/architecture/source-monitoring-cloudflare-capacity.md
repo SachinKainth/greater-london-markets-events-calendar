@@ -1,5 +1,7 @@
 # Source-monitoring Cloudflare capacity and deployment isolation
 
+> **Architecture update (28 December 2026):** [The selected read-only Actions audit](source-monitoring-audit-architecture.md) requires zero new Cloudflare Workers or Cron triggers; the historical Worker capacity and CPU gate below are not activation criteria for the replacement. Existing calendar/cutover capacity and deployment isolation are unchanged. The private operational-state isolation requirement and no-paid-fallback gate still apply.
+
 Issue #739 remains disabled pending isolation and zero-cost verification.
 
 ## Observed evidence
