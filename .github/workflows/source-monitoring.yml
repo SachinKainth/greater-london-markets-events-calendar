@@ -13,7 +13,7 @@ concurrency:
 
 jobs:
   disabled:
-    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main' && vars.SOURCE_MONITORING_ENABLED != 'true'
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main' && (vars.SOURCE_MONITORING_ENABLED != 'true' || vars.SOURCE_MONITORING_PRIVATE_STATE_READY != 'true')
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
@@ -21,7 +21,7 @@ jobs:
         run: echo 'Source monitoring disabled; no monitoring credentials or network retrieval used.'
 
   monitor:
-    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main' && vars.SOURCE_MONITORING_ENABLED == 'true'
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main' && vars.SOURCE_MONITORING_ENABLED == 'true' && vars.SOURCE_MONITORING_PRIVATE_STATE_READY == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -45,7 +45,10 @@ jobs:
           SOURCE_MONITORING_ENABLED: ${{ vars.SOURCE_MONITORING_ENABLED }}
           SOURCE_MONITORING_NOTIFICATIONS_ENABLED: ${{ vars.SOURCE_MONITORING_NOTIFICATIONS_ENABLED }}
           SOURCE_MONITORING_REQUIRED_CHECKS_JSON: ${{ vars.SOURCE_MONITORING_REQUIRED_CHECKS_JSON }}
-          SOURCE_MONITORING_STORAGE_TOKEN: ${{ secrets.SOURCE_MONITORING_STORAGE_TOKEN }}
+          SOURCE_MONITORING_PRIVATE_STATE_READY: ${{ vars.SOURCE_MONITORING_PRIVATE_STATE_READY }}
+          SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID: ${{ vars.SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID }}
+          SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT: ${{ vars.SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT }}
+          SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN: ${{ secrets.SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN }}
           SOURCE_MONITORING_PUBLICATION_TOKEN: ${{ secrets.SOURCE_MONITORING_PUBLICATION_TOKEN }}
           SOURCE_MONITORING_RESEND_TOKEN: ${{ secrets.SOURCE_MONITORING_RESEND_TOKEN }}
           SOURCE_MONITORING_EMAIL_FROM: ${{ secrets.SOURCE_MONITORING_EMAIL_FROM }}
