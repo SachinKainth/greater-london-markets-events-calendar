@@ -5,6 +5,7 @@ import {performance} from "node:perf_hooks";
 import {runMonitoringAudit,MONITORING_AUDIT_BUDGET} from "../evidence/sourceMonitoringAuditCore.js";
 import {runSyntheticMonitoringAudit,SYNTHETIC_AUDIT_EXPECTATIONS} from "../evidence/sourceMonitoringAuditSynthetic.js";
 import {runSyntheticGuardedAudit,GUARDED_AUDIT_EXPECTATIONS} from "../evidence/sourceMonitoringAuditGuardedSynthetic.js";
+import {CAPACITY_FIXTURE_LIMITS} from "../evidence/sourceMonitoringAuditCapacitySynthetic.js";
 
 // A future regression that touches ambient fetch must fail even if a reader
 // catches its rejection. No external request attempt is permitted.
@@ -26,13 +27,24 @@ for(const [scenario,expected] of Object.entries(SYNTHETIC_AUDIT_EXPECTATIONS)){
  console.log(JSON.stringify({scenario,status:result.status,reason:result.reason,calendarReads:result.calendarReads,stateReads:result.stateReads,signals:result.signals,bytes:result.bytes,journalsReadTwice:result.journalsReadTwice,externalRequests:0,elapsedMs:Math.round(elapsedMs*100)/100,cpuMs:(user+system)/1000,rssBytes:process.memoryUsage().rss}));
 }
 for(const [scenario,expected] of Object.entries(GUARDED_AUDIT_EXPECTATIONS)){
+ const start=performance.now(),cpu=process.cpuUsage();
  const result=await runSyntheticGuardedAudit(scenario);
+ const elapsedMs=performance.now()-start,{user,system}=process.cpuUsage(cpu),rssBytes=process.memoryUsage().rss;
  assert.deepEqual([result.status,result.reason,result.githubGets,result.signals],expected,scenario);
  assert.equal(result.observedGets,result.githubGets);assert.equal(result.sourceRequests,0);assert.equal(result.violations,0);
  assert.ok(result.guardGets<=6&&result.githubGets<=30&&result.signals<=2);
  assert.deepEqual(result.signalsObserved,result.signals===0?[]:result.signals===1?[{kind:"health",failed:false}]:[{kind:"health",failed:result.status==="alert"},{kind:"heartbeat",failed:false}],scenario);
  if(result.status==="healthy")assert.equal(result.privateChecks+result.branchChecks,4);
- console.log(JSON.stringify({guardedScenario:scenario,status:result.status,reason:result.reason,githubGets:result.githubGets,guardGets:result.guardGets,signals:result.signals,externalRequests:0}));
+ if(scenario==="capacity-wire"){
+  assert.equal(result.files.length,7);assert.equal(result.journalsReadTwice,7);
+  assert.ok(result.files.every(f=>f.bytes===CAPACITY_FIXTURE_LIMITS.file&&f.substantiveBytes>=CAPACITY_FIXTURE_LIMITS.file*0.99&&f.wireBytes===CAPACITY_FIXTURE_LIMITS.response));
+  assert.ok(result.wireBytes>=2*7*CAPACITY_FIXTURE_LIMITS.response);
+ }
+ if(scenario==="capacity-settled")assert.equal(result.journalsReadTwice,7);
+ if(scenario==="capacity-file-over-limit")assert.equal(result.files.find(f=>f.kind==="lease").bytes,CAPACITY_FIXTURE_LIMITS.file+1);
+ if(scenario==="capacity-response-over-limit")assert.equal(result.files.find(f=>f.kind==="lease").wireBytes,CAPACITY_FIXTURE_LIMITS.response+1);
+ if(scenario.startsWith("capacity-")){assert.ok(elapsedMs<120000,"Capacity fixture exceeded two-minute offline runtime budget");assert.ok(rssBytes<=512*1024*1024,"Capacity fixture exceeded 512 MiB process RSS budget");}
+ console.log(JSON.stringify({guardedScenario:scenario,status:result.status,reason:result.reason,githubGets:result.githubGets,guardGets:result.guardGets,signals:result.signals,externalRequests:0,wireBytes:result.wireBytes,journalsReadTwice:result.journalsReadTwice,elapsedMs:Math.round(elapsedMs*100)/100,cpuMs:(user+system)/1000,rssBytes,...(result.files?{files:result.files}:{})}));
 }
 assert.equal(ambientFetchCalls,0);
 console.log("Offline guarded private-state audit: "+Object.keys(GUARDED_AUDIT_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
