@@ -4,7 +4,7 @@ import process from "node:process";
 import {performance} from "node:perf_hooks";
 import {runMonitoringAudit,MONITORING_AUDIT_BUDGET} from "../evidence/sourceMonitoringAuditCore.js";
 import {runSyntheticMonitoringAudit,SYNTHETIC_AUDIT_EXPECTATIONS} from "../evidence/sourceMonitoringAuditSynthetic.js";
-import {runSyntheticGuardedAudit,GUARDED_AUDIT_EXPECTATIONS} from "../evidence/sourceMonitoringAuditGuardedSynthetic.js";
+import {runSyntheticGuardedAudit,GUARDED_AUDIT_EXPECTATIONS,runSyntheticScheduledAudit,SCHEDULED_AUDIT_EXPECTATIONS} from "../evidence/sourceMonitoringAuditGuardedSynthetic.js";
 import {CAPACITY_FIXTURE_LIMITS} from "../evidence/sourceMonitoringAuditCapacitySynthetic.js";
 
 // A future regression that touches ambient fetch must fail even if a reader
@@ -46,6 +46,16 @@ for(const [scenario,expected] of Object.entries(GUARDED_AUDIT_EXPECTATIONS)){
  if(scenario.startsWith("capacity-")){assert.ok(elapsedMs<120000,"Capacity fixture exceeded two-minute offline runtime budget");assert.ok(rssBytes<=512*1024*1024,"Capacity fixture exceeded 512 MiB process RSS budget");}
  console.log(JSON.stringify({guardedScenario:scenario,status:result.status,reason:result.reason,githubGets:result.githubGets,guardGets:result.guardGets,signals:result.signals,externalRequests:0,wireBytes:result.wireBytes,journalsReadTwice:result.journalsReadTwice,elapsedMs:Math.round(elapsedMs*100)/100,cpuMs:(user+system)/1000,rssBytes,...(result.files?{files:result.files}:{})}));
 }
+for(const [scenario,expected] of Object.entries(SCHEDULED_AUDIT_EXPECTATIONS)){
+ const result=await runSyntheticScheduledAudit(scenario);
+ assert.deepEqual([result.status,result.reason,result.githubGets,result.signals],expected,scenario);
+ assert.equal(result.observedGets,result.githubGets);
+ assert.ok(result.guardGets<=8&&result.githubGets<=30&&result.signals<=2&&result.sourceRequests===0&&result.violations===0);
+ assert.deepEqual(result.signalsObserved,result.signals===0?[]:result.signals===1?[{kind:"health",failed:false}]:[{kind:"health",failed:false},{kind:"heartbeat",failed:false}],scenario);
+ if(scenario==="healthy"){assert.equal(result.selfChecks,2);assert.equal(result.guardGets,8);assert.equal(result.journalsReadTwice,7);}
+ console.log(JSON.stringify({scheduledScenario:scenario,status:result.status,reason:result.reason,githubGets:result.githubGets,guardGets:result.guardGets,selfChecks:result.selfChecks,signals:result.signals,externalRequests:0}));
+}
 assert.equal(ambientFetchCalls,0);
+console.log("Offline scheduled admission: "+Object.keys(SCHEDULED_AUDIT_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
 console.log("Offline guarded private-state audit: "+Object.keys(GUARDED_AUDIT_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
 console.log("Offline Node source-monitoring audit: "+Object.keys(SYNTHETIC_AUDIT_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
