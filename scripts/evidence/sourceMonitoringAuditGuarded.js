@@ -4,9 +4,10 @@
 import {runMonitoringAudit,MONITORING_AUDIT_BUDGET} from "./sourceMonitoringAuditCore.js";
 import {initialSharedMonitoringFiles,MONITORING_STATE_BRANCH} from "./sourceMonitoringSharedStore.js";
 import {CALENDAR_REPOSITORY} from "./sourceMonitoringStorageTarget.js";
+import {admitScheduledAudit,scheduledAuditFresh,scheduledAuditHistoryEndpoint,confirmScheduledAuditHistory} from "./sourceMonitoringAuditSchedule.js";
 
 export const MONITORING_PRIVATE_STATE_REPOSITORY="SachinKainth/greater-london-markets-events-calendar-monitoring-state";
-export const MONITORING_AUDIT_GUARD_LIMIT=Object.freeze({githubGets:30,guardGets:6,quotaReserve:30,metadataBytes:256*1024});
+export const MONITORING_AUDIT_GUARD_LIMIT=Object.freeze({githubGets:30,guardGets:6,quotaReserve:30,metadataBytes:256*1024,scheduledGuardGets:8});
 const api="https://api.github.com/repos/";
 const calendarId=1187438579;
 const journalPaths=new Set(initialSharedMonitoringFiles().map(f=>f.path));
@@ -42,27 +43,43 @@ function validWorkflow(data){
  return positive(data?.id)&&data.path===workflowPath&&data.state==="active";
 }
 
-// Exactly six possible extra GETs: calendar identity, state identity, fixed
+// Six base guard GETs (plus two reserved self-history reads in scheduled mode): calendar identity, state identity, fixed
 // branch head, producer workflow state, then state identity and branch head
 // again before the first signal. Pin every content GET to the verified commit,
 // not a mutable ref. Never assert a healthy outcome across a moved snapshot.
-export async function runGuardedMonitoringAudit({enabled=false,armedAt,stateRepositoryId,calendarToken,stateToken,fetchImpl,sendSignal,clock=Date.now}={}){
+export async function runGuardedMonitoringAudit({enabled=false,armedAt,stateRepositoryId,calendarToken,stateToken,fetchImpl,sendSignal,clock=Date.now,scheduledInvocation}={}){
  const counts={githubGets:0,calendarGets:0,stateGets:0,guardGets:0,signals:0};
  if(enabled===false)return {status:"disabled",reason:"not-armed",...counts};
  let haltReason=null,readQueue=Promise.resolve(),snapshot=null,calendarReads=0,stateReads=0;
  const finish=(reason)=>({status:"unavailable",reason,...counts});
  const halt=(reason)=>{haltReason??=reason;throw Error("Audit guard rejected");};
- let now;
+ let now,permit=null,lastTime=null,selfReadsRemaining=0;
  try{now=typeof clock==="function"?clock():null;}catch{return finish("invalid-guard-controls");}
+ if(scheduledInvocation!==undefined){
+  permit=admitScheduledAudit({context:scheduledInvocation?.context,armedAt,stopAt:scheduledInvocation?.stopAt,now});
+  if(!permit)return finish("audit-invocation-unconfirmed");
+  lastTime=now;selfReadsRemaining=2;
+ }
  if(enabled!==true||!validTime(now)||!validTime(armedAt)||armedAt>now||!positive(stateRepositoryId)||stateRepositoryId===calendarId||!token(calendarToken)||!token(stateToken)||calendarToken===stateToken||typeof fetchImpl!=="function"||typeof sendSignal!=="function")
   return finish("invalid-guard-controls");
 
  // Serialize request starts across both credentials. A failure prevents every
  // later queued GET (including postflight); no retry or fallback is possible.
- function get({scope,endpoint="",guard=false,signal}){
+ function checkFresh(){
+  if(!permit)return now;
+  let current;
+  try{current=clock();}catch{halt("audit-slot-expired");}
+  if(!scheduledAuditFresh(permit,current)||current<lastTime)halt("audit-slot-expired");
+  lastTime=current;return current;
+ }
+ function get({scope,endpoint="",guard=false,selfGuard=false,signal}){
   const task=readQueue.then(async()=>{
    if(haltReason)throw Error("Audit reads halted");
-   if(counts.githubGets>=MONITORING_AUDIT_GUARD_LIMIT.githubGets||guard&&counts.guardGets>=MONITORING_AUDIT_GUARD_LIMIT.guardGets)halt("read-budget");
+   checkFresh();
+   if(selfGuard&&selfReadsRemaining<=0)halt("read-budget");
+   const guardLimit=permit?MONITORING_AUDIT_GUARD_LIMIT.scheduledGuardGets:MONITORING_AUDIT_GUARD_LIMIT.guardGets;
+   if(counts.githubGets>=MONITORING_AUDIT_GUARD_LIMIT.githubGets-(selfGuard?0:selfReadsRemaining)||guard&&counts.guardGets>=guardLimit)halt("read-budget");
+   if(selfGuard)selfReadsRemaining--;
    const state=scope==="state";
    const url=api+(state?MONITORING_PRIVATE_STATE_REPOSITORY:CALENDAR_REPOSITORY)+(endpoint?"/"+endpoint:"");
    counts.githubGets++;counts[state?"stateGets":"calendarGets"]++;if(guard)counts.guardGets++;
@@ -85,6 +102,15 @@ export async function runGuardedMonitoringAudit({enabled=false,armedAt,stateRepo
   const response=await get({scope,endpoint,guard:true});
   try{return await boundedMetadata(response);}catch{halt("metadata-unavailable");}
  };
+ async function checkInvocation(){
+  if(!permit)return;
+  checkFresh();
+  const response=await get({scope:"calendar",endpoint:scheduledAuditHistoryEndpoint(permit),guard:true,selfGuard:true});
+  if(response.headers?.get("link")!==null){await cancel(response);halt("audit-invocation-unconfirmed");}
+  let history;
+  try{history=await boundedMetadata(response);}catch{halt("audit-invocation-unconfirmed");}
+  if(!confirmScheduledAuditHistory({permit,history,now:checkFresh()}))halt("audit-invocation-unconfirmed");
+ }
  async function checkState(){
   if(!validRepository(await meta("state",""),{name:MONITORING_PRIVATE_STATE_REPOSITORY,id:stateRepositoryId,privateState:true}))halt("state-identity-unconfirmed");
   const branch=await meta("state",branchEndpoint);
@@ -93,6 +119,7 @@ export async function runGuardedMonitoringAudit({enabled=false,armedAt,stateRepo
  }
  try{
   if(!validRepository(await meta("calendar",""),{name:CALENDAR_REPOSITORY,id:calendarId,privateState:false}))halt("calendar-identity-unconfirmed");
+  await checkInvocation();
   snapshot=await checkState();
   if(!validWorkflow(await meta("calendar",workflowEndpoint)))halt("workflow-inactive-or-unconfirmed");
   const result=await runMonitoringAudit({enabled:true,armedAt,clock:()=>now,
@@ -111,12 +138,23 @@ export async function runGuardedMonitoringAudit({enabled=false,armedAt,stateRepo
     if(haltReason)throw Error("Audit reads halted");
     if(message.kind==="health"){
      if(await checkState()!==snapshot)halt("state-snapshot-moved");
+     await checkInvocation();
     }
+    checkFresh();
     counts.signals++;
-    return sendSignal(message);
+    const response=await sendSignal(message);
+    try{checkFresh();}catch(error){await cancel(response);throw error;}
+    return response;
    }
   });
   if(haltReason)return finish(haltReason);
   return {status:result.status,reason:result.reason,...counts};
  }catch{return finish(haltReason??"audit-guard-unconfirmed");}
+}
+
+// Only this entrypoint is intended for a future scheduled runner. The direct
+// guarded adapter remains an offline component/test seam. No live workflow
+// supplies a context or credential yet.
+export function runScheduledGuardedMonitoringAudit(options={}){
+ return runGuardedMonitoringAudit({...options,scheduledInvocation:options.scheduledInvocation??null});
 }

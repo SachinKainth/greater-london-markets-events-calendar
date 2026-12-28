@@ -1,6 +1,6 @@
 /** @jest-environment node */
 import {runGuardedMonitoringAudit,MONITORING_AUDIT_GUARD_LIMIT} from "../scripts/evidence/sourceMonitoringAuditGuarded.js";
-import {runSyntheticGuardedAudit,GUARDED_AUDIT_EXPECTATIONS} from "../scripts/evidence/sourceMonitoringAuditGuardedSynthetic.js";
+import {runSyntheticGuardedAudit,GUARDED_AUDIT_EXPECTATIONS,runSyntheticScheduledAudit,SCHEDULED_AUDIT_EXPECTATIONS} from "../scripts/evidence/sourceMonitoringAuditGuardedSynthetic.js";
 import {CAPACITY_FIXTURE_LIMITS} from "../scripts/evidence/sourceMonitoringAuditCapacitySynthetic.js";
 
 test.each(Object.entries(GUARDED_AUDIT_EXPECTATIONS))("guarded audit: %s",async(scenario,expected)=>{
@@ -44,4 +44,20 @@ test("transport rejection is sanitized, not retried and prevents pings",async()=
  expect(result).toEqual({status:"unavailable",reason:"github-read-unavailable",githubGets:1,calendarGets:1,stateGets:0,guardGets:1,signals:0});
  expect(fetchImpl).toHaveBeenCalledTimes(1);
  expect(sendSignal).not.toHaveBeenCalled();
+});
+
+test.each(Object.entries(SCHEDULED_AUDIT_EXPECTATIONS))("scheduled admission: %s",async(scenario,expected)=>{
+ const result=await runSyntheticScheduledAudit(scenario);
+ expect([result.status,result.reason,result.githubGets,result.signals]).toEqual(expected);
+ expect(result.observedGets).toBe(result.githubGets);
+ expect(result.sourceRequests).toBe(0);
+ expect(result.violations).toBe(0);
+ expect(result.guardGets).toBeLessThanOrEqual(8);
+ expect(result.githubGets).toBeLessThanOrEqual(30);
+ expect(result.signalsObserved).toEqual(result.signals===0?[]:result.signals===1?[{kind:"health",failed:false}]:[{kind:"health",failed:false},{kind:"heartbeat",failed:false}]);
+ if(scenario==="healthy"){
+  expect(result.selfChecks).toBe(2);
+  expect(result.guardGets).toBe(8);
+  expect(result.journalsReadTwice).toBe(7);
+ }
 });
