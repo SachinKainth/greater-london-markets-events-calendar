@@ -3,10 +3,10 @@
 // Provisioning, credential scope and deployment isolation are separate gates.
 import {runMonitoringAudit,MONITORING_AUDIT_BUDGET} from "./sourceMonitoringAuditCore.js";
 import {initialSharedMonitoringFiles,MONITORING_STATE_BRANCH} from "./sourceMonitoringSharedStore.js";
-import {CALENDAR_REPOSITORY} from "./sourceMonitoringStorageTarget.js";
+import {CALENDAR_REPOSITORY,MONITORING_PRIVATE_STATE_REPOSITORY} from "./sourceMonitoringStorageTarget.js";
 import {admitScheduledAudit,scheduledAuditFresh,scheduledAuditHistoryEndpoint,confirmScheduledAuditHistory} from "./sourceMonitoringAuditSchedule.js";
 
-export const MONITORING_PRIVATE_STATE_REPOSITORY="SachinKainth/greater-london-markets-events-calendar-monitoring-state";
+export {MONITORING_PRIVATE_STATE_REPOSITORY};
 export const MONITORING_AUDIT_GUARD_LIMIT=Object.freeze({githubGets:30,guardGets:6,quotaReserve:30,metadataBytes:256*1024,scheduledGuardGets:8});
 const api="https://api.github.com/repos/";
 const calendarId=1187438579;

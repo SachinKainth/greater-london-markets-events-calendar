@@ -1,5 +1,6 @@
 // Fixed repository boundary for operational journals. Only a drill may
 // opt in to the separate sandbox; production callers retain their old target.
+export const MONITORING_PRIVATE_STATE_REPOSITORY="SachinKainth/greater-london-markets-events-calendar-monitoring-state";
 export const CALENDAR_REPOSITORY="SachinKainth/greater-london-markets-events-calendar";
 export const ISOLATED_MONITORING_DRILL_REPOSITORY="SachinKainth/greater-london-markets-events-calendar-monitoring-sandbox";
 
