@@ -1,0 +1,77 @@
+name: Source monitoring audit (isolated alert rehearsal)
+
+# Manual, first attempt, disabled by default. No production credentials,
+# operational journal reads, source requests, schedule, or activation.
+on:
+  workflow_dispatch:
+    inputs:
+      scenario:
+        description: One isolated synthetic audit or intentional omission
+        type: choice
+        options: [healthy, missed, late, cancelled, invalid-journal, stalled, signal-unavailable, heartbeat-unavailable, omit]
+        required: true
+      reviewed_main:
+        description: Reviewed exact main SHA
+        type: string
+        required: true
+      evidence_digest:
+        description: SHA256 of reviewed test-only endpoint and account evidence
+        type: string
+        required: true
+      approved_at:
+        description: Fresh approval time (Unix milliseconds)
+        type: string
+        required: true
+      attested:
+        description: Verified isolated endpoints, protected environment, pilot stopped, free capacity and alert recipient
+        type: boolean
+        default: false
+        required: true
+permissions: {}
+concurrency:
+  group: source-monitoring-audit-isolated-rehearsal
+  cancel-in-progress: false
+jobs:
+  blocked:
+    if: github.repository != 'SachinKainth/greater-london-markets-events-calendar' || github.ref != 'refs/heads/main' || github.actor_id != '7195285' || github.run_attempt != '1' || vars.SOURCE_MONITORING_AUDIT_REHEARSAL_ENABLED != 'true' || vars.SOURCE_MONITORING_ENABLED == 'true' || vars.SOURCE_MONITORING_PRIVATE_STATE_READY == 'true' || vars.SOURCE_MONITORING_PRIVATE_INIT_ENABLED == 'true' || vars.SOURCE_MONITORING_PRIVATE_INIT_APPLY_ENABLED == 'true' || !inputs.attested
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: |
+          echo 'Isolated audit rehearsal is not explicitly armed for this invocation.'
+          exit 1
+  rehearsal:
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main' && github.actor_id == '7195285' && github.run_attempt == '1' && vars.SOURCE_MONITORING_AUDIT_REHEARSAL_ENABLED == 'true' && vars.SOURCE_MONITORING_ENABLED != 'true' && vars.SOURCE_MONITORING_PRIVATE_STATE_READY != 'true' && vars.SOURCE_MONITORING_PRIVATE_INIT_ENABLED != 'true' && vars.SOURCE_MONITORING_PRIVATE_INIT_APPLY_ENABLED != 'true' && inputs.attested
+    # Preconfigure a protected main-only environment; do not auto-create it.
+    environment: source-monitoring-audit-rehearsal
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Rehearse one reviewed isolated scenario
+        env:
+          REHEARSAL_ENABLED: ${{ vars.SOURCE_MONITORING_AUDIT_REHEARSAL_ENABLED }}
+          REHEARSAL_PILOT_ENABLED: ${{ vars.SOURCE_MONITORING_ENABLED }}
+          REHEARSAL_STATE_READY: ${{ vars.SOURCE_MONITORING_PRIVATE_STATE_READY }}
+          REHEARSAL_INIT_ENABLED: ${{ vars.SOURCE_MONITORING_PRIVATE_INIT_ENABLED }}
+          REHEARSAL_INIT_APPLY_ENABLED: ${{ vars.SOURCE_MONITORING_PRIVATE_INIT_APPLY_ENABLED }}
+          REHEARSAL_SCENARIO: ${{ inputs.scenario }}
+          REHEARSAL_MAIN: ${{ inputs.reviewed_main }}
+          REHEARSAL_EVIDENCE_DIGEST: ${{ inputs.evidence_digest }}
+          REHEARSAL_REVIEWED_EVIDENCE_DIGEST: ${{ vars.MONITORING_REHEARSAL_EVIDENCE_DIGEST }}
+          REHEARSAL_APPROVED_AT: ${{ inputs.approved_at }}
+          REHEARSAL_ATTESTED: ${{ inputs.attested }}
+          REHEARSAL_HEALTH_URL: ${{ secrets.MONITORING_REHEARSAL_HEALTH_URL }}
+          REHEARSAL_HEARTBEAT_URL: ${{ secrets.MONITORING_REHEARSAL_HEARTBEAT_URL }}
+          REHEARSAL_HEALTH_DIGEST: ${{ vars.MONITORING_REHEARSAL_HEALTH_DIGEST }}
+          REHEARSAL_HEARTBEAT_DIGEST: ${{ vars.MONITORING_REHEARSAL_HEARTBEAT_DIGEST }}
+        run: node scripts/ci/run-source-monitoring-audit-rehearsal.mjs
