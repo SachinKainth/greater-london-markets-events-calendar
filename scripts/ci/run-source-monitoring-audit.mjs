@@ -5,6 +5,7 @@ import {performance} from "node:perf_hooks";
 import {runMonitoringAudit,MONITORING_AUDIT_BUDGET} from "../evidence/sourceMonitoringAuditCore.js";
 import {runSyntheticMonitoringAudit,SYNTHETIC_AUDIT_EXPECTATIONS} from "../evidence/sourceMonitoringAuditSynthetic.js";
 import {runSyntheticGuardedAudit,GUARDED_AUDIT_EXPECTATIONS,runSyntheticScheduledAudit,SCHEDULED_AUDIT_EXPECTATIONS} from "../evidence/sourceMonitoringAuditGuardedSynthetic.js";
+import {runSyntheticPrivateStorage,PRIVATE_STORAGE_EXPECTATIONS} from "../evidence/sourceMonitoringPrivateStorageSynthetic.js";
 import {CAPACITY_FIXTURE_LIMITS} from "../evidence/sourceMonitoringAuditCapacitySynthetic.js";
 
 // A future regression that touches ambient fetch must fail even if a reader
@@ -55,7 +56,17 @@ for(const [scenario,expected] of Object.entries(SCHEDULED_AUDIT_EXPECTATIONS)){
  if(scenario==="healthy"){assert.equal(result.selfChecks,2);assert.equal(result.guardGets,8);assert.equal(result.journalsReadTwice,7);}
  console.log(JSON.stringify({scheduledScenario:scenario,status:result.status,reason:result.reason,githubGets:result.githubGets,guardGets:result.guardGets,selfChecks:result.selfChecks,signals:result.signals,externalRequests:0}));
 }
+for(const [scenario,expected] of Object.entries(PRIVATE_STORAGE_EXPECTATIONS)){
+ const result=await runSyntheticPrivateStorage(scenario);
+ assert.deepEqual([result.status,result.calls,result.puts,result.revision],expected,scenario);
+ assert.equal(result.calls,result.counters.requests);
+ assert.equal(result.puts,result.counters.writes);
+ assert.ok(result.distinctRoutes&&result.violations===0&&result.externalRequests===0&&result.calls<=200);
+ assert.equal(result.work,scenario==="lease"?1:0);
+ console.log(JSON.stringify({privateStorageScenario:scenario,status:result.status,calls:result.calls,puts:result.puts,revision:result.revision,checks:result.counters.checks,externalRequests:0}));
+}
 assert.equal(ambientFetchCalls,0);
+console.log("Offline private storage CAS: "+Object.keys(PRIVATE_STORAGE_EXPECTATIONS).length+" scenarios passed; no live repository or credentials used.");
 console.log("Offline scheduled admission: "+Object.keys(SCHEDULED_AUDIT_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
 console.log("Offline guarded private-state audit: "+Object.keys(GUARDED_AUDIT_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
 console.log("Offline Node source-monitoring audit: "+Object.keys(SYNTHETIC_AUDIT_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
