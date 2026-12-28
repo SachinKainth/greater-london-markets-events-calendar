@@ -1,5 +1,7 @@
 # Isolated source-monitoring watchdog runtime rehearsal (#739)
 
+> **Historical rehearsal runbook (28 December 2026):** The full Cloudflare watchdog path has been rejected for this pilot; see [the selected audit architecture](source-monitoring-audit-architecture.md). Retain prior failed CPU and successful shutdown evidence; do not dispatch another CPU-only rehearsal. The following is retained to explain the earlier tests, not to authorize deployment.
+
 The dedicated `scripts/evidence/source-monitoring-watchdog-sandbox.wrangler.jsonc` targets `calendar-source-monitoring-watchdog-sandbox`, not the live calendar, live monitoring watchdog or annual cutover watchdog. It is scheduled-only, disabled by default, and has no public routes, assets or persistent bindings.
 
 The Worker exercises the actual independent watchdog composition, shared journal validators, scheduled-workflow reader, policy and health signal adapter. All GitHub responses are synthetic and served in memory; the only external calls are to two dedicated sandbox Healthchecks checks. Never supply a real GitHub token, production check URLs or cutover credentials.
