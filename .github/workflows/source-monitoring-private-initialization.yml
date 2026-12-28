@@ -1,0 +1,124 @@
+name: Source monitoring private initialization (manual only)
+
+# Intentionally unarmed. No schedule, automatic apply, credential provisioning,
+# source checks, or activation. Configure only after independent access review.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Read-only plan or separately approved create-only apply
+        type: choice
+        options: [plan, apply]
+        required: true
+      calendar_main:
+        description: Reviewed exact calendar main SHA
+        type: string
+        required: true
+      state_main:
+        description: Reviewed exact private state seed SHA
+        type: string
+        required: true
+      state_id:
+        description: Reviewed immutable private repository ID
+        type: string
+        required: true
+      evidence_digest:
+        description: SHA256 of reviewed external readiness evidence
+        type: string
+        required: true
+      plan_digest:
+        description: Apply only - plan digest from read-only run
+        type: string
+        required: false
+      approved_at:
+        description: Apply only - fresh owner approval timestamp (Unix ms)
+        type: string
+        required: false
+      attested:
+        description: Apply only - exclusive operator, suspended workflows, stopped legacy writer, no prior state
+        type: boolean
+        default: false
+        required: true
+permissions: {}
+concurrency:
+  group: source-monitoring-private-initialization
+  cancel-in-progress: false
+
+jobs:
+  blocked:
+    if: github.repository != 'SachinKainth/greater-london-markets-events-calendar' || github.ref != 'refs/heads/main' || github.actor_id != '7195285' || github.run_attempt != '1' || vars.SOURCE_MONITORING_PRIVATE_INIT_ENABLED != 'true' || vars.SOURCE_MONITORING_ENABLED == 'true' || vars.SOURCE_MONITORING_PRIVATE_STATE_READY == 'true' || (inputs.mode == 'apply' && vars.SOURCE_MONITORING_PRIVATE_INIT_APPLY_ENABLED != 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: |
+          echo 'Private initialization is not explicitly armed for this invocation.'
+          exit 1
+  plan:
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main' && github.actor_id == '7195285' && github.run_attempt == '1' && vars.SOURCE_MONITORING_PRIVATE_INIT_ENABLED == 'true' && vars.SOURCE_MONITORING_ENABLED != 'true' && vars.SOURCE_MONITORING_PRIVATE_STATE_READY != 'true' && inputs.mode == 'plan'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: source-monitoring-initialization-plan
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Read-only reviewed plan
+        env:
+          MONITORING_INIT_ENABLED: ${{ vars.SOURCE_MONITORING_PRIVATE_INIT_ENABLED }}
+          MONITORING_PILOT_ENABLED: ${{ vars.SOURCE_MONITORING_ENABLED }}
+          MONITORING_STATE_READY: ${{ vars.SOURCE_MONITORING_PRIVATE_STATE_READY }}
+          MONITORING_INIT_MODE: ${{ inputs.mode }}
+          MONITORING_INIT_CALENDAR_MAIN: ${{ inputs.calendar_main }}
+          MONITORING_INIT_STATE_MAIN: ${{ inputs.state_main }}
+          MONITORING_INIT_STATE_ID: ${{ inputs.state_id }}
+          MONITORING_INIT_EVIDENCE_DIGEST: ${{ inputs.evidence_digest }}
+          MONITORING_INIT_PLAN_DIGEST: ${{ inputs.plan_digest }}
+          MONITORING_INIT_APPROVED_AT: ${{ inputs.approved_at }}
+          MONITORING_INIT_ATTESTED: ${{ inputs.attested }}
+          MONITORING_INIT_CALENDAR_READ: ${{ github.token }}
+          MONITORING_INIT_STATE_READ: ${{ secrets.MONITORING_INIT_STATE_READ }}
+        run: node scripts/ci/run-source-monitoring-private-initialization.mjs
+  apply:
+    if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main' && github.actor_id == '7195285' && github.run_attempt == '1' && vars.SOURCE_MONITORING_PRIVATE_INIT_ENABLED == 'true' && vars.SOURCE_MONITORING_PRIVATE_INIT_APPLY_ENABLED == 'true' && vars.SOURCE_MONITORING_ENABLED != 'true' && vars.SOURCE_MONITORING_PRIVATE_STATE_READY != 'true' && inputs.mode == 'apply'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    # Must be preconfigured and reviewed; never dispatch to an auto-created environment.
+    environment: source-monitoring-initialization-apply
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Separately approved create-only initialization
+        env:
+          MONITORING_INIT_ENABLED: ${{ vars.SOURCE_MONITORING_PRIVATE_INIT_ENABLED }}
+          MONITORING_INIT_APPLY_ENABLED: ${{ vars.SOURCE_MONITORING_PRIVATE_INIT_APPLY_ENABLED }}
+          MONITORING_PILOT_ENABLED: ${{ vars.SOURCE_MONITORING_ENABLED }}
+          MONITORING_STATE_READY: ${{ vars.SOURCE_MONITORING_PRIVATE_STATE_READY }}
+          MONITORING_INIT_MODE: ${{ inputs.mode }}
+          MONITORING_INIT_CALENDAR_MAIN: ${{ inputs.calendar_main }}
+          MONITORING_INIT_STATE_MAIN: ${{ inputs.state_main }}
+          MONITORING_INIT_STATE_ID: ${{ inputs.state_id }}
+          MONITORING_INIT_EVIDENCE_DIGEST: ${{ inputs.evidence_digest }}
+          MONITORING_INIT_PLAN_DIGEST: ${{ inputs.plan_digest }}
+          MONITORING_INIT_APPROVED_AT: ${{ inputs.approved_at }}
+          MONITORING_INIT_ATTESTED: ${{ inputs.attested }}
+          MONITORING_INIT_CALENDAR_READ: ${{ github.token }}
+          MONITORING_INIT_STATE_READ: ${{ secrets.MONITORING_INIT_STATE_READ }}
+          MONITORING_INIT_STATE_WRITE: ${{ secrets.MONITORING_INIT_STATE_WRITE }}
+        run: node scripts/ci/run-source-monitoring-private-initialization.mjs
