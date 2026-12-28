@@ -12,6 +12,8 @@ test("monitoring is scheduled and manually dispatchable only behind main and exp
  }
  expect(disabled).toContain("vars.SOURCE_MONITORING_ENABLED != 'true'");
  expect(monitor).toContain("vars.SOURCE_MONITORING_ENABLED == 'true'");
+ expect(disabled).toContain("vars.SOURCE_MONITORING_PRIVATE_STATE_READY != 'true'");
+ expect(monitor).toContain("vars.SOURCE_MONITORING_PRIVATE_STATE_READY == 'true'");
  expect(disabled).not.toContain("secrets.");
  expect(disabled).not.toContain("actions/checkout");
 });
@@ -30,7 +32,8 @@ test("only the protected execution step receives dedicated monitoring secrets",(
  const [setup,run]=monitor.split("- name: Run protected monitoring operation");
  expect(setup).not.toContain("secrets.");
  const secretNames=[...run.matchAll(/secrets\.([A-Z_]+)/g)].map(m=>m[1]).sort();
- expect(secretNames).toEqual(["SOURCE_MONITORING_EMAIL_FROM","SOURCE_MONITORING_EMAIL_TO","SOURCE_MONITORING_PUBLICATION_TOKEN","SOURCE_MONITORING_RESEND_TOKEN","SOURCE_MONITORING_STORAGE_TOKEN"]);
+ expect(secretNames).toEqual(["SOURCE_MONITORING_EMAIL_FROM","SOURCE_MONITORING_EMAIL_TO","SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN","SOURCE_MONITORING_PUBLICATION_TOKEN","SOURCE_MONITORING_RESEND_TOKEN"]);
  expect(run).toContain("run: node scripts/evidence/run-source-monitoring.js");
+ expect(workflow).not.toContain("SOURCE_MONITORING_STORAGE_TOKEN");
  expect(workflow).not.toMatch(/continue-on-error|CUTOVER_|GITHUB_TOKEN:/);
 });
