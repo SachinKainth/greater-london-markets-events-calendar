@@ -32,17 +32,19 @@ export function createMonitoringPublicationReader({token,fetchImpl=globalThis.fe
  }
  async function snapshot(commitSha){
   const entries=await tree(commitSha),files=[];
-  for(const [path,item] of [...entries].sort(([a],[b])=>a<b?-1:a>b?1:0)){
-   if(!path.startsWith(folder)||!path.endsWith(".json"))continue;
+  const selected=[...entries].filter(([path])=>path.startsWith(folder)&&path.endsWith(".json")).sort(([a],[b])=>a<b?-1:a>b?1:0);
+  need(selected.length>0,"Missing canonical evidence");
+  need(selected.length<=1000,"Canonical snapshot exceeds file limit");
+  for(const [path,item] of selected){
    need(/^[-a-zA-Z0-9._]+\.json$/.test(path.slice(folder.length))&&item.type==="blob"&&item.mode==="100644"&&Number.isSafeInteger(item.size)&&item.size>=0&&item.size<=2*1024*1024,"Invalid canonical blob");
+  }
+  for(const [path,item] of selected){
    const blob=await get("/git/blobs/"+item.sha,4*1024*1024);
    need(blob.sha===item.sha&&blob.encoding==="base64"&&typeof blob.content==="string"&&blob.size===item.size,"Blob identity mismatch");
    const bytes=Buffer.from(blob.content,"base64");
    need(bytes.length===item.size&&createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex")===item.sha,"Blob integrity mismatch");
    files.push({path,batch:JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes))});
-   need(files.length<=1000,"Canonical snapshot exceeds file limit");
   }
-  need(files.length>0,"Missing canonical evidence");
   return {commitSha,files};
  }
  async function changedPaths(base,head){

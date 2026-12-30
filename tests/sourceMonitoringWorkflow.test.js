@@ -2,7 +2,7 @@
 import {readFileSync} from "node:fs";
 const workflow=readFileSync(".github/workflows/source-monitoring.yml","utf8");
 const [disabled,monitor]=workflow.split("\n  monitor:");
-test("monitoring is scheduled and manually dispatchable only behind main and explicit opt-in",()=>{
+test("monitoring is scheduled with manual dispatch inert and behind main and explicit opt-in",()=>{
  expect(workflow).toContain("cron: '17 6,18 * * *'");
  expect(workflow).toContain("workflow_dispatch:");
  expect(workflow).not.toMatch(/\n {2}(push|pull_request|pull_request_target|workflow_run):/);
@@ -14,6 +14,11 @@ test("monitoring is scheduled and manually dispatchable only behind main and exp
  expect(monitor).toContain("vars.SOURCE_MONITORING_ENABLED == 'true'");
  expect(disabled).toContain("vars.SOURCE_MONITORING_PRIVATE_STATE_READY != 'true'");
  expect(monitor).toContain("vars.SOURCE_MONITORING_PRIVATE_STATE_READY == 'true'");
+ expect(disabled).toContain("vars.SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED != 'true'");
+ expect(monitor).toContain("vars.SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED == 'true'");
+ expect(monitor).toContain("github.event_name == 'schedule'");
+ expect(monitor).toContain("github.run_attempt == 1");
+ expect(monitor).toContain("vars.SOURCE_MONITORING_NOTIFICATIONS_ENABLED != 'true'");
  expect(disabled).not.toContain("secrets.");
  expect(disabled).not.toContain("actions/checkout");
 });
@@ -31,8 +36,10 @@ test("scheduled execution is bounded and does not cancel another monitoring run"
 test("only the protected execution step receives dedicated monitoring secrets",()=>{
  const [setup,run]=monitor.split("- name: Run protected monitoring operation");
  expect(setup).not.toContain("secrets.");
+ expect(setup).toContain("Validate nonsecret capacity controls");
+ expect(setup).toContain("reviewedProducerBudget(process.env,Date.now())");
  const secretNames=[...run.matchAll(/secrets\.([A-Z_]+)/g)].map(m=>m[1]).sort();
- expect(secretNames).toEqual(["SOURCE_MONITORING_EMAIL_FROM","SOURCE_MONITORING_EMAIL_TO","SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN","SOURCE_MONITORING_PUBLICATION_TOKEN","SOURCE_MONITORING_RESEND_TOKEN"]);
+ expect(secretNames).toEqual(["SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN","SOURCE_MONITORING_PUBLICATION_TOKEN"]);
  expect(run).toContain("run: node scripts/evidence/run-source-monitoring.js");
  expect(workflow).not.toContain("SOURCE_MONITORING_STORAGE_TOKEN");
  expect(workflow).not.toMatch(/continue-on-error|CUTOVER_|GITHUB_TOKEN:/);
