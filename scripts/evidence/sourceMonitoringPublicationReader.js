@@ -6,8 +6,23 @@ const root="https://api.github.com/repos/SachinKainth/greater-london-markets-eve
 const folder="docs/research/evidence/2027/published-verification/";
 const sha=v=>typeof v==="string"&&/^[a-f0-9]{40}$/.test(v);
 const need=(ok,message)=>{if(!ok)throw Error(message);};
-export function createMonitoringPublicationReader({token,fetchImpl=globalThis.fetch}={}){
- need(typeof token==="string"&&token.length>0&&token.length<=1024&&!/[\r\n]/.test(token)&&typeof fetchImpl==="function","Invalid publication reader configuration");
+// Producer-only provisional limits. Operators retain independent blob reads.
+export const PUBLICATION_SNAPSHOT_LIMITS=Object.freeze({bytes:32*1024*1024,cacheEntries:1000});
+export function createMonitoringPublicationReader({token,fetchImpl=globalThis.fetch,cacheValidatedBlobs=false}={}){
+ need(typeof token==="string"&&token.length>0&&token.length<=1024&&!/[\r\n]/.test(token)&&typeof fetchImpl==="function"&&typeof cacheValidatedBlobs==="boolean","Invalid publication reader configuration");
+ // A reader is scoped to one invocation. Cache only raw, digest-verified
+ // immutable bytes, never mutable refs, PR/checks, commit or tree responses,
+ // or objects a caller could mutate. Insertion order bounds cache eviction.
+ const immutableBlobs=new Map();
+ let cachedBytes=0;
+ function remember(identity,bytes){
+  if(!cacheValidatedBlobs)return;
+  while(immutableBlobs.size>=PUBLICATION_SNAPSHOT_LIMITS.cacheEntries||cachedBytes+bytes.length>PUBLICATION_SNAPSHOT_LIMITS.bytes){
+   const oldest=immutableBlobs.keys().next().value;
+   cachedBytes-=immutableBlobs.get(oldest).length;immutableBlobs.delete(oldest);
+  }
+  immutableBlobs.set(identity,bytes);cachedBytes+=bytes.length;
+ }
  async function get(path,limit=8*1024*1024){
   const response=await fetchImpl(root+path,{method:"GET",redirect:"error",signal:AbortSignal.timeout(15000),headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"}});
   need(response.status===200,"Publication GitHub read failed");
@@ -35,15 +50,27 @@ export function createMonitoringPublicationReader({token,fetchImpl=globalThis.fe
   const selected=[...entries].filter(([path])=>path.startsWith(folder)&&path.endsWith(".json")).sort(([a],[b])=>a<b?-1:a>b?1:0);
   need(selected.length>0,"Missing canonical evidence");
   need(selected.length<=1000,"Canonical snapshot exceeds file limit");
+  let selectedBytes=0;
   for(const [path,item] of selected){
    need(/^[-a-zA-Z0-9._]+\.json$/.test(path.slice(folder.length))&&item.type==="blob"&&item.mode==="100644"&&Number.isSafeInteger(item.size)&&item.size>=0&&item.size<=2*1024*1024,"Invalid canonical blob");
+   selectedBytes+=item.size;
+   if(cacheValidatedBlobs)need(selectedBytes<=PUBLICATION_SNAPSHOT_LIMITS.bytes,"Canonical snapshot exceeds producer byte limit");
   }
   for(const [path,item] of selected){
-   const blob=await get("/git/blobs/"+item.sha,4*1024*1024);
-   need(blob.sha===item.sha&&blob.encoding==="base64"&&typeof blob.content==="string"&&blob.size===item.size,"Blob identity mismatch");
-   const bytes=Buffer.from(blob.content,"base64");
-   need(bytes.length===item.size&&createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex")===item.sha,"Blob integrity mismatch");
-   files.push({path,batch:JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes))});
+   let bytes=immutableBlobs.get(item.sha);
+   if(bytes){
+    need(bytes.length===item.size,"Cached blob size mismatch");
+    // Refresh LRU order without changing cache usage.
+    immutableBlobs.delete(item.sha);immutableBlobs.set(item.sha,bytes);
+   }else{
+    const blob=await get("/git/blobs/"+item.sha,4*1024*1024);
+    need(blob.sha===item.sha&&blob.encoding==="base64"&&typeof blob.content==="string"&&blob.size===item.size,"Blob identity mismatch");
+    bytes=Buffer.from(blob.content,"base64");
+    need(bytes.length===item.size&&createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex")===item.sha,"Blob integrity mismatch");
+   }
+   const batch=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes));
+   if(!immutableBlobs.has(item.sha))remember(item.sha,bytes);
+   files.push({path,batch});
   }
   return {commitSha,files};
  }
