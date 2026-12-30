@@ -13,6 +13,7 @@ import {CAPACITY_FIXTURE_LIMITS} from "../evidence/sourceMonitoringAuditCapacity
 
 import {runSyntheticPublicationCapacity} from "../evidence/sourceMonitoringPublicationCapacitySynthetic.js";
 import {runSyntheticProducerBudget} from "../evidence/sourceMonitoringProducerBudgetSynthetic.js";
+import {runSyntheticLeaseSettlement} from "../evidence/sourceMonitoringLeaseSettlementSynthetic.js";
 import {runSyntheticProducerAdmission} from "../evidence/sourceMonitoringProducerAdmissionSynthetic.js";
 
 // A future regression that touches ambient fetch must fail even if a reader
@@ -114,6 +115,9 @@ console.log("Offline publication capacity: "+publicationCapacity.length+" scenar
 const producerAdmission=await runSyntheticProducerAdmission();
 for(const result of producerAdmission)console.log(JSON.stringify({producerAdmissionScenario:result.scenario,...result}));
 console.log("Offline producer inventory admission: "+producerAdmission.length+" scenarios passed; no live providers or credentials used.");
+const leaseSettlement=await runSyntheticLeaseSettlement();
+for(const result of leaseSettlement)console.log(JSON.stringify({leaseSettlementScenario:result.scenario,...result}));
+console.log("Offline producer lease settlement: "+leaseSettlement.length+" scenarios passed; no live providers or credentials used.");
 assert.equal(ambientFetchCalls,0);
 console.log("Offline scheduled runtime entry: "+Object.keys(AUDIT_ENTRY_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
 console.log("Offline private initialization: "+Object.keys(PRIVATE_INITIALIZATION_EXPECTATIONS).length+" scenarios passed; no live repository or credentials used.");
