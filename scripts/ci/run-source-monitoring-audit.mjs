@@ -11,6 +11,7 @@ import {runSyntheticPrivateInitialization,PRIVATE_INITIALIZATION_EXPECTATIONS} f
 import {runSyntheticAuditEntry,AUDIT_ENTRY_EXPECTATIONS} from "../evidence/sourceMonitoringAuditEntrySynthetic.js";
 import {CAPACITY_FIXTURE_LIMITS} from "../evidence/sourceMonitoringAuditCapacitySynthetic.js";
 
+import {runSyntheticPublicationCapacity} from "../evidence/sourceMonitoringPublicationCapacitySynthetic.js";
 import {runSyntheticProducerBudget} from "../evidence/sourceMonitoringProducerBudgetSynthetic.js";
 
 // A future regression that touches ambient fetch must fail even if a reader
@@ -106,6 +107,9 @@ for(const [scenario,expected] of Object.entries(AUDIT_ENTRY_EXPECTATIONS)){
 const producerScenarios=await runSyntheticProducerBudget();
 for(const scenario of producerScenarios)console.log(JSON.stringify({producerBudgetScenario:scenario,status:"passed",externalRequests:0}));
 console.log("Offline producer publication budget: "+producerScenarios.length+" scenarios passed; no live providers or credentials used.");
+const publicationCapacity=await runSyntheticPublicationCapacity();
+for(const result of publicationCapacity)console.log(JSON.stringify({publicationCapacityScenario:result.scenario,...result}));
+console.log("Offline publication capacity: "+publicationCapacity.length+" scenarios passed; no live providers or credentials used.");
 assert.equal(ambientFetchCalls,0);
 console.log("Offline scheduled runtime entry: "+Object.keys(AUDIT_ENTRY_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
 console.log("Offline private initialization: "+Object.keys(PRIVATE_INITIALIZATION_EXPECTATIONS).length+" scenarios passed; no live repository or credentials used.");
