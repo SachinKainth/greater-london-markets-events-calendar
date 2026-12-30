@@ -45,7 +45,7 @@ export async function runHostedMonitoring({env=process.env,root=process.cwd(),ma
  const reader=makeReader({token:publicationToken,fetchImpl:publicationBudget.fetchImpl});
  need(await reader.mainHead()===env.GITHUB_SHA,"Hosted monitoring main head changed");
  const runId="github:"+env.GITHUB_RUN_ID+":"+env.GITHUB_RUN_ATTEMPT;
- const result=await execute({enabled:true,holder:runId,runId,readContext,storage:binding.storage,publication:{token:publicationToken,requiredChecks,fetchImpl:publicationBudget.fetchImpl},notificationsEnabled:false});
+ const result=await execute({enabled:true,holder:runId,runId,readContext,storage:binding.storage,publication:{token:publicationToken,requiredChecks,fetchImpl:publicationBudget.fetchImpl,cacheValidatedBlobs:true},notificationsEnabled:false});
  need(["finished","published","submitted","pending","held"].includes(result?.status),"Unconfirmed hosted monitoring result");
  // Only a bounded, non-sensitive status crosses the CLI/log boundary.
  return {status:result.status};
