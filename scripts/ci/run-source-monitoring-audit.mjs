@@ -8,6 +8,7 @@ import {runSyntheticGuardedAudit,GUARDED_AUDIT_EXPECTATIONS,runSyntheticSchedule
 import {runSyntheticPrivateOperator,PRIVATE_OPERATOR_EXPECTATIONS} from "../evidence/sourceMonitoringPrivateOperatorSynthetic.js";
 import {runSyntheticPrivateStorage,PRIVATE_STORAGE_EXPECTATIONS} from "../evidence/sourceMonitoringPrivateStorageSynthetic.js";
 import {runSyntheticPrivateInitialization,PRIVATE_INITIALIZATION_EXPECTATIONS} from "../evidence/sourceMonitoringPrivateInitializationSynthetic.js";
+import {runSyntheticAuditEntry,AUDIT_ENTRY_EXPECTATIONS} from "../evidence/sourceMonitoringAuditEntrySynthetic.js";
 import {CAPACITY_FIXTURE_LIMITS} from "../evidence/sourceMonitoringAuditCapacitySynthetic.js";
 
 // A future regression that touches ambient fetch must fail even if a reader
@@ -88,7 +89,20 @@ for(const [scenario,expected] of Object.entries(PRIVATE_INITIALIZATION_EXPECTATI
  if(scenario==="lost-ref-ack")assert.equal(result.acknowledgementUncertain,true);
  console.log(JSON.stringify({privateInitializationScenario:scenario,...result}));
 }
+for(const [scenario,expected] of Object.entries(AUDIT_ENTRY_EXPECTATIONS)){
+ const result=await runSyntheticAuditEntry(scenario);
+ assert.deepEqual([result.status,result.reason,result.githubGets,result.destinationLoads,result.posts,result.acknowledged],expected,scenario);
+ assert.equal(result.observedGets,result.githubGets);
+ assert.equal(result.posts,result.postCount);
+ assert.ok(result.guardGets<=8&&result.githubGets<=30&&result.signals<=2&&result.posts<=2&&result.sourceRequests===0&&result.violations===0&&result.externalRequests===0);
+ assert.ok(result.credentialLoads<=1&&result.destinationLoads<=1);
+ if(expected[2]===0&& !["credential-error","same-token","expires-during-credentials"].includes(scenario))assert.equal(result.credentialLoads,0);
+ if(scenario==="healthy")assert.equal(result.selfChecks,2);
+ if(scenario==="invalid-journal")assert.equal(result.signalFailure,true);
+ console.log(JSON.stringify({runtimeEntryScenario:scenario,...result}));
+}
 assert.equal(ambientFetchCalls,0);
+console.log("Offline scheduled runtime entry: "+Object.keys(AUDIT_ENTRY_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
 console.log("Offline private initialization: "+Object.keys(PRIVATE_INITIALIZATION_EXPECTATIONS).length+" scenarios passed; no live repository or credentials used.");
 console.log("Offline private operator: "+Object.keys(PRIVATE_OPERATOR_EXPECTATIONS).length+" scenarios passed; no live repository or credentials used.");
 console.log("Offline private storage CAS: "+Object.keys(PRIVATE_STORAGE_EXPECTATIONS).length+" scenarios passed; no live repository or credentials used.");
