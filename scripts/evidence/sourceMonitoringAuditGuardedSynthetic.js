@@ -74,7 +74,7 @@ export async function runSyntheticScheduledAudit(scenario){
  if(!Object.hasOwn(SCHEDULED_AUDIT_EXPECTATIONS,scenario))throw Error("Unknown scheduled audit scenario");
  return runSyntheticGuardedAudit(scenario==="read-ceiling"?"read-ceiling":"healthy",scenario);
 }
-export async function runSyntheticGuardedAudit(scenario,scheduleCase){
+export function buildSyntheticGuardedAudit(scenario,scheduleCase){
  if(!Object.hasOwn(GUARDED_AUDIT_EXPECTATIONS,scenario))throw Error("Unknown guarded audit scenario");
  const capacity=scenario.startsWith("capacity-")?buildCapacityAuditFixture({maxWire:scenario==="capacity-wire"||scenario==="capacity-settled",settled:scenario==="capacity-settled",overFile:scenario==="capacity-file-over-limit",overResponse:scenario==="capacity-response-over-limit"}):null;
  const routes=capacity?.routes??syntheticMonitoringRoutes[scenario]??syntheticMonitoringRoutes.healthy;
@@ -157,10 +157,14 @@ export async function runSyntheticGuardedAudit(scenario,scheduleCase){
   const wire=typeof body==="string"?body:JSON.stringify(body);wireBytes+=Buffer.byteLength(wire);
   return new Response(wire,{status,headers});
  };
- const runner=scheduleCase?runScheduledGuardedMonitoringAudit:runGuardedMonitoringAudit;
- const result=await runner({enabled:scenario!=="disabled"&&scheduleCase!=="disabled",armedAt:activation,stateRepositoryId:scenario==="invalid-id"?1187438579:stateId,calendarToken,stateToken:scenario==="same-token"?calendarToken:stateToken,clock:()=>scheduleCase?current:now,fetchImpl,
+ const options={enabled:scenario!=="disabled"&&scheduleCase!=="disabled",armedAt:activation,stateRepositoryId:scenario==="invalid-id"?1187438579:stateId,calendarToken,stateToken:scenario==="same-token"?calendarToken:stateToken,clock:()=>scheduleCase?current:now,fetchImpl,
   ...(scheduleCase?{scheduledInvocation:scheduleCase==="missing-context"?undefined:{context,stopAt}}:{}),
   sendSignal:({kind,failed})=>{signals.push({kind,failed});if(scheduleCase==="expired-after-health")current=slot+10*60000;return new Response(null,{status:scenario==="health-signal-failed"?503:200});}
- });
- return {...result,observedGets:reads,signalsObserved:signals,selfChecks,violations,sourceRequests,privateChecks,branchChecks,wireBytes,journalsReadTwice:[...journalReads.values()].filter(n=>n===2).length,...(capacity?{files:capacity.files}:{})};
+ };
+ return {options,context,activation,stopAt,slot,setClock:value=>{current=value;},report:result=>({...result,observedGets:reads,signalsObserved:signals,selfChecks,violations,sourceRequests,privateChecks,branchChecks,wireBytes,journalsReadTwice:[...journalReads.values()].filter(n=>n===2).length,...(capacity?{files:capacity.files}:{})})};
+}
+export async function runSyntheticGuardedAudit(scenario,scheduleCase){
+ const fixture=buildSyntheticGuardedAudit(scenario,scheduleCase);
+ const runner=scheduleCase?runScheduledGuardedMonitoringAudit:runGuardedMonitoringAudit;
+ return fixture.report(await runner(fixture.options));
 }
