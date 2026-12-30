@@ -6,6 +6,7 @@ import {createMonitoringPublicationReader} from "./sourceMonitoringPublicationRe
 import {executeSharedPublicationMonitoring} from "./sourceMonitoringSharedPublicationExecution.js";
 import {createPrivateMonitoringStorage,reviewedPrivateStorageControls} from "./sourceMonitoringPrivateStorage.js";
 import {createProducerPublicationBudget,reviewedProducerBudget} from "./sourceMonitoringProducerBudget.js";
+import {admitProducerInventory,confirmProducerInventory,readProducerInventory} from "./sourceMonitoringProducerAdmission.js";
 const repository="SachinKainth/greater-london-markets-events-calendar";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
 const sha=value=>typeof value==="string"&&/^[a-f0-9]{40}$/.test(value);
@@ -22,7 +23,7 @@ function checkNames(value){
  return checks;
 }
 
-export async function runHostedMonitoring({env=process.env,root=process.cwd(),makeContext=createHostedMonitoringContext,makeReader=createMonitoringPublicationReader,execute=executeSharedPublicationMonitoring,makeStorage=createPrivateMonitoringStorage,fetchImpl=globalThis.fetch,clock=Date.now}={}){
+export async function runHostedMonitoring({env=process.env,root=process.cwd(),makeContext=createHostedMonitoringContext,makeReader=createMonitoringPublicationReader,execute=executeSharedPublicationMonitoring,makeStorage=createPrivateMonitoringStorage,fetchImpl=globalThis.fetch,clock=Date.now,readInventory=readProducerInventory}={}){
  if(!flag(env.SOURCE_MONITORING_ENABLED)||!flag(env.SOURCE_MONITORING_PRIVATE_STATE_READY))return {status:"disabled"};
  need(env.GITHUB_ACTIONS==="true"&&env.GITHUB_REPOSITORY===repository&&env.GITHUB_REF==="refs/heads/main"&&["schedule","workflow_dispatch"].includes(env.GITHUB_EVENT_NAME)&&sha(env.GITHUB_SHA)&&positiveId(env.GITHUB_RUN_ID)&&positiveId(env.GITHUB_RUN_ATTEMPT),"Untrusted monitoring invocation");
  const readContext=makeContext({root});
@@ -37,13 +38,14 @@ export async function runHostedMonitoring({env=process.env,root=process.cwd(),ma
  // No operational email credentials are read until independently verified
  // account-wide email capacity and durable reservation have been implemented.
  need(!flag(env.SOURCE_MONITORING_NOTIFICATIONS_ENABLED),"Monitoring notifications capacity unavailable");
+ const {inventory}=admitProducerInventory({inventory:readInventory({root,commitSha:env.GITHUB_SHA}),budget,privateRequestLimit:controls.requestLimit});
  const storageToken=env.SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN;
  const publicationToken=env.SOURCE_MONITORING_PUBLICATION_TOKEN;
  need(token(storageToken)&&token(publicationToken)&&storageToken!==publicationToken,"Separate private state and publication credentials required");
  const publicationBudget=createProducerPublicationBudget({budget,privateRequestLimit:controls.requestLimit,token:publicationToken,fetchImpl,clock});
- const binding=makeStorage({...controls,credential:storageToken,mode:"write",fetchImpl,clock});
  const reader=makeReader({token:publicationToken,fetchImpl:publicationBudget.fetchImpl});
- need(await reader.mainHead()===env.GITHUB_SHA,"Hosted monitoring main head changed");
+ await confirmProducerInventory({reader,commitSha:env.GITHUB_SHA,inventory});
+ const binding=makeStorage({...controls,credential:storageToken,mode:"write",fetchImpl,clock});
  const runId="github:"+env.GITHUB_RUN_ID+":"+env.GITHUB_RUN_ATTEMPT;
  const result=await execute({enabled:true,holder:runId,runId,readContext,storage:binding.storage,publication:{token:publicationToken,requiredChecks,fetchImpl:publicationBudget.fetchImpl,cacheValidatedBlobs:true},notificationsEnabled:false});
  need(["finished","published","submitted","pending","held"].includes(result?.status),"Unconfirmed hosted monitoring result");
