@@ -221,8 +221,8 @@ export function createSharedProviderJournal(options){
 // notifications). Only the exact confirmed acquisition authorizes work.
 // A failed callback, interrupted runner or uncertain release is not a
 // takeover signal. Reconciliation belongs to a separate reviewed procedure.
-export function createSharedMonitoringLease({holder,clock=Date.now,...options}){
- need(typeof holder==="string"&&/^[a-zA-Z0-9][a-zA-Z0-9:._-]{0,199}$/.test(holder)&&typeof clock==="function","Invalid monitoring lease holder");
+export function createSharedMonitoringLease({holder,clock=Date.now,beginLeaseSettlement,...options}){
+ need(typeof holder==="string"&&/^[a-zA-Z0-9][a-zA-Z0-9:._-]{0,199}$/.test(holder)&&typeof clock==="function"&&(beginLeaseSettlement===undefined||typeof beginLeaseSettlement==="function"),"Invalid monitoring lease holder");
  const store=createSharedMonitoringStore({...options,kind:"lease"});
  let busy=false;
  async function withLease(work){
@@ -234,18 +234,27 @@ export function createSharedMonitoringLease({holder,clock=Date.now,...options}){
    const leaseId=randomUUID(),identity={holder,leaseId};
    const acquired=await store.advance({expectedBlobSha:before.blobSha,expectedRevision:before.state.journal.revision,event:{...identity,type:"acquire",at:clock()}});
    let active=true;
-   async function assertOwned(){
+   async function verifyOwned(reader){
     need(active,"Monitoring lease no longer active");
-    const current=await store.read();
+    const current=await reader.read();
     const owner=replayMonitoringLeaseState(current.state.journal);
     need(owner?.holder===holder&&owner.leaseId===leaseId&&current.blobSha===acquired.blobSha,"Monitoring lease ownership unconfirmed");
     return current;
    }
+   const assertOwned=()=>verifyOwned(store);
    try{
     await assertOwned();
     const result=await work({leaseId,assertOwned});
-    const current=await assertOwned();
-    await store.advance({expectedBlobSha:current.blobSha,expectedRevision:current.state.journal.revision,event:{...identity,type:"release",at:clock()}});
+    // Only a successful callback may enter the isolated settlement phase.
+    // Failed/uncertain work retains the acquired lease for reviewed recovery.
+    let settlementStore=store;
+    if(beginLeaseSettlement!==undefined){
+     const reserved=await beginLeaseSettlement({...identity,blobSha:acquired.blobSha,revision:acquired.state.journal.revision,journalChecksum:acquired.state.journal.checksum});
+     need(reserved?.token===options.token&&typeof reserved.fetchImpl==="function"&&reserved.fetchImpl!==options.fetchImpl,"Invalid lease settlement capability");
+     settlementStore=createSharedMonitoringStore({...options,fetchImpl:reserved.fetchImpl,kind:"lease"});
+    }
+    const current=await verifyOwned(settlementStore);
+    await settlementStore.advance({expectedBlobSha:current.blobSha,expectedRevision:current.state.journal.revision,event:{...identity,type:"release",at:clock()}});
     return result;
    }finally{active=false;}
   }finally{busy=false;}
