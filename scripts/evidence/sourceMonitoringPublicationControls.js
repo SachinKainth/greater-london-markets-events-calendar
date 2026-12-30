@@ -10,11 +10,11 @@ import {createMonitoringPendingAdapter} from "./sourceMonitoringPendingAdapter.j
 import {clearPublishedMonitoringPending} from "./sourceMonitoringPendingCleanup.js";
 import {reconcileMonitoringPublication} from "./sourceMonitoringPublicationReconcile.js";
 import {advanceMonitoringPublicationGate} from "./sourceMonitoringPublicationGate.js";
-export function createMonitoringPublicationControls({storage,token,requiredChecks,assertOwned,fetchImpl=globalThis.fetch,clock=Date.now}={}){
+export function createMonitoringPublicationControls({storage,token,requiredChecks,assertOwned,fetchImpl=globalThis.fetch,clock=Date.now,cacheValidatedBlobs=false}={}){
  if(typeof assertOwned!=="function")throw Error("Publication lease required");
  const guardedFetch=async(...args)=>{await assertOwned();const response=await fetchImpl(...args);await assertOwned();return response;};
  const options={token,fetchImpl:guardedFetch};
- const reader=createMonitoringPublicationReader(options);
+ const reader=createMonitoringPublicationReader({...options,cacheValidatedBlobs});
  const {inspectMerge,isAncestor}=createMonitoringMergeInspector({...options,requiredChecks});
  const pendingStore=createSharedMonitoringStore({...storage,kind:"pending"});
  const publicationStore=createSharedMonitoringStore({...storage,kind:"publication"});
