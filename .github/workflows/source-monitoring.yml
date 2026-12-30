@@ -44,7 +44,7 @@ jobs:
           SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID: ${{ vars.SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID }}
           SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT: ${{ vars.SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT }}
         run: |
-          node --input-type=module -e 'import {reviewedProducerBudget} from "./scripts/evidence/sourceMonitoringProducerBudget.js"; import {reviewedPrivateStorageControls} from "./scripts/evidence/sourceMonitoringPrivateStorage.js"; reviewedProducerBudget(process.env,Date.now()); reviewedPrivateStorageControls(process.env);'
+          node --input-type=module -e 'import {localProducerAdmission} from "./scripts/evidence/sourceMonitoringProducerAdmission.js"; localProducerAdmission();'
       - name: Install locked dependencies without lifecycle scripts
         run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Run protected monitoring operation

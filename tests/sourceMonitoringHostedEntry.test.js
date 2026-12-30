@@ -2,12 +2,14 @@
 import {runHostedMonitoring} from "../scripts/evidence/sourceMonitoringHostedEntry.js";
 const commit="a".repeat(40),now=Date.parse("2026-12-30T06:17:00Z");
 function fixture(){
- const env={SOURCE_MONITORING_ENABLED:"true",GITHUB_ACTIONS:"true",GITHUB_REPOSITORY:"SachinKainth/greater-london-markets-events-calendar",GITHUB_REF:"refs/heads/main",GITHUB_EVENT_NAME:"schedule",GITHUB_SHA:commit,GITHUB_RUN_ID:"123",GITHUB_RUN_ATTEMPT:"1",SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED:"true",SOURCE_MONITORING_PRODUCER_BUDGET_JSON:JSON.stringify({commitSha:commit,armedAt:now-1000,stopAt:now+3600000,gets:100,posts:4}),SOURCE_MONITORING_PRIVATE_STATE_READY:"true",SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:"987654321",SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:"200",SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN:"fixture-storage",SOURCE_MONITORING_PUBLICATION_TOKEN:"fixture-publication",SOURCE_MONITORING_REQUIRED_CHECKS_JSON:'["build-test-lint"]'};
+ const env={SOURCE_MONITORING_ENABLED:"true",GITHUB_ACTIONS:"true",GITHUB_REPOSITORY:"SachinKainth/greater-london-markets-events-calendar",GITHUB_REF:"refs/heads/main",GITHUB_EVENT_NAME:"schedule",GITHUB_SHA:commit,GITHUB_RUN_ID:"123",GITHUB_RUN_ATTEMPT:"1",SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED:"true",SOURCE_MONITORING_PRODUCER_BUDGET_JSON:JSON.stringify({commitSha:commit,armedAt:now-1000,stopAt:now+3600000,gets:30,posts:4}),SOURCE_MONITORING_PRIVATE_STATE_READY:"true",SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:"987654321",SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:"200",SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN:"fixture-storage",SOURCE_MONITORING_PUBLICATION_TOKEN:"fixture-publication",SOURCE_MONITORING_REQUIRED_CHECKS_JSON:'["build-test-lint"]'};
  const context={commitSha:commit,config:{enabled:true,approvedForNetwork:true},sourceReviews:[]};
  const readContext=jest.fn(async()=>context);
  const storage={token:"internal-private-state-adapter",fetchImpl:jest.fn()},makeStorage=jest.fn(()=>({storage}));
- const makeContext=jest.fn(()=>readContext),mainHead=jest.fn(async()=>commit),makeReader=jest.fn(()=>({mainHead})),execute=jest.fn(async()=>({status:"submitted",privateDetail:"not for logs"}));
- return {env,context,readContext,mainHead,makeContext,makeReader,makeStorage,storage,execute,run:()=>runHostedMonitoring({env,root:"fixture",makeContext,makeReader,makeStorage,execute,clock:()=>now})};
+ const inventory={files:[{path:"docs/research/evidence/2027/published-verification/fixture.json",mode:"100644",sha:"b".repeat(40),size:2}],bytes:2,uniqueBlobs:1};
+ const readInventory=jest.fn(()=>inventory),remoteInventory=jest.fn(async()=>({commitSha:commit,inventory}));
+ const makeContext=jest.fn(()=>readContext),mainHead=jest.fn(async()=>commit),makeReader=jest.fn(()=>({mainHead,inventory:remoteInventory})),execute=jest.fn(async()=>({status:"submitted",privateDetail:"not for logs"}));
+ return {env,context,inventory,readInventory,remoteInventory,readContext,mainHead,makeContext,makeReader,makeStorage,storage,execute,run:()=>runHostedMonitoring({env,root:"fixture",makeContext,makeReader,makeStorage,execute,readInventory,clock:()=>now})};
 }
 test("disabled invocation is inert without credentials or a checkout",async()=>{
  const f=fixture();delete f.env.SOURCE_MONITORING_ENABLED;
@@ -69,4 +71,19 @@ test.each([["SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID","1187438579"],["SOUR
  const f=fixture();f.env[key]=value;f.env.SOURCE_MONITORING_STORAGE_TOKEN="legacy-fixture";
  await expect(f.run()).rejects.toThrow();
  expect(f.makeStorage).not.toHaveBeenCalled();expect(f.makeReader).not.toHaveBeenCalled();expect(f.execute).not.toHaveBeenCalled();
+});
+
+test("impossible private allowance fails before credentials or any provider composition",async()=>{
+ const f=fixture();f.env.SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT="188";
+ Object.defineProperty(f.env,"SOURCE_MONITORING_PUBLICATION_TOKEN",{get(){throw Error("credential accessed");}});
+ Object.defineProperty(f.env,"SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN",{get(){throw Error("credential accessed");}});
+ await expect(f.run()).rejects.toThrow("Producer private budget cannot cover publication envelope");
+ expect(f.makeReader).not.toHaveBeenCalled();expect(f.makeStorage).not.toHaveBeenCalled();expect(f.execute).not.toHaveBeenCalled();
+});
+test("remote inventory mismatch or movement after preflight never binds private storage",async()=>{
+ const f=fixture();f.remoteInventory.mockResolvedValueOnce({commitSha:commit,inventory:{...f.inventory,bytes:3}});
+ await expect(f.run()).rejects.toThrow("Hosted monitoring inventory mismatch");
+ f.mainHead.mockResolvedValueOnce(commit).mockResolvedValueOnce("b".repeat(40));
+ await expect(f.run()).rejects.toThrow("Hosted monitoring main head changed");
+ expect(f.makeStorage).not.toHaveBeenCalled();expect(f.execute).not.toHaveBeenCalled();
 });
