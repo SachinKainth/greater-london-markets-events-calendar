@@ -56,7 +56,9 @@ export async function runGuardedMonitoringAudit({enabled=false,armedAt,stateRepo
  let now,permit=null,lastTime=null,selfReadsRemaining=0;
  try{now=typeof clock==="function"?clock():null;}catch{return finish("invalid-guard-controls");}
  if(scheduledInvocation!==undefined){
-  permit=admitScheduledAudit({context:scheduledInvocation?.context,armedAt,stopAt:scheduledInvocation?.stopAt,now});
+  // The runner may renew its bounded audit window without resetting the
+  // original producer activation used by the independent health policy.
+  permit=admitScheduledAudit({context:scheduledInvocation?.context,armedAt:scheduledInvocation?.armedAt??armedAt,stopAt:scheduledInvocation?.stopAt,now});
   if(!permit)return finish("audit-invocation-unconfirmed");
   lastTime=now;selfReadsRemaining=2;
  }
