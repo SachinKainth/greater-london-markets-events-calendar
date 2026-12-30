@@ -37,7 +37,8 @@ test("only the protected execution step receives dedicated monitoring secrets",(
  const [setup,run]=monitor.split("- name: Run protected monitoring operation");
  expect(setup).not.toContain("secrets.");
  expect(setup).toContain("Validate nonsecret capacity controls");
- expect(setup).toContain("reviewedProducerBudget(process.env,Date.now())");
+ expect(setup).toContain("localProducerAdmission()");
+ expect(setup.indexOf("localProducerAdmission()")).toBeLessThan(setup.indexOf("npm ci --ignore-scripts"));
  const secretNames=[...run.matchAll(/secrets\.([A-Z_]+)/g)].map(m=>m[1]).sort();
  expect(secretNames).toEqual(["SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN","SOURCE_MONITORING_PUBLICATION_TOKEN"]);
  expect(run).toContain("run: node scripts/evidence/run-source-monitoring.js");
