@@ -2,6 +2,8 @@
 // CAS stores. No env/credential lookup, initialization, public fallback or
 // workflow wiring. The old store sees only fixed routes + a dummy token.
 import {Buffer} from "node:buffer";
+import {createHash} from "node:crypto";
+import {replayMonitoringLeaseState} from "./sourceMonitoringLeaseState.js";
 import {CALENDAR_REPOSITORY,MONITORING_PRIVATE_STATE_REPOSITORY} from "./sourceMonitoringStorageTarget.js";
 import {MONITORING_STATE_BRANCH,initialSharedMonitoringFiles} from "./sourceMonitoringSharedStore.js";
 
@@ -11,6 +13,7 @@ const calendarId=1187438579;
 const paths=new Set(initialSharedMonitoringFiles().map(f=>"/contents/"+f.path));
 const branchPath="/branches/"+encodeURIComponent(MONITORING_STATE_BRANCH);
 const query="?ref="+encodeURIComponent(MONITORING_STATE_BRANCH);
+const leasePath="/contents/source-monitoring-state/lease.json";
 const positive=v=>Number.isSafeInteger(v)&&v>0;
 const sha=v=>typeof v==="string"&&/^[a-f0-9]{40}$/.test(v);
 const token=v=>typeof v==="string"&&v.length>0&&v.length<=1024&&!/\s/.test(v)&&v!==adapterToken;
@@ -19,7 +22,11 @@ const need=(ok,message)=>{if(!ok)throw Error(message);};
 export const PRIVATE_STORAGE_LIMITS=Object.freeze({maxRequests:1000,quotaReserve:30,metadataBytes:256*1024,fileBytes:512*1024,
  // Before PUT, reserve its identity check, the PUT itself and all five
  // possible readbacks (each with its own identity check). Never retry a PUT.
- writeAllowance:12});
+ writeAllowance:12,
+ // Initial GET (3), CAS pre-read (2), write+five readbacks (12), ownership GET (2).
+ leaseAcquisition:19,
+ // Final ownership GET (2), CAS pre-read (2), write+five readbacks (12).
+ leaseSettlement:16});
 
 
 // Parse canonical reviewed controls without reading environment implicitly.
@@ -68,12 +75,16 @@ function validWrite(body,path){
 // lease and lost-ack reconciliation. Separate read/write instances are
 // required; caller must review actual credential scopes and deployment
 // isolation before any live use. A private name/ID is not authorization.
-export function createPrivateMonitoringStorage({repositoryId,credential,mode,requestLimit,fetchImpl,clock=Date.now}={}){
+export function createPrivateMonitoringStorage({repositoryId,credential,mode,requestLimit,fetchImpl,clock=Date.now,reserveLeaseSettlement=false}={}){
  need(positive(repositoryId)&&repositoryId!==calendarId&&token(credential)&&["read","write"].includes(mode)&&
-  positive(requestLimit)&&requestLimit<=PRIVATE_STORAGE_LIMITS.maxRequests&&typeof fetchImpl==="function"&&typeof clock==="function","Invalid private storage controls");
+  positive(requestLimit)&&requestLimit<=PRIVATE_STORAGE_LIMITS.maxRequests&&typeof fetchImpl==="function"&&typeof clock==="function"&&typeof reserveLeaseSettlement==="boolean"&&
+  (!reserveLeaseSettlement||mode==="write"&&requestLimit>=PRIVATE_STORAGE_LIMITS.leaseAcquisition+PRIVATE_STORAGE_LIMITS.leaseSettlement),"Invalid private storage controls");
  let requests=0,reads=0,writes=0,checks=0,branchChecked=false,halted=false,queue=Promise.resolve();
+ const reserve=reserveLeaseSettlement?PRIVATE_STORAGE_LIMITS.leaseSettlement:0;
+ let settlement=null;
  const fail=()=>{halted=true;throw Error("Private storage guard rejected");};
- const budget=n=>{if(halted||requests+n>requestLimit)fail();};
+ const ceiling=()=>settlement?Math.min(requestLimit,settlement.start+reserve):requestLimit-reserve;
+ const budget=n=>{if(halted||requests+n>ceiling())fail();};
  const routeFailure=()=>{halted=true;throw Error("Disallowed private storage route");};
  async function call(path,method,body,headroom,signal,guard=false){
   budget(1);
@@ -97,7 +108,7 @@ export function createPrivateMonitoringStorage({repositoryId,credential,mode,req
     response.status===403||response.status===429||headers?.get("retry-after")!==null||
     headers?.get("x-ratelimit-resource")!=="core"||!positive(limit)||remaining===null||remaining>limit||
     !Number.isSafeInteger(now)||now<0||reset===null||reset<Math.floor(now/1000)||
-    remaining<PRIVATE_STORAGE_LIMITS.quotaReserve+headroom)fail();
+    remaining<PRIVATE_STORAGE_LIMITS.quotaReserve+(settlement?Math.max(headroom,ceiling()-requests):headroom+reserve))fail();
    if(method==="GET"&&response.status!==200||method==="PUT"&&response.status===201)fail();
    return response;
   }catch{await cancel(response);fail();}
@@ -106,13 +117,25 @@ export function createPrivateMonitoringStorage({repositoryId,credential,mode,req
   const response=await call(path,"GET",undefined,headroom,undefined,true);
   try{return await metadata(response);}catch{fail();}
  }
- async function dispatch(url,options){
+ function validRelease(body){
+  try{
+   const v=JSON.parse(body),next=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(Buffer.from(v.content,"base64")));
+   const event=next.journal.events.at(-1);
+   const priorChecksum=createHash("sha256").update(JSON.stringify(next.journal.events.slice(0,-1))).digest("hex");
+   return v.sha===settlement.blobSha&&next.journal.revision===settlement.revision+1&&
+    event?.type==="release"&&event.holder===settlement.holder&&event.leaseId===settlement.leaseId&&
+    priorChecksum===settlement.journalChecksum&&replayMonitoringLeaseState(next.journal)===null;
+  }catch{return false;}
+ }
+ async function dispatch(url,options,settling=false){
+  if(settling!==Boolean(settlement))routeFailure();
   const method=options?.method;
   if(typeof url!=="string"||!url.startsWith(calendarRoot+"/")||options?.redirect!=="error"||options.headers?.Authorization!=="Bearer "+adapterToken)routeFailure();
   const suffix=url.slice(calendarRoot.length);
   const path=method==="GET"&&suffix.endsWith(query)?suffix.slice(0,-query.length):suffix;
   if(!paths.has(path)||method==="GET"&&suffix!==path+query||method==="GET"&&options.body!==undefined||
    method==="PUT"&&(mode!=="write"||suffix!==path||!validWrite(options.body,path))||!["GET","PUT"].includes(method))routeFailure();
+  if(settling&&(path!==leasePath||method==="PUT"&&(settlement.putAttempted||!validRelease(options.body))))routeFailure();
   const allowance=method==="PUT"?PRIVATE_STORAGE_LIMITS.writeAllowance:2;
   budget(allowance+(branchChecked?0:1));
   if(!validRepo(await guard("",allowance-1+(branchChecked?0:1)),repositoryId))fail();
@@ -121,12 +144,25 @@ export function createPrivateMonitoringStorage({repositoryId,credential,mode,req
    if(branch?.name!==MONITORING_STATE_BRANCH||!sha(branch.commit?.sha))fail();
    branchChecked=true;
   }
+  if(settling&&method==="PUT")settlement.putAttempted=true;
   return call(suffix,method,options.body,method==="PUT"?PRIVATE_STORAGE_LIMITS.writeAllowance-2:0,options.signal);
  }
- function boundFetch(url,options){
-  const work=queue.then(()=>dispatch(url,options));
-  queue=work.then(()=>{},()=>{});
-  return work;
+ function submit(work){
+  const result=queue.then(work);queue=result.then(()=>{},()=>{});return result;
  }
- return Object.freeze({storage:Object.freeze({token:adapterToken,fetchImpl:boundFetch}),counters:()=>({requests,reads,writes,checks,halted})});
+ const boundFetch=(url,options)=>submit(()=>dispatch(url,options));
+ const storage=Object.freeze({token:adapterToken,fetchImpl:boundFetch});
+ // Only the lease manager receives this one-shot capability. At transition
+ // the ordinary transport is permanently closed, both share one counter,
+ // and settlement can access only the exact acquired lease, not other journals.
+ function beginLeaseSettlement({holder,leaseId,blobSha,revision,journalChecksum}={}){
+  return submit(()=>{
+   if(!reserveLeaseSettlement||settlement||!branchChecked||halted||typeof holder!=="string"||!/^[a-zA-Z0-9][a-zA-Z0-9:._-]{0,199}$/.test(holder)||
+    typeof leaseId!=="string"||!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(leaseId)||!sha(blobSha)||!positive(revision)||
+    typeof journalChecksum!=="string"||!/^[a-f0-9]{64}$/.test(journalChecksum)||requests+reserve>requestLimit)fail();
+   settlement={holder,leaseId,blobSha,revision,journalChecksum,start:requests,putAttempted:false};
+   return Object.freeze({token:adapterToken,fetchImpl:(url,options)=>submit(()=>dispatch(url,options,true))});
+  });
+ }
+ return Object.freeze({storage,...(reserveLeaseSettlement?{beginLeaseSettlement}:{}),counters:()=>({requests,reads,writes,checks,halted})});
 }
