@@ -3,11 +3,11 @@
 import {createHash} from "node:crypto";
 import {Buffer} from "node:buffer";
 const root="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar";
-const folder="docs/research/evidence/2027/published-verification/";
+import {canonicalInventory,SNAPSHOT_LIMITS} from "./sourceMonitoringSnapshotInventory.js";
 const sha=v=>typeof v==="string"&&/^[a-f0-9]{40}$/.test(v);
 const need=(ok,message)=>{if(!ok)throw Error(message);};
 // Producer-only provisional limits. Operators retain independent blob reads.
-export const PUBLICATION_SNAPSHOT_LIMITS=Object.freeze({bytes:32*1024*1024,cacheEntries:1000});
+export const PUBLICATION_SNAPSHOT_LIMITS=SNAPSHOT_LIMITS;
 export function createMonitoringPublicationReader({token,fetchImpl=globalThis.fetch,cacheValidatedBlobs=false}={}){
  need(typeof token==="string"&&token.length>0&&token.length<=1024&&!/[\r\n]/.test(token)&&typeof fetchImpl==="function"&&typeof cacheValidatedBlobs==="boolean","Invalid publication reader configuration");
  // A reader is scoped to one invocation. Cache only raw, digest-verified
@@ -45,18 +45,15 @@ export function createMonitoringPublicationReader({token,fetchImpl=globalThis.fe
   }
   return files;
  }
+ async function inventory(commitSha){
+  const entries=await tree(commitSha);
+  return {commitSha,inventory:canonicalInventory([...entries.values()],{producerByteLimit:true})};
+ }
  async function snapshot(commitSha){
   const entries=await tree(commitSha),files=[];
-  const selected=[...entries].filter(([path])=>path.startsWith(folder)&&path.endsWith(".json")).sort(([a],[b])=>a<b?-1:a>b?1:0);
-  need(selected.length>0,"Missing canonical evidence");
-  need(selected.length<=1000,"Canonical snapshot exceeds file limit");
-  let selectedBytes=0;
-  for(const [path,item] of selected){
-   need(/^[-a-zA-Z0-9._]+\.json$/.test(path.slice(folder.length))&&item.type==="blob"&&item.mode==="100644"&&Number.isSafeInteger(item.size)&&item.size>=0&&item.size<=2*1024*1024,"Invalid canonical blob");
-   selectedBytes+=item.size;
-   if(cacheValidatedBlobs)need(selectedBytes<=PUBLICATION_SNAPSHOT_LIMITS.bytes,"Canonical snapshot exceeds producer byte limit");
-  }
-  for(const [path,item] of selected){
+  const selected=canonicalInventory([...entries.values()],{producerByteLimit:cacheValidatedBlobs});
+  for(const item of selected.files){
+   const {path}=item;
    let bytes=immutableBlobs.get(item.sha);
    if(bytes){
     need(bytes.length===item.size,"Cached blob size mismatch");
@@ -88,5 +85,5 @@ export function createMonitoringPublicationReader({token,fetchImpl=globalThis.fe
   need(ref.ref==="refs/heads/main"&&ref.object?.type==="commit"&&sha(ref.object.sha),"Invalid main reference");
   return ref.object.sha;
  }
- return {snapshot,changedPaths,mainHead};
+ return {snapshot,changedPaths,mainHead,inventory};
 }
