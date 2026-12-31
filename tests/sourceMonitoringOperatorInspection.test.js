@@ -1,7 +1,7 @@
 /** @jest-environment node */
 import {createHash} from "node:crypto";
 import {Buffer} from "node:buffer";
-import {inspectMonitoringOperator} from "../scripts/evidence/sourceMonitoringOperatorInspection.js";
+import {inspectMonitoringOperator,isMonitoringOperatorReadAllowed} from "../scripts/evidence/sourceMonitoringOperatorInspection.js";
 import {initialSharedMonitoringFiles} from "../scripts/evidence/sourceMonitoringSharedStore.js";
 const root="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar";
 const token="read-only-fixture",env={SOURCE_MONITORING_OPERATOR_READ_TOKEN:token,SOURCE_MONITORING_OPERATOR_TARGET:"ops/source-monitoring-storage-drill-100-1"};
@@ -42,7 +42,7 @@ test("unavailable state and absent held worker are not recovery authority",async
 });
 test("proposal inspection requires explicitly reviewed check names",async()=>{
  const f=fixture();
- for(const mode of ["pending-rebase","abandoned","lost-submission"]){
+ for(const mode of ["pending-rebase","abandoned","lost-submission","merged-publication","published-cleanup"]){
   await expect(inspectMonitoringOperator({mode,env,fetchImpl:f.fetchImpl})).rejects.toThrow("Missing reviewed required checks");
  }
  expect(f.fetchImpl).not.toHaveBeenCalled();
@@ -52,4 +52,12 @@ test("retired public production operator target cannot read legacy journals",asy
  const f=fixture();
  await expect(inspectMonitoringOperator({env:{...env,SOURCE_MONITORING_OPERATOR_TARGET:"production"},fetchImpl:f.fetchImpl})).rejects.toThrow("Explicit operator target");
  expect(f.fetchImpl).not.toHaveBeenCalled();
+});
+
+test("only the exact check-runs GET route is admitted for protected merge inspection",()=>{
+ const path=root+"/commits/"+"a".repeat(40)+"/check-runs";
+ expect(isMonitoringOperatorReadAllowed(path+"?filter=latest&per_page=100",null)).toBe(true);
+ for(const url of [path,path+"?filter=all&per_page=100",path+"?filter=latest&per_page=100&page=2",path.replace("a".repeat(40),"main")+"?filter=latest&per_page=100",root+"/check-runs/1"]){
+  expect(isMonitoringOperatorReadAllowed(url,null)).toBe(false);
+ }
 });

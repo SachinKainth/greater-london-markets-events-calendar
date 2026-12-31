@@ -3,6 +3,7 @@
 import {recoverPreRetrievalMonitoringRun,recoverInterruptedMonitoringRun,recoverFinishedMonitoringLease,recoverUnstartedMonitoringLease} from "./sourceMonitoringPreRetrievalRecovery.js";
 import {recoverMonitoringPendingBase} from "./sourceMonitoringPendingRebase.js";
 import {recoverAbandonedMonitoringPublication,recoverLostMonitoringSubmission} from "./sourceMonitoringPublicationAbandonment.js";
+import {recoverMergedMonitoringPublication,recoverPublishedMonitoringPending} from "./sourceMonitoringMergedPublicationRecovery.js";
 import {reconcileConfirmedMonitoringReceipt,reconcileMissingMonitoringReceipt} from "./sourceMonitoringReceiptRecovery.js";
 import {MONITORING_STATE_BRANCH} from "./sourceMonitoringSharedStore.js";
 import {isMonitoringOperatorReadAllowed,OPERATOR_INSPECTION_MAX_READS,validOperatorTarget,PRIVATE_OPERATOR_TARGET} from "./sourceMonitoringOperatorInspection.js";
@@ -21,6 +22,8 @@ const modes=Object.freeze({
  "pending-rebase":{execute:recoverMonitoringPendingBase,writes:["pending"],extra:["planDigest"],checks:true},
  abandoned:{execute:recoverAbandonedMonitoringPublication,writes:["publication"],extra:["planDigest"],checks:true},
  "lost-submission":{execute:recoverLostMonitoringSubmission,writes:["publication"],extra:["planDigest"],checks:true},
+ "merged-publication":{execute:recoverMergedMonitoringPublication,writes:["publication"],extra:["planDigest"],checks:true,result:"published"},
+ "published-cleanup":{execute:recoverPublishedMonitoringPending,writes:["pending"],extra:["planDigest"],checks:true,result:"cleared"},
  "confirmed-receipt":{execute:reconcileConfirmedMonitoringReceipt,writes:["reviews"],extra:["mainCommit","reviewId"],receipt:true},
  "missing-receipt":{execute:reconcileMissingMonitoringReceipt,writes:["provider","reviews"],extra:["mainCommit","providerId","reviewId"],receipt:true,lookup:true}
 });
@@ -109,6 +112,6 @@ export async function applyMonitoringOperatorRecovery({mode,env={},envelope,fetc
   }
  }
  const result=await entry.execute(options);
- need(["reconciled","rebased","held","submitted"].includes(result?.status),"Unconfirmed recovery result");
+ need((entry.result?[entry.result]:["reconciled","rebased","held","submitted"]).includes(result?.status),"Unconfirmed recovery result");
  return {mode,target,...(isPrivate?{stateRepositoryId:controls.repositoryId}:{}),githubReads:reads+(readBinding?.counters().reads??0)+(writeBinding?.counters().reads??0),journalWrites:isPrivate?writeBinding.counters().writes:writes,providerReads,result};
 }

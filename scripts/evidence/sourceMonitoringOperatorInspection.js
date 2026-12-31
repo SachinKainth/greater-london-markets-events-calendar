@@ -4,12 +4,13 @@ import {inspectMonitoringRecovery} from "./sourceMonitoringRecoveryReport.js";
 import {inspectInterruptedMonitoringEvidence} from "./sourceMonitoringInterruptedEvidence.js";
 import {inspectMonitoringPendingRebase} from "./sourceMonitoringPendingRebase.js";
 import {inspectAbandonedMonitoringPublication,inspectLostMonitoringSubmission} from "./sourceMonitoringPublicationAbandonment.js";
+import {inspectMergedMonitoringPublication,inspectPublishedMonitoringPending} from "./sourceMonitoringMergedPublicationRecovery.js";
 import {createMonitoringWorkerVerifier} from "./sourceMonitoringWorkerVerification.js";
 import {createSharedMonitoringStore,initialSharedMonitoringFiles} from "./sourceMonitoringSharedStore.js";
 import {createPrivateMonitoringStorage,reviewedPrivateStorageControls} from "./sourceMonitoringPrivateStorage.js";
 const root="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
-const modes=new Set(["status","worker","interrupted","pending-rebase","abandoned","lost-submission"]);
+const modes=new Set(["status","worker","interrupted","pending-rebase","abandoned","lost-submission","merged-publication","published-cleanup"]);
 const journalPaths=new Set(initialSharedMonitoringFiles().map(f=>"/contents/"+f.path));
 export const OPERATOR_INSPECTION_MAX_READS=3500;
 export const PRIVATE_OPERATOR_TARGET="private-state";
@@ -21,6 +22,7 @@ export function isMonitoringOperatorReadAllowed(url,branch){
  return /^\/git\/(?:commits|blobs)\/[a-f0-9]{40}$/.test(path)&&url===root+path||
  /^\/git\/trees\/[a-f0-9]{40}$/.test(path)&&url===root+path+"?recursive=1"||
  url===root+"/git/ref/heads/main"||
+ /^\/commits\/[a-f0-9]{40}\/check-runs$/.test(path)&&url===root+path+"?filter=latest&per_page=100"||
  /^\/compare\/[a-f0-9]{40}\.\.\.[a-f0-9]{40}$/.test(path)&&url===root+path+"?per_page=1"||
  /^\/pulls\/[1-9][0-9]*$/.test(path)&&url===root+path||
  /^\/pulls\?state=all&head=SachinKainth%3Aops%2Fsource-monitoring-evidence-[a-f0-9]{40}(?:&base=main)?&per_page=100$/.test(url.slice(root.length))||
@@ -72,7 +74,7 @@ export async function inspectMonitoringOperator({mode="status",env={},fetchImpl=
    need(Array.isArray(requiredChecks)&&requiredChecks.length>0&&requiredChecks.length<=100&&requiredChecks.every(c=>typeof c==="string"&&c.length>0&&c.length<=200&&c.trim()===c)&&new Set(requiredChecks).size===requiredChecks.length,"Invalid reviewed required checks");
   }
   const publication={token,fetchImpl:readOnly,requiredChecks};
-  const inspect=mode==="interrupted"?inspectInterruptedMonitoringEvidence:mode==="pending-rebase"?inspectMonitoringPendingRebase:mode==="abandoned"?inspectAbandonedMonitoringPublication:inspectLostMonitoringSubmission;
+  const inspect=mode==="interrupted"?inspectInterruptedMonitoringEvidence:mode==="pending-rebase"?inspectMonitoringPendingRebase:mode==="abandoned"?inspectAbandonedMonitoringPublication:mode==="lost-submission"?inspectLostMonitoringSubmission:mode==="merged-publication"?inspectMergedMonitoringPublication:inspectPublishedMonitoringPending;
   report=await inspect({...opts,publication});
  }
  return {mode,target,...(isPrivate?{stateRepositoryId:repositoryId}:{}),githubReads:reads+(binding?.counters().reads??0),report,recoveryAuthorized:false};
