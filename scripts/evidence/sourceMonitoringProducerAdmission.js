@@ -6,6 +6,7 @@ import {realpathSync} from "node:fs";
 import process from "node:process";
 import {CANONICAL_EVIDENCE_FOLDER,canonicalInventory} from "./sourceMonitoringSnapshotInventory.js";
 import {validatePublicationBlobSeeds} from "./sourceMonitoringPublicationReader.js";
+import {validBudget} from "./sourceMonitoringRequestPolicy.js";
 import {reviewedProducerBudget} from "./sourceMonitoringProducerBudget.js";
 import {reviewedPrivateStorageControls} from "./sourceMonitoringPrivateStorage.js";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
@@ -14,14 +15,17 @@ function localGit(cwd,args,{input,maxBuffer=2*1024*1024}={}){
  try{return execFileSync("git",["--no-replace-objects","--no-optional-locks",...args],{cwd,input,timeout:15000,maxBuffer,stdio:[input===undefined?"ignore":"pipe","pipe","pipe"],env:{PATH:process.env.PATH,GIT_CONFIG_NOSYSTEM:"1",GIT_CONFIG_GLOBAL:"/dev/null",GIT_TERMINAL_PROMPT:"0",GIT_NO_LAZY_FETCH:"1",GIT_ALLOW_PROTOCOL:""}});}
  catch{throw Error("Local Git inventory unavailable");}
 }
-// Retain the conservative cold-read allowance even when local seeds are
-// available: eviction and a changed candidate can still require remote I/O.
-// Four public preflight GETs outside the lease. A cold base snapshot takes
-// one main ref, one commit, one tree and one GET per unique blob under lease.
-// Measured no-work lifecycle overhead: 53 private calls beyond 4 per public
-// call; add 8 more readback calls each for acquire/release. This is a
-// provisional conservative admission reserve, NOT an entire-run upper bound.
-export const PRODUCER_ADMISSION_LIMITS=Object.freeze({preflightGets:4,baseGets:3,privatePerPublication:4,privateReserve:69});
+// A single selected source reserves a robots/source pair. The measured
+// full lifecycle consumed 58 publication GETs, 4 POSTs and 557 private
+// operations. Keep a cold unique-blob allowance on top of the seeded path;
+// 325 private nonpublication calls plus 8 extra readbacks for each of the
+// 11 observed PUTs (including acquisition/release). This is a conservative
+// admission floor for the measured path, NOT a proof of all recovery paths.
+export const PRODUCER_ADMISSION_LIMITS=Object.freeze({preflightGets:4,oneSourceGets:58,oneSourcePosts:4,privatePerPublication:4,privateReserve:413,maxSourceRequestsPerRun:2});
+
+export function requireProducerBatch(config){
+ need(validBudget(config?.budget)&&config.budget.maxRequestsPerRun<=PRODUCER_ADMISSION_LIMITS.maxSourceRequestsPerRun,"Hosted producer batch exceeds reviewed single-source limit");
+}
 
 export function parseProducerInventory(output){
  need(typeof output==="string"&&output.endsWith("\0"),"Invalid local Git inventory");
@@ -77,10 +81,10 @@ export function admitProducerInventory({inventory,budget,privateRequestLimit}){
  need(Array.isArray(inventory?.files),"Missing producer inventory");
  const validated=canonicalInventory(inventory.files.map(f=>({...f,type:"blob"})),{producerByteLimit:true});
  need(validated.bytes===inventory.bytes&&validated.uniqueBlobs===inventory.uniqueBlobs,"Invalid producer inventory");
- const {preflightGets,baseGets,privatePerPublication,privateReserve}=PRODUCER_ADMISSION_LIMITS;
- const minimumPublicationGets=preflightGets+baseGets+validated.uniqueBlobs;
+ const {preflightGets,oneSourceGets,oneSourcePosts,privatePerPublication,privateReserve}=PRODUCER_ADMISSION_LIMITS;
+ const minimumPublicationGets=oneSourceGets+validated.uniqueBlobs;
  need(Number.isSafeInteger(budget?.gets)&&Number.isSafeInteger(budget?.posts)&&budget.posts>=0&&Number.isSafeInteger(privateRequestLimit),"Invalid producer admission budget");
- need(budget.gets>=minimumPublicationGets,"Producer publication budget cannot cover cold snapshot");
+ need(budget.gets>=minimumPublicationGets&&budget.posts>=oneSourcePosts,"Producer publication budget cannot cover single-source lifecycle");
  const reservedPrivateRequests=privatePerPublication*(budget.gets-preflightGets+budget.posts)+privateReserve;
  need(reservedPrivateRequests<=privateRequestLimit,"Producer private budget cannot cover publication envelope");
  return {inventory:validated,minimumPublicationGets,reservedPrivateRequests};
