@@ -10,11 +10,11 @@ const sha=value=>typeof value==="string"&&/^[a-f0-9]{40}$/.test(value);
 // readContext must load config, reviewed source permissions and claim report
 // from the requested immutable main commit, never from a proposal branch.
 // Evidence itself is read independently by the publication controls.
-export async function executeSharedPublicationMonitoring({enabled=false,storage,beginLeaseSettlement,holder,runId,readContext,publication,notificationsEnabled=false,email,clock=Date.now,createResolver,request,wait}={}){
+export async function executeSharedPublicationMonitoring({enabled=false,storage,beginLeaseSettlement,producerCapacityAdmission=false,holder,runId,readContext,publication,notificationsEnabled=false,email,clock=Date.now,createResolver,request,wait}={}){
  if(enabled!==true)return {status:"disabled"};
  need(typeof readContext==="function","Authoritative monitoring context required");
  need(typeof clock==="function"&&publication&&typeof publication.token==="string","Missing protected monitoring controls");
- const lease=createSharedMonitoringLease({...storage,holder,clock,beginLeaseSettlement});
+ const lease=createSharedMonitoringLease({...storage,holder,clock,beginLeaseSettlement,producerCapacityAdmission});
  return lease.withLease(({assertOwned})=>{
   const controls=createMonitoringPublicationControls({...publication,storage,clock,assertOwned});
   return executeSharedPublicationMonitoringUnderLease({controls,storage,runId,readContext,notificationsEnabled,email,clock,createResolver,request,wait,assertOwned});
