@@ -4,8 +4,8 @@ import {createHash} from "node:crypto";
 import {runHostedMonitoring} from "../scripts/evidence/sourceMonitoringHostedEntry.js";
 const commit="a".repeat(40),now=Date.parse("2026-12-30T06:17:00Z");
 function fixture(){
- const env={SOURCE_MONITORING_ENABLED:"true",GITHUB_ACTIONS:"true",GITHUB_REPOSITORY:"SachinKainth/greater-london-markets-events-calendar",GITHUB_REF:"refs/heads/main",GITHUB_EVENT_NAME:"schedule",GITHUB_SHA:commit,GITHUB_RUN_ID:"123",GITHUB_RUN_ATTEMPT:"1",SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED:"true",SOURCE_MONITORING_PRODUCER_BUDGET_JSON:JSON.stringify({commitSha:commit,armedAt:now-1000,stopAt:now+3600000,gets:30,posts:4}),SOURCE_MONITORING_PRIVATE_STATE_READY:"true",SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:"987654321",SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:"200",SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN:"fixture-storage",SOURCE_MONITORING_PUBLICATION_TOKEN:"fixture-publication",SOURCE_MONITORING_REQUIRED_CHECKS_JSON:'["build-test-lint"]'};
- const context={commitSha:commit,config:{enabled:true,approvedForNetwork:true},sourceReviews:[]};
+ const env={SOURCE_MONITORING_ENABLED:"true",GITHUB_ACTIONS:"true",GITHUB_REPOSITORY:"SachinKainth/greater-london-markets-events-calendar",GITHUB_REF:"refs/heads/main",GITHUB_EVENT_NAME:"schedule",GITHUB_SHA:commit,GITHUB_RUN_ID:"123",GITHUB_RUN_ATTEMPT:"1",SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED:"true",SOURCE_MONITORING_PRODUCER_BUDGET_JSON:JSON.stringify({commitSha:commit,armedAt:now-1000,stopAt:now+3600000,gets:64,posts:4}),SOURCE_MONITORING_PRIVATE_STATE_READY:"true",SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:"987654321",SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:"700",SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN:"fixture-storage",SOURCE_MONITORING_PUBLICATION_TOKEN:"fixture-publication",SOURCE_MONITORING_REQUIRED_CHECKS_JSON:'["build-test-lint"]'};
+ const context={commitSha:commit,config:{enabled:true,approvedForNetwork:true,budget:{maxScheduledSources:4,maxRequestsPerRun:2,maxRequestsPerRolling24Hours:12,maxRequestsPerHostPerRolling24Hours:3,maxConcurrentRequests:1,minHostSpacingSeconds:10,timeoutSeconds:20,maxResponseBytes:2097152,maxRedirects:2,maxRunMinutes:10}},sourceReviews:[]};
  const readContext=jest.fn(async()=>context);
  const storage={token:"internal-private-state-adapter",fetchImpl:jest.fn()},beginLeaseSettlement=jest.fn(),makeStorage=jest.fn(()=>({storage,beginLeaseSettlement}));
  const bytes=Buffer.from("{}"),blobSha=createHash("sha1").update("blob 2\0").update(bytes).digest("hex");
@@ -37,7 +37,7 @@ test("composes the existing engine with immutable context and distinct credentia
  expect(f.readContext).toHaveBeenCalledWith(commit);
  expect(f.readBlobSeeds).toHaveBeenCalledWith({root:"fixture",commitSha:commit,inventory:f.inventory});
  expect(f.makeReader).toHaveBeenCalledWith({token:"fixture-publication",fetchImpl:expect.any(Function)});
- expect(f.makeStorage).toHaveBeenCalledWith({repositoryId:987654321,requestLimit:200,credential:"fixture-storage",mode:"write",fetchImpl:expect.any(Function),clock:expect.any(Function),reserveLeaseSettlement:true});
+ expect(f.makeStorage).toHaveBeenCalledWith({repositoryId:987654321,requestLimit:700,credential:"fixture-storage",mode:"write",fetchImpl:expect.any(Function),clock:expect.any(Function),reserveLeaseSettlement:true});
  expect(f.execute).toHaveBeenCalledWith({enabled:true,holder:"github:123:1",runId:"github:123:1",readContext:f.readContext,storage:f.storage,beginLeaseSettlement:f.beginLeaseSettlement,publication:{token:"fixture-publication",requiredChecks:["build-test-lint"],fetchImpl:f.makeReader.mock.calls[0][0].fetchImpl,cacheValidatedBlobs:true,seedBlobs:f.seedBlobs},notificationsEnabled:false});
 });
 test("refuses changed remote main or mismatched checkout before invoking the engine",async()=>{
@@ -79,7 +79,7 @@ test.each([["SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID","1187438579"],["SOUR
 });
 
 test("impossible private allowance fails before credentials or any provider composition",async()=>{
- const f=fixture();f.env.SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT="188";
+ const f=fixture();f.env.SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT="668";
  Object.defineProperty(f.env,"SOURCE_MONITORING_PUBLICATION_TOKEN",{get(){throw Error("credential accessed");}});
  Object.defineProperty(f.env,"SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN",{get(){throw Error("credential accessed");}});
  await expect(f.run()).rejects.toThrow("Producer private budget cannot cover publication envelope");
@@ -107,5 +107,13 @@ test("bad or incomplete local blob seeds refuse before credential lookup or priv
  f.readBlobSeeds.mockReturnValueOnce([]).mockReturnValueOnce([{...f.seedBlobs[0],bytes:Buffer.from("[]")}]);
  await expect(f.run()).rejects.toThrow("Incomplete publication blob seeds");
  await expect(f.run()).rejects.toThrow("Publication blob seed integrity mismatch");
+ expect(f.makeReader).not.toHaveBeenCalled();expect(f.makeStorage).not.toHaveBeenCalled();expect(f.execute).not.toHaveBeenCalled();
+});
+
+test.each([3,4,12,undefined])("refuses a wider or missing hosted batch before credential access (%s)",async maxRequestsPerRun=>{
+ const f=fixture();f.context.config.budget.maxRequestsPerRun=maxRequestsPerRun;
+ Object.defineProperty(f.env,"SOURCE_MONITORING_PUBLICATION_TOKEN",{get(){throw Error("credential accessed");}});
+ Object.defineProperty(f.env,"SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN",{get(){throw Error("credential accessed");}});
+ await expect(f.run()).rejects.toThrow("Hosted producer batch exceeds reviewed single-source limit");
  expect(f.makeReader).not.toHaveBeenCalled();expect(f.makeStorage).not.toHaveBeenCalled();expect(f.execute).not.toHaveBeenCalled();
 });
