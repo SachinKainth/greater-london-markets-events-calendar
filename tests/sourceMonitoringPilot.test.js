@@ -11,6 +11,7 @@ test("disabled monitoring pilot uses exact canonical evidence anchors and bounde
  expect(new Set(pilot.sources.map(s=>s.sourceId)).size).toBe(9);
  const scheduled=pilot.sources.filter(s=>s.mode==="scheduled-candidate");
  expect(scheduled).toHaveLength(pilot.budget.maxScheduledSources);
+ expect(pilot.budget.maxRequestsPerRun).toBe(2);
  expect(pilot.budget.maxRequestsPerRolling24Hours).toBe(12);
  for(const s of pilot.sources){
   const anchor=obs.get(s.anchorObservationId);
