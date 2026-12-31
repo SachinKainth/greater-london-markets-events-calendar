@@ -1,13 +1,15 @@
 // Offline tests of exact local tree admission and remote metadata-only
 // preflight through the real guarded publication transport.
 import assert from "node:assert/strict";
+import {Buffer} from "node:buffer";
+import {createHash} from "node:crypto";
 import {execFileSync} from "node:child_process";
 import {mkdirSync,mkdtempSync,rmSync,writeFileSync} from "node:fs";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
-import {admitProducerInventory,confirmProducerInventory,localProducerAdmission,parseProducerInventory,readProducerInventory} from "./sourceMonitoringProducerAdmission.js";
+import {admitProducerInventory,confirmProducerInventory,localProducerAdmission,parseProducerInventory,readProducerInventory,readProducerBlobSeeds,parseProducerBlobBatch} from "./sourceMonitoringProducerAdmission.js";
 import {CANONICAL_EVIDENCE_FOLDER} from "./sourceMonitoringSnapshotInventory.js";
-import {createMonitoringPublicationReader} from "./sourceMonitoringPublicationReader.js";
+import {createMonitoringPublicationReader,validatePublicationBlobSeeds} from "./sourceMonitoringPublicationReader.js";
 import {createProducerPublicationBudget} from "./sourceMonitoringProducerBudget.js";
 const folder=CANONICAL_EVIDENCE_FOLDER,commit="a".repeat(40),tree="b".repeat(40),blob="c".repeat(40),now=Date.parse("2026-12-30T06:17:00Z");
 const permit={commitSha:commit,armedAt:now-1000,stopAt:now+3600000,gets:20,posts:2};
@@ -38,6 +40,35 @@ export async function runSyntheticProducerAdmission(){
   writeFileSync(join(root,folder,"a.json"),"different working tree");
   assert.deepEqual(readProducerInventory({root,commitSha:actual}),inventory);
   passed("exact-local-git-tree");
+  const seeds=readProducerBlobSeeds({root,commitSha:actual,inventory});
+  assert.equal(seeds.length,1);assert.equal(seeds[0].bytes.toString(),"{}");
+  assert.equal(seeds[0].sha,inventory.files[0].sha);
+  assert.throws(()=>readProducerBlobSeeds({root,commitSha:actual,inventory:{...inventory,bytes:5}}),/inventory mismatch/);
+  assert.throws(()=>readProducerBlobSeeds({root,commitSha:commit,inventory}),/checkout mismatch/);
+  passed("exact-local-immutable-blob-not-working-tree");
+  const {sha,bytes}=seeds[0],wire=Buffer.concat([Buffer.from(sha+" blob 2\n"),bytes,Buffer.from("\n")]);
+  assert.deepEqual(parseProducerBlobBatch(wire,inventory),seeds);
+  for(const [name,input,error] of [
+   ["missing",Buffer.from(sha+" missing\n"),/blob header/],
+   ["wrong-type",Buffer.concat([Buffer.from(sha+" tree 2\n"),bytes,Buffer.from("\n")]),/blob header/],
+   ["truncated",wire.subarray(0,-1),/Incomplete local Git blob/],
+   ["extra",Buffer.concat([wire,Buffer.from("extra")]),/Unexpected local Git blob data/],
+   ["corrupt",Buffer.concat([Buffer.from(sha+" blob 2\n[]\n")]),/integrity mismatch/]
+  ]){
+   assert.throws(()=>parseProducerBlobBatch(input,inventory),error);passed("local-blob-batch-"+name);
+  }
+  for(const [name,input,error] of [
+   ["incomplete",[],/Incomplete publication blob seeds/],
+   ["unknown-hash",[{sha:"f".repeat(40),bytes}],/inventory mismatch/],
+   ["wrong-size",[{sha,bytes:Buffer.from("[] ")}],/inventory mismatch/],
+   ["wrong-digest",[{sha,bytes:Buffer.from("[]")}],/integrity mismatch/]
+  ]){
+   assert.throws(()=>validatePublicationBlobSeeds(input,inventory),error);passed("blob-seed-"+name);
+  }
+  const invalid=Buffer.from([255]),invalidHash=createHash("sha1").update("blob 1\0").update(invalid).digest("hex");
+  assert.throws(()=>validatePublicationBlobSeeds([{sha:invalidHash,bytes:invalid}]),/Invalid publication blob seed JSON/);passed("blob-seed-invalid-utf8");
+  assert.throws(()=>validatePublicationBlobSeeds([seeds[0],seeds[0]]),/Invalid publication blob seed/);passed("blob-seed-duplicate");
+  assert.throws(()=>createMonitoringPublicationReader({token:"fixture",seedBlobs:seeds}),/require a bounded cache/);passed("blob-seed-requires-bounded-cache");
  }finally{rmSync(root,{recursive:true,force:true});}
  const initial=admit();assert.equal(initial.minimumPublicationGets,8);assert.equal(initial.reservedPrivateRequests,141);passed("duplicate-blobs-counted-once");
  assert.throws(()=>admit(sample(),{...permit,gets:7}),/cannot cover cold snapshot/);passed("publication-cap-short");
