@@ -19,9 +19,10 @@ function localGit(cwd,args,{input,maxBuffer=2*1024*1024}={}){
 // full lifecycle consumed 58 publication GETs, 4 POSTs and 557 private
 // operations. Keep a cold unique-blob allowance on top of the seeded path;
 // 325 private nonpublication calls plus 8 extra readbacks for each of the
-// 11 observed PUTs (including acquisition/release). This is a conservative
+// 11 observed PUTs (including acquisition/release), plus 12 guarded reads
+// for the six other private journals. This is a conservative
 // admission floor for the measured path, NOT a proof of all recovery paths.
-export const PRODUCER_ADMISSION_LIMITS=Object.freeze({preflightGets:4,oneSourceGets:58,oneSourcePosts:4,privatePerPublication:4,privateReserve:413,maxSourceRequestsPerRun:2});
+export const PRODUCER_ADMISSION_LIMITS=Object.freeze({preflightGets:4,oneSourceGets:58,oneSourcePosts:4,privatePerPublication:4,privateReserve:425,maxSourceRequestsPerRun:2});
 
 export function requireProducerBatch(config){
  need(validBudget(config?.budget)&&config.budget.maxRequestsPerRun<=PRODUCER_ADMISSION_LIMITS.maxSourceRequestsPerRun,"Hosted producer batch exceeds reviewed single-source limit");

@@ -15,7 +15,7 @@ const folder=CANONICAL_EVIDENCE_FOLDER,commit="a".repeat(40),tree="b".repeat(40)
 const permit={commitSha:commit,armedAt:now-1000,stopAt:now+3600000,gets:59,posts:4};
 const row=(name,identity=blob,size=2,mode="100644",type="blob")=>mode+" "+type+" "+identity+" "+size+"\t"+folder+name+"\0";
 const sample=()=>parseProducerInventory(row("a.json")+row("b.json"));
-function admit(inventory=sample(),budget=permit,privateRequestLimit=649){
+function admit(inventory=sample(),budget=permit,privateRequestLimit=661){
  return admitProducerInventory({inventory,budget,privateRequestLimit});
 }
 export async function runSyntheticProducerAdmission(){
@@ -32,10 +32,10 @@ export async function runSyntheticProducerAdmission(){
   assert.equal(inventory.bytes,4);assert.equal(inventory.uniqueBlobs,1);
   assert.deepEqual(inventory.files.map(f=>f.path),[folder+"a.json",folder+"b.json"]);
   assert.throws(()=>readProducerInventory({root,commitSha:commit}),/checkout mismatch/);
-  const env={GITHUB_SHA:actual,GITHUB_EVENT_NAME:"schedule",GITHUB_RUN_ATTEMPT:"1",SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED:"true",SOURCE_MONITORING_PRODUCER_BUDGET_JSON:JSON.stringify({...permit,commitSha:actual}),SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:"987654321",SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:"649"};
+  const env={GITHUB_SHA:actual,GITHUB_EVENT_NAME:"schedule",GITHUB_RUN_ATTEMPT:"1",SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED:"true",SOURCE_MONITORING_PRODUCER_BUDGET_JSON:JSON.stringify({...permit,commitSha:actual}),SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:"987654321",SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:"661"};
   Object.defineProperty(env,"SOURCE_MONITORING_PUBLICATION_TOKEN",{get(){throw Error("credential accessed");}});
   Object.defineProperty(env,"SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN",{get(){throw Error("credential accessed");}});
-  assert.equal(localProducerAdmission({env,root,now}).reservedPrivateRequests,649);
+  assert.equal(localProducerAdmission({env,root,now}).reservedPrivateRequests,661);
   // Read immutable committed objects, not a mutable working-tree replacement.
   writeFileSync(join(root,folder,"a.json"),"different working tree");
   assert.deepEqual(readProducerInventory({root,commitSha:actual}),inventory);
@@ -70,10 +70,10 @@ export async function runSyntheticProducerAdmission(){
   assert.throws(()=>validatePublicationBlobSeeds([seeds[0],seeds[0]]),/Invalid publication blob seed/);passed("blob-seed-duplicate");
   assert.throws(()=>createMonitoringPublicationReader({token:"fixture",seedBlobs:seeds}),/require a bounded cache/);passed("blob-seed-requires-bounded-cache");
  }finally{rmSync(root,{recursive:true,force:true});}
- const initial=admit();assert.equal(initial.minimumPublicationGets,59);assert.equal(initial.reservedPrivateRequests,649);passed("duplicate-blobs-counted-once");
+ const initial=admit();assert.equal(initial.minimumPublicationGets,59);assert.equal(initial.reservedPrivateRequests,661);passed("duplicate-blobs-counted-once");
  assert.throws(()=>admit(sample(),{...permit,gets:58}),/cannot cover single-source lifecycle/);passed("publication-cap-short");
  assert.throws(()=>admit(sample(),{...permit,posts:3}),/cannot cover single-source lifecycle/);passed("publication-write-cap-short");
- assert.throws(()=>admit(sample(),permit,648),/cannot cover publication envelope/);passed("private-cap-short");
+ assert.throws(()=>admit(sample(),permit,660),/cannot cover publication envelope/);passed("private-cap-short");
  assert.throws(()=>admit(sample(),{...permit,gets:1000,posts:8},1000),/cannot cover publication envelope/);passed("impossible-reviewed-envelope");
  assert.throws(()=>admit(parseProducerInventory(Array.from({length:1000},(_,i)=>row(i+".json",i.toString(16).padStart(40,"0"))).join("")),{...permit,gets:1000,posts:4},1000),/cannot cover single-source lifecycle/);passed("1000-unique-cold-snapshot");
  for(const [name,input,problem] of [
@@ -92,7 +92,7 @@ export async function runSyntheticProducerAdmission(){
  assert.equal(parseProducerInventory(Array.from({length:16},(_,i)=>row(i+".json",blob,2*1024*1024)).join("")).bytes,32*1024*1024);passed("exact-total-byte-limit");
  for(const problem of ["none","mismatch","moved","truncated","quota"]){
   const paths=[],entries=sample().files.map(file=>({...file,type:"blob"}));
-  const guard=createProducerPublicationBudget({budget:permit,privateRequestLimit:649,token:"fixture",clock:()=>now,fetchImpl:async(url,init)=>{
+  const guard=createProducerPublicationBudget({budget:permit,privateRequestLimit:661,token:"fixture",clock:()=>now,fetchImpl:async(url,init)=>{
    assert.equal(init.method,"GET");assert.equal(new Headers(init.headers).get("authorization"),"Bearer fixture");
    const path=url.split("/greater-london-markets-events-calendar")[1];paths.push(path);
    const payload=path==="/git/ref/heads/main"?{ref:"refs/heads/main",object:{type:"commit",sha:problem==="moved"&&paths.length===4?tree:commit}}:

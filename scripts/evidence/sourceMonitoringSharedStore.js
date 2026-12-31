@@ -52,6 +52,12 @@ const kinds=Object.freeze({
  reviews:{path:"source-monitoring-state/reviews.json",initial:newMonitoringReviewState,validate:replayMonitoringReviewState,advance:advanceMonitoringReviewState}
 });
 const maxBytes=512*1024,maxResponse=1024*1024;
+// Conservative pilot envelope, not Git storage usage (historical objects
+// remain reachable). Operators retain the original independent hard limits.
+export const PRODUCER_STATE_LIMITS=Object.freeze({
+ journalAdmissionBytes:48*1024,aggregateAdmissionBytes:128*1024,admissionRevisions:512,
+ writeBytes:64*1024,writeAttempts:32,responseBytes:128*1024,aggregateResponseBytes:32*1024*1024
+});
 const sha=v=>typeof v==="string"&&/^[a-f0-9]{40}$/.test(v);
 const uuid=v=>typeof v==="string"&&/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(v);
 const blob=bytes=>createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex");
@@ -138,9 +144,13 @@ export function createSharedMonitoringStore({kind,token,drillBranch=null,drillRe
   const validatedJournal=validate(kind,state);
   return {state,validatedJournal};
  }
- async function read(){
+ async function readWithSize(){
   const {bytes,blobSha}=await readBytes();
-  return {state:decodeState(bytes).state,blobSha};
+  return {state:decodeState(bytes).state,blobSha,byteLength:bytes.length};
+ }
+ async function read(){
+  const {state,blobSha}=await readWithSize();
+  return {state,blobSha};
  }
  // Recovery's two sweeps must still issue separate, bounded GETs. Reuse
  // the first fully validated journal only after checking the entire second
@@ -187,7 +197,7 @@ export function createSharedMonitoringStore({kind,token,drillBranch=null,drillRe
   need(after.blobSha===wanted&&after.state.mutationId===next.mutationId,"Monitoring state write unconfirmed or conflicting");
   return {...after,reconciled:failed};
  }
- return {read,advance,readForRecovery};
+ return {read,advance,readForRecovery,readWithSize};
 }
 
 // The caller must hold a confirmed whole-operation distributed lease. CAS
@@ -221,7 +231,23 @@ export function createSharedProviderJournal(options){
 // notifications). Only the exact confirmed acquisition authorizes work.
 // A failed callback, interrupted runner or uncertain release is not a
 // takeover signal. Reconciliation belongs to a separate reviewed procedure.
-export function createSharedMonitoringLease({holder,clock=Date.now,beginLeaseSettlement,...options}){
+// Inspect exact, hash-verified input lengths (including whitespace) and
+// replayed revisions. Never compact or overwrite history as part of admission.
+// The acquisition CAS re-reads the exact lease identity after this sweep.
+async function admitProducerState(options,before){
+ const limits=PRODUCER_STATE_LIMITS;
+ let bytes=0,revisions=0;
+ function add(value){
+  need(value.byteLength<=limits.journalAdmissionBytes,"Producer journal capacity exceeded");
+  bytes+=value.byteLength;revisions+=value.state.journal.revision;
+  need(bytes<=limits.aggregateAdmissionBytes,"Producer aggregate journal capacity exceeded");
+  need(revisions<=limits.admissionRevisions,"Producer journal revision capacity exceeded");
+ }
+ add(before);
+ for(const kind of Object.keys(kinds))if(kind!=="lease")add(await createSharedMonitoringStore({...options,kind}).readWithSize());
+}
+
+export function createSharedMonitoringLease({holder,clock=Date.now,beginLeaseSettlement,producerCapacityAdmission=false,...options}){
  need(typeof holder==="string"&&/^[a-zA-Z0-9][a-zA-Z0-9:._-]{0,199}$/.test(holder)&&typeof clock==="function"&&(beginLeaseSettlement===undefined||typeof beginLeaseSettlement==="function"),"Invalid monitoring lease holder");
  const store=createSharedMonitoringStore({...options,kind:"lease"});
  let busy=false;
@@ -229,8 +255,9 @@ export function createSharedMonitoringLease({holder,clock=Date.now,beginLeaseSet
   need(typeof work==="function"&&!busy,"Monitoring lease unavailable");
   busy=true;
   try{
-   const before=await store.read();
+   const before=producerCapacityAdmission?await store.readWithSize():await store.read();
    need(replayMonitoringLeaseState(before.state.journal)===null,"Monitoring lease already held");
+   if(producerCapacityAdmission)await admitProducerState(options,before);
    const leaseId=randomUUID(),identity={holder,leaseId};
    const acquire={...identity,type:"acquire",at:clock()};
    // Refuse BEFORE acquiring if the exact append-only journal cannot fit
