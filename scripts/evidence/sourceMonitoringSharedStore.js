@@ -1,3 +1,4 @@
+import {pilotWindowSlot} from "./sourceMonitoringPilotWindow.js";
 import {requireProducerSlotAvailable} from "./sourceMonitoringProducerSchedule.js";
 import {newMonitoringPendingState,validateMonitoringPendingState,advanceMonitoringPendingState} from "./sourceMonitoringPendingState.js";
 // Isolated GitHub-backed CAS for operational monitoring journals. Does not
@@ -324,7 +325,10 @@ export function createSharedMonitoringLease({holder,clock=Date.now,beginLeaseSet
    }
    const leaseId=randomUUID(),identity={holder,leaseId};
    const acquire={...identity,type:"acquire",at:clock()};
-   if(producerSlot!==undefined)requireProducerSlotAvailable({permit:producerSlot,holder,events:before.state.journal.events,now:acquire.at});
+   if(producerSlot!==undefined){
+    requireProducerSlotAvailable({permit:producerSlot,holder,events:before.state.journal.events,now:acquire.at});
+    acquire.pilotWindow=producerSlot.pilotWindow;
+   }
    // Refuse BEFORE acquiring if the exact append-only journal cannot fit
    // both the acquisition and a subsequent (larger) reviewed reconciliation.
    // The latest representable timestamp conservatively bounds serialized
@@ -346,7 +350,8 @@ export function createSharedMonitoringLease({holder,clock=Date.now,beginLeaseSet
     await assertOwned();
     // The exact acquired append-only journal, not a caller option or
     // mutable permit, determines whether this is the reserved final drain.
-    const finalDrainOnly=producerCapacityAdmission&&acquired.state.journal.events.filter(e=>e.type==="acquire").length===PRODUCER_STATE_LIMITS.lifetimeAcquisitions;
+    const confirmedAcquisitions=acquired.state.journal.events.filter(e=>e.type==="acquire"),confirmed=confirmedAcquisitions.at(-1);
+    const finalDrainOnly=producerCapacityAdmission&&(confirmedAcquisitions.length===PRODUCER_STATE_LIMITS.lifetimeAcquisitions||confirmed.pilotWindow!==undefined&&pilotWindowSlot(confirmed.pilotWindow,confirmed.at).finalDrainOnly);
     const result=await work({leaseId,assertOwned,...(producerCapacityAdmission?{finalDrainOnly}:{})});
     // Only a successful callback may enter the isolated settlement phase.
     // Failed/uncertain work retains the acquired lease for reviewed recovery.

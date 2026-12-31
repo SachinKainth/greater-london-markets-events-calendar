@@ -6,6 +6,7 @@ import {execFileSync} from "node:child_process";
 import {realpathSync,statSync} from "node:fs";
 import process from "node:process";
 import {initialSharedMonitoringFiles,decodeMonitoringRetentionJournal,verifyMonitoringRetentionTransition,PRODUCER_STATE_LIMITS} from "./sourceMonitoringSharedStore.js";
+import {pilotWindowSlot,pilotWindowCeilings} from "./sourceMonitoringPilotWindow.js";
 import {inspectMonitoringRecovery} from "./sourceMonitoringRecoveryReport.js";
 
 export const RETENTION_LIMITS=Object.freeze({
@@ -131,13 +132,15 @@ export async function inspectMonitoringRetention({genesisCommit,headCommit,readO
  need(revisionTotal===history.length-1,"Retention history/revision total mismatch");
  const objects=[...inventory.values()].sort((a,b)=>a.oid<b.oid?-1:a.oid>b.oid?1:0);
  const stopReasons=[...recovery.reasons];
- if(acquisitionCount>=PRODUCER_STATE_LIMITS.lifetimeAcquisitions)stopReasons.push("pilot-lifetime-exhausted");
+ const bound=states.lease.journal.events.filter(e=>e.type==="acquire"&&e.pilotWindow!==undefined).at(-1);
+ const windowSlot=bound?pilotWindowSlot(bound.pilotWindow,bound.at):null;
+ if(acquisitionCount>=PRODUCER_STATE_LIMITS.lifetimeAcquisitions||windowSlot?.finalDrainOnly)stopReasons.push("pilot-lifetime-exhausted");
  // Only non-secret aggregate facts and cryptographic commitments leave the
  // verifier. No raw journals, evidence, identities, paths or email payloads.
  const report={schemaVersion:1,genesisCommit,headCommit,snapshotDigest:recovery.snapshotDigest,objectInventoryDigest:digest(objects),
   commitCount:history.length,objectCount:objects.length,retainedBytes,reads,bytesRead,revisionTotal,
   acquisitions:acquisitionCount,chargedRequests:recovery.counts.requests,reviewRecords:recovery.counts.reviews,providerRecords:recovery.counts.providerRecords,
-  pendingObservations:recovery.pending.observationIds.length,stopReasons,retentionVerified:true,continuationAuthorized:false};
+  pendingObservations:recovery.pending.observationIds.length,stopReasons,...(bound?{pilotWindow:bound.pilotWindow,pilotStopAt:windowSlot.stopAt,pilotCeilings:pilotWindowCeilings(bound.pilotWindow)}:{}),retentionVerified:true,continuationAuthorized:false};
  return {...report,reportDigest:digest(report)};
 }
 

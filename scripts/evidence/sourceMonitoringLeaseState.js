@@ -1,5 +1,6 @@
 // Pure distributed lease history. The shared CAS adapter must confirm the
 // acquire event before side effects. Time alone never authorizes takeover.
+import {pilotWindowSlot,normalizePilotWindow,samePilotWindow,PILOT_WINDOW_LIMITS} from "./sourceMonitoringPilotWindow.js";
 import {createHash} from "node:crypto";
 const hash=v=>createHash("sha256").update(JSON.stringify(v)).digest("hex");
 const need=(ok,message)=>{if(!ok)throw Error(message);};
@@ -15,13 +16,21 @@ export function newMonitoringLeaseState(){
 export function replayMonitoringLeaseState(state){
  need(keys(state,"checksum,events,revision,schemaVersion")&&state.schemaVersion===1&&Array.isArray(state.events)&&
   state.events.length<=maxEvents&&state.revision===state.events.length&&state.checksum===hash(state.events),"Invalid monitoring lease state");
- let active=null,last=-1;
+ let active=null,last=-1,boundWindow=null,lastBoundSlot=-1,lastAcquisitionAt=-1,acquisitions=0;
  const used=new Set();
  for(const e of state.events){
   need(e&&instant(e.at)&&e.at>=last&&holder(e.holder)&&leaseId(e.leaseId),"Invalid monitoring lease identity or chronology");
   last=e.at;
   if(e.type==="acquire"){
-   need(keys(e,"at,holder,leaseId,type")&&active===null&&!used.has(e.leaseId),"Monitoring lease already held or reused");
+   const scoped=keys(e,"at,holder,leaseId,pilotWindow,type");
+   need((scoped||keys(e,"at,holder,leaseId,type"))&&active===null&&!used.has(e.leaseId),"Monitoring lease already held or reused");
+   acquisitions++;
+   if(scoped){
+    const window=normalizePilotWindow(e.pilotWindow),eligible=pilotWindowSlot(window,e.at);
+    need(/^github:[1-9][0-9]*:1$/.test(e.holder)&&Number.isSafeInteger(Number(e.holder.split(":")[1]))&&acquisitions<=PILOT_WINDOW_LIMITS.slots&&eligible.slot>lastBoundSlot&&lastAcquisitionAt<eligible.slot&&(!boundWindow||samePilotWindow(boundWindow,window)),"Invalid bound monitoring pilot acquisition");
+    boundWindow=window;lastBoundSlot=eligible.slot;
+   }else need(boundWindow===null,"Unbound acquisition after monitoring pilot window was bound");
+   lastAcquisitionAt=e.at;
    used.add(e.leaseId);
    active={holder:e.holder,leaseId:e.leaseId,acquiredAt:e.at};
   }else{

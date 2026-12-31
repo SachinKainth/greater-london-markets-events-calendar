@@ -68,7 +68,7 @@ function seedHistory(files,target,holderPadding=80){
  return {lease:lease.length,runs:runs.length};
 }
 
-function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=129,privateLimit=953,robotsDenied=false,maxRequestsPerRun=2,hostSpacingSeconds=10,slowReadbacks=false,historyBytes=0,historyHolderPadding=80,paddedKinds=[],padMetadata=false,padPublicMetadata=false,expireOnReservation=false,privateLatencyMs=0,raceLease=false,lostSubmission=false,priorAcquisitions=0,reusedHolder=false,duplicateScheduledHistory=false}={}){
+function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=129,privateLimit=953,robotsDenied=false,maxRequestsPerRun=2,hostSpacingSeconds=10,slowReadbacks=false,historyBytes=0,historyHolderPadding=80,paddedKinds=[],padMetadata=false,padPublicMetadata=false,expireOnReservation=false,privateLatencyMs=0,raceLease=false,lostSubmission=false,priorAcquisitions=0,reusedHolder=false,duplicateScheduledHistory=false,slotCount=8}={}){
  let workerRunning=false,checkConclusion="success",duplicatePr=false,blockReadback=false,failWriteKind=null;
  let main=base,runNumber=0,priorReservations=0,startedMain=base,runStartedAt=initialTime,scheduledSlot=initialTime,now=initialTime,blobReads=0,violations=0,sourceRequests=0,robotsRequests=0,rawWrittenBytes=0,branchCreated=false,pr=null,stagedEntries=null,binding;
  const files=new Map(initialSharedMonitoringFiles().map(f=>["/contents/"+f.path,Buffer.from(f.content,"utf8")]));
@@ -102,7 +102,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=129,privateLim
  const sources=Array.from({length:sourceCount},(_,i)=>({sourceId:"source:https://fixture-"+i+".invalid/events",anchorObservationId:"anchor-"+i,mode:"scheduled-candidate",notBefore:"2026-12-01",intervalDays:1}));
  const terms=(sourceId,url,kind)=>({sourceId,url,kind,allowed:true,reviewRef:"offline fixture",reviewedAt:initialTime-1000,expiresAt:initialTime+6*86400000});
  const sourceReviews=sources.map(s=>({sourceId:s.sourceId,layoutValidated:true,layoutReviewRef:"offline fixture",terms:terms(s.sourceId,s.sourceId.slice(7),"source"),robotsTerms:terms(s.sourceId,new URL(s.sourceId.slice(7)).origin+"/robots.txt","robots")}));
- const context={commitSha:base,config:{enabled:true,approvedForNetwork:true,sources,budget:{...sourceBudget,maxRequestsPerRun,minHostSpacingSeconds:hostSpacingSeconds}},sourceReviews,report:{rows:[]}};
+ const context={commitSha:base,config:{enabled:true,approvedForNetwork:true,hostedPilotWindow:{firstSlot:initialTime,slotCount,publicationGets:129,publicationPosts:8,privateRequests:953},sources,budget:{...sourceBudget,maxRequestsPerRun,minHostSpacingSeconds:hostSpacingSeconds}},sourceReviews,report:{rows:[]}};
  function entry(path,bytes){
   const sha=gitBlob(bytes);blobs.set(sha,bytes);return {path,type:"blob",mode:"100644",sha,size:bytes.length};
  }
@@ -290,6 +290,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=129,privateLim
    }
    return {scenario:test,status:["write-attempt-reserved-release","deadline-reserved-release"].includes(test)?"finished":"refused",privateCalls:binding.counters().requests,privateWrites:binding.counters().writes,externalRequests:0};
   },
+  revisePilotWindow:changes=>{context.config.hostedPilotWindow={...context.config.hostedPilotWindow,...changes};},
   renewPermit:()=>{env.SOURCE_MONITORING_PRODUCER_BUDGET_JSON=JSON.stringify({...JSON.parse(env.SOURCE_MONITORING_PRODUCER_BUDGET_JSON),armedAt:now-1,stopAt:now+3600000});},
   run:({sameSlot=false}={})=>{
    if(runNumber&&!sameSlot){scheduledSlot+=12*3600000;now=Math.max(now,scheduledSlot);}
@@ -554,6 +555,23 @@ export async function runSyntheticFullProducerCapacity(){
  const ambiguous=fixture({duplicateScheduledHistory:true});
  const ambiguity=await record("producer-ambiguous-scheduled-history",ambiguous,"admission-refused",/Producer scheduled history ambiguous/);
  assert.equal(ambiguity.publicGets,1);assert.equal(ambiguity.privateCalls,0);assert.deepEqual(ambiguity.writesByKind,{});
+ // A short absolute pilot uses its final scheduled slot for drainage,
+ // even though many of the lifetime acquisitions are still unused.
+ const shortPilot=fixture({sourceCount:4,slotCount:2});
+ const shortSubmission=await record("producer-short-window-submit",shortPilot,"submitted");
+ assert.equal(shortSubmission.lifetimeAcquisitions,1);
+ shortPilot.merge();
+ const shortDrain=await record("producer-short-window-final-drain",shortPilot,"drained");
+ assert.equal(shortDrain.lifetimeAcquisitions,2);assert.equal(shortDrain.pending,0);assert.equal(shortDrain.publicationStatus,"published");
+ assert.deepEqual(shortDrain.writesByKind,{lease:2,publication:1,pending:1});
+ assert.equal(shortDrain.publicPosts+shortDrain.sourceRequests+shortDrain.robotsRequests,0);
+ const expiredWindow=await record("producer-short-window-expired-renewal",shortPilot,"admission-refused",/outside reviewed pilot window/);
+ assert.equal(expiredWindow.publicGets+expiredWindow.privateCalls+expiredWindow.publicPosts,0);assert.deepEqual(expiredWindow.writesByKind,{});
+ // Even changing the committed config cannot renew the already bound window.
+ shortPilot.revisePilotWindow({slotCount:8});
+ const extendedWindow=await record("producer-bound-window-extension-refused",shortPilot,"admission-refused",/pilot window differs from durable acquisition history/);
+ assert.equal(extendedWindow.publicGets,5);assert.equal(extendedWindow.privateCalls,3);assert.equal(extendedWindow.lifetimeAcquisitions,2);assert.deepEqual(extendedWindow.writesByKind,{});
+ assert.equal(extendedWindow.publicPosts+extendedWindow.robotsRequests+extendedWindow.sourceRequests,0);
  const lifetime=fixture({sourceCount:4,priorAcquisitions:PRODUCER_STATE_LIMITS.lifetimeAcquisitions-1});
  const eighth=await record("producer-final-lifetime-acquisition",lifetime,"drained");
  assert.equal(eighth.lifetimeAcquisitions,PRODUCER_STATE_LIMITS.lifetimeAcquisitions);
