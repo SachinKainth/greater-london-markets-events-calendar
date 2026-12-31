@@ -232,7 +232,15 @@ export function createSharedMonitoringLease({holder,clock=Date.now,beginLeaseSet
    const before=await store.read();
    need(replayMonitoringLeaseState(before.state.journal)===null,"Monitoring lease already held");
    const leaseId=randomUUID(),identity={holder,leaseId};
-   const acquired=await store.advance({expectedBlobSha:before.blobSha,expectedRevision:before.state.journal.revision,event:{...identity,type:"acquire",at:clock()}});
+   const acquire={...identity,type:"acquire",at:clock()};
+   // Refuse BEFORE acquiring if the exact append-only journal cannot fit
+   // both the acquisition and a subsequent (larger) reviewed reconciliation.
+   // The latest representable timestamp conservatively bounds serialized
+   // timestamp width. The same UUID width is used by every actual mutation.
+   const projected=advanceMonitoringLeaseState(before.state.journal,acquire);
+   const reconciled=advanceMonitoringLeaseState(projected,{...identity,type:"reconcile",at:8640000000000000,evidenceDigest:"0".repeat(64)});
+   encode("lease",{...before.state,mutationId:leaseId,journal:reconciled});
+   const acquired=await store.advance({expectedBlobSha:before.blobSha,expectedRevision:before.state.journal.revision,event:acquire});
    let active=true;
    async function verifyOwned(reader){
     need(active,"Monitoring lease no longer active");
