@@ -56,12 +56,12 @@ export async function runSyntheticProducerBudget(){
   const f=fixture({respond:(_url,init)=>init.method==="POST"?result(201,{"x-ratelimit-remaining":"0"}):result()});
   await f.get();await rejected(()=>f.post());await rejected(()=>f.post());assert.equal(f.calls.length,2);assert.equal(f.guard.counters().posts,1);
  });
- for(const [name,path,init] of [["wrong-origin","https://example.invalid"+head,options()],["wrong-repository",root+"-other"+head,options()],["wrong-token",root+head,options("GET",undefined,"fixture-private")],["wrong-method",root+head,options("PATCH",{})],["redirect-follow",root+head,{...options(),redirect:"follow"}],["wrong-route",root+"/git/ref/heads/private",options()],["main-ref-write",root+"/git/refs",options("POST",{ref:"refs/heads/main",sha:commit})],["wrong-pr-target",root+"/pulls",options("POST",{head:branch,base:"other"})]]){
+ for(const [name,path,init] of [["wrong-origin","https://example.invalid"+head,options()],["wrong-repository",root+"-other"+head,options()],["wrong-token",root+head,options("GET",undefined,"fixture-private")],["wrong-method",root+head,options("PATCH",{})],["redirect-follow",root+head,{...options(),redirect:"follow"}],["wrong-route",root+"/git/ref/heads/private",options()],["main-ref-write",root+"/git/refs",options("POST",{ref:"refs/heads/main",sha:commit})],["wrong-pr-target",root+"/pulls",options("POST",{head:branch,base:"other"})],["unencoded-pr-query",root+"/pulls?state=all&head=SachinKainth%3A"+branch+"&base=main&per_page=100",options()],["wrong-encoded-pr-query",root+"/pulls?state=all&head="+encodeURIComponent("SachinKainth:ops/other-"+commit)+"&base=main&per_page=100",options()]]){
   await check(name,async()=>{const f=fixture();await rejected(()=>f.guard.fetchImpl(path,init));assert.equal(f.calls.length,0);});
  }
  await check("all-adapter-get-routes",async()=>{
   const f=fixture({budget:{...permit,gets:10}});
-  for(const path of [head,"/git/ref/heads/"+branch,"/git/commits/"+commit,"/git/trees/"+tree+"?recursive=1","/git/blobs/"+tree,"/pulls/123","/pulls?state=all&head=SachinKainth%3A"+branch+"&base=main&per_page=100","/pulls?state=all&head=SachinKainth%3A"+branch+"&per_page=100","/commits/"+commit+"/check-runs?filter=latest&per_page=100","/compare/"+commit+"..."+tree+"?per_page=1"])await f.get(path);
+  for(const path of [head,"/git/ref/heads/"+branch,"/git/commits/"+commit,"/git/trees/"+tree+"?recursive=1","/git/blobs/"+tree,"/pulls/123","/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&base=main&per_page=100","/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&per_page=100","/commits/"+commit+"/check-runs?filter=latest&per_page=100","/compare/"+commit+"..."+tree+"?per_page=1"])await f.get(path);
   assert.equal(f.guard.counters().gets,10);
  });
  await check("all-adapter-post-routes",async()=>{
