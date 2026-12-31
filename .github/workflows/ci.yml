@@ -46,6 +46,9 @@ jobs:
       - name: Verify offline source-monitoring audit
         run: node scripts/ci/run-source-monitoring-audit.mjs
 
+      - name: Verify offline hosted producer capacity
+        run: node scripts/ci/run-source-monitoring-full-producer.mjs
+
       - name: Run tests with coverage
         run: npm run test:coverage
 
