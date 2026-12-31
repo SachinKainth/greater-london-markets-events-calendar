@@ -125,7 +125,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=220,privateLim
  const env={GITHUB_ACTIONS:"true",GITHUB_REPOSITORY:CALENDAR_REPOSITORY,GITHUB_REF:"refs/heads/main",GITHUB_EVENT_NAME:"schedule",GITHUB_SHA:base,GITHUB_RUN_ID:"1",GITHUB_RUN_ATTEMPT:"1",SOURCE_MONITORING_ENABLED:"true",SOURCE_MONITORING_PRIVATE_STATE_READY:"true",SOURCE_MONITORING_NOTIFICATIONS_ENABLED:"false",SOURCE_MONITORING_REQUIRED_CHECKS_JSON:'["fixture-build"]',SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED:"true",SOURCE_MONITORING_PRODUCER_BUDGET_JSON:JSON.stringify({commitSha:base,armedAt:initialTime-1000,stopAt:initialTime+3600000,gets,posts:8}),SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:String(stateId),SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:String(privateLimit),SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN:privateToken,SOURCE_MONITORING_PUBLICATION_TOKEN:publicToken};
  const clock=()=>now;
  return {
-  run:()=>runHostedMonitoring({env,clock,readInventory:()=>initialInventory,makeContext:()=>async commit=>{assert.equal(commit,base);return structuredClone(context);},fetchImpl:transport,
+  run:()=>runHostedMonitoring({env,clock,readInventory:()=>initialInventory,readBlobSeeds:()=>baseEntries.map(e=>({sha:e.sha,bytes:blobs.get(e.sha)})),makeContext:()=>async commit=>{assert.equal(commit,base);return structuredClone(context);},fetchImpl:transport,
    makeStorage:options=>{binding=createPrivateMonitoringStorage(options);return binding;},
    execute:options=>executeSharedPublicationMonitoring({...options,clock,createResolver:()=>({resolve4:async host=>{assert.ok(sources.some(s=>new URL(s.sourceId.slice(7)).hostname===host));return ["8.8.8.8"];},cancel(){}}),request,wait:async ms=>{now+=ms;}})}),
   stats:()=>{
@@ -139,7 +139,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=220,privateLim
 }
 export async function runSyntheticFullProducerCapacity(){
  const results=[];
- for(const scenario of [{name:"full-no-work",sourceCount:0},{name:"full-one-source",sourceCount:1},{name:"full-four-sources",sourceCount:4},{name:"full-robots-denied",sourceCount:1,robotsDenied:true}]){
+ for(const scenario of [{name:"full-no-work",sourceCount:0},{name:"full-one-source",sourceCount:1},{name:"full-two-sources",sourceCount:2},{name:"full-three-sources",sourceCount:3},{name:"full-four-sources",sourceCount:4},{name:"full-robots-denied",sourceCount:1,robotsDenied:true}]){
   const f=fixture(scenario),start=performance.now(),cpu=process.cpuUsage();
   let status;
   if(scenario.name==="full-four-sources"){
@@ -148,12 +148,15 @@ export async function runSyntheticFullProducerCapacity(){
   }else status=(await f.run()).status;
   const metrics=f.stats(),used=process.cpuUsage(cpu);
   const expected={
-   "full-no-work":["finished",87,0,491,0,0,"finished",0,0,null,false,false],
-   "full-one-source":["submitted",122,4,813,1,1,"finished",1,1,"submitted",false,false],
-   "full-four-sources":["capacity-refused",117,0,983,3,3,"running",3,3,null,true,true],
-   "full-robots-denied":["submitted",122,4,787,1,0,"finished",1,1,"submitted",false,false]
+   "full-no-work":["finished",23,0,235,0,0,"finished",0,0,null,false,false],
+   "full-one-source":["submitted",58,4,557,1,1,"finished",1,1,"submitted",false,false],
+   "full-two-sources":["submitted",71,4,739,2,2,"finished",2,2,"submitted",false,false],
+   "full-three-sources":["submitted",84,4,921,3,3,"finished",3,3,"submitted",false,false],
+   "full-four-sources":["capacity-refused",77,3,983,4,4,"finished",4,4,"prepared",true,true],
+   "full-robots-denied":["submitted",58,4,531,1,0,"finished",1,1,"submitted",false,false]
   }[scenario.name];
   assert.deepEqual([status,metrics.publicGets,metrics.publicPosts,metrics.privateCalls,metrics.robotsRequests,metrics.sourceRequests,metrics.runStatus,metrics.recorded,metrics.pending,metrics.publicationStatus,metrics.privateLeaseHeld,metrics.privateHalted],expected,scenario.name);
+  assert.equal(metrics.blobReads,metrics.recorded); // Candidate blobs only; no base blob GETs.
   assert.equal(metrics.reservations,metrics.robotsRequests+metrics.sourceRequests);
   assert.equal(metrics.writesByKind.lease,metrics.privateLeaseHeld?1:2);
   assert.equal(metrics.writesByKind.provider,undefined);

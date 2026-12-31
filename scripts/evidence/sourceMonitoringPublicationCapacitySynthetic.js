@@ -92,12 +92,13 @@ function fixture({fileCount=64,fileBytes=65536,privateLimit=1000,problem="",publ
    privateRequestBodyBytes:privateCounts.requestBodyBytes,privateWrites:privateCounts.writes,privateWrittenRawBytes:writesRawBytes,
    privateLeaseHeld:owner!==null,publicationHalted:publicStatus.halted,privateHalted:privateStatus.halted,externalRequests:0};
  };
- const reader=cacheValidatedBlobs=>createMonitoringPublicationReader({token:publicToken,fetchImpl:publication.fetchImpl,cacheValidatedBlobs});
+ const seedBlobs=()=>baseEntries.map(e=>({sha:e.sha,bytes:Buffer.from(blobs.get(e.sha))}));
+ const reader=(cacheValidatedBlobs,seeds=[])=>createMonitoringPublicationReader({token:publicToken,fetchImpl:publication.fetchImpl,cacheValidatedBlobs,seedBlobs:seeds});
  const underLease=async(cacheValidatedBlobs,work)=>lease.withLease(({assertOwned})=>{
   const controls=createMonitoringPublicationControls({storage,token:publicToken,requiredChecks:["fixture-build"],assertOwned,fetchImpl:publication.fetchImpl,clock:()=>now,cacheValidatedBlobs});
   return work(controls,assertOwned);
  });
- return {reader,underLease,verify,moveMain:()=>{main=head;}};
+ return {reader,seedBlobs,underLease,verify,moveMain:()=>{main=head;}};
 }
 
 export async function runSyntheticPublicationCapacity(){
@@ -124,6 +125,35 @@ export async function runSyntheticPublicationCapacity(){
    assert.equal(stats.treeReads,5);assert.equal(stats.refReads,2);assert.equal(stats.privateWrites,2);assert.equal(stats.privateLeaseHeld,false);
    assert.equal(stats.publicCalls,cached?77:204);assert.equal(stats.privateCalls,cached?327:835);
    return stats;
+  });
+ }
+ await measured("seeded-base-only-new-blobs-fetched",async()=>{
+  const f=fixture({fileCount:4,fileBytes:256});
+  const seeds=f.seedBlobs(),reader=f.reader(true,seeds);
+  // Neither caller mutation of seed bytes nor of a parsed snapshot can
+  // corrupt the cached, digest-validated immutable bytes.
+  seeds[0].bytes.fill(0);
+  const local=await reader.snapshot(base);local.files[0].batch.name="caller-mutated";
+  assert.equal((await reader.snapshot(base)).files[0].batch.name,"fixture-0");
+  assert.equal((await reader.snapshot(head)).files[0].batch.name,"changed-fixture-zero");
+  assert.deepEqual(await reader.changedPaths(base,head),[pathFor(0)]);
+  assert.equal(await reader.mainHead(),base);
+  f.moveMain();assert.equal(await reader.mainHead(),head);
+  const result=f.verify();assert.equal(result.blobReads,1);assert.equal(result.treeReads,5);assert.equal(result.refReads,2);return result;
+ });
+ await measured("seeded-base-new-remote-blob-integrity",async()=>{
+  const f=fixture({fileCount:4,fileBytes:256,problem:"corrupt"}),reader=f.reader(true,f.seedBlobs());
+  assert.equal((await reader.snapshot(base)).files[0].batch.name,"fixture-0");
+  await assert.rejects(()=>reader.snapshot(head),/Blob integrity mismatch/);
+  assert.equal((await reader.snapshot(head)).files[0].batch.name,"changed-fixture-zero");
+  const result=f.verify();assert.equal(result.blobReads,2);return result;
+ });
+ for(const problem of ["cached-size","truncated"]){
+  await measured("seeded-fresh-tree-"+problem,async()=>{
+   const f=fixture({fileCount:1,fileBytes:256,problem}),reader=f.reader(true,f.seedBlobs());
+   await reader.snapshot(base);
+   await assert.rejects(()=>reader.snapshot(base),problem==="cached-size"?/Cached blob size mismatch/:/Incomplete Git tree/);
+   const result=f.verify();assert.equal(result.blobReads,0);assert.equal(result.treeReads,2);return result;
   });
  }
  await measured("healthy-no-work-lifecycle",async()=>{
