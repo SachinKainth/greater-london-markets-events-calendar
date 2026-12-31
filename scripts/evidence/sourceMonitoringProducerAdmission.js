@@ -91,9 +91,22 @@ export function admitProducerInventory({inventory,budget,privateRequestLimit}){
  need(reservedPrivateRequests<=privateRequestLimit,"Producer private budget cannot cover publication envelope");
  return {inventory:validated,minimumPublicationGets,reservedPrivateRequests};
 }
+// Read the reviewed window from the exact committed config, not an env
+// permit, working-tree file or daily renewal. No claim report is needed.
+export function readCommittedPilotWindow({root,commitSha}){
+ need(sha(commitSha),"Invalid reviewed pilot config commit");
+ const cwd=realpathSync(root);
+ const git=(...args)=>new TextDecoder("utf-8",{fatal:true}).decode(localGit(cwd,args));
+ need(git("rev-parse","HEAD").trim()===commitSha&&realpathSync(git("rev-parse","--show-toplevel").trim())===cwd,"Producer pilot config checkout mismatch");
+ let config;
+ try{config=JSON.parse(git("show",commitSha+":docs/architecture/source-monitoring-pilot.json"));}catch{throw Error("Reviewed pilot config unavailable");}
+ need(config?.schemaVersion===1&&config.enabled===true&&config.approvedForNetwork===true,"Committed monitoring pilot not approved");
+ return config.hostedPilotWindow;
+}
+
 export function localProducerAdmission({env=process.env,root=process.cwd(),now=Date.now(),readInventory=readProducerInventory}={}){
  const budget=reviewedProducerBudget(env,now),controls=reviewedPrivateStorageControls(env);
- admitProducerSlot({env,budget,now});
+ admitProducerSlot({env,budget,now,pilotWindow:readCommittedPilotWindow({root,commitSha:env.GITHUB_SHA}),privateRequestLimit:controls.requestLimit});
  return admitProducerInventory({inventory:readInventory({root,commitSha:env.GITHUB_SHA}),budget,privateRequestLimit:controls.requestLimit});
 }
 

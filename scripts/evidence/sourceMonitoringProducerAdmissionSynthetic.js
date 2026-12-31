@@ -27,6 +27,8 @@ export async function runSyntheticProducerAdmission(){
   git("init","-q");mkdirSync(join(root,folder),{recursive:true});
   for(const name of ["b.json","a.json"])writeFileSync(join(root,folder,name),"{}");
   writeFileSync(join(root,folder,"README.md"),"ignored");
+  mkdirSync(join(root,"docs/architecture"),{recursive:true});
+  writeFileSync(join(root,"docs/architecture/source-monitoring-pilot.json"),JSON.stringify({schemaVersion:1,enabled:true,approvedForNetwork:true,hostedPilotWindow:{firstSlot:now,slotCount:8,publicationGets:60,publicationPosts:4,privateRequests:661}}));
   git("add",".");git("-c","user.name=Admission fixture","-c","user.email=fixture@example.org","commit","-qm","fixture");
   const actual=git("rev-parse","HEAD").trim(),inventory=readProducerInventory({root,commitSha:actual});
   assert.equal(inventory.bytes,4);assert.equal(inventory.uniqueBlobs,1);
@@ -36,6 +38,9 @@ export async function runSyntheticProducerAdmission(){
   Object.defineProperty(env,"SOURCE_MONITORING_PUBLICATION_TOKEN",{get(){throw Error("credential accessed");}});
   Object.defineProperty(env,"SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN",{get(){throw Error("credential accessed");}});
   assert.equal(localProducerAdmission({env,root,now}).reservedPrivateRequests,661);
+  // A working-tree edit cannot widen or replace the reviewed config.
+  writeFileSync(join(root,"docs/architecture/source-monitoring-pilot.json"),"{}");
+  assert.equal(localProducerAdmission({env,root,now}).reservedPrivateRequests,661);passed("exact-committed-pilot-window");
   // Read immutable committed objects, not a mutable working-tree replacement.
   writeFileSync(join(root,folder,"a.json"),"different working tree");
   assert.deepEqual(readProducerInventory({root,commitSha:actual}),inventory);

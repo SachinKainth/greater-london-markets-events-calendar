@@ -15,6 +15,7 @@ import {runSyntheticPublicationCapacity} from "../evidence/sourceMonitoringPubli
 import {runSyntheticProducerBudget} from "../evidence/sourceMonitoringProducerBudgetSynthetic.js";
 import {runSyntheticLeaseSettlement} from "../evidence/sourceMonitoringLeaseSettlementSynthetic.js";
 import {runSyntheticProducerAdmission} from "../evidence/sourceMonitoringProducerAdmissionSynthetic.js";
+import {runSyntheticPilotWindow} from "../evidence/sourceMonitoringPilotWindowSynthetic.js";
 import {runSyntheticProducerSchedule} from "../evidence/sourceMonitoringProducerScheduleSynthetic.js";
 import {runSyntheticMonitoringRetention} from "../evidence/sourceMonitoringRetentionSynthetic.js";
 
@@ -120,6 +121,9 @@ console.log("Offline producer inventory admission: "+producerAdmission.length+" 
 const leaseSettlement=await runSyntheticLeaseSettlement();
 for(const result of leaseSettlement)console.log(JSON.stringify({leaseSettlementScenario:result.scenario,...result}));
 console.log("Offline producer lease settlement: "+leaseSettlement.length+" scenarios passed; no live providers or credentials used.");
+const pilotWindow=runSyntheticPilotWindow();
+for(const scenario of pilotWindow)console.log(JSON.stringify({pilotWindowScenario:scenario,status:"passed",externalRequests:0}));
+console.log("Offline fixed pilot window and durable replay: "+pilotWindow.length+" scenarios passed; no live providers or credentials used.");
 const producerSchedule=await runSyntheticProducerSchedule();
 for(const result of producerSchedule)console.log(JSON.stringify({producerScheduleScenario:result.scenario,...result}));
 console.log("Offline producer scheduled-slot admission: "+producerSchedule.length+" scenarios passed; no live providers or credentials used.");

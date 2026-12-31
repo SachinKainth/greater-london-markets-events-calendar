@@ -104,6 +104,17 @@ export async function runSyntheticMonitoringRetention(){
  assert.deepEqual(await complete.inspect(),report);
  assert.ok(!JSON.stringify(report).includes(sourceId)&&!JSON.stringify(report).includes(id)&&!JSON.stringify(report).includes(key));
  results.push("complete-all-seven-journals");
+ const short=graph(),pilotWindow={firstSlot:at,slotCount:1,publicationGets:129,publicationPosts:8,privateRequests:953};
+ const lease={type:"acquire",holder:"github:1:1",leaseId:uuid(999),at,pilotWindow};
+ short.transition("lease",advanceMonitoringLeaseState(short.states.lease.journal,lease));
+ const heldWindow=await short.inspect();
+ assert.deepEqual(heldWindow.stopReasons,["lease-held","pilot-lifetime-exhausted"]);
+ short.transition("lease",advanceMonitoringLeaseState(short.states.lease.journal,{type:"release",holder:lease.holder,leaseId:lease.leaseId,at}));
+ const terminalWindow=await short.inspect();
+ assert.equal(terminalWindow.acquisitions,1);assert.deepEqual(terminalWindow.stopReasons,["pilot-lifetime-exhausted"]);
+ assert.deepEqual(terminalWindow.pilotWindow,pilotWindow);assert.equal(terminalWindow.pilotStopAt,at+45*60000);
+ assert.deepEqual(terminalWindow.pilotCeilings,{eligibleSlots:1,ordinarySlots:0,publicationGets:129,publicationPosts:0,privateRequests:953,sourceReservations:0});
+ assert.equal(terminalWindow.continuationAuthorized,false);results.push("bound-final-slot-terminal-retention");
  const blocked=await complete.inspect({headCommit:complete.pendingTip});
  assert.deepEqual(blocked.stopReasons,["lease-held","run-unresolved","pending-observations"]);assert.equal(blocked.pendingObservations,1);
  results.push("held-pending-snapshot");

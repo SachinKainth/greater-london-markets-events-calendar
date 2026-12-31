@@ -37,13 +37,13 @@ export async function runHostedMonitoring({env=process.env,root=process.cwd(),ma
  if(!context.config.enabled||!context.config.approvedForNetwork)return {status:"disabled"};
  requireProducerBatch(context.config);
  const budget=reviewedProducerBudget(env,clock());
- const producerSlot=admitProducerSlot({env,budget,now:startedAt});
+ const controls=reviewedPrivateStorageControls(env);
+ const producerSlot=admitProducerSlot({env,budget,now:startedAt,pilotWindow:context.config.hostedPilotWindow,privateRequestLimit:controls.requestLimit});
  const deadline=createProducerDeadline({startedAt,stopAt:producerSlot.expiresAt,clock});
  const {providerMs,casDelayMs}=PRODUCER_TIME_LIMITS;
  const acquisitionMs=(PRIVATE_STORAGE_LIMITS.leaseAcquisition+PRIVATE_STORAGE_LIMITS.producerAdmissionReads)*providerMs+casDelayMs;
  const admissionMs=acquisitionMs+PRODUCER_ADMISSION_LIMITS.preflightGets*providerMs;
  deadline.time(false,admissionMs);
- const controls=reviewedPrivateStorageControls(env);
  const requiredChecks=checkNames(env.SOURCE_MONITORING_REQUIRED_CHECKS_JSON);
  // No operational email credentials are read until independently verified
  // account-wide email capacity and durable reservation have been implemented.
