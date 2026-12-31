@@ -88,6 +88,55 @@ function encode(kind,state){
  need(bytes.length<=maxBytes,"Shared monitoring state capacity exceeded");
  return bytes;
 }
+// Offline retention inspection uses the same codec and transition registry
+// as real CAS writes. No fetch, mutation, credential or state reset.
+export function decodeMonitoringRetentionJournal(kind,bytes){
+ need(Buffer.isBuffer(bytes)&&bytes.length<=maxBytes,"Retention journal exceeds capacity");
+ const state=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes));
+ need(encode(kind,state).equals(bytes),"Retention journal differs from exact CAS encoding");
+ return state;
+}
+export function verifyMonitoringRetentionTransition({kind,before,after,publicationJournal,message}){
+ const info=kindInfo(kind);
+ validate(kind,before);validate(kind,after);
+ const old=before.journal,next=after.journal;
+ need(next.revision===old.revision+1&&before.mutationId!==after.mutationId,"Retention journal revision or mutation identity mismatch");
+ const title="Record source monitoring "+kind+" revision "+next.revision;
+ let event,expectedMessage=title;
+ if(kind==="requests")event=next.state.rows.at(-1);
+ else if(kind==="provider"){
+  const oldRecords=old.state.records,newRecords=next.state.records;
+  if(newRecords.length===oldRecords.length+1)event={type:"reserve",input:newRecords.at(-1)};
+  else{
+   const changed=newRecords.filter((row,i)=>JSON.stringify(row)!==JSON.stringify(oldRecords[i]));
+   need(newRecords.length===oldRecords.length&&changed.length===1,"Retention provider transition mismatch");
+   event={type:"accept",input:changed[0]};
+  }
+ }else if(kind==="pending"){
+  const observationIds=old.records.map(r=>r.observation.id);
+  if(next.records.length===old.records.length+1)event={type:"append",baseCommit:next.baseCommit,record:next.records.at(-1)};
+  else if(old.records.length&&next.records.length===0){
+   const entries=replayMonitoringPublicationJournal(publicationJournal);
+   const ids=JSON.stringify([...observationIds].sort());
+   const matches=entries.filter(e=>e.status==="published"&&e.baseCommit===old.baseCommit&&JSON.stringify([...e.observationIds].sort())===ids);
+   need(matches.length===1,"Retention clear lacks matching recorded publication");
+   event={type:"clear-published",mergeCommit:matches[0].mergeCommit,observationIds};
+  }else{
+   const entries=replayMonitoringPublicationJournal(publicationJournal);
+   need(old.records.length&&next.records.length===old.records.length&&next.baseCommit!==old.baseCommit&&!entries.some(e=>["prepared","submitted","held"].includes(e.status)||e.status==="published"&&e.observationIds.some(id=>observationIds.includes(id))),"Retention pending rebase requires separately reconciled publication");
+   const prefix=title+"\n\nReviewed rebase "+old.baseCommit+" -> "+next.baseCommit+"; evidence ";
+   need(message.startsWith(prefix)&&/^[a-f0-9]{64}$/.test(message.slice(prefix.length)),"Retention pending rebase evidence missing");
+   const evidenceDigest=message.slice(prefix.length);
+   event={type:"rebase",fromBaseCommit:old.baseCommit,toBaseCommit:next.baseCommit,evidenceDigest,observationIds};
+   expectedMessage=prefix+evidenceDigest;
+  }
+ }else event=next.events.at(-1);
+ need(message===expectedMessage,"Retention commit message mismatch");
+ // Re-derive the exact journal from the predecessor rather than accepting
+ // any individually checksum-valid replacement or truncated history.
+ need(JSON.stringify(info.advance(old,event))===JSON.stringify(next),"Retention journal is not one lossless transition");
+ return true;
+}
 async function readResponseText(response){
  const reader=response.body?.getReader();
  need(reader,"Missing monitoring storage response");
