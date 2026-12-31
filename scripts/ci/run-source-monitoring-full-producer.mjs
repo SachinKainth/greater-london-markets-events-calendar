@@ -7,4 +7,4 @@ globalThis.fetch=async()=>{ambientFetchCalls++;throw Error("Ambient fetch forbid
 const results=await runSyntheticFullProducerCapacity();
 for(const result of results)console.log(JSON.stringify({fullProducerScenario:result.scenario,...result}));
 assert.equal(ambientFetchCalls,0);
-console.log("Offline hosted producer capacity: "+results.length+" scenarios passed; single-source admission, protected merge, reviewed lost-submission recovery through lease release, uncertain cleanup and lease history margin tested; activation remains blocked pending remaining recovery paths, history and actual account review.");
+console.log("Offline hosted producer capacity: "+results.length+" scenarios passed; single-source admission, protected merge, reviewed lost-submission recovery through lease release, private journal and transfer ceilings, exact settlement and reviewed recovery tested; activation remains blocked pending remaining recovery paths, retention and actual account review.");
