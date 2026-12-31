@@ -11,7 +11,10 @@ import {executeSharedPublicationMonitoring} from "./sourceMonitoringSharedPublic
 import {canonicalInventory,CANONICAL_EVIDENCE_FOLDER} from "./sourceMonitoringSnapshotInventory.js";
 import {createPrivateMonitoringStorage} from "./sourceMonitoringPrivateStorage.js";
 import {initialSharedMonitoringFiles,MONITORING_STATE_BRANCH} from "./sourceMonitoringSharedStore.js";
-import {replayMonitoringLeaseState} from "./sourceMonitoringLeaseState.js";
+import {advanceMonitoringLeaseState,replayMonitoringLeaseState} from "./sourceMonitoringLeaseState.js";
+import {inspectLostMonitoringSubmission} from "./sourceMonitoringPublicationAbandonment.js";
+import {inspectMonitoringRecovery} from "./sourceMonitoringRecoveryReport.js";
+import {recoverFinishedMonitoringLease} from "./sourceMonitoringPreRetrievalRecovery.js";
 import {planMonitoringRun} from "./sourceMonitoringSchedule.js";
 import {replayMonitoringRunJournal} from "./sourceMonitoringRunJournal.js";
 import {replayMonitoringPublicationJournal} from "./sourceMonitoringPublicationJournal.js";
@@ -19,7 +22,7 @@ import {CALENDAR_REPOSITORY,MONITORING_PRIVATE_STATE_REPOSITORY} from "./sourceM
 
 const calendarRoot="https://api.github.com/repos/"+CALENDAR_REPOSITORY;
 const stateRoot="https://api.github.com/repos/"+MONITORING_PRIVATE_STATE_REPOSITORY;
-const base="a".repeat(40),baseTree="b".repeat(40),head="c".repeat(40),headTree="d".repeat(40);
+const base="a".repeat(40),baseTree="b".repeat(40),head="c".repeat(40),headTree="d".repeat(40),merge="e".repeat(40);
 const publicToken="fixture-publication",privateToken="fixture-private",stateId=987654321;
 const initialTime=Date.parse("2026-12-30T06:17:00Z");
 const branch="ops/source-monitoring-evidence-"+head,branchPath="/branches/"+encodeURIComponent(MONITORING_STATE_BRANCH);
@@ -28,9 +31,50 @@ const gitBlob=bytes=>createHash("sha1").update("blob "+bytes.length+"\0").update
 const emptyCounters=()=>({gets:0,writes:0,requestBodyBytes:0,responseBodyBytes:0});
 const sourceBudget={maxScheduledSources:4,maxRequestsPerRun:2,maxRequestsPerRolling24Hours:12,maxRequestsPerHostPerRolling24Hours:3,maxConcurrentRequests:1,minHostSpacingSeconds:10,timeoutSeconds:20,maxResponseBytes:2097152,maxRedirects:2,maxRunMinutes:10};
 
-function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLimit=941,robotsDenied=false,maxRequestsPerRun=2,slowReadbacks=false}={}){
- let now=initialTime,blobReads=0,violations=0,sourceRequests=0,robotsRequests=0,rawWrittenBytes=0,branchCreated=false,pr=null,stagedEntries=null,binding;
+// Real validated append-only histories, not whitespace padding. The size
+// search and final holder adjustments create a specific byte boundary.
+function seedHistory(files,target){
+ const at=i=>initialTime-3*86400000+i*1000;
+ const uuid=i=>"aaaaaaaa-aaaa-4aaa-8aaa-"+i.toString(16).padStart(12,"0");
+ const envelope=(kind,events)=>Buffer.from(JSON.stringify({schemaVersion:1,kind,mutationId:uuid(0),journal:{schemaVersion:1,revision:events.length,events,checksum:createHash("sha256").update(JSON.stringify(events)).digest("hex")}})+"\n");
+ const leaseEvents=n=>Array.from({length:n},(_,i)=>{
+  const holder="history:"+i+":"+"h".repeat(80),leaseId=uuid(i+1);
+  return [{type:"acquire",at:at(i),holder,leaseId},{type:"release",at:at(i),holder,leaseId}];
+ }).flat();
+ let low=1,high=2000,best=[];
+ while(low<=high){
+  const n=Math.floor((low+high)/2),events=leaseEvents(n);
+  if(envelope("lease",events).length<=target){best=events;low=n+1;}else high=n-1;
+ }
+ assert.ok(best.length>0);
+ let remaining=target-envelope("lease",best).length;
+ for(let i=0;i<best.length&&remaining>=2;i+=2){
+  const added=Math.min(200-best[i].holder.length,Math.floor(remaining/2));
+  best[i].holder+="h".repeat(added);best[i+1].holder=best[i].holder;remaining-=2*added;
+ }
+ const lease=envelope("lease",best);assert.ok(lease.length<=target&&target-lease.length<=1);
+ assert.equal(replayMonitoringLeaseState(JSON.parse(lease).journal),null);
+ const runs=envelope("runs",Array.from({length:best.length/2},(_,i)=>[
+  {type:"run-started",runId:"history:"+i,at:at(i),decisions:[]},
+  {type:"run-finished",runId:"history:"+i,at:at(i),recorded:0,skipped:0}
+ ]).flat());
+ replayMonitoringRunJournal(JSON.parse(runs).journal);
+ files.set("/contents/source-monitoring-state/lease.json",lease);
+ files.set("/contents/source-monitoring-state/runs.json",runs);
+ return {lease:lease.length,runs:runs.length};
+}
+
+function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLimit=941,robotsDenied=false,maxRequestsPerRun=2,slowReadbacks=false,historyBytes=0,lostSubmission=false}={}){
+ let main=base,runNumber=0,priorReservations=0,startedMain=base,runStartedAt=initialTime,now=initialTime,blobReads=0,violations=0,sourceRequests=0,robotsRequests=0,rawWrittenBytes=0,branchCreated=false,pr=null,stagedEntries=null,binding;
  const files=new Map(initialSharedMonitoringFiles().map(f=>["/contents/"+f.path,Buffer.from(f.content,"utf8")]));
+ const startingHistory=historyBytes?seedHistory(files,historyBytes):null;
+ if(historyBytes===512*1024-200){
+  const before=JSON.parse(files.get("/contents/source-monitoring-state/lease.json")),leaseId="bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",identity={holder:"github:1:1",leaseId};
+  const acquire=advanceMonitoringLeaseState(before.journal,{...identity,type:"acquire",at:initialTime});
+  const release=advanceMonitoringLeaseState(acquire,{...identity,type:"release",at:initialTime});
+  const size=journal=>Buffer.byteLength(JSON.stringify({...before,mutationId:leaseId,journal})+"\n");
+  assert.ok(size(acquire)<=512*1024);assert.ok(size(release)>512*1024);
+ }
  const stale=new Map();
  const state=kind=>JSON.parse(files.get("/contents/source-monitoring-state/"+kind+".json")).journal;
  const blobs=new Map(),baseEntries=[],publicCounts=emptyCounters(),privateCounts=emptyCounters(),writesByKind={};
@@ -50,7 +94,6 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
   const bytes=Buffer.from(JSON.stringify(batch));assert.equal(bytes.length,fileBytes);
   baseEntries.push(entry(CANONICAL_EVIDENCE_FOLDER+String(i).padStart(4,"0")+".json",bytes));
  }
- const initialInventory=canonicalInventory(baseEntries,{producerByteLimit:true});
  const total=()=>publicCounts.gets+publicCounts.writes+privateCounts.gets+privateCounts.writes;
  const unexpected=()=>{violations++;throw Error("Unexpected synthetic endpoint or operation");};
  const transport=async(url,init)=>{
@@ -62,12 +105,15 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
   const path=url.slice((isPublic?calendarRoot:stateRoot).length);
   let body,status=200;
   if(isPublic&&init.method==="GET"){
-   if(path==="/git/ref/heads/main")body={ref:"refs/heads/main",object:{type:"commit",sha:base}};
-   else if(path==="/git/commits/"+base||stagedEntries&&path==="/git/commits/"+head){const sha=path.split("/").at(-1);body={sha,tree:{sha:sha===base?baseTree:headTree}};}
+   if(path==="/git/ref/heads/main")body={ref:"refs/heads/main",object:{type:"commit",sha:main}};
+   else if(path==="/git/commits/"+base||stagedEntries&&[head,merge].some(h=>path==="/git/commits/"+h)){const sha=path.split("/").at(-1);body={sha,tree:{sha:sha===base?baseTree:headTree},...(sha===merge?{parents:[{sha:base}]}:{})};}
    else if(path==="/git/trees/"+baseTree+"?recursive=1"||stagedEntries&&path==="/git/trees/"+headTree+"?recursive=1"){const isBase=path.includes(baseTree);body={sha:isBase?baseTree:headTree,truncated:false,tree:isBase?baseEntries:stagedEntries};}
    else if(path.startsWith("/git/blobs/")&&blobs.has(path.split("/").at(-1))){blobReads++;const sha=path.split("/").at(-1),bytes=blobs.get(sha);body={sha,encoding:"base64",size:bytes.length,content:bytes.toString("base64")};}
    else if(path==="/git/ref/heads/"+branch&&branchCreated)body={ref:"refs/heads/"+branch,object:{type:"commit",sha:head}};
-   else if(path==="/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&base=main&per_page=100")body=pr?[pr]:[];
+   else if(path==="/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&base=main&per_page=100"||path==="/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&per_page=100")body=pr?[pr]:[];
+   else if(path==="/pulls/1"&&pr)body=pr;
+   else if(path==="/commits/"+head+"/check-runs?filter=latest&per_page=100"&&pr?.merged)body={total_count:1,check_runs:[{name:"fixture-build",head_sha:head,app:{slug:"github-actions"},status:"completed",conclusion:"success"}]};
+   else if(path==="/compare/"+base+"..."+merge+"?per_page=1"&&main===merge)body={status:"ahead",merge_base_commit:{sha:base},base_commit:{sha:base},behind_by:0,ahead_by:1};
   }else if(isPublic&&init.method==="POST"){
    const value=JSON.parse(init.body);status=201;
    if(path==="/git/trees"&&!stagedEntries){
@@ -86,7 +132,8 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
    }else if(path==="/pulls"&&branchCreated&&!pr){
     assert.equal(value.head,branch);assert.equal(value.base,"main");
     assert.equal(replayMonitoringPublicationJournal(state("publication")).at(-1)?.status,"prepared");
-    pr={number:1,head:{sha:head,ref:branch,repo:{full_name:CALENDAR_REPOSITORY}},base:{ref:"main",repo:{full_name:CALENDAR_REPOSITORY}}};body=pr;
+    pr={number:1,state:"open",merged:false,merged_at:null,head:{sha:head,ref:branch,repo:{full_name:CALENDAR_REPOSITORY}},base:{ref:"main",repo:{full_name:CALENDAR_REPOSITORY}}};body=pr;
+    if(lostSubmission)throw Error("Synthetic lost PR acknowledgement");
    }
   }else if(isPrivate){
    if(path===""&&init.method==="GET")body={id:stateId,full_name:MONITORING_PRIVATE_STATE_REPOSITORY,private:true,visibility:"private",disabled:false,archived:false,fork:false,has_pages:false};
@@ -115,7 +162,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
   const reservations=state("requests").state.rows;
   assert.equal(reservations.at(-1).hostname,options.hostname);
   assert.equal(reservations.at(-1).kind,robots?"robots":"source");
-  assert.equal(reservations.length,robotsRequests+sourceRequests+1);
+  assert.equal(reservations.length,priorReservations+robotsRequests+sourceRequests+1);
   if(robots)robotsRequests++;else sourceRequests++;
   const bytes=Buffer.from(robotsDenied?"User-agent: *\nDisallow: /\n":"User-agent: *\nDisallow:\n");
   const req=new EventEmitter();req.destroy=()=>{};
@@ -130,16 +177,43 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
  const env={GITHUB_ACTIONS:"true",GITHUB_REPOSITORY:CALENDAR_REPOSITORY,GITHUB_REF:"refs/heads/main",GITHUB_EVENT_NAME:"schedule",GITHUB_SHA:base,GITHUB_RUN_ID:"1",GITHUB_RUN_ATTEMPT:"1",SOURCE_MONITORING_ENABLED:"true",SOURCE_MONITORING_PRIVATE_STATE_READY:"true",SOURCE_MONITORING_NOTIFICATIONS_ENABLED:"false",SOURCE_MONITORING_REQUIRED_CHECKS_JSON:'["fixture-build"]',SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED:"true",SOURCE_MONITORING_PRODUCER_BUDGET_JSON:JSON.stringify({commitSha:base,armedAt:initialTime-1000,stopAt:initialTime+3600000,gets,posts:8}),SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:String(stateId),SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:String(privateLimit),SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN:privateToken,SOURCE_MONITORING_PUBLICATION_TOKEN:publicToken};
  const clock=()=>now,delay=async ms=>{now+=ms;};
  return {
-  run:()=>runHostedMonitoring({env,clock,readInventory:()=>initialInventory,readBlobSeeds:()=>baseEntries.map(e=>({sha:e.sha,bytes:blobs.get(e.sha)})),makeContext:()=>async commit=>{assert.equal(commit,base);return structuredClone(context);},fetchImpl:transport,
-   makeStorage:options=>{binding=createPrivateMonitoringStorage(options);return {...binding,storage:{...binding.storage,delay},beginLeaseSettlement:async options=>({...await binding.beginLeaseSettlement(options),delay})};},
-   execute:options=>executeSharedPublicationMonitoring({...options,clock,createResolver:()=>({resolve4:async host=>{assert.ok(sources.some(s=>new URL(s.sourceId.slice(7)).hostname===host));return ["8.8.8.8"];},cancel(){}}),request,wait:async ms=>{now+=ms;}})}),
+  run:()=>{
+   runNumber++;priorReservations=state("requests").state.rows.length;startedMain=main;runStartedAt=now;
+   Object.assign(publicCounts,emptyCounters());Object.assign(privateCounts,emptyCounters());for(const k of Object.keys(writesByKind))delete writesByKind[k];
+   binding=undefined;blobReads=robotsRequests=sourceRequests=rawWrittenBytes=0;
+   env.GITHUB_RUN_ID=String(runNumber);env.GITHUB_SHA=main;
+   env.SOURCE_MONITORING_PRODUCER_BUDGET_JSON=JSON.stringify({...JSON.parse(env.SOURCE_MONITORING_PRODUCER_BUDGET_JSON),commitSha:main});
+   const entries=main===base?baseEntries:stagedEntries,inventory=canonicalInventory(entries,{producerByteLimit:true});
+   return runHostedMonitoring({env,clock,readInventory:()=>inventory,readBlobSeeds:()=>entries.map(e=>({sha:e.sha,bytes:blobs.get(e.sha)})),makeContext:()=>async commit=>{assert.equal(commit,main);return structuredClone({...context,commitSha:main});},fetchImpl:transport,
+    makeStorage:options=>{binding=createPrivateMonitoringStorage(options);return {...binding,storage:{...binding.storage,delay},beginLeaseSettlement:async options=>({...await binding.beginLeaseSettlement(options),delay})};},
+    execute:options=>executeSharedPublicationMonitoring({...options,clock,createResolver:()=>({resolve4:async host=>{assert.ok(sources.some(s=>new URL(s.sourceId.slice(7)).hostname===host));return ["8.8.8.8"];},cancel(){}}),request,wait:delay})});
+  },
+  inspectLost:async()=>{
+   Object.assign(publicCounts,emptyCounters());Object.assign(privateCounts,emptyCounters());
+   const readOnly=(url,init)=>{assert.equal(init.method,"GET");return transport(url,init);};
+   const operator=createPrivateMonitoringStorage({repositoryId:stateId,credential:privateToken,mode:"read",requestLimit:941,fetchImpl:readOnly,clock});
+   const storage=operator.storage,publication={token:publicToken,requiredChecks:["fixture-build"],fetchImpl:readOnly};
+   const report=await inspectMonitoringRecovery({enabled:true,storage});
+   const plan=await inspectLostMonitoringSubmission({enabled:true,storage,publication});
+   assert.deepEqual(report.reasons,["lease-held","pending-observations","publication-unresolved"]);
+   assert.equal(report.latestRun.status,"finished");
+   assert.equal(plan.snapshotDigest,report.snapshotDigest);assert.equal(plan.plan.prNumber,1);
+   assert.equal(plan.plan.headCommit,head);assert.equal(plan.plan.submission.state,"open");
+   assert.equal(plan.recoveryAuthorized,false);
+   await assert.rejects(recoverFinishedMonitoringLease({enabled:true,storage,publication,approval:{snapshotDigest:report.snapshotDigest,inspectionDigest:"a".repeat(64),evidenceDigest:"b".repeat(64),evidenceRef:"synthetic fixture only",exclusiveRecoveryConfirmed:true},clock}),/requires separate evidence or provider reconciliation/);
+   assert.equal((await inspectMonitoringRecovery({enabled:true,storage})).snapshotDigest,report.snapshotDigest);
+   assert.equal(publicCounts.writes+privateCounts.writes,0);assert.equal(violations,0);
+   return {scenario:"lost-pr-read-only-inspection",status:"review-required",confirmedPr:1,publicationStatus:report.publication.status,runStatus:report.latestRun.status,privateLeaseHeld:true,recoveryAuthorized:false,reasons:report.reasons,publicGets:publicCounts.gets,publicPosts:0,privateCalls:operator.counters().requests,totalCalls:total(),externalRequests:0};
+  },
+  merge:()=>{assert.equal(pr?.state,"open");pr={...pr,state:"closed",merged:true,merged_at:new Date(now).toISOString(),merge_commit_sha:merge};main=merge;},
   stats:()=>{
    assert.equal(violations,0);assert.equal(stale.size,0);
    const privateStatus=binding?.counters();
    assert.equal(privateCounts.gets+privateCounts.writes,privateStatus?.requests??0);assert.equal(privateCounts.writes,privateStatus?.writes??0);
    const run=replayMonitoringRunJournal(state("runs")).at(-1),publication=replayMonitoringPublicationJournal(state("publication")).at(-1);
+   const currentRun=run?.runId==="github:"+runNumber+":1"?run:null;
    const nextPlan=planMonitoringRun({config:context.config,sourceReviews,ledger:state("requests").state.rows,runId:"next-synthetic",runStartedAt:now,now});
-   return {nextSelected:nextPlan.selected.map(id=>sources.findIndex(s=>s.sourceId===id)),selection:run?.selected.map(id=>sources.findIndex(s=>s.sourceId===id))??[],deferred:state("runs").events.find(e=>e.type==="run-started")?.decisions.filter(d=>d.reason==="request-budget").length??0,canonicalFiles:fileCount,canonicalBytes:initialInventory.bytes,configuredSources:sourceCount,selectedSources:run?.selected.length??0,publicGets:publicCounts.gets,publicPosts:publicCounts.writes,privateCalls:privateStatus?.requests??0,totalCalls:total(),blobReads,publicRequestBodyBytes:publicCounts.requestBodyBytes,publicResponseBodyBytes:publicCounts.responseBodyBytes,privateRequestBodyBytes:privateCounts.requestBodyBytes,privateResponseBodyBytes:privateCounts.responseBodyBytes,rawWrittenBytes,writesByKind,robotsRequests,sourceRequests,reservations:state("requests").state.rows.length,runStatus:run?.status??null,recorded:run?.outcomes.filter(o=>o.status==="recorded").length??0,pending:state("pending").records.length,publicationStatus:publication?.status??null,privateLeaseHeld:replayMonitoringLeaseState(state("lease"))!==null,privateHalted:privateStatus?.halted??false,mainUnchanged:true,externalRequests:0,virtualWaitMs:now-initialTime};
+   return {nextSelected:nextPlan.selected.map(id=>sources.findIndex(s=>s.sourceId===id)),selection:currentRun?.selected.map(id=>sources.findIndex(s=>s.sourceId===id))??[],deferred:state("runs").events.findLast(e=>e.type==="run-started"&&e.runId===currentRun?.runId)?.decisions.filter(d=>d.reason==="request-budget").length??0,canonicalFiles:fileCount,canonicalBytes:canonicalInventory(startedMain===base?baseEntries:stagedEntries,{producerByteLimit:true}).bytes,configuredSources:sourceCount,selectedSources:currentRun?.selected.length??0,publicGets:publicCounts.gets,publicPosts:publicCounts.writes,privateCalls:privateStatus?.requests??0,totalCalls:total(),blobReads,publicRequestBodyBytes:publicCounts.requestBodyBytes,publicResponseBodyBytes:publicCounts.responseBodyBytes,privateRequestBodyBytes:privateCounts.requestBodyBytes,privateResponseBodyBytes:privateCounts.responseBodyBytes,rawWrittenBytes,writesByKind:{...writesByKind},robotsRequests,sourceRequests,reservations:state("requests").state.rows.length-priorReservations,runStatus:run?.status??null,recorded:currentRun?.outcomes.filter(o=>o.status==="recorded").length??0,pending:state("pending").records.length,publicationStatus:publication?.status??null,privateLeaseHeld:replayMonitoringLeaseState(state("lease"))!==null,privateHalted:privateStatus?.halted??false,publicationPrExists:pr!==null,mainUnchanged:main===startedMain,startingHistory,endingLeaseBytes:files.get("/contents/source-monitoring-state/lease.json").length,endingRunBytes:files.get("/contents/source-monitoring-state/runs.json").length,externalRequests:0,virtualWaitMs:now-runStartedAt};
   }
  };
 }
@@ -188,5 +262,37 @@ export async function runSyntheticFullProducerCapacity(){
   }
   results.push({scenario:scenario.name,status,...metrics,elapsedMs:Math.round((performance.now()-start)*100)/100,cpuMs:(used.user+used.system)/1000,rssBytes:process.memoryUsage().rss});
  }
+ // A real hosted invocation is re-composed for each tick; its cache and
+ // transport counters reset. The same mock durable files and PR persist.
+ const record=async(name,f,expectedStatus,error)=>{
+  const start=performance.now(),cpu=process.cpuUsage();
+  let status;
+  if(error){await assert.rejects(f.run,error);status=expectedStatus;}
+  else{status=(await f.run()).status;assert.equal(status,expectedStatus);}
+  const metrics=f.stats(),used=process.cpuUsage(cpu);
+  assert.equal(metrics.externalRequests,0);assert.ok(metrics.mainUnchanged);
+  results.push({scenario:name,status,...metrics,elapsedMs:Math.round((performance.now()-start)*100)/100,cpuMs:(used.user+used.system)/1000,rssBytes:process.memoryUsage().rss});
+  return metrics;
+ };
+ const lifecycle=fixture({sourceCount:4});
+ const submitted=await record("lifecycle-submit",lifecycle,"submitted");
+ assert.equal(submitted.publicPosts,4);assert.equal(submitted.pending,1);
+ const pending=await record("lifecycle-open-pr",lifecycle,"pending");
+ assert.equal(pending.publicGets,5);assert.equal(pending.privateCalls,53);assert.deepEqual(pending.writesByKind,{lease:2});assert.equal(pending.selectedSources,0);assert.equal(pending.publicPosts,0);assert.equal(pending.sourceRequests+pending.robotsRequests,0);assert.equal(pending.pending,1);assert.equal(pending.privateLeaseHeld,false);
+ lifecycle.merge();
+ const published=await record("lifecycle-protected-merge",lifecycle,"published");
+ assert.equal(published.publicGets,42);assert.equal(published.privateCalls,247);assert.deepEqual(published.writesByKind,{lease:2,publication:1,pending:1});assert.equal(published.selectedSources,0);assert.equal(published.publicPosts,0);assert.equal(published.sourceRequests+published.robotsRequests,0);assert.equal(published.pending,0);assert.equal(published.publicationStatus,"published");assert.equal(published.privateLeaseHeld,false);
+ const lost=fixture({sourceCount:4,lostSubmission:true});
+ const uncertain=await record("lost-pr-acknowledgement",lost,"held-for-recovery",/publication capacity unavailable/i);
+ assert.equal(uncertain.publicGets,58);assert.equal(uncertain.privateCalls,533);assert.deepEqual(uncertain.writesByKind,{lease:1,runs:4,requests:2,pending:1,publication:1});assert.equal(uncertain.publicPosts,4);assert.equal(uncertain.publicationStatus,"prepared");assert.equal(uncertain.pending,1);assert.equal(uncertain.publicationPrExists,true);assert.equal(uncertain.privateLeaseHeld,true);
+ const blocked=await record("lost-pr-next-tick",lost,"held-for-recovery",/lease already held/i);
+ assert.equal(blocked.publicPosts,0);assert.equal(blocked.privateCalls,3);assert.equal(blocked.robotsRequests+blocked.sourceRequests,0);assert.equal(blocked.pending,1);assert.equal(blocked.privateLeaseHeld,true);assert.deepEqual(blocked.writesByKind,{});
+ results.push(await lost.inspectLost());
+ const loaded=fixture({sourceCount:4,historyBytes:400*1024});
+ const large=await record("loaded-lease-and-run-history",loaded,"submitted");
+ assert.equal(large.privateCalls,557);assert.ok(large.privateResponseBodyBytes>100*1024*1024);assert.equal(large.privateLeaseHeld,false);assert.equal(large.pending,1);assert.ok(large.startingHistory.lease>=400*1024-1&&large.endingLeaseBytes>large.startingHistory.lease);
+ const full=fixture({sourceCount:4,historyBytes:512*1024-200});
+ const refusal=await record("lease-history-settlement-margin",full,"admission-refused",/Shared monitoring state capacity exceeded/);
+ assert.equal(refusal.privateCalls,3);assert.equal(refusal.publicGets,4);assert.equal(refusal.publicPosts,0);assert.equal(refusal.privateLeaseHeld,false);assert.equal(refusal.endingLeaseBytes,refusal.startingHistory.lease);assert.deepEqual(refusal.writesByKind,{});
  return results;
 }
