@@ -7,4 +7,4 @@ globalThis.fetch=async()=>{ambientFetchCalls++;throw Error("Ambient fetch forbid
 const results=await runSyntheticFullProducerCapacity();
 for(const result of results)console.log(JSON.stringify({fullProducerScenario:result.scenario,...result}));
 assert.equal(ambientFetchCalls,0);
-console.log("Offline hosted producer capacity: "+results.length+" scenarios passed; the four-source capacity refusal is an activation blocker, not a successful run.");
+console.log("Offline hosted producer capacity: "+results.length+" scenarios passed; single-source admission and delayed readbacks tested; activation remains blocked pending recovery/history and actual account review.");

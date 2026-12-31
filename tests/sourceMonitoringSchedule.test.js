@@ -18,8 +18,9 @@ test("disabled configuration, not-before and manual-only sources cannot be selec
  expect(plan({config:original}).selected).toEqual([]);
  expect(plan({now:now-day,runStartedAt:now-day}).selected).toEqual([]);
  const result=plan();
- expect(result.selected).toHaveLength(4);
- expect(result.estimatedRequests).toBe(8);
+ expect(result.selected).toEqual([[...ids].sort()[0]]);
+ expect(result.estimatedRequests).toBe(2);
+ expect(result.decisions.filter(d=>d.reason==="request-budget")).toHaveLength(3);
  expect(result.decisions.filter(d=>d.reason==="manual-only")).toHaveLength(5);
  expect(plan({config:{...config,sources:[...config.sources].reverse()}})).toEqual(result);
 });
@@ -29,8 +30,10 @@ test("cadence uses most recent charged reservation including robots-only attempt
  expect(reason(result,ids[0])).toBe("not-due");
  expect(reason(result,ids[3])).toBe("not-due");
  expect(result.decisions.find(d=>d.sourceId===ids[3]).dueAt).toBe(now+13*day);
- expect(result.selected).toHaveLength(2);
- expect(reason(plan({ledger:[row(ids[0],now-7*day)]}),ids[0])).toBe("selected");
+ expect(result.selected).toEqual([[ids[1],ids[2]].sort()[0]]);
+ const due=plan({ledger:[row(ids[0],now-7*day)]});
+ expect(due.decisions.find(d=>d.sourceId===ids[0]).dueAt).toBe(now);
+ expect(reason(due,ids[0])).toBe("request-budget");
 });
 test("requires independent layout and both exact current terms reviews",()=>{
  expect(plan({sourceReviews:[]}).selected).toEqual([]);
@@ -69,4 +72,15 @@ test("rejects malformed schedules, duplicate sources, future and corrupt ledger 
  expect(()=>plan({config:{...config,budget:{...config.budget,maxRequestsPerRun:99}}})).toThrow("context");
  expect(()=>plan({ledger:[row(ids[0],now+1)]})).toThrow("Future");
  expect(()=>plan({ledger:[row(ids[0],now-1,"prior",2)]})).toThrow("sequence");
+});
+
+test("charged selection rotates to the oldest untouched candidate; deferral does not advance cadence",()=>{
+ const ordered=[...ids].sort();
+ const ledger=[];
+ for(const sourceId of ordered){
+  const result=plan({ledger});
+  expect(result.selected).toEqual([sourceId]);
+  ledger.push(row(sourceId,now,"prior",ledger.length,"robots"));
+ }
+ expect(plan({ledger}).selected).toEqual([]);
 });
