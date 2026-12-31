@@ -1,6 +1,7 @@
 // Hosted producer publication capability. The local ceiling is not an
 // entitlement or an account-wide reservation; private settlement is separate.
 import {Buffer} from "node:buffer";
+import {PRODUCER_TIME_LIMITS} from "./sourceMonitoringProducerDeadline.js";
 const root="https://api.github.com/repos/SachinKainth/greater-london-markets-events-calendar";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
 const sha="[a-f0-9]{40}";
@@ -11,7 +12,7 @@ const reads=new RegExp("^(?:/git/ref/heads/(?:main|"+ref+")|/git/commits/"+sha+"
 const branchRead=new RegExp("^/git/ref/heads/"+ref+"$");
 const writes=new Set(["/git/trees","/git/commits","/git/refs","/pulls"]);
 const day=86400000;
-export const PRODUCER_PUBLICATION_LIMITS=Object.freeze({gets:1000,posts:8,quotaReserve:30,bodyBytes:8*1024*1024});
+export const PRODUCER_PUBLICATION_LIMITS=Object.freeze({gets:1000,posts:8,quotaReserve:30,bodyBytes:8*1024*1024,aggregateRequestBytes:16*1024*1024,aggregateResponseBytes:64*1024*1024,treeResponseBytes:8*1024*1024,readResponseBytes:4*1024*1024,writeResponseBytes:1024*1024});
 const integer=(n,min,max)=>Number.isSafeInteger(n)&&n>=min&&n<=max;
 const numeric=value=>typeof value==="string"&&/^(0|[1-9][0-9]*)$/.test(value)&&Number.isSafeInteger(Number(value))?Number(value):null;
 function validateBudget(value,now){
@@ -37,13 +38,13 @@ function validWrite(path,body){
  // The protected evidence stager independently validates append-only content.
  return data!==null&&typeof data==="object"&&!Array.isArray(data);
 }
-export function createProducerPublicationBudget({budget,privateRequestLimit,token,fetchImpl,clock=Date.now}={}){
+export function createProducerPublicationBudget({budget,privateRequestLimit,token,fetchImpl,clock=Date.now,deadline}={}){
  need(typeof clock==="function"&&validateBudget(budget,clock())&&integer(privateRequestLimit,1,1000)&&typeof token==="string"&&token.length>0&&token.length<=1024&&!/\s/.test(token)&&typeof fetchImpl==="function","Invalid publication capacity controls");
  const permit=Object.freeze({...budget});
- let gets=0,posts=0,halted=false,quota=null,previousTime=clock(),queue=Promise.resolve();
+ let gets=0,posts=0,requestBodyBytes=0,responseBytes=0,halted=false,quota=null,previousTime=clock(),queue=Promise.resolve();
  function fail(){halted=true;throw Error("Producer publication capacity unavailable");}
  function fresh(){
-  const now=clock();
+  const now=deadline?deadline.time(false):clock();
   if(!integer(now,permit.armedAt,permit.stopAt-1)||now<previousTime)fail();
   previousTime=now;return now;
  }
@@ -54,18 +55,28 @@ export function createProducerPublicationBudget({budget,privateRequestLimit,toke
   if(halted)fail();
   const now=fresh();
   if(typeof url!=="string"||!url.startsWith(root+"/")||init?.redirect!=="error"||new Headers(init.headers).get("authorization")!=="Bearer "+token)fail();
-  const path=url.slice(root.length),method=init.method;
+  const path=url.slice(root.length),method=init.method,limits=PRODUCER_PUBLICATION_LIMITS;
+  const responseLimit=method==="POST"?limits.writeResponseBytes:path.startsWith("/git/trees/")?limits.treeResponseBytes:limits.readResponseBytes;
+  // Do not start a request whose entire route-specific response allowance
+  // cannot fit. In particular never create a write without acknowledgement
+  // headroom. Bodies may be compressed or lack reliable Content-Length.
+  if(responseBytes+responseLimit>limits.aggregateResponseBytes)fail();
+  if(deadline)deadline.time(false,PRODUCER_TIME_LIMITS.providerMs);
+  const signal=deadline?deadline.signal(false,init.signal):init.signal??AbortSignal.timeout(15000);
+  if(signal.aborted)fail();
   if(method==="GET"){
    if(!reads.test(path)||init.body!==undefined||gets>=permit.gets)fail();
    gets++;
   }else if(method==="POST"){
    // Never send a write before a successful rate-limit observation.
    if(!writes.has(path)||!validWrite(path,init.body)||posts>=permit.posts||!quota||quota.reset<=Math.floor(now/1000)||quota.remaining<required())fail();
-   posts++;
+   const bytes=Buffer.byteLength(init.body);
+   if(requestBodyBytes+bytes>limits.aggregateRequestBytes)fail();
+   posts++;requestBodyBytes+=bytes;
   }else fail();
   let response;
   try{
-   response=await fetchImpl(url,init);
+   response=await fetchImpl(url,{...init,signal});
    const observedAt=fresh();
    const headers=response?.headers;
    const remaining=numeric(headers?.get("x-ratelimit-remaining")),limit=numeric(headers?.get("x-ratelimit-limit")),reset=numeric(headers?.get("x-ratelimit-reset"));
@@ -73,8 +84,25 @@ export function createProducerPublicationBudget({budget,privateRequestLimit,toke
     headers?.get("x-ratelimit-resource")!=="core"||!integer(limit,1,Number.MAX_SAFE_INTEGER)||!integer(remaining,0,limit)||
     !integer(reset,Math.floor(observedAt/1000)+1,Number.MAX_SAFE_INTEGER)||remaining<required())fail();
    if(response.status!==(method==="GET"?200:201)&&!(method==="GET"&&response.status===404&&branchRead.test(path)))fail();
+   // Fully consume bounded decoded bytes under the serialized guard.
+   // This also accounts for POST acknowledgements and permitted 404s.
+   const reader=response.body?.getReader();
+   need(reader,"Missing publication response");
+   const chunks=[];let size=0;
+   try{
+    for(;;){
+     const {done,value}=await reader.read();fresh();
+     if(signal.aborted)fail();
+     if(done)break;
+     size+=value.byteLength;
+     if(size>responseLimit||responseBytes+size>limits.aggregateResponseBytes)fail();
+     chunks.push(value);
+    }
+    responseBytes+=size;
+   }finally{await reader.cancel().catch(()=>{});reader.releaseLock();}
+   fresh();if(signal.aborted)fail();
    quota={remaining,reset};
-   return response;
+   return new Response(Buffer.concat(chunks,size),{status:response.status,headers:response.headers});
   }catch{
    try{await response?.body?.cancel();}catch{/* Already consumed or unavailable. */}
    // All attempted writes count, including unknown acknowledgements. Halt
@@ -88,5 +116,5 @@ export function createProducerPublicationBudget({budget,privateRequestLimit,toke
   queue=task.then(()=>{},()=>{});
   return task;
  }
- return Object.freeze({fetchImpl:guardedFetch,counters:()=>({gets,posts,halted})});
+ return Object.freeze({fetchImpl:guardedFetch,counters:()=>({gets,posts,halted,requestBodyBytes,responseBytes})});
 }
