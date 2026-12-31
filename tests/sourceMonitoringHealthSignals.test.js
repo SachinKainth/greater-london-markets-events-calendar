@@ -49,3 +49,9 @@ test("only distinct exact managed check URLs are accepted",()=>{
  expect(()=>createMonitoringHealthTick({...f.options,healthUrl:healthUrl+"/fail"})).toThrow("Invalid");
  expect(()=>createMonitoringHealthTick({...f.options,healthUrl:"https://example.org"})).toThrow("Invalid");
 });
+test("terminal drain reports a bounded stop alert before watchdog heartbeat",async()=>{
+ const f=fixture();f.readRuns.mockResolvedValue([{...run,monitorJob:{...run.monitorJob,result:"drained"}}]);
+ expect(await f.tick()).toEqual({status:"alert",reason:"pilot-lifetime-exhausted"});
+ expect(f.fetchImpl.mock.calls.map(c=>c[0])).toEqual([healthUrl+"/fail",heartbeatUrl]);
+ expect(f.fetchImpl.mock.calls[0][1].body).toBe("Source monitoring: alert / pilot-lifetime-exhausted");
+});

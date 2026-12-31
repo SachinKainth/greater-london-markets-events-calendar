@@ -52,3 +52,6 @@ test("malformed or unavailable workflow and journal facts fail closed",()=>{
  expectAlert({recovery:{...recovery,reasons:["lease-held"]}},"journal-evidence-unavailable");
  expectAlert({armedAt:now+1},"activation-evidence-invalid");
 });
+test("confirmed terminal drain is a stop alert, not continuing schedule health",()=>{
+ expectAlert({runs:[{...run,monitorJob:{...run.monitorJob,result:"drained"}}]},"pilot-lifetime-exhausted");
+});

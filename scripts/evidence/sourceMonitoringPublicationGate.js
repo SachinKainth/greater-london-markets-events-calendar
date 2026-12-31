@@ -3,7 +3,7 @@
 import {validateMonitoringPendingState} from "./sourceMonitoringPendingState.js";
 import {replayMonitoringPublicationJournal} from "./sourceMonitoringPublicationJournal.js";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
-export async function advanceMonitoringPublicationGate({pendingStore,publicationStore,coordinator,makeAdapter,stage,cleanup,assertOwned}){
+export async function advanceMonitoringPublicationGate({pendingStore,publicationStore,coordinator,makeAdapter,stage,cleanup,assertOwned,finalDrainOnly=false}){
  await assertOwned();
  const pending=(await pendingStore.read()).state.journal;
  const records=validateMonitoringPendingState(pending);
@@ -12,6 +12,10 @@ export async function advanceMonitoringPublicationGate({pendingStore,publication
  await assertOwned();
  if(active){
   need(records.length>0&&active.baseCommit===pending.baseCommit&&JSON.stringify([...active.observationIds].sort())===JSON.stringify(records.map(r=>r.observation.id).sort()),"Active publication does not match pending buffer");
+  // The last acquisition can reconcile a submitted proposal but cannot
+  // start or recover submission of a prepared one. Preserve the lease and
+  // exact pending state for explicit operator review if it cannot drain.
+  need(!finalDrainOnly||active.status==="submitted","Final drain requires reviewed unresolved publication recovery");
   const result=await coordinator.resume();
   await assertOwned();
   if(result.status==="published"){
@@ -20,6 +24,7 @@ export async function advanceMonitoringPublicationGate({pendingStore,publication
    return {status:"published",publication:result};
   }
   need(["submitted","pending","held"].includes(result.status),"Unexpected publication status");
+  need(!finalDrainOnly,"Final drain requires reviewed unresolved publication recovery");
   return result;
  }
  if(!records.length)return {status:"ready"};
@@ -31,6 +36,7 @@ export async function advanceMonitoringPublicationGate({pendingStore,publication
   need(result.status==="cleared","Published buffer cleanup unconfirmed");
   return {status:"published",publication:result};
  }
+ need(!finalDrainOnly,"Final drain requires reviewed pending evidence recovery");
  const proposal=await makeAdapter(pending.baseCommit).proposal();
  need(proposal&&proposal.baseCommit===pending.baseCommit&&JSON.stringify([...proposal.observationIds].sort())===JSON.stringify(ids),"Pending proposal mismatch");
  await assertOwned();

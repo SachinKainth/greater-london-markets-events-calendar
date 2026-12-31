@@ -7,7 +7,7 @@ const positive=v=>Number.isSafeInteger(v)&&v>0;
 const sha=v=>typeof v==="string"&&/^[a-f0-9]{40}$/.test(v);
 const states=new Set(["queued","in_progress","waiting","pending","requested","completed"]);
 const terminal=new Set(["success","failure","cancelled","timed_out","action_required","neutral","skipped","stale","startup_failure"]);
-const outcomes=new Set(["finished","published","submitted","pending","held","disabled"]);
+const outcomes=new Set(["finished","published","submitted","pending","held","disabled","drained"]);
 const validState=r=>states.has(r.status)&&(r.status==="completed"?terminal.has(r.conclusion):r.conclusion===null);
 export function createMonitoringHealthRunReader({token,clock=Date.now,fetchImpl=globalThis.fetch}={}){
  need(typeof token==="string"&&token.length>0&&token.length<=1024&&!/\s/.test(token)&&typeof clock==="function"&&typeof fetchImpl==="function","Invalid health workflow reader configuration");

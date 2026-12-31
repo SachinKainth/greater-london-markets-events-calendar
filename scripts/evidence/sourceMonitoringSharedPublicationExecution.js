@@ -19,14 +19,14 @@ export async function executeSharedPublicationMonitoring({enabled=false,storage,
  need(typeof readContext==="function","Authoritative monitoring context required");
  need(typeof clock==="function"&&publication&&typeof publication.token==="string","Missing protected monitoring controls");
  const lease=createSharedMonitoringLease({...storage,holder,clock,beginLeaseSettlement,producerCapacityAdmission});
- return lease.withLease(({assertOwned})=>{
-  const controls=createMonitoringPublicationControls({...publication,storage,clock,assertOwned});
-  return executeSharedPublicationMonitoringUnderLease({controls,storage,runId,readContext,notificationsEnabled,email,clock,deadline,createResolver,request,wait,assertOwned});
+ return lease.withLease(({assertOwned,finalDrainOnly=false})=>{
+  const controls=createMonitoringPublicationControls({...publication,storage,clock,assertOwned,finalDrainOnly});
+  return executeSharedPublicationMonitoringUnderLease({controls,storage,runId,readContext,notificationsEnabled,email,clock,deadline,createResolver,request,wait,assertOwned,finalDrainOnly});
  });
 }
 
 // Composition boundary for synthetic integration tests and the lease owner.
-export async function executeSharedPublicationMonitoringUnderLease({controls,storage,runId,readContext,notificationsEnabled=false,email,clock=Date.now,deadline,createResolver,request,wait,assertOwned}){
+export async function executeSharedPublicationMonitoringUnderLease({controls,storage,runId,readContext,notificationsEnabled=false,email,clock=Date.now,deadline,createResolver,request,wait,assertOwned,finalDrainOnly=false}){
  need(typeof assertOwned==="function"&&typeof readContext==="function","Missing protected monitoring context");
  await assertOwned();
  // Recovery may publish only after an interrupted run has been reconciled.
@@ -60,7 +60,7 @@ export async function executeSharedPublicationMonitoringUnderLease({controls,sto
   await assertOwned();
   return {...context,batches};
  }
- return executeMonitoringPublicationLifecycle({controls,assertOwned,
+ return executeMonitoringPublicationLifecycle({controls,assertOwned,finalDrainOnly,
   run:({baseCommit,readPending,appendPending})=>executeMonitoringUnderLease({
    storage,runId,clock:sourceClock,createResolver:sourceResolver,request:sourceRequest,wait:sourceWait,assertOwned,pendingOnly:true,notificationsEnabled:false,
    readContext:async()=>{
