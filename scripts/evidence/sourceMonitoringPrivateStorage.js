@@ -5,7 +5,7 @@ import {Buffer} from "node:buffer";
 import {createHash} from "node:crypto";
 import {replayMonitoringLeaseState} from "./sourceMonitoringLeaseState.js";
 import {CALENDAR_REPOSITORY,MONITORING_PRIVATE_STATE_REPOSITORY} from "./sourceMonitoringStorageTarget.js";
-import {MONITORING_STATE_BRANCH,initialSharedMonitoringFiles} from "./sourceMonitoringSharedStore.js";
+import {MONITORING_STATE_BRANCH,initialSharedMonitoringFiles,PRODUCER_STATE_LIMITS} from "./sourceMonitoringSharedStore.js";
 
 const api="https://api.github.com/repos/",calendarRoot=api+CALENDAR_REPOSITORY,stateRoot=api+MONITORING_PRIVATE_STATE_REPOSITORY;
 const adapterToken="internal-private-state-adapter";
@@ -56,14 +56,14 @@ async function metadata(response){
 function validRepo(repo,id){
  return repo?.id===id&&repo.full_name===MONITORING_PRIVATE_STATE_REPOSITORY&&repo.private===true&&repo.visibility==="private"&&repo.disabled===false&&repo.archived===false&&repo.fork===false&&repo.has_pages===false;
 }
-function validWrite(body,path){
- if(typeof body!=="string"||body.length>2*PRIVATE_STORAGE_LIMITS.fileBytes)return false;
+function validWrite(body,path,maxFileBytes=PRIVATE_STORAGE_LIMITS.fileBytes){
+ if(typeof body!=="string"||Buffer.byteLength(body)>2*maxFileBytes)return false;
  try{
   const v=JSON.parse(body);
   if(!v||Object.keys(v).sort().join(",")!=="branch,content,message,sha"||v.branch!==MONITORING_STATE_BRANCH||!sha(v.sha)||
-   typeof v.message!=="string"||v.message.length>512||typeof v.content!=="string"||v.content.length>Math.ceil(PRIVATE_STORAGE_LIMITS.fileBytes/3)*4)return false;
+   typeof v.message!=="string"||v.message.length>512||typeof v.content!=="string"||v.content.length>Math.ceil(maxFileBytes/3)*4)return false;
   const bytes=Buffer.from(v.content,"base64");
-  if(bytes.length>PRIVATE_STORAGE_LIMITS.fileBytes||bytes.toString("base64")!==v.content)return false;
+  if(bytes.length>maxFileBytes||bytes.toString("base64")!==v.content)return false;
   const data=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes));
   return data?.schemaVersion===1&&path==="/contents/source-monitoring-state/"+data.kind+".json"&&
    typeof data.mutationId==="string"&&/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(data.mutationId)&&positive(data.journal?.revision);
@@ -75,13 +75,32 @@ function validWrite(body,path){
 // lease and lost-ack reconciliation. Separate read/write instances are
 // required; caller must review actual credential scopes and deployment
 // isolation before any live use. A private name/ID is not authorization.
-export function createPrivateMonitoringStorage({repositoryId,credential,mode,requestLimit,fetchImpl,clock=Date.now,reserveLeaseSettlement=false}={}){
+export function createPrivateMonitoringStorage({repositoryId,credential,mode,requestLimit,fetchImpl,clock=Date.now,reserveLeaseSettlement=false,producerCapacityAdmission=false}={}){
  need(positive(repositoryId)&&repositoryId!==calendarId&&token(credential)&&["read","write"].includes(mode)&&
-  positive(requestLimit)&&requestLimit<=PRIVATE_STORAGE_LIMITS.maxRequests&&typeof fetchImpl==="function"&&typeof clock==="function"&&typeof reserveLeaseSettlement==="boolean"&&
+  positive(requestLimit)&&requestLimit<=PRIVATE_STORAGE_LIMITS.maxRequests&&typeof fetchImpl==="function"&&typeof clock==="function"&&typeof reserveLeaseSettlement==="boolean"&&typeof producerCapacityAdmission==="boolean"&&(!producerCapacityAdmission||reserveLeaseSettlement)&&
   (!reserveLeaseSettlement||mode==="write"&&requestLimit>=PRIVATE_STORAGE_LIMITS.leaseAcquisition+PRIVATE_STORAGE_LIMITS.leaseSettlement),"Invalid private storage controls");
  let requests=0,reads=0,writes=0,checks=0,branchChecked=false,halted=false,queue=Promise.resolve();
  const reserve=reserveLeaseSettlement?PRIVATE_STORAGE_LIMITS.leaseSettlement:0;
- let settlement=null;
+ let settlement=null,responseBytes=0,requestBodyBytes=0;
+ const limits=PRODUCER_STATE_LIMITS;
+ const responseCeiling=()=>limits.aggregateResponseBytes-(settlement?0:reserve*limits.responseBytes);
+ // Charge actual accepted decoded GET bytes. Before each operation reserve
+ // a full response allowance, including all possible CAS readbacks; do not
+ // rely on Content-Length, compression or provider-reported byte counts.
+ async function boundedResponse(response){
+  const reader=response.body?.getReader();need(reader,"Private storage response missing");
+  const chunks=[];let size=0;
+  try{
+   for(;;){
+    const {done,value}=await reader.read();if(done)break;
+    size+=value.byteLength;
+    need(size<=limits.responseBytes&&responseBytes+size<=responseCeiling(),"Private producer response capacity exceeded");
+    chunks.push(value);
+   }
+   responseBytes+=size;
+   return new Response(Buffer.concat(chunks,size),{status:response.status,headers:response.headers});
+  }finally{await reader.cancel().catch(()=>{});reader.releaseLock();}
+ }
  const fail=()=>{halted=true;throw Error("Private storage guard rejected");};
  const ceiling=()=>settlement?Math.min(requestLimit,settlement.start+reserve):requestLimit-reserve;
  const budget=n=>{if(halted||requests+n>ceiling())fail();};
@@ -89,7 +108,7 @@ export function createPrivateMonitoringStorage({repositoryId,credential,mode,req
  async function call(path,method,body,headroom,signal,guard=false){
   budget(1);
   if(signal?.aborted)fail();
-  requests++;if(method==="GET")reads++;else writes++;
+  requests++;if(method==="GET")reads++;else {writes++;if(producerCapacityAdmission)requestBodyBytes+=Buffer.byteLength(body);}
   if(guard)checks++;
   const url=stateRoot+path;
   let response;
@@ -110,6 +129,11 @@ export function createPrivateMonitoringStorage({repositoryId,credential,mode,req
     !Number.isSafeInteger(now)||now<0||reset===null||reset<Math.floor(now/1000)||
     remaining<PRIVATE_STORAGE_LIMITS.quotaReserve+(settlement?Math.max(headroom,ceiling()-requests):headroom+reserve))fail();
    if(method==="GET"&&response.status!==200||method==="PUT"&&response.status===201)fail();
+   if(producerCapacityAdmission){
+    if(method==="GET")return await boundedResponse(response);
+    // PUT acknowledgements are status-only; their payloads are not consumed.
+    await cancel(response);
+   }
    return response;
   }catch{await cancel(response);fail();}
  }
@@ -134,10 +158,13 @@ export function createPrivateMonitoringStorage({repositoryId,credential,mode,req
   const suffix=url.slice(calendarRoot.length);
   const path=method==="GET"&&suffix.endsWith(query)?suffix.slice(0,-query.length):suffix;
   if(!paths.has(path)||method==="GET"&&suffix!==path+query||method==="GET"&&options.body!==undefined||
-   method==="PUT"&&(mode!=="write"||suffix!==path||!validWrite(options.body,path))||!["GET","PUT"].includes(method))routeFailure();
+   method==="PUT"&&(mode!=="write"||suffix!==path||!validWrite(options.body,path,producerCapacityAdmission?limits.writeBytes:PRIVATE_STORAGE_LIMITS.fileBytes))||!["GET","PUT"].includes(method))routeFailure();
   if(settling&&(path!==leasePath||method==="PUT"&&(settlement.putAttempted||!validRelease(options.body))))routeFailure();
   const allowance=method==="PUT"?PRIVATE_STORAGE_LIMITS.writeAllowance:2;
-  budget(allowance+(branchChecked?0:1));
+  const operationAllowance=allowance+(branchChecked?0:1);
+  budget(operationAllowance);
+  if(producerCapacityAdmission&&(responseBytes+operationAllowance*limits.responseBytes>responseCeiling()||
+   method==="PUT"&&writes+1>limits.writeAttempts-(settling?0:1)))fail();
   if(!validRepo(await guard("",allowance-1+(branchChecked?0:1)),repositoryId))fail();
   if(!branchChecked){
    const branch=await guard(branchPath,allowance-1);
@@ -164,5 +191,5 @@ export function createPrivateMonitoringStorage({repositoryId,credential,mode,req
    return Object.freeze({token:adapterToken,fetchImpl:(url,options)=>submit(()=>dispatch(url,options,true))});
   });
  }
- return Object.freeze({storage,...(reserveLeaseSettlement?{beginLeaseSettlement}:{}),counters:()=>({requests,reads,writes,checks,halted})});
+ return Object.freeze({storage,...(reserveLeaseSettlement?{beginLeaseSettlement}:{}),counters:()=>({requests,reads,writes,checks,halted,...(producerCapacityAdmission?{responseBytes,requestBodyBytes}:{})})});
 }
