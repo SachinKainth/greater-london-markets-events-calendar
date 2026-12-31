@@ -37,8 +37,8 @@ test("composes the existing engine with immutable context and distinct credentia
  expect(f.readContext).toHaveBeenCalledWith(commit);
  expect(f.readBlobSeeds).toHaveBeenCalledWith({root:"fixture",commitSha:commit,inventory:f.inventory});
  expect(f.makeReader).toHaveBeenCalledWith({token:"fixture-publication",fetchImpl:expect.any(Function)});
- expect(f.makeStorage).toHaveBeenCalledWith({repositoryId:987654321,requestLimit:700,credential:"fixture-storage",mode:"write",fetchImpl:expect.any(Function),clock:expect.any(Function),reserveLeaseSettlement:true});
- expect(f.execute).toHaveBeenCalledWith({enabled:true,holder:"github:123:1",runId:"github:123:1",readContext:f.readContext,storage:f.storage,beginLeaseSettlement:f.beginLeaseSettlement,publication:{token:"fixture-publication",requiredChecks:["build-test-lint"],fetchImpl:f.makeReader.mock.calls[0][0].fetchImpl,cacheValidatedBlobs:true,seedBlobs:f.seedBlobs},notificationsEnabled:false});
+ expect(f.makeStorage).toHaveBeenCalledWith({repositoryId:987654321,requestLimit:700,credential:"fixture-storage",mode:"write",fetchImpl:expect.any(Function),clock:expect.any(Function),reserveLeaseSettlement:true,producerCapacityAdmission:true});
+ expect(f.execute).toHaveBeenCalledWith({enabled:true,holder:"github:123:1",runId:"github:123:1",readContext:f.readContext,storage:f.storage,beginLeaseSettlement:f.beginLeaseSettlement,producerCapacityAdmission:true,publication:{token:"fixture-publication",requiredChecks:["build-test-lint"],fetchImpl:f.makeReader.mock.calls[0][0].fetchImpl,cacheValidatedBlobs:true,seedBlobs:f.seedBlobs},notificationsEnabled:false});
 });
 test("refuses changed remote main or mismatched checkout before invoking the engine",async()=>{
  const f=fixture();f.mainHead.mockResolvedValueOnce("b".repeat(40));
