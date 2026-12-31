@@ -5,7 +5,9 @@ const root="https://api.github.com/repos/SachinKainth/greater-london-markets-eve
 const need=(ok,message)=>{if(!ok)throw Error(message);};
 const sha="[a-f0-9]{40}";
 const ref="ops/source-monitoring-evidence-"+sha;
-const reads=new RegExp("^(?:/git/ref/heads/(?:main|"+ref+")|/git/commits/"+sha+"|/git/trees/"+sha+"\\?recursive=1|/git/blobs/"+sha+"|/pulls/[1-9][0-9]*|/pulls\\?state=all&head=SachinKainth%3A"+ref+"(?:&base=main)?&per_page=100|/commits/"+sha+"/check-runs\\?filter=latest&per_page=100|/compare/"+sha+"\\.\\.\\."+sha+"\\?per_page=1)$");
+// The submitter and merge inspector URL-encode the complete head query.
+const queryRef="ops%2Fsource-monitoring-evidence-"+sha;
+const reads=new RegExp("^(?:/git/ref/heads/(?:main|"+ref+")|/git/commits/"+sha+"|/git/trees/"+sha+"\\?recursive=1|/git/blobs/"+sha+"|/pulls/[1-9][0-9]*|/pulls\\?state=all&head=SachinKainth%3A"+queryRef+"(?:&base=main)?&per_page=100|/commits/"+sha+"/check-runs\\?filter=latest&per_page=100|/compare/"+sha+"\\.\\.\\."+sha+"\\?per_page=1)$");
 const branchRead=new RegExp("^/git/ref/heads/"+ref+"$");
 const writes=new Set(["/git/trees","/git/commits","/git/refs","/pulls"]);
 const day=86400000;
