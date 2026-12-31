@@ -68,9 +68,9 @@ function seedHistory(files,target,holderPadding=80){
  return {lease:lease.length,runs:runs.length};
 }
 
-function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLimit=953,robotsDenied=false,maxRequestsPerRun=2,hostSpacingSeconds=10,slowReadbacks=false,historyBytes=0,historyHolderPadding=80,paddedKinds=[],padMetadata=false,padPublicMetadata=false,expireOnReservation=false,privateLatencyMs=0,raceLease=false,lostSubmission=false,priorAcquisitions=0,reusedHolder=false}={}){
+function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=129,privateLimit=953,robotsDenied=false,maxRequestsPerRun=2,hostSpacingSeconds=10,slowReadbacks=false,historyBytes=0,historyHolderPadding=80,paddedKinds=[],padMetadata=false,padPublicMetadata=false,expireOnReservation=false,privateLatencyMs=0,raceLease=false,lostSubmission=false,priorAcquisitions=0,reusedHolder=false,duplicateScheduledHistory=false}={}){
  let workerRunning=false,checkConclusion="success",duplicatePr=false,blockReadback=false,failWriteKind=null;
- let main=base,runNumber=0,priorReservations=0,startedMain=base,runStartedAt=initialTime,now=initialTime,blobReads=0,violations=0,sourceRequests=0,robotsRequests=0,rawWrittenBytes=0,branchCreated=false,pr=null,stagedEntries=null,binding;
+ let main=base,runNumber=0,priorReservations=0,startedMain=base,runStartedAt=initialTime,scheduledSlot=initialTime,now=initialTime,blobReads=0,violations=0,sourceRequests=0,robotsRequests=0,rawWrittenBytes=0,branchCreated=false,pr=null,stagedEntries=null,binding;
  const files=new Map(initialSharedMonitoringFiles().map(f=>["/contents/"+f.path,Buffer.from(f.content,"utf8")]));
  const startingHistory=historyBytes?seedHistory(files,historyBytes,historyHolderPadding):null;
  if(priorAcquisitions){
@@ -100,7 +100,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
  const state=kind=>JSON.parse(files.get("/contents/source-monitoring-state/"+kind+".json")).journal;
  const blobs=new Map(),baseEntries=[],publicCounts=emptyCounters(),privateCounts=emptyCounters(),writesByKind={};
  const sources=Array.from({length:sourceCount},(_,i)=>({sourceId:"source:https://fixture-"+i+".invalid/events",anchorObservationId:"anchor-"+i,mode:"scheduled-candidate",notBefore:"2026-12-01",intervalDays:1}));
- const terms=(sourceId,url,kind)=>({sourceId,url,kind,allowed:true,reviewRef:"offline fixture",reviewedAt:initialTime-1000,expiresAt:initialTime+3600000});
+ const terms=(sourceId,url,kind)=>({sourceId,url,kind,allowed:true,reviewRef:"offline fixture",reviewedAt:initialTime-1000,expiresAt:initialTime+6*86400000});
  const sourceReviews=sources.map(s=>({sourceId:s.sourceId,layoutValidated:true,layoutReviewRef:"offline fixture",terms:terms(s.sourceId,s.sourceId.slice(7),"source"),robotsTerms:terms(s.sourceId,new URL(s.sourceId.slice(7)).origin+"/robots.txt","robots")}));
  const context={commitSha:base,config:{enabled:true,approvedForNetwork:true,sources,budget:{...sourceBudget,maxRequestsPerRun,minHostSpacingSeconds:hostSpacingSeconds}},sourceReviews,report:{rows:[]}};
  function entry(path,bytes){
@@ -127,7 +127,8 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
   const path=url.slice((isPublic?calendarRoot:stateRoot).length);
   let body,status=200;
   if(isPublic&&init.method==="GET"){
-   if(path==="/git/ref/heads/main")body={ref:"refs/heads/main",object:{type:"commit",sha:main}};
+   if(path==="/actions/workflows/source-monitoring.yml/runs?branch=main&event=schedule&per_page=20&created="+encodeURIComponent(">="+new Date(scheduledSlot).toISOString()))body={total_count:duplicateScheduledHistory?2:1,workflow_runs:[{id:runNumber,run_attempt:1,event:"schedule",status:"in_progress",conclusion:null,head_branch:"main",head_sha:main,repository:{id:1187438579,full_name:CALENDAR_REPOSITORY},head_repository:{id:1187438579,full_name:CALENDAR_REPOSITORY},path:".github/workflows/source-monitoring.yml",created_at:new Date(scheduledSlot).toISOString(),run_started_at:new Date(scheduledSlot).toISOString()}]};
+   else if(path==="/git/ref/heads/main")body={ref:"refs/heads/main",object:{type:"commit",sha:main}};
    else if(path==="/git/commits/"+base||stagedEntries&&[head,merge].some(h=>path==="/git/commits/"+h)){const sha=path.split("/").at(-1);body={sha,tree:{sha:sha===base?baseTree:headTree},...(sha===merge?{parents:[{sha:base}]}:{})};}
    else if(path==="/git/trees/"+baseTree+"?recursive=1"||stagedEntries&&path==="/git/trees/"+headTree+"?recursive=1"){const isBase=path.includes(baseTree);body={sha:isBase?baseTree:headTree,truncated:false,tree:isBase?baseEntries:stagedEntries};}
    else if(path.startsWith("/git/blobs/")&&blobs.has(path.split("/").at(-1))){blobReads++;const sha=path.split("/").at(-1),bytes=blobs.get(sha);body={sha,encoding:"base64",size:bytes.length,content:bytes.toString("base64")};}
@@ -135,8 +136,8 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
    else if(path==="/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&base=main&per_page=100"||path==="/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&per_page=100")body=pr?(duplicatePr?[pr,{...pr,number:2}]:[pr]):[];
    else if(path==="/pulls/1"&&pr)body=pr;
    else if(path==="/commits/"+head+"/check-runs?filter=latest&per_page=100"&&pr?.merged)body={total_count:1,check_runs:[{name:"fixture-build",head_sha:head,app:{slug:"github-actions"},status:"completed",conclusion:checkConclusion}]};
-   else if(/^\/actions\/runs\/[12](?:\/attempts\/1)?$/.test(path))body={id:Number(path.split("/")[3]),run_attempt:1,repository:{full_name:CALENDAR_REPOSITORY},head_repository:{full_name:CALENDAR_REPOSITORY},head_branch:"main",path:".github/workflows/source-monitoring.yml",event:"schedule",status:workerRunning?"in_progress":"completed",conclusion:"failure",head_sha:base,updated_at:new Date(initialTime+60000).toISOString()};
-   else if(/^\/actions\/runs\/[12]\/attempts\/1\/jobs\?per_page=100$/.test(path))body={total_count:1,jobs:[{id:1,name:"monitor",run_id:Number(path.split("/")[3]),run_attempt:1,status:"completed",conclusion:"failure",runner_id:1,started_at:new Date(initialTime-1000).toISOString(),completed_at:new Date(initialTime+60000).toISOString()}]};
+   else if(/^\/actions\/runs\/[12](?:\/attempts\/1)?$/.test(path))body={id:Number(path.split("/")[3]),run_attempt:1,repository:{full_name:CALENDAR_REPOSITORY},head_repository:{full_name:CALENDAR_REPOSITORY},head_branch:"main",path:".github/workflows/source-monitoring.yml",event:"schedule",status:workerRunning?"in_progress":"completed",conclusion:"failure",head_sha:base,updated_at:new Date(Math.max(now,initialTime+60000)).toISOString()};
+   else if(/^\/actions\/runs\/[12]\/attempts\/1\/jobs\?per_page=100$/.test(path))body={total_count:1,jobs:[{id:1,name:"monitor",run_id:Number(path.split("/")[3]),run_attempt:1,status:"completed",conclusion:"failure",runner_id:1,started_at:new Date(initialTime-1000).toISOString(),completed_at:new Date(Math.max(now,initialTime+60000)).toISOString()}]};
    else if(path==="/compare/"+base+"..."+merge+"?per_page=1"&&main===merge)body={status:"ahead",merge_base_commit:{sha:base},base_commit:{sha:base},behind_by:0,ahead_by:1};
    else if(path==="/compare/"+merge+"..."+base+"?per_page=1"&&main===base)body={status:"behind",merge_base_commit:{sha:base},base_commit:{sha:merge},behind_by:1,ahead_by:0};
   }else if(isPublic&&init.method==="POST"){
@@ -191,7 +192,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
   if(padMetadata&&isPrivate&&path==="")text=text.padEnd(120*1024," ");
   if(padPublicMetadata&&isPublic&&init.method==="GET")text=text.padEnd(PRODUCER_PUBLICATION_LIMITS.readResponseBytes," ");
   count.responseBodyBytes+=Buffer.byteLength(text);
-  return new Response(text,{status,headers:{"x-ratelimit-resource":"core","x-ratelimit-limit":"5000","x-ratelimit-remaining":String(5000-total()),"x-ratelimit-reset":String(initialTime/1000+3600)}});
+  return new Response(text,{status,headers:{"x-ratelimit-resource":"core","x-ratelimit-limit":"5000","x-ratelimit-remaining":String(5000-total()),"x-ratelimit-reset":String(Math.floor(now/1000)+3600)}});
  };
  function request(options,callback){
   if(!sources.some(s=>new URL(s.sourceId.slice(7)).hostname===options.hostname)||!["/robots.txt","/events"].includes(options.path))return unexpected();
@@ -212,7 +213,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
   });
   return req;
  }
- const env={GITHUB_ACTIONS:"true",GITHUB_REPOSITORY:CALENDAR_REPOSITORY,GITHUB_REF:"refs/heads/main",GITHUB_EVENT_NAME:"schedule",GITHUB_SHA:base,GITHUB_RUN_ID:"1",GITHUB_RUN_ATTEMPT:"1",SOURCE_MONITORING_ENABLED:"true",SOURCE_MONITORING_PRIVATE_STATE_READY:"true",SOURCE_MONITORING_NOTIFICATIONS_ENABLED:"false",SOURCE_MONITORING_REQUIRED_CHECKS_JSON:'["fixture-build"]',SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED:"true",SOURCE_MONITORING_PRODUCER_BUDGET_JSON:JSON.stringify({commitSha:base,armedAt:initialTime-1000,stopAt:initialTime+3600000,gets,posts:8}),SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:String(stateId),SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:String(privateLimit),SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN:privateToken,SOURCE_MONITORING_PUBLICATION_TOKEN:publicToken};
+ const env={GITHUB_ACTIONS:"true",GITHUB_REPOSITORY:CALENDAR_REPOSITORY,GITHUB_REF:"refs/heads/main",GITHUB_REPOSITORY_ID:"1187438579",GITHUB_WORKFLOW_REF:CALENDAR_REPOSITORY+"/.github/workflows/source-monitoring.yml@refs/heads/main",GITHUB_WORKFLOW_SHA:base,GITHUB_EVENT_NAME:"schedule",GITHUB_SHA:base,GITHUB_RUN_ID:"1",GITHUB_RUN_ATTEMPT:"1",SOURCE_MONITORING_ENABLED:"true",SOURCE_MONITORING_PRIVATE_STATE_READY:"true",SOURCE_MONITORING_NOTIFICATIONS_ENABLED:"false",SOURCE_MONITORING_REQUIRED_CHECKS_JSON:'["fixture-build"]',SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED:"true",SOURCE_MONITORING_PRODUCER_BUDGET_JSON:JSON.stringify({commitSha:base,armedAt:initialTime-1000,stopAt:initialTime+3600000,gets,posts:8}),SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:String(stateId),SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:String(privateLimit),SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN:privateToken,SOURCE_MONITORING_PUBLICATION_TOKEN:publicToken};
  const clock=()=>now,delay=async ms=>{now+=ms;};
  const operatorEnv={SOURCE_MONITORING_OPERATOR_TARGET:"private-state",SOURCE_MONITORING_OPERATOR_READ_TOKEN:"fixture-operator-calendar-read",SOURCE_MONITORING_OPERATOR_STATE_READ_TOKEN:"fixture-operator-state-read",SOURCE_MONITORING_OPERATOR_STATE_WRITE_TOKEN:"fixture-operator-state-write",SOURCE_MONITORING_OPERATOR_APPLY:"true",SOURCE_MONITORING_ENABLED:"false",SOURCE_MONITORING_PRIVATE_STATE_READY:"true",SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:String(stateId),SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:String(privateLimit),SOURCE_MONITORING_OPERATOR_REQUIRED_CHECKS_JSON:'["fixture-build"]'};
  const operatorTransport=(url,init)=>{
@@ -290,12 +291,13 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
    return {scenario:test,status:["write-attempt-reserved-release","deadline-reserved-release"].includes(test)?"finished":"refused",privateCalls:binding.counters().requests,privateWrites:binding.counters().writes,externalRequests:0};
   },
   renewPermit:()=>{env.SOURCE_MONITORING_PRODUCER_BUDGET_JSON=JSON.stringify({...JSON.parse(env.SOURCE_MONITORING_PRODUCER_BUDGET_JSON),armedAt:now-1,stopAt:now+3600000});},
-  run:()=>{
+  run:({sameSlot=false}={})=>{
+   if(runNumber&&!sameSlot){scheduledSlot+=12*3600000;now=Math.max(now,scheduledSlot);}
    runNumber++;priorReservations=state("requests").state.rows.length;startedMain=main;runStartedAt=now;
    Object.assign(publicCounts,emptyCounters());Object.assign(privateCounts,emptyCounters());for(const k of Object.keys(writesByKind))delete writesByKind[k];
    binding=undefined;blobReads=robotsRequests=sourceRequests=rawWrittenBytes=0;
-   env.GITHUB_RUN_ID=String(runNumber);env.GITHUB_SHA=main;
-   env.SOURCE_MONITORING_PRODUCER_BUDGET_JSON=JSON.stringify({...JSON.parse(env.SOURCE_MONITORING_PRODUCER_BUDGET_JSON),commitSha:main});
+   env.GITHUB_RUN_ID=String(runNumber);env.GITHUB_SHA=main;env.GITHUB_WORKFLOW_SHA=main;
+   env.SOURCE_MONITORING_PRODUCER_BUDGET_JSON=JSON.stringify({...JSON.parse(env.SOURCE_MONITORING_PRODUCER_BUDGET_JSON),commitSha:main,armedAt:scheduledSlot-1000,stopAt:scheduledSlot+3600000});
    const entries=main===base?baseEntries:stagedEntries,inventory=canonicalInventory(entries,{producerByteLimit:true});
    return runHostedMonitoring({env,clock,readInventory:()=>inventory,readBlobSeeds:()=>entries.map(e=>({sha:e.sha,bytes:blobs.get(e.sha)})),makeContext:()=>async commit=>{assert.equal(commit,main);return structuredClone({...context,commitSha:main});},fetchImpl:transport,
     makeStorage:options=>{binding=createPrivateMonitoringStorage(options);return {...binding,storage:{...binding.storage,delay},beginLeaseSettlement:async options=>({...await binding.beginLeaseSettlement(options),delay})};},
@@ -392,7 +394,7 @@ export async function runSyntheticFullProducerCapacity(){
   {name:"bounded-robots-denied",sourceCount:1,robotsDenied:true},
   {name:"batch-too-wide",sourceCount:4,maxRequestsPerRun:12},
   {name:"private-envelope-short",sourceCount:4,privateLimit:952},
-  {name:"publication-envelope-short",sourceCount:4,gets:121}
+  {name:"publication-envelope-short",sourceCount:4,gets:122}
  ]){
   const f=fixture(scenario),start=performance.now(),cpu=process.cpuUsage();
   let status;
@@ -405,11 +407,11 @@ export async function runSyntheticFullProducerCapacity(){
   else status=(await f.run()).status;
   const metrics=f.stats(),used=process.cpuUsage(cpu);
   const expected={
-   "bounded-no-work":["finished",23,0,247,0,0,"finished",0,0,null,false,false],
-   "bounded-one-source":["submitted",58,4,569,1,1,"finished",1,1,"submitted",false,false],
-   "bounded-four-due":["submitted",58,4,569,1,1,"finished",1,1,"submitted",false,false],
-   "bounded-four-due-delayed-readbacks":["submitted",58,4,657,1,1,"finished",1,1,"submitted",false,false],
-   "bounded-robots-denied":["submitted",58,4,543,1,0,"finished",1,1,"submitted",false,false]
+   "bounded-no-work":["finished",24,0,247,0,0,"finished",0,0,null,false,false],
+   "bounded-one-source":["submitted",59,4,569,1,1,"finished",1,1,"submitted",false,false],
+   "bounded-four-due":["submitted",59,4,569,1,1,"finished",1,1,"submitted",false,false],
+   "bounded-four-due-delayed-readbacks":["submitted",59,4,657,1,1,"finished",1,1,"submitted",false,false],
+   "bounded-robots-denied":["submitted",59,4,543,1,0,"finished",1,1,"submitted",false,false]
   }[scenario.name]??["admission-refused",0,0,0,0,0,null,0,0,null,false,false];
   assert.deepEqual([status,metrics.publicGets,metrics.publicPosts,metrics.privateCalls,metrics.robotsRequests,metrics.sourceRequests,metrics.runStatus,metrics.recorded,metrics.pending,metrics.publicationStatus,metrics.privateLeaseHeld,metrics.privateHalted],expected,scenario.name);
   assert.equal(metrics.blobReads,metrics.recorded); // Candidate blobs only; no base blob GETs.
@@ -417,7 +419,7 @@ export async function runSyntheticFullProducerCapacity(){
   assert.equal(metrics.writesByKind.lease,refusal?undefined:2);
   assert.equal(metrics.writesByKind.provider,undefined);
   assert.equal(metrics.writesByKind.reviews,undefined);
-  assert.ok(metrics.privateCalls<=953&&metrics.publicGets<=128&&metrics.publicPosts<=8);
+  assert.ok(metrics.privateCalls<=953&&metrics.publicGets<=129&&metrics.publicPosts<=8);
   assert.ok(metrics.selectedSources<=1);
   assert.equal(metrics.attemptedPrivateRequestBytes,metrics.privateRequestBodyBytes);
   assert.ok(metrics.acceptedPrivateResponseBytes<=PRODUCER_STATE_LIMITS.aggregateResponseBytes);
@@ -445,13 +447,13 @@ export async function runSyntheticFullProducerCapacity(){
  const submitted=await record("lifecycle-submit",lifecycle,"submitted");
  assert.equal(submitted.publicPosts,4);assert.equal(submitted.pending,1);
  const pending=await record("lifecycle-open-pr",lifecycle,"pending");
- assert.equal(pending.publicGets,5);assert.equal(pending.privateCalls,65);assert.deepEqual(pending.writesByKind,{lease:2});assert.equal(pending.selectedSources,0);assert.equal(pending.publicPosts,0);assert.equal(pending.sourceRequests+pending.robotsRequests,0);assert.equal(pending.pending,1);assert.equal(pending.privateLeaseHeld,false);
+ assert.equal(pending.publicGets,6);assert.equal(pending.privateCalls,65);assert.deepEqual(pending.writesByKind,{lease:2});assert.equal(pending.selectedSources,0);assert.equal(pending.publicPosts,0);assert.equal(pending.sourceRequests+pending.robotsRequests,0);assert.equal(pending.pending,1);assert.equal(pending.privateLeaseHeld,false);
  lifecycle.merge();
  const published=await record("lifecycle-protected-merge",lifecycle,"published");
- assert.equal(published.publicGets,42);assert.equal(published.privateCalls,259);assert.deepEqual(published.writesByKind,{lease:2,publication:1,pending:1});assert.equal(published.selectedSources,0);assert.equal(published.publicPosts,0);assert.equal(published.sourceRequests+published.robotsRequests,0);assert.equal(published.pending,0);assert.equal(published.publicationStatus,"published");assert.equal(published.privateLeaseHeld,false);
+ assert.equal(published.publicGets,43);assert.equal(published.privateCalls,259);assert.deepEqual(published.writesByKind,{lease:2,publication:1,pending:1});assert.equal(published.selectedSources,0);assert.equal(published.publicPosts,0);assert.equal(published.sourceRequests+published.robotsRequests,0);assert.equal(published.pending,0);assert.equal(published.publicationStatus,"published");assert.equal(published.privateLeaseHeld,false);
  const lost=fixture({sourceCount:4,lostSubmission:true});
  const uncertain=await record("lost-pr-acknowledgement",lost,"held-for-recovery",/publication capacity unavailable/i);
- assert.equal(uncertain.publicGets,58);assert.equal(uncertain.privateCalls,545);assert.deepEqual(uncertain.writesByKind,{lease:1,runs:4,requests:2,pending:1,publication:1});assert.equal(uncertain.publicPosts,4);assert.equal(uncertain.publicationStatus,"prepared");assert.equal(uncertain.pending,1);assert.equal(uncertain.publicationPrExists,true);assert.equal(uncertain.privateLeaseHeld,true);
+ assert.equal(uncertain.publicGets,59);assert.equal(uncertain.privateCalls,545);assert.deepEqual(uncertain.writesByKind,{lease:1,runs:4,requests:2,pending:1,publication:1});assert.equal(uncertain.publicPosts,4);assert.equal(uncertain.publicationStatus,"prepared");assert.equal(uncertain.pending,1);assert.equal(uncertain.publicationPrExists,true);assert.equal(uncertain.privateLeaseHeld,true);
  const blocked=await record("lost-pr-next-tick",lost,"held-for-recovery",/lease already held/i);
  assert.equal(blocked.publicPosts,0);assert.equal(blocked.privateCalls,3);assert.equal(blocked.robotsRequests+blocked.sourceRequests,0);assert.equal(blocked.pending,1);assert.equal(blocked.privateLeaseHeld,true);assert.deepEqual(blocked.writesByKind,{});
  results.push(await lost.inspectLost());
@@ -521,21 +523,37 @@ export async function runSyntheticFullProducerCapacity(){
  ]){
   const f=fixture({sourceCount:4,historyBytes});
   const refused=await record(name,f,"admission-refused",error);
-  assert.equal(refused.privateCalls,3);assert.equal(refused.publicGets,4);assert.equal(refused.publicPosts,0);
+  assert.equal(refused.privateCalls,3);assert.equal(refused.publicGets,5);assert.equal(refused.publicPosts,0);
   assert.equal(refused.privateLeaseHeld,false);assert.equal(refused.endingLeaseBytes,refused.startingHistory.lease);
   assert.deepEqual(refused.writesByKind,{});assert.equal(refused.robotsRequests+refused.sourceRequests,0);
  }
  const aggregate=fixture({sourceCount:4,paddedKinds:["pending","publication","provider"]});
  const aggregateRefused=await record("producer-aggregate-journal-admission",aggregate,"admission-refused",/Producer aggregate journal capacity exceeded/);
- assert.equal(aggregateRefused.publicGets,4);assert.deepEqual(aggregateRefused.writesByKind,{});assert.equal(aggregateRefused.privateLeaseHeld,false);
+ assert.equal(aggregateRefused.publicGets,5);assert.deepEqual(aggregateRefused.writesByKind,{});assert.equal(aggregateRefused.privateLeaseHeld,false);
  const revisions=fixture({sourceCount:4,historyBytes:40*1024,historyHolderPadding:0});
  const revisionRefused=await record("producer-journal-revision-admission",revisions,"admission-refused",/Producer journal revision capacity exceeded/);
- assert.equal(revisionRefused.publicGets,4);assert.deepEqual(revisionRefused.writesByKind,{});assert.equal(revisionRefused.privateLeaseHeld,false);
+ assert.equal(revisionRefused.publicGets,5);assert.deepEqual(revisionRefused.writesByKind,{});assert.equal(revisionRefused.privateLeaseHeld,false);
  const race=fixture({sourceCount:4,raceLease:true});
  const raceRefused=await record("producer-admission-lease-race",race,"admission-refused",/Stale monitoring state identity/);
- assert.equal(raceRefused.publicGets,4);assert.deepEqual(raceRefused.writesByKind,{});assert.equal(raceRefused.privateLeaseHeld,false);
+ assert.equal(raceRefused.publicGets,5);assert.deepEqual(raceRefused.writesByKind,{});assert.equal(raceRefused.privateLeaseHeld,false);
  // The eighth acquisition is allowed; a fresh process, different holder and
  // renewed daily permit cannot acquire a ninth. Reconciled leases count too.
+ const sameSlot=fixture({sourceCount:0});
+ await record("producer-same-slot-first",sameSlot,"finished");
+ // Provider listing may be eventually consistent: the second exact run
+ // is the only one visible, but the prior confirmed acquisition is durable.
+ await assert.rejects(sameSlot.run({sameSlot:true}),/Producer scheduled slot already acquired/);
+ const sameSlotRefusal=sameSlot.stats();
+ assert.equal(sameSlotRefusal.lifetimeAcquisitions,1);assert.equal(sameSlotRefusal.privateCalls,3);
+ assert.equal(sameSlotRefusal.privateLeaseHeld,false);
+ assert.equal(sameSlotRefusal.publicPosts+sameSlotRefusal.sourceRequests+sameSlotRefusal.robotsRequests,0);
+ assert.deepEqual(sameSlotRefusal.writesByKind,{});
+ results.push({scenario:"producer-different-run-same-slot",status:"admission-refused",...sameSlotRefusal});
+ const followingSlot=await record("producer-next-scheduled-slot",sameSlot,"finished");
+ assert.equal(followingSlot.lifetimeAcquisitions,2);
+ const ambiguous=fixture({duplicateScheduledHistory:true});
+ const ambiguity=await record("producer-ambiguous-scheduled-history",ambiguous,"admission-refused",/Producer scheduled history ambiguous/);
+ assert.equal(ambiguity.publicGets,1);assert.equal(ambiguity.privateCalls,0);assert.deepEqual(ambiguity.writesByKind,{});
  const lifetime=fixture({sourceCount:4,priorAcquisitions:PRODUCER_STATE_LIMITS.lifetimeAcquisitions-1});
  const eighth=await record("producer-final-lifetime-acquisition",lifetime,"drained");
  assert.equal(eighth.lifetimeAcquisitions,PRODUCER_STATE_LIMITS.lifetimeAcquisitions);
@@ -547,7 +565,7 @@ export async function runSyntheticFullProducerCapacity(){
  lifetime.renewPermit();
  const ninth=await record("producer-lifetime-exhausted-renewal",lifetime,"admission-refused",/Producer lifetime acquisition limit exhausted/);
  assert.equal(ninth.lifetimeAcquisitions,eighth.lifetimeAcquisitions);assert.equal(ninth.endingLeaseBytes,eighth.endingLeaseBytes);
- assert.equal(ninth.publicGets,4);assert.equal(ninth.privateCalls,15);assert.equal(ninth.publicPosts,0);
+ assert.equal(ninth.publicGets,5);assert.equal(ninth.privateCalls,15);assert.equal(ninth.publicPosts,0);
  assert.equal(ninth.privateLeaseHeld,false);assert.deepEqual(ninth.writesByKind,{});assert.equal(ninth.robotsRequests+ninth.sourceRequests,0);
  // Seven acquisitions may publish to a protected PR; the eighth may
  // only reconcile it. A confirmed merge drains without a new run or POST.

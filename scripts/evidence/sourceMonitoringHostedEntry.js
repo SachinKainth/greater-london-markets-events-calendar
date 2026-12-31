@@ -8,6 +8,7 @@ import {createPrivateMonitoringStorage,reviewedPrivateStorageControls,PRIVATE_ST
 import {createProducerDeadline,PRODUCER_TIME_LIMITS} from "./sourceMonitoringProducerDeadline.js";
 import {createProducerPublicationBudget,reviewedProducerBudget} from "./sourceMonitoringProducerBudget.js";
 import {admitProducerInventory,confirmProducerInventory,readProducerInventory,readProducerBlobSeeds,requireProducerBatch,PRODUCER_ADMISSION_LIMITS} from "./sourceMonitoringProducerAdmission.js";
+import {admitProducerSlot,confirmProducerSlot,producerSlotHistoryPath} from "./sourceMonitoringProducerSchedule.js";
 const repository="SachinKainth/greater-london-markets-events-calendar";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
 const sha=value=>typeof value==="string"&&/^[a-f0-9]{40}$/.test(value);
@@ -36,7 +37,8 @@ export async function runHostedMonitoring({env=process.env,root=process.cwd(),ma
  if(!context.config.enabled||!context.config.approvedForNetwork)return {status:"disabled"};
  requireProducerBatch(context.config);
  const budget=reviewedProducerBudget(env,clock());
- const deadline=createProducerDeadline({startedAt,stopAt:budget.stopAt,clock});
+ const producerSlot=admitProducerSlot({env,budget,now:startedAt});
+ const deadline=createProducerDeadline({startedAt,stopAt:producerSlot.expiresAt,clock});
  const {providerMs,casDelayMs}=PRODUCER_TIME_LIMITS;
  const acquisitionMs=(PRIVATE_STORAGE_LIMITS.leaseAcquisition+PRIVATE_STORAGE_LIMITS.producerAdmissionReads)*providerMs+casDelayMs;
  const admissionMs=acquisitionMs+PRODUCER_ADMISSION_LIMITS.preflightGets*providerMs;
@@ -54,14 +56,15 @@ export async function runHostedMonitoring({env=process.env,root=process.cwd(),ma
  const storageToken=env.SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN;
  const publicationToken=env.SOURCE_MONITORING_PUBLICATION_TOKEN;
  need(token(storageToken)&&token(publicationToken)&&storageToken!==publicationToken,"Separate private state and publication credentials required");
- const publicationBudget=createProducerPublicationBudget({budget,privateRequestLimit:controls.requestLimit,token:publicationToken,fetchImpl,clock,deadline});
+ const publicationBudget=createProducerPublicationBudget({budget,privateRequestLimit:controls.requestLimit,token:publicationToken,fetchImpl,clock,deadline,scheduleHistoryPath:producerSlotHistoryPath(producerSlot)});
+ await confirmProducerSlot({permit:producerSlot,token:publicationToken,fetchImpl:publicationBudget.fetchImpl,clock});
  const reader=makeReader({token:publicationToken,fetchImpl:publicationBudget.fetchImpl});
  await confirmProducerInventory({reader,commitSha:env.GITHUB_SHA,inventory});
  deadline.time(false,acquisitionMs);
  const binding=makeStorage({...controls,credential:storageToken,mode:"write",fetchImpl,clock,reserveLeaseSettlement:true,producerCapacityAdmission:true,deadline});
  need(typeof binding.beginLeaseSettlement==="function","Missing private lease settlement capability");
  const runId="github:"+env.GITHUB_RUN_ID+":"+env.GITHUB_RUN_ATTEMPT;
- const result=await execute({enabled:true,holder:runId,runId,readContext,storage:binding.storage,beginLeaseSettlement:binding.beginLeaseSettlement,producerCapacityAdmission:true,clock,deadline,publication:{token:publicationToken,requiredChecks,fetchImpl:publicationBudget.fetchImpl,cacheValidatedBlobs:true,seedBlobs},notificationsEnabled:false});
+ const result=await execute({enabled:true,holder:runId,runId,readContext,storage:binding.storage,beginLeaseSettlement:binding.beginLeaseSettlement,producerCapacityAdmission:true,producerSlot,clock,deadline,publication:{token:publicationToken,requiredChecks,fetchImpl:publicationBudget.fetchImpl,cacheValidatedBlobs:true,seedBlobs},notificationsEnabled:false});
  need(["finished","published","submitted","pending","held","drained"].includes(result?.status),"Unconfirmed hosted monitoring result");
  // Only a bounded, non-sensitive status crosses the CLI/log boundary.
  return {status:result.status};

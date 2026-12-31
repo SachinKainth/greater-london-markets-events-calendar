@@ -9,6 +9,7 @@ const ref="ops/source-monitoring-evidence-"+sha;
 // The submitter and merge inspector URL-encode the complete head query.
 const queryRef="ops%2Fsource-monitoring-evidence-"+sha;
 const reads=new RegExp("^(?:/git/ref/heads/(?:main|"+ref+")|/git/commits/"+sha+"|/git/trees/"+sha+"\\?recursive=1|/git/blobs/"+sha+"|/pulls/[1-9][0-9]*|/pulls\\?state=all&head=SachinKainth%3A"+queryRef+"(?:&base=main)?&per_page=100|/commits/"+sha+"/check-runs\\?filter=latest&per_page=100|/compare/"+sha+"\\.\\.\\."+sha+"\\?per_page=1)$");
+const scheduledHistory=/^\/actions\/workflows\/source-monitoring\.yml\/runs\?branch=main&event=schedule&per_page=20&created=%3E%3D[0-9]{4}-[0-9]{2}-[0-9]{2}T(?:06|18)%3A17%3A00\.000Z$/;
 const branchRead=new RegExp("^/git/ref/heads/"+ref+"$");
 const writes=new Set(["/git/trees","/git/commits","/git/refs","/pulls"]);
 const day=86400000;
@@ -38,10 +39,10 @@ function validWrite(path,body){
  // The protected evidence stager independently validates append-only content.
  return data!==null&&typeof data==="object"&&!Array.isArray(data);
 }
-export function createProducerPublicationBudget({budget,privateRequestLimit,token,fetchImpl,clock=Date.now,deadline}={}){
- need(typeof clock==="function"&&validateBudget(budget,clock())&&integer(privateRequestLimit,1,1000)&&typeof token==="string"&&token.length>0&&token.length<=1024&&!/\s/.test(token)&&typeof fetchImpl==="function","Invalid publication capacity controls");
+export function createProducerPublicationBudget({budget,privateRequestLimit,token,fetchImpl,clock=Date.now,deadline,scheduleHistoryPath}={}){
+ need(typeof clock==="function"&&validateBudget(budget,clock())&&integer(privateRequestLimit,1,1000)&&typeof token==="string"&&token.length>0&&token.length<=1024&&!/\s/.test(token)&&typeof fetchImpl==="function"&&(scheduleHistoryPath===undefined||typeof scheduleHistoryPath==="string"&&scheduledHistory.test(scheduleHistoryPath)),"Invalid publication capacity controls");
  const permit=Object.freeze({...budget});
- let gets=0,posts=0,requestBodyBytes=0,responseBytes=0,halted=false,quota=null,previousTime=clock(),queue=Promise.resolve();
+ let historyRead=false,gets=0,posts=0,requestBodyBytes=0,responseBytes=0,halted=false,quota=null,previousTime=clock(),queue=Promise.resolve();
  function fail(){halted=true;throw Error("Producer publication capacity unavailable");}
  function fresh(){
   const now=deadline?deadline.time(false):clock();
@@ -65,7 +66,9 @@ export function createProducerPublicationBudget({budget,privateRequestLimit,toke
   const signal=deadline?deadline.signal(false,init.signal):init.signal??AbortSignal.timeout(15000);
   if(signal.aborted)fail();
   if(method==="GET"){
-   if(!reads.test(path)||init.body!==undefined||gets>=permit.gets)fail();
+   const slotRead=path===scheduleHistoryPath&&!historyRead;
+   if((!reads.test(path)&&!slotRead)||init.body!==undefined||gets>=permit.gets)fail();
+   if(slotRead)historyRead=true;
    gets++;
   }else if(method==="POST"){
    // Never send a write before a successful rate-limit observation.

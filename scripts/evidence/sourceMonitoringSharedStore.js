@@ -1,3 +1,4 @@
+import {requireProducerSlotAvailable} from "./sourceMonitoringProducerSchedule.js";
 import {newMonitoringPendingState,validateMonitoringPendingState,advanceMonitoringPendingState} from "./sourceMonitoringPendingState.js";
 // Isolated GitHub-backed CAS for operational monitoring journals. Does not
 // create branches, initialize remote state or publish evidence.
@@ -296,7 +297,7 @@ async function admitProducerState(options,before){
  for(const kind of Object.keys(kinds))if(kind!=="lease")add(await createSharedMonitoringStore({...options,kind}).readWithSize());
 }
 
-export function createSharedMonitoringLease({holder,clock=Date.now,beginLeaseSettlement,producerCapacityAdmission=false,...options}){
+export function createSharedMonitoringLease({holder,clock=Date.now,beginLeaseSettlement,producerCapacityAdmission=false,producerSlot,...options}){
  need(typeof holder==="string"&&/^[a-zA-Z0-9][a-zA-Z0-9:._-]{0,199}$/.test(holder)&&typeof clock==="function"&&(beginLeaseSettlement===undefined||typeof beginLeaseSettlement==="function"),"Invalid monitoring lease holder");
  const store=createSharedMonitoringStore({...options,kind:"lease"});
  let busy=false;
@@ -306,6 +307,10 @@ export function createSharedMonitoringLease({holder,clock=Date.now,beginLeaseSet
   try{
    const before=producerCapacityAdmission?await store.readWithSize():await store.read();
    need(replayMonitoringLeaseState(before.state.journal)===null,"Monitoring lease already held");
+   if(producerSlot!==undefined){
+    need(producerCapacityAdmission,"Scheduled producer requires capacity admission");
+    requireProducerSlotAvailable({permit:producerSlot,holder,events:before.state.journal.events,now:clock()});
+   }
    if(producerCapacityAdmission){
     await admitProducerState(options,before);
     // The replay-validated, append-only lease is the durable acquisition
@@ -319,6 +324,7 @@ export function createSharedMonitoringLease({holder,clock=Date.now,beginLeaseSet
    }
    const leaseId=randomUUID(),identity={holder,leaseId};
    const acquire={...identity,type:"acquire",at:clock()};
+   if(producerSlot!==undefined)requireProducerSlotAvailable({permit:producerSlot,holder,events:before.state.journal.events,now:acquire.at});
    // Refuse BEFORE acquiring if the exact append-only journal cannot fit
    // both the acquisition and a subsequent (larger) reviewed reconciliation.
    // The latest representable timestamp conservatively bounds serialized
