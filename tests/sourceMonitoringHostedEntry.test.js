@@ -37,8 +37,8 @@ test("composes the existing engine with immutable context and distinct credentia
  expect(f.readContext).toHaveBeenCalledWith(commit);
  expect(f.readBlobSeeds).toHaveBeenCalledWith({root:"fixture",commitSha:commit,inventory:f.inventory});
  expect(f.makeReader).toHaveBeenCalledWith({token:"fixture-publication",fetchImpl:expect.any(Function)});
- expect(f.makeStorage).toHaveBeenCalledWith({repositoryId:987654321,requestLimit:700,credential:"fixture-storage",mode:"write",fetchImpl:expect.any(Function),clock:expect.any(Function),reserveLeaseSettlement:true,producerCapacityAdmission:true});
- expect(f.execute).toHaveBeenCalledWith({enabled:true,holder:"github:123:1",runId:"github:123:1",readContext:f.readContext,storage:f.storage,beginLeaseSettlement:f.beginLeaseSettlement,producerCapacityAdmission:true,publication:{token:"fixture-publication",requiredChecks:["build-test-lint"],fetchImpl:f.makeReader.mock.calls[0][0].fetchImpl,cacheValidatedBlobs:true,seedBlobs:f.seedBlobs},notificationsEnabled:false});
+ expect(f.makeStorage).toHaveBeenCalledWith({repositoryId:987654321,requestLimit:700,credential:"fixture-storage",mode:"write",fetchImpl:expect.any(Function),clock:expect.any(Function),reserveLeaseSettlement:true,producerCapacityAdmission:true,deadline:expect.any(Object)});
+ expect(f.execute).toHaveBeenCalledWith({enabled:true,holder:"github:123:1",runId:"github:123:1",readContext:f.readContext,storage:f.storage,beginLeaseSettlement:f.beginLeaseSettlement,producerCapacityAdmission:true,clock:expect.any(Function),deadline:f.makeStorage.mock.calls[0][0].deadline,publication:{token:"fixture-publication",requiredChecks:["build-test-lint"],fetchImpl:f.makeReader.mock.calls[0][0].fetchImpl,cacheValidatedBlobs:true,seedBlobs:f.seedBlobs},notificationsEnabled:false});
 });
 test("refuses changed remote main or mismatched checkout before invoking the engine",async()=>{
  const f=fixture();f.mainHead.mockResolvedValueOnce("b".repeat(40));
@@ -116,4 +116,13 @@ test.each([3,4,12,undefined])("refuses a wider or missing hosted batch before cr
  Object.defineProperty(f.env,"SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN",{get(){throw Error("credential accessed");}});
  await expect(f.run()).rejects.toThrow("Hosted producer batch exceeds reviewed single-source limit");
  expect(f.makeReader).not.toHaveBeenCalled();expect(f.makeStorage).not.toHaveBeenCalled();expect(f.execute).not.toHaveBeenCalled();
+});
+
+test.each([5,13])("refuses a reviewed permit without full initial admission and settlement headroom (%s minutes)",async minutes=>{
+ const f=fixture();
+ f.env.SOURCE_MONITORING_PRODUCER_BUDGET_JSON=JSON.stringify({...JSON.parse(f.env.SOURCE_MONITORING_PRODUCER_BUDGET_JSON),stopAt:now+minutes*60*1000});
+ Object.defineProperty(f.env,"SOURCE_MONITORING_PUBLICATION_TOKEN",{get(){throw Error("credential accessed");}});
+ Object.defineProperty(f.env,"SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN",{get(){throw Error("credential accessed");}});
+ await expect(f.run()).rejects.toThrow("Producer execution deadline unavailable");
+ expect(f.readInventory).not.toHaveBeenCalled();expect(f.makeReader).not.toHaveBeenCalled();expect(f.makeStorage).not.toHaveBeenCalled();expect(f.execute).not.toHaveBeenCalled();
 });
