@@ -9,6 +9,8 @@ import process from "node:process";
 import {runHostedMonitoring} from "./sourceMonitoringHostedEntry.js";
 import {executeSharedPublicationMonitoring} from "./sourceMonitoringSharedPublicationExecution.js";
 import {canonicalInventory,CANONICAL_EVIDENCE_FOLDER} from "./sourceMonitoringSnapshotInventory.js";
+import {createProducerDeadline,PRODUCER_TIME_LIMITS} from "./sourceMonitoringProducerDeadline.js";
+import {PRODUCER_PUBLICATION_LIMITS} from "./sourceMonitoringProducerBudget.js";
 import {createPrivateMonitoringStorage} from "./sourceMonitoringPrivateStorage.js";
 import {initialSharedMonitoringFiles,MONITORING_STATE_BRANCH,PRODUCER_STATE_LIMITS,createSharedMonitoringLease,createSharedMonitoringStore} from "./sourceMonitoringSharedStore.js";
 import {advanceMonitoringLeaseState,replayMonitoringLeaseState} from "./sourceMonitoringLeaseState.js";
@@ -66,7 +68,7 @@ function seedHistory(files,target,holderPadding=80){
  return {lease:lease.length,runs:runs.length};
 }
 
-function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLimit=953,robotsDenied=false,maxRequestsPerRun=2,slowReadbacks=false,historyBytes=0,historyHolderPadding=80,paddedKinds=[],padMetadata=false,raceLease=false,lostSubmission=false}={}){
+function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLimit=953,robotsDenied=false,maxRequestsPerRun=2,hostSpacingSeconds=10,slowReadbacks=false,historyBytes=0,historyHolderPadding=80,paddedKinds=[],padMetadata=false,padPublicMetadata=false,expireOnReservation=false,privateLatencyMs=0,raceLease=false,lostSubmission=false}={}){
  let workerRunning=false,checkConclusion="success",duplicatePr=false,blockReadback=false,failWriteKind=null;
  let main=base,runNumber=0,priorReservations=0,startedMain=base,runStartedAt=initialTime,now=initialTime,blobReads=0,violations=0,sourceRequests=0,robotsRequests=0,rawWrittenBytes=0,branchCreated=false,pr=null,stagedEntries=null,binding;
  const files=new Map(initialSharedMonitoringFiles().map(f=>["/contents/"+f.path,Buffer.from(f.content,"utf8")]));
@@ -88,7 +90,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
  const sources=Array.from({length:sourceCount},(_,i)=>({sourceId:"source:https://fixture-"+i+".invalid/events",anchorObservationId:"anchor-"+i,mode:"scheduled-candidate",notBefore:"2026-12-01",intervalDays:1}));
  const terms=(sourceId,url,kind)=>({sourceId,url,kind,allowed:true,reviewRef:"offline fixture",reviewedAt:initialTime-1000,expiresAt:initialTime+3600000});
  const sourceReviews=sources.map(s=>({sourceId:s.sourceId,layoutValidated:true,layoutReviewRef:"offline fixture",terms:terms(s.sourceId,s.sourceId.slice(7),"source"),robotsTerms:terms(s.sourceId,new URL(s.sourceId.slice(7)).origin+"/robots.txt","robots")}));
- const context={commitSha:base,config:{enabled:true,approvedForNetwork:true,sources,budget:{...sourceBudget,maxRequestsPerRun}},sourceReviews,report:{rows:[]}};
+ const context={commitSha:base,config:{enabled:true,approvedForNetwork:true,sources,budget:{...sourceBudget,maxRequestsPerRun,minHostSpacingSeconds:hostSpacingSeconds}},sourceReviews,report:{rows:[]}};
  function entry(path,bytes){
   const sha=gitBlob(bytes);blobs.set(sha,bytes);return {path,type:"blob",mode:"100644",sha,size:bytes.length};
  }
@@ -107,6 +109,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
   const isPublic=url.startsWith(calendarRoot+"/"),isPrivate=url===stateRoot||url.startsWith(stateRoot+"/");
   if((!isPublic&&!isPrivate)||init.redirect!=="error"||new Headers(init.headers).get("authorization")!=="Bearer "+(isPublic?publicToken:privateToken))return unexpected();
   const count=isPublic?publicCounts:privateCounts;
+  if(isPrivate)now+=privateLatencyMs;
   if(init.method==="GET")count.gets++;else count.writes++;
   if(init.body)count.requestBodyBytes+=Buffer.byteLength(init.body);
   const path=url.slice((isPublic?calendarRoot:stateRoot).length);
@@ -167,12 +170,14 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
     writesByKind[kind]=(writesByKind[kind]??0)+1;rawWrittenBytes+=bytes.length;
     if(slowReadbacks)stale.set(path,{bytes:files.get(path),remaining:4});
     files.set(path,bytes);body={};
+    if(expireOnReservation&&kind==="requests")now=runStartedAt+PRODUCER_TIME_LIMITS.ordinaryMs;
     if(kind===failWriteKind){blockReadback=true;throw Error("Synthetic applied PUT acknowledgement lost");}
    }
   }
   if(body===undefined)return unexpected();
   let text=JSON.stringify(body);
   if(padMetadata&&isPrivate&&path==="")text=text.padEnd(120*1024," ");
+  if(padPublicMetadata&&isPublic&&init.method==="GET")text=text.padEnd(PRODUCER_PUBLICATION_LIMITS.readResponseBytes," ");
   count.responseBodyBytes+=Buffer.byteLength(text);
   return new Response(text,{status,headers:{"x-ratelimit-resource":"core","x-ratelimit-limit":"5000","x-ratelimit-remaining":String(5000-total()),"x-ratelimit-reset":String(initialTime/1000+3600)}});
  };
@@ -223,9 +228,22 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
   // Exercise the underlying transport with legitimate lease history changes
   // independently of the hosted one-source engine.
   privateBoundary:async(test)=>{
-   binding=createPrivateMonitoringStorage({repositoryId:stateId,credential:privateToken,mode:"write",requestLimit:953,fetchImpl:transport,clock,reserveLeaseSettlement:true,producerCapacityAdmission:test!=="legacy-lease-margin"});
+   const deadline=test.startsWith("deadline-")?createProducerDeadline({startedAt:now,stopAt:now+3600000,clock}):undefined;
+   binding=createPrivateMonitoringStorage({repositoryId:stateId,credential:privateToken,mode:"write",requestLimit:953,fetchImpl:transport,clock,reserveLeaseSettlement:true,producerCapacityAdmission:test!=="legacy-lease-margin",deadline});
    const storage={...binding.storage,delay};
-   if(test==="legacy-lease-margin"){
+   if(deadline){
+    const lease=createSharedMonitoringLease({...storage,holder:"boundary:fixture",clock,producerCapacityAdmission:true,beginLeaseSettlement:binding.beginLeaseSettlement});
+    const work=()=>lease.withLease(async()=>{
+     now=initialTime+PRODUCER_TIME_LIMITS.ordinaryMs+(test==="deadline-hard-expired"?PRODUCER_TIME_LIMITS.settlementMs:1);
+     if(test==="deadline-ordinary-halted")await createSharedMonitoringStore({...storage,kind:"runs"}).read();
+    });
+    if(test==="deadline-reserved-release"){
+     await work();assert.equal(binding.counters().writes,2);assert.equal(replayMonitoringLeaseState(state("lease")),null);
+    }else{
+     await assert.rejects(work,/Private storage guard rejected|transport unconfirmed/);assert.equal(binding.counters().writes,1);
+     assert.notEqual(replayMonitoringLeaseState(state("lease")),null);
+    }
+   }else if(test==="legacy-lease-margin"){
     await assert.rejects(createSharedMonitoringLease({...storage,holder:"github:1:1",clock}).withLease(()=>assert.fail("Unexpected lease acquisition")),/Shared monitoring state capacity exceeded/);
    }else if(test==="write-attempt-limit"){
     const store=createSharedMonitoringStore({...storage,kind:"lease"});
@@ -257,7 +275,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
     await assert.rejects(storage.fetchImpl(calendarRoot+path,{method:"PUT",redirect:"error",headers:{Authorization:"Bearer "+storage.token},body:JSON.stringify({branch:MONITORING_STATE_BRANCH,sha:gitBlob(before),message:"fixture",content:bytes.toString("base64")})}),/Disallowed private storage route/);
     assert.equal(binding.counters().requests,0);
    }
-   return {scenario:test,status:test==="write-attempt-reserved-release"?"finished":"refused",privateCalls:binding.counters().requests,privateWrites:binding.counters().writes,externalRequests:0};
+   return {scenario:test,status:["write-attempt-reserved-release","deadline-reserved-release"].includes(test)?"finished":"refused",privateCalls:binding.counters().requests,privateWrites:binding.counters().writes,externalRequests:0};
   },
   run:()=>{
    runNumber++;priorReservations=state("requests").state.rows.length;startedMain=main;runStartedAt=now;
@@ -500,6 +518,22 @@ export async function runSyntheticFullProducerCapacity(){
  assert.equal(transferRefused.privateHalted,true);assert.equal(transferRefused.privateLeaseHeld,true);
  assert.ok(transferRefused.acceptedPrivateResponseBytes>28*1024*1024&&transferRefused.acceptedPrivateResponseBytes<=30*1024*1024);
  assert.ok(transferRefused.privateCalls<953);
+ const publicTransfer=fixture({sourceCount:4,padPublicMetadata:true});
+ const publicRefused=await record("producer-public-aggregate-response-budget",publicTransfer,"held-for-recovery",/Producer publication capacity unavailable/);
+ assert.ok(publicRefused.publicResponseBodyBytes<=PRODUCER_PUBLICATION_LIMITS.aggregateResponseBytes&&publicRefused.publicResponseBodyBytes>=56*1024*1024);
+ assert.equal(publicRefused.publicPosts,0);assert.equal(publicRefused.privateLeaseHeld,true);assert.equal(publicRefused.sourceRequests+publicRefused.robotsRequests,0);
+ const slow=fixture({sourceCount:4,privateLatencyMs:1500});
+ const slowRefused=await record("producer-ordinary-time-budget",slow,"held-for-recovery",/transport unconfirmed|write unconfirmed|deadline unavailable/);
+ assert.equal(slowRefused.privateLeaseHeld,true);assert.equal(slowRefused.privateHalted,true);
+ assert.ok(slowRefused.virtualWaitMs<PRODUCER_TIME_LIMITS.ordinaryMs&&slowRefused.privateCalls<953);
+ const spacing=fixture({sourceCount:4,hostSpacingSeconds:590});
+ const spacingRefused=await record("producer-deadline-host-spacing-wait",spacing,"held-for-recovery",/source execution unconfirmed/);
+ assert.equal(spacingRefused.robotsRequests,1);assert.equal(spacingRefused.sourceRequests,0);assert.equal(spacingRefused.virtualWaitMs,0);
+ assert.equal(spacingRefused.reservations,1);assert.equal(spacingRefused.privateLeaseHeld,true);
+ const expiry=fixture({sourceCount:4,expireOnReservation:true});
+ const charged=await record("producer-deadline-during-charged-reservation",expiry,"held-for-recovery",/transport unconfirmed|write unconfirmed|deadline unavailable|state unconfirmed|checkpoint/i);
+ assert.equal(charged.reservations,1);assert.equal(charged.robotsRequests+charged.sourceRequests,0);assert.equal(charged.privateLeaseHeld,true);assert.equal(charged.publicPosts,0);
+ for(const test of ["deadline-reserved-release","deadline-hard-expired","deadline-ordinary-halted"])results.push(await fixture().privateBoundary(test));
  results.push(await fixture({historyBytes:512*1024-200}).privateBoundary("legacy-lease-margin"));
  results.push(await fixture().privateBoundary("write-attempt-limit"));
  results.push(await fixture().privateBoundary("raw-write-limit"));

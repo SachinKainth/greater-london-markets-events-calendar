@@ -3,6 +3,7 @@
 // workflow wiring. The old store sees only fixed routes + a dummy token.
 import {Buffer} from "node:buffer";
 import {createHash} from "node:crypto";
+import {PRODUCER_TIME_LIMITS} from "./sourceMonitoringProducerDeadline.js";
 import {replayMonitoringLeaseState} from "./sourceMonitoringLeaseState.js";
 import {CALENDAR_REPOSITORY,MONITORING_PRIVATE_STATE_REPOSITORY} from "./sourceMonitoringStorageTarget.js";
 import {MONITORING_STATE_BRANCH,initialSharedMonitoringFiles,PRODUCER_STATE_LIMITS} from "./sourceMonitoringSharedStore.js";
@@ -25,6 +26,8 @@ export const PRIVATE_STORAGE_LIMITS=Object.freeze({maxRequests:1000,quotaReserve
  writeAllowance:12,
  // Initial GET (3), CAS pre-read (2), write+five readbacks (12), ownership GET (2).
  leaseAcquisition:19,
+ // Six remaining validated journals, each with its repository identity GET.
+ producerAdmissionReads:12,
  // Final ownership GET (2), CAS pre-read (2), write+five readbacks (12).
  leaseSettlement:16});
 
@@ -75,7 +78,7 @@ function validWrite(body,path,maxFileBytes=PRIVATE_STORAGE_LIMITS.fileBytes){
 // lease and lost-ack reconciliation. Separate read/write instances are
 // required; caller must review actual credential scopes and deployment
 // isolation before any live use. A private name/ID is not authorization.
-export function createPrivateMonitoringStorage({repositoryId,credential,mode,requestLimit,fetchImpl,clock=Date.now,reserveLeaseSettlement=false,producerCapacityAdmission=false}={}){
+export function createPrivateMonitoringStorage({repositoryId,credential,mode,requestLimit,fetchImpl,clock=Date.now,reserveLeaseSettlement=false,producerCapacityAdmission=false,deadline}={}){
  need(positive(repositoryId)&&repositoryId!==calendarId&&token(credential)&&["read","write"].includes(mode)&&
   positive(requestLimit)&&requestLimit<=PRIVATE_STORAGE_LIMITS.maxRequests&&typeof fetchImpl==="function"&&typeof clock==="function"&&typeof reserveLeaseSettlement==="boolean"&&typeof producerCapacityAdmission==="boolean"&&(!producerCapacityAdmission||reserveLeaseSettlement)&&
   (!reserveLeaseSettlement||mode==="write"&&requestLimit>=PRIVATE_STORAGE_LIMITS.leaseAcquisition+PRIVATE_STORAGE_LIMITS.leaseSettlement),"Invalid private storage controls");
@@ -87,12 +90,15 @@ export function createPrivateMonitoringStorage({repositoryId,credential,mode,req
  // Charge actual accepted decoded GET bytes. Before each operation reserve
  // a full response allowance, including all possible CAS readbacks; do not
  // rely on Content-Length, compression or provider-reported byte counts.
- async function boundedResponse(response){
+ async function boundedResponse(response,signal){
   const reader=response.body?.getReader();need(reader,"Private storage response missing");
   const chunks=[];let size=0;
   try{
    for(;;){
-    const {done,value}=await reader.read();if(done)break;
+    const {done,value}=await reader.read();
+    if(deadline)deadline.time(Boolean(settlement));
+    if(signal.aborted)fail();
+    if(done)break;
     size+=value.byteLength;
     need(size<=limits.responseBytes&&responseBytes+size<=responseCeiling(),"Private producer response capacity exceeded");
     chunks.push(value);
@@ -104,16 +110,20 @@ export function createPrivateMonitoringStorage({repositoryId,credential,mode,req
  const fail=()=>{halted=true;throw Error("Private storage guard rejected");};
  const ceiling=()=>settlement?Math.min(requestLimit,settlement.start+reserve):requestLimit-reserve;
  const budget=n=>{if(halted||requests+n>ceiling())fail();};
+ function timeBudget(required=1){
+  try{if(deadline)deadline.time(Boolean(settlement),required);}catch{fail();}
+ }
  const routeFailure=()=>{halted=true;throw Error("Disallowed private storage route");};
  async function call(path,method,body,headroom,signal,guard=false){
-  budget(1);
-  if(signal?.aborted)fail();
+  budget(1);timeBudget(method==="PUT"?(headroom+1)*PRODUCER_TIME_LIMITS.providerMs+PRODUCER_TIME_LIMITS.casDelayMs:1);
+  try{signal=deadline?deadline.signal(Boolean(settlement),signal):signal??AbortSignal.timeout(15000);}catch{fail();}
+  if(signal.aborted)fail();
   requests++;if(method==="GET")reads++;else {writes++;if(producerCapacityAdmission)requestBodyBytes+=Buffer.byteLength(body);}
   if(guard)checks++;
   const url=stateRoot+path;
   let response;
   try{
-   response=await fetchImpl(url,{method,redirect:"error",signal:signal??AbortSignal.timeout(15000),headers:{Authorization:"Bearer "+credential,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28",...(body?{"Content-Type":"application/json"}:{})},...(body?{body}:{})});
+   response=await fetchImpl(url,{method,redirect:"error",signal,headers:{Authorization:"Bearer "+credential,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28",...(body?{"Content-Type":"application/json"}:{})},...(body?{body}:{})});
   }catch{
    // An uncertain write must be reconciled by the existing CAS readback,
    // not retried. A failed guard/read never authorizes subsequent activity.
@@ -122,17 +132,18 @@ export function createPrivateMonitoringStorage({repositoryId,credential,mode,req
   }
   try{
    const headers=response?.headers,remaining=integer(headers?.get("x-ratelimit-remaining")),limit=integer(headers?.get("x-ratelimit-limit")),reset=integer(headers?.get("x-ratelimit-reset"));
+   timeBudget();
    const now=clock();
-   if(!response||response.redirected===true||(response.url&&response.url!==url)||response.status>=300&&response.status<400||
+   if(signal.aborted||!response||response.redirected===true||(response.url&&response.url!==url)||response.status>=300&&response.status<400||
     response.status===403||response.status===429||headers?.get("retry-after")!==null||
     headers?.get("x-ratelimit-resource")!=="core"||!positive(limit)||remaining===null||remaining>limit||
     !Number.isSafeInteger(now)||now<0||reset===null||reset<Math.floor(now/1000)||
     remaining<PRIVATE_STORAGE_LIMITS.quotaReserve+(settlement?Math.max(headroom,ceiling()-requests):headroom+reserve))fail();
    if(method==="GET"&&response.status!==200||method==="PUT"&&response.status===201)fail();
    if(producerCapacityAdmission){
-    if(method==="GET")return await boundedResponse(response);
+    if(method==="GET"){const accepted=await boundedResponse(response,signal);timeBudget();if(signal.aborted)fail();return accepted;}
     // PUT acknowledgements are status-only; their payloads are not consumed.
-    await cancel(response);
+    await cancel(response);timeBudget();
    }
    return response;
   }catch{await cancel(response);fail();}
@@ -163,6 +174,10 @@ export function createPrivateMonitoringStorage({repositoryId,credential,mode,req
   const allowance=method==="PUT"?PRIVATE_STORAGE_LIMITS.writeAllowance:2;
   const operationAllowance=allowance+(branchChecked?0:1);
   budget(operationAllowance);
+  // A PUT must start with enough time for the entire guarded operation and
+  // five possible CAS readbacks (including backoff), not just its own I/O.
+  if(method==="PUT")timeBudget(operationAllowance*PRODUCER_TIME_LIMITS.providerMs+PRODUCER_TIME_LIMITS.casDelayMs);
+  else timeBudget(operationAllowance*PRODUCER_TIME_LIMITS.providerMs);
   if(producerCapacityAdmission&&(responseBytes+operationAllowance*limits.responseBytes>responseCeiling()||
    method==="PUT"&&writes+1>limits.writeAttempts-(settling?0:1)))fail();
   if(!validRepo(await guard("",allowance-1+(branchChecked?0:1)),repositoryId))fail();
@@ -188,6 +203,7 @@ export function createPrivateMonitoringStorage({repositoryId,credential,mode,req
     typeof leaseId!=="string"||!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(leaseId)||!sha(blobSha)||!positive(revision)||
     typeof journalChecksum!=="string"||!/^[a-f0-9]{64}$/.test(journalChecksum)||requests+reserve>requestLimit)fail();
    settlement={holder,leaseId,blobSha,revision,journalChecksum,start:requests,putAttempted:false};
+   timeBudget(reserve*PRODUCER_TIME_LIMITS.providerMs+PRODUCER_TIME_LIMITS.casDelayMs);
    return Object.freeze({token:adapterToken,fetchImpl:(url,options)=>submit(()=>dispatch(url,options,true))});
   });
  }

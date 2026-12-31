@@ -8,7 +8,7 @@ import {CANONICAL_EVIDENCE_FOLDER,canonicalInventory} from "./sourceMonitoringSn
 import {validatePublicationBlobSeeds} from "./sourceMonitoringPublicationReader.js";
 import {validBudget} from "./sourceMonitoringRequestPolicy.js";
 import {reviewedProducerBudget} from "./sourceMonitoringProducerBudget.js";
-import {reviewedPrivateStorageControls} from "./sourceMonitoringPrivateStorage.js";
+import {reviewedPrivateStorageControls,PRIVATE_STORAGE_LIMITS} from "./sourceMonitoringPrivateStorage.js";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
 const sha=v=>typeof v==="string"&&/^[a-f0-9]{40}$/.test(v);
 function localGit(cwd,args,{input,maxBuffer=2*1024*1024}={}){
@@ -22,7 +22,7 @@ function localGit(cwd,args,{input,maxBuffer=2*1024*1024}={}){
 // 11 observed PUTs (including acquisition/release), plus 12 guarded reads
 // for the six other private journals. This is a conservative
 // admission floor for the measured path, NOT a proof of all recovery paths.
-export const PRODUCER_ADMISSION_LIMITS=Object.freeze({preflightGets:4,oneSourceGets:58,oneSourcePosts:4,privatePerPublication:4,privateReserve:425,maxSourceRequestsPerRun:2});
+export const PRODUCER_ADMISSION_LIMITS=Object.freeze({preflightGets:4,oneSourceGets:58,oneSourcePosts:4,privatePerPublication:4,privateReserve:413+PRIVATE_STORAGE_LIMITS.producerAdmissionReads,maxSourceRequestsPerRun:2});
 
 export function requireProducerBatch(config){
  need(validBudget(config?.budget)&&config.budget.maxRequestsPerRun<=PRODUCER_ADMISSION_LIMITS.maxSourceRequestsPerRun,"Hosted producer batch exceeds reviewed single-source limit");
