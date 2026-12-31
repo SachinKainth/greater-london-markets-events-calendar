@@ -10,7 +10,7 @@ const positive=v=>Number.isSafeInteger(v)&&v>0;
 const sha=v=>typeof v==="string"&&/^[a-f0-9]{64}$/.test(v);
 const states=new Set(["queued","in_progress","waiting","pending","requested","completed"]);
 const terminal=new Set(["success","failure","cancelled","timed_out","action_required","neutral","skipped","stale","startup_failure"]);
-const outcomes=new Set(["finished","published","submitted","pending","held","disabled"]);
+const outcomes=new Set(["finished","published","submitted","pending","held","disabled","drained"]);
 const knownReasons=new Set(["lease-held","run-unresolved","pending-observations","publication-unresolved","notification-uncertain","provider-review-reconciliation"]);
 const result=(status,reason)=>({status,reason});
 const alert=reason=>result("alert",reason);
@@ -60,7 +60,11 @@ export function assessMonitoringHealth({enabled=false,now,armedAt,runs,recovery}
    return result("observing","workflow-in-progress");
   }
   if(r.conclusion!=="success")return alert("workflow-"+(r.conclusion==="cancelled"?"cancelled":"failed"));
-  if(r.monitorJob?.status!=="completed"||r.monitorJob.conclusion!=="success"||!["finished","published","submitted","pending"].includes(r.monitorJob.result))return alert("monitor-job-unconfirmed");
+  if(r.monitorJob?.status!=="completed"||r.monitorJob.conclusion!=="success")return alert("monitor-job-unconfirmed");
+  // A verified terminal drain is successful settlement, not continuing
+  // schedule health. It requires reviewed shutdown/continuation.
+  if(r.monitorJob.result==="drained")return alert("pilot-lifetime-exhausted");
+  if(!["finished","published","submitted","pending"].includes(r.monitorJob.result))return alert("monitor-job-unconfirmed");
  }
  if(lease||latestRun?.status==="running")return result("observing","operation-in-progress");
  if(pending.observationIds.length||reasons.includes("publication-unresolved"))return result("observing","publication-pending");

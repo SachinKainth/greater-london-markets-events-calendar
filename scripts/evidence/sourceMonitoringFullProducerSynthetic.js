@@ -21,7 +21,7 @@ import {inspectMonitoringRecovery} from "./sourceMonitoringRecoveryReport.js";
 import {recoverFinishedMonitoringLease} from "./sourceMonitoringPreRetrievalRecovery.js";
 import {planMonitoringRun} from "./sourceMonitoringSchedule.js";
 import {replayMonitoringRunJournal} from "./sourceMonitoringRunJournal.js";
-import {replayMonitoringPublicationJournal} from "./sourceMonitoringPublicationJournal.js";
+import {replayMonitoringPublicationJournal,advanceMonitoringPublicationJournal,newMonitoringPublicationJournal} from "./sourceMonitoringPublicationJournal.js";
 import {CALENDAR_REPOSITORY,MONITORING_PRIVATE_STATE_REPOSITORY} from "./sourceMonitoringStorageTarget.js";
 
 const calendarRoot="https://api.github.com/repos/"+CALENDAR_REPOSITORY;
@@ -135,8 +135,8 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
    else if(path==="/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&base=main&per_page=100"||path==="/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&per_page=100")body=pr?(duplicatePr?[pr,{...pr,number:2}]:[pr]):[];
    else if(path==="/pulls/1"&&pr)body=pr;
    else if(path==="/commits/"+head+"/check-runs?filter=latest&per_page=100"&&pr?.merged)body={total_count:1,check_runs:[{name:"fixture-build",head_sha:head,app:{slug:"github-actions"},status:"completed",conclusion:checkConclusion}]};
-   else if(path==="/actions/runs/1"||path==="/actions/runs/1/attempts/1")body={id:1,run_attempt:1,repository:{full_name:CALENDAR_REPOSITORY},head_repository:{full_name:CALENDAR_REPOSITORY},head_branch:"main",path:".github/workflows/source-monitoring.yml",event:"schedule",status:workerRunning?"in_progress":"completed",conclusion:"failure",head_sha:base,updated_at:new Date(initialTime+60000).toISOString()};
-   else if(path==="/actions/runs/1/attempts/1/jobs?per_page=100")body={total_count:1,jobs:[{id:1,name:"monitor",run_id:1,run_attempt:1,status:"completed",conclusion:"failure",runner_id:1,started_at:new Date(initialTime-1000).toISOString(),completed_at:new Date(initialTime+60000).toISOString()}]};
+   else if(/^\/actions\/runs\/[12](?:\/attempts\/1)?$/.test(path))body={id:Number(path.split("/")[3]),run_attempt:1,repository:{full_name:CALENDAR_REPOSITORY},head_repository:{full_name:CALENDAR_REPOSITORY},head_branch:"main",path:".github/workflows/source-monitoring.yml",event:"schedule",status:workerRunning?"in_progress":"completed",conclusion:"failure",head_sha:base,updated_at:new Date(initialTime+60000).toISOString()};
+   else if(/^\/actions\/runs\/[12]\/attempts\/1\/jobs\?per_page=100$/.test(path))body={total_count:1,jobs:[{id:1,name:"monitor",run_id:Number(path.split("/")[3]),run_attempt:1,status:"completed",conclusion:"failure",runner_id:1,started_at:new Date(initialTime-1000).toISOString(),completed_at:new Date(initialTime+60000).toISOString()}]};
    else if(path==="/compare/"+base+"..."+merge+"?per_page=1"&&main===merge)body={status:"ahead",merge_base_commit:{sha:base},base_commit:{sha:base},behind_by:0,ahead_by:1};
    else if(path==="/compare/"+merge+"..."+base+"?per_page=1"&&main===base)body={status:"behind",merge_base_commit:{sha:base},base_commit:{sha:merge},behind_by:1,ahead_by:0};
   }else if(isPublic&&init.method==="POST"){
@@ -234,7 +234,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
  }
  function operatorMetrics(scenario,status){
   assert.equal(violations,0);assert.equal(publicCounts.writes,0);
-  return {scenario,status,publicGets:publicCounts.gets,publicPosts:0,privateCalls:privateCounts.gets+privateCounts.writes,totalCalls:total(),privateWrites:privateCounts.writes,writesByKind:{...writesByKind},pending:state("pending").records.length,publicationStatus:replayMonitoringPublicationJournal(state("publication")).at(-1)?.status,privateLeaseHeld:replayMonitoringLeaseState(state("lease"))!==null,chargedRequests:state("requests").state.rows.length,externalRequests:0};
+  return {scenario,status,publicGets:publicCounts.gets,publicPosts:0,privateCalls:privateCounts.gets+privateCounts.writes,totalCalls:total(),privateWrites:privateCounts.writes,writesByKind:{...writesByKind},pending:state("pending").records.length,publicationStatus:replayMonitoringPublicationJournal(state("publication")).at(-1)?.status,privateLeaseHeld:replayMonitoringLeaseState(state("lease"))!==null,chargedRequests:state("requests").state.rows.length,lifetimeAcquisitions:state("lease").events.filter(e=>e.type==="acquire").length,externalRequests:0};
  }
  return {
   // Exercise the underlying transport with legitimate lease history changes
@@ -332,12 +332,12 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
   operatorApply:async(mode,inspected,{error,scenario=mode+"-apply",staleApproval=false,failKind=null}={})=>{
    resetOperator();const before=new Map(files),sourceBefore=sourceRequests,robotsBefore=robotsRequests;
    const report=inspected.report;
-   const envelope={schemaVersion:1,mode,target:"private-state",stateRepositoryId:stateId,approval:{snapshotDigest:report.snapshotDigest,evidenceDigest:"b".repeat(64),evidenceRef:"synthetic fixture only",exclusiveRecoveryConfirmed:true,...(mode==="finished"?{inspectionDigest:report.evidenceDigest}:{planDigest:staleApproval?"f".repeat(64):report.plan.planDigest})}};
+   const envelope={schemaVersion:1,mode,target:"private-state",stateRepositoryId:stateId,approval:{snapshotDigest:report.snapshotDigest,evidenceDigest:"b".repeat(64),evidenceRef:"synthetic fixture only",exclusiveRecoveryConfirmed:true,...(mode==="finished"?{inspectionDigest:report.evidenceDigest}:mode==="unstarted"?{}:{planDigest:staleApproval?"f".repeat(64):report.plan.planDigest})}};
    failWriteKind=failKind;
    let result;
    const call=()=>applyMonitoringOperatorRecovery({mode,env:operatorEnv,envelope,fetchImpl:operatorTransport,clock});
    if(error)await assert.rejects(call,error);else result=await call();
-   const kind=mode==="published-cleanup"?"pending":mode==="finished"?"lease":"publication";
+   const kind=mode==="published-cleanup"?"pending":["finished","unstarted"].includes(mode)?"lease":"publication";
    const expectedWrite=!error||failKind!==null;
    for(const [path,bytes] of before){
     if(expectedWrite&&path.endsWith("/"+kind+".json"))assert.notDeepEqual(files.get(path),bytes);
@@ -346,9 +346,17 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
    assert.equal(sourceRequests,sourceBefore);assert.equal(robotsRequests,robotsBefore);
    const metrics=operatorMetrics(scenario,error?"refused":result.result.status);
    assert.deepEqual(metrics.writesByKind,expectedWrite?{[kind]:1}:{});
-   if(result){assert.equal(result.journalWrites,1);assert.equal(result.providerReads,0);if(mode!=="finished")assert.equal(result.result.leaseReleased,false);if(mode==="merged-publication")assert.equal(replayMonitoringPublicationJournal(state("publication")).at(-1).publicationRecoveryDigest,result.result.evidenceDigest);}
+   if(result){assert.equal(result.journalWrites,1);assert.equal(result.providerReads,0);if(!["finished","unstarted"].includes(mode))assert.equal(result.result.leaseReleased,false);if(mode==="merged-publication")assert.equal(replayMonitoringPublicationJournal(state("publication")).at(-1).publicationRecoveryDigest,result.result.evidenceDigest);}
    blockReadback=false;failWriteKind=null;
    return {result,metrics};
+  },
+  // Synthetic-only legacy checkpoint seeding: start from a valid
+  // generated pending payload and replay an earlier publication prefix.
+  // No production path rewrites or removes journal events.
+  seedLegacyPublicationPrefix:prepared=>{
+   const p="/contents/source-monitoring-state/publication.json",before=JSON.parse(files.get(p));
+   const journal=prepared?advanceMonitoringPublicationJournal(newMonitoringPublicationJournal(),before.journal.events[0]):newMonitoringPublicationJournal();
+   files.set(p,Buffer.from(JSON.stringify({...before,mutationId:prepared?before.mutationId:null,journal})+"\n"));
   },
   setWorkerRunning:value=>{workerRunning=value;},
   setCheckConclusion:value=>{checkConclusion=value;},
@@ -528,15 +536,79 @@ export async function runSyntheticFullProducerCapacity(){
  assert.equal(raceRefused.publicGets,4);assert.deepEqual(raceRefused.writesByKind,{});assert.equal(raceRefused.privateLeaseHeld,false);
  // The eighth acquisition is allowed; a fresh process, different holder and
  // renewed daily permit cannot acquire a ninth. Reconciled leases count too.
- const lifetime=fixture({priorAcquisitions:PRODUCER_STATE_LIMITS.lifetimeAcquisitions-1});
- const eighth=await record("producer-final-lifetime-acquisition",lifetime,"finished");
+ const lifetime=fixture({sourceCount:4,priorAcquisitions:PRODUCER_STATE_LIMITS.lifetimeAcquisitions-1});
+ const eighth=await record("producer-final-lifetime-acquisition",lifetime,"drained");
  assert.equal(eighth.lifetimeAcquisitions,PRODUCER_STATE_LIMITS.lifetimeAcquisitions);
- assert.equal(eighth.privateLeaseHeld,false);assert.equal(eighth.writesByKind.lease,2);
+ assert.equal(eighth.privateLeaseHeld,false);assert.deepEqual(eighth.writesByKind,{lease:2});
+ assert.equal(eighth.publicPosts,0);assert.equal(eighth.sourceRequests+eighth.robotsRequests,0);
+ assert.equal(eighth.runStatus,null);assert.equal(eighth.reservations,0);
+ // A due source cannot displace the final reconciliation opportunity.
+ assert.deepEqual(eighth.nextSelected,[0]);
  lifetime.renewPermit();
  const ninth=await record("producer-lifetime-exhausted-renewal",lifetime,"admission-refused",/Producer lifetime acquisition limit exhausted/);
  assert.equal(ninth.lifetimeAcquisitions,eighth.lifetimeAcquisitions);assert.equal(ninth.endingLeaseBytes,eighth.endingLeaseBytes);
  assert.equal(ninth.publicGets,4);assert.equal(ninth.privateCalls,15);assert.equal(ninth.publicPosts,0);
  assert.equal(ninth.privateLeaseHeld,false);assert.deepEqual(ninth.writesByKind,{});assert.equal(ninth.robotsRequests+ninth.sourceRequests,0);
+ // Seven acquisitions may publish to a protected PR; the eighth may
+ // only reconcile it. A confirmed merge drains without a new run or POST.
+ const finalMerged=fixture({sourceCount:4,priorAcquisitions:PRODUCER_STATE_LIMITS.lifetimeAcquisitions-2});
+ const seventh=await record("producer-penultimate-submit",finalMerged,"submitted");
+ assert.equal(seventh.lifetimeAcquisitions,7);assert.equal(seventh.pending,1);
+ finalMerged.merge();
+ const drained=await record("producer-final-drain-merged",finalMerged,"drained");
+ assert.equal(drained.lifetimeAcquisitions,8);assert.equal(drained.pending,0);assert.equal(drained.publicationStatus,"published");
+ assert.deepEqual(drained.writesByKind,{lease:2,publication:1,pending:1});
+ assert.equal(drained.privateLeaseHeld,false);assert.equal(drained.publicPosts,0);
+ assert.equal(drained.sourceRequests+drained.robotsRequests+drained.reservations,0);assert.equal(drained.selectedSources,0);
+ assert.equal(drained.endingRunBytes,seventh.endingRunBytes);
+ // If still open at the final drain, retain the exact lease for the
+ // existing reviewed recovery path. No new acquisition, charge or proposal.
+ const finalOpen=fixture({sourceCount:4,priorAcquisitions:PRODUCER_STATE_LIMITS.lifetimeAcquisitions-2});
+ const lastSubmission=await record("producer-penultimate-open-submit",finalOpen,"submitted");
+ const heldDrain=await record("producer-final-drain-open",finalOpen,"held-for-recovery",/Final drain requires reviewed unresolved publication recovery/);
+ assert.equal(heldDrain.lifetimeAcquisitions,8);assert.equal(heldDrain.pending,1);assert.equal(heldDrain.publicationStatus,"submitted");
+ assert.deepEqual(heldDrain.writesByKind,{lease:1});assert.equal(heldDrain.privateLeaseHeld,true);
+ assert.equal(heldDrain.publicPosts,0);assert.equal(heldDrain.sourceRequests+heldDrain.robotsRequests+heldDrain.reservations,0);
+ assert.equal(heldDrain.endingRunBytes,lastSubmission.endingRunBytes);
+ const heldAgain=await record("producer-final-drain-holds-next-tick",finalOpen,"held-for-recovery",/Monitoring lease already held/);
+ assert.deepEqual(heldAgain.writesByKind,{});assert.equal(heldAgain.pending,1);
+ assert.equal(heldAgain.lifetimeAcquisitions,8);assert.equal(heldAgain.publicPosts+heldAgain.sourceRequests+heldAgain.robotsRequests,0);
+ // Once the PR is externally merged, two existing reviewed checkpoints
+ // record publication and clear only the exact canonical observations.
+ // The final lease has no associated retrieval run, so release uses the
+ // separately reviewed unstarted-lease recovery, not finished-run recovery.
+ results.push((await finalOpen.operatorInspect("merged-publication",{error:/Exact merged submission not confirmed/,scenario:"final-drain-operator-refuses-open-pr"})).metrics);
+ finalOpen.merge();
+ const drainMergePlan=await finalOpen.operatorInspect("merged-publication",{scenario:"final-drain-operator-inspects-merge"});
+ results.push(drainMergePlan.metrics);
+ const drainMerge=await finalOpen.operatorApply("merged-publication",drainMergePlan.inspected,{scenario:"final-drain-operator-records-merge"});
+ results.push(drainMerge.metrics);assert.equal(drainMerge.metrics.pending,1);assert.equal(drainMerge.metrics.privateLeaseHeld,true);
+ const drainCleanPlan=await finalOpen.operatorInspect("published-cleanup",{scenario:"final-drain-operator-inspects-cleanup"});
+ results.push(drainCleanPlan.metrics);
+ const drainCleanup=await finalOpen.operatorApply("published-cleanup",drainCleanPlan.inspected,{scenario:"final-drain-operator-clears-pending"});
+ results.push(drainCleanup.metrics);assert.equal(drainCleanup.metrics.pending,0);assert.equal(drainCleanup.metrics.privateLeaseHeld,true);
+ const drainReleasePlan=await finalOpen.operatorInspect("status",{scenario:"final-drain-operator-inspects-release"});
+ results.push(drainReleasePlan.metrics);assert.deepEqual(drainReleasePlan.inspected.report.reasons,["lease-held"]);
+ const drainRelease=await finalOpen.operatorApply("unstarted",drainReleasePlan.inspected,{scenario:"final-drain-operator-releases-unstarted"});
+ results.push(drainRelease.metrics);assert.equal(drainRelease.metrics.privateLeaseHeld,false);
+ assert.equal(drainRelease.metrics.lifetimeAcquisitions,8);assert.equal(drainRelease.metrics.chargedRequests,2);
+ finalOpen.renewPermit();
+ const drainedLimit=await record("producer-final-drain-refuses-restart",finalOpen,"admission-refused",/Producer lifetime acquisition limit exhausted/);
+ assert.deepEqual(drainedLimit.writesByKind,{});assert.equal(drainedLimit.lifetimeAcquisitions,8);assert.equal(drainedLimit.pending,0);
+ assert.equal(drainedLimit.publicPosts+drainedLimit.robotsRequests+drainedLimit.sourceRequests,0);
+ // Prepared or unassociated legacy pending state is not a license to
+ // create a proposal after the last ordinary acquisition.
+ for(const prepared of [true,false]){
+  const legacy=fixture({sourceCount:1,fileCount:4,priorAcquisitions:PRODUCER_STATE_LIMITS.lifetimeAcquisitions-2});
+  const label=prepared?"prepared":"unassociated";
+  await record("producer-legacy-"+label+"-seed",legacy,"submitted");
+  legacy.seedLegacyPublicationPrefix(prepared);
+  const legacyDrain=await record("producer-final-drain-"+label,legacy,"held-for-recovery",/Final drain requires reviewed (?:unresolved publication|pending evidence) recovery/);
+  assert.equal(legacyDrain.lifetimeAcquisitions,8);assert.equal(legacyDrain.pending,1);
+  assert.equal(legacyDrain.publicationStatus,prepared?"prepared":null);
+  assert.deepEqual(legacyDrain.writesByKind,{lease:1});assert.equal(legacyDrain.privateLeaseHeld,true);
+  assert.equal(legacyDrain.publicPosts+legacyDrain.robotsRequests+legacyDrain.sourceRequests+legacyDrain.reservations,0);
+ }
  const lifetimeRace=fixture({sourceCount:4,priorAcquisitions:PRODUCER_STATE_LIMITS.lifetimeAcquisitions-1,raceLease:true});
  const lostFinal=await record("producer-races-final-lifetime-acquisition",lifetimeRace,"admission-refused",/Stale monitoring state identity/);
  assert.equal(lostFinal.lifetimeAcquisitions,PRODUCER_STATE_LIMITS.lifetimeAcquisitions);

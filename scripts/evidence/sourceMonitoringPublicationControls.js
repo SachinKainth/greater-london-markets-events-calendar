@@ -10,9 +10,14 @@ import {createMonitoringPendingAdapter} from "./sourceMonitoringPendingAdapter.j
 import {clearPublishedMonitoringPending} from "./sourceMonitoringPendingCleanup.js";
 import {reconcileMonitoringPublication} from "./sourceMonitoringPublicationReconcile.js";
 import {advanceMonitoringPublicationGate} from "./sourceMonitoringPublicationGate.js";
-export function createMonitoringPublicationControls({storage,token,requiredChecks,assertOwned,fetchImpl=globalThis.fetch,clock=Date.now,cacheValidatedBlobs=false,seedBlobs=[]}={}){
+export function createMonitoringPublicationControls({storage,token,requiredChecks,assertOwned,fetchImpl=globalThis.fetch,clock=Date.now,cacheValidatedBlobs=false,seedBlobs=[],finalDrainOnly=false}={}){
  if(typeof assertOwned!=="function")throw Error("Publication lease required");
- const guardedFetch=async(...args)=>{await assertOwned();const response=await fetchImpl(...args);await assertOwned();return response;};
+ const guardedFetch=async(...args)=>{
+  // Independent transport guard: even a regression in the publication gate
+  // cannot stage, submit or mutate a public object in the final drain.
+  if(finalDrainOnly&&args[1]?.method!=="GET")throw Error("Final drain forbids public publication writes");
+  await assertOwned();const response=await fetchImpl(...args);await assertOwned();return response;
+ };
  const options={token,fetchImpl:guardedFetch};
  const reader=createMonitoringPublicationReader({...options,cacheValidatedBlobs,seedBlobs});
  const {inspectMerge,isAncestor}=createMonitoringMergeInspector({...options,requiredChecks});
@@ -23,5 +28,5 @@ export function createMonitoringPublicationControls({storage,token,requiredCheck
  const makeAdapter=baseCommit=>createMonitoringPendingAdapter({store:pendingStore,reader,assertOwned,baseCommit});
  const stage=createMonitoringEvidenceStager({...options,reader});
  const cleanup=()=>clearPublishedMonitoringPending({store:pendingStore,publicationStore,reader,isAncestor,assertOwned});
- return {reader,makeAdapter,advance:()=>advanceMonitoringPublicationGate({pendingStore,publicationStore,coordinator,makeAdapter,stage,cleanup,assertOwned})};
+ return {reader,makeAdapter,advance:()=>advanceMonitoringPublicationGate({pendingStore,publicationStore,coordinator,makeAdapter,stage,cleanup,assertOwned,finalDrainOnly})};
 }

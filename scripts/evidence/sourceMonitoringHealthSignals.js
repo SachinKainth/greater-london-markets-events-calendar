@@ -4,7 +4,7 @@
 import {assessMonitoringHealth} from "./sourceMonitoringHealthPolicy.js";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
 const url=v=>typeof v==="string"&&/^https:\/\/hc-ping\.com\/[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/.test(v);
-const alerts=new Set(["activation-evidence-invalid","workflow-evidence-unavailable","journal-evidence-unavailable","lease-stalled","run-failed","notification-reconciliation-required","publication-held","run-stalled","pending-evidence-overdue","scheduled-run-ambiguous","scheduled-run-missed","workflow-stalled","workflow-cancelled","workflow-failed","monitor-job-unconfirmed"]);
+const alerts=new Set(["activation-evidence-invalid","workflow-evidence-unavailable","journal-evidence-unavailable","lease-stalled","run-failed","notification-reconciliation-required","publication-held","run-stalled","pending-evidence-overdue","scheduled-run-ambiguous","scheduled-run-missed","workflow-stalled","workflow-cancelled","workflow-failed","monitor-job-unconfirmed","pilot-lifetime-exhausted"]);
 const observing=new Set(["workflow-in-progress","operation-in-progress","publication-pending","schedule-not-due"]);
 export function createMonitoringHealthTick({enabled=false,armedAt,readRuns,readRecovery,healthUrl,heartbeatUrl,clock=Date.now,fetchImpl=globalThis.fetch}={}){
  if(enabled===false)return async()=>({status:"disabled",reason:"not-armed"});

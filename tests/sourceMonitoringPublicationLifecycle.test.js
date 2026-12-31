@@ -21,3 +21,14 @@ test("confirmed publication permits notification without new retrieval",async()=
 test("finished run with no pending observations can notify",async()=>{
  const f=fixture("ready","ready");expect((await executeMonitoringPublicationLifecycle(f)).status).toBe("finished");expect(f.notify).toHaveBeenCalledTimes(1);
 });
+test.each(["ready","published"])("final drain of %s never invokes run or notify",async status=>{
+ const f=fixture(status);
+ expect((await executeMonitoringPublicationLifecycle({...f,finalDrainOnly:true})).status).toBe("drained");
+ expect(f.controls.advance).toHaveBeenCalledTimes(1);
+ expect(f.run).not.toHaveBeenCalled();expect(f.notify).not.toHaveBeenCalled();
+});
+test.each(["submitted","pending","held"])("unresolved final drain of %s fails rather than releasing",async status=>{
+ const f=fixture(status);
+ await expect(executeMonitoringPublicationLifecycle({...f,finalDrainOnly:true})).rejects.toThrow("Final drain requires reviewed publication recovery");
+ expect(f.run).not.toHaveBeenCalled();expect(f.notify).not.toHaveBeenCalled();
+});

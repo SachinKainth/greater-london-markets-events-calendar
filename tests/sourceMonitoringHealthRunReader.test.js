@@ -57,3 +57,9 @@ test("missing workflow evidence is not an empty successful history",async()=>{
  const f=fixture();f.routes.delete(endpoint);
  await expect(f.read()).rejects.toThrow("Incomplete monitoring workflow evidence");
 });
+test("recognizes final drain only with the exact successful execution marker",async()=>{
+ const f=fixture();f.job.steps[1].name="Monitoring result: drained";
+ expect((await f.read())[0].monitorJob.result).toBe("drained");
+ f.job.steps[0].conclusion="failure";
+ expect((await f.read())[0].monitorJob.result).toBeNull();
+});

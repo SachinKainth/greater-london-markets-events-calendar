@@ -1,12 +1,19 @@
 // Publication-aware orchestration under one caller-owned distributed lease.
 // Retrieval writes only to the pending adapter; notification reads canonical
 // evidence only after the publication gate confirms no unresolved work.
-export async function executeMonitoringPublicationLifecycle({controls,assertOwned,run,notify}){
+export async function executeMonitoringPublicationLifecycle({controls,assertOwned,run,notify,finalDrainOnly=false}){
  const need=(ok,message)=>{if(!ok)throw Error(message);};
  need(typeof controls?.advance==="function"&&typeof controls.reader?.mainHead==="function"&&typeof controls.makeAdapter==="function"&&[assertOwned,run,notify].every(f=>typeof f==="function"),"Missing publication lifecycle controls");
  await assertOwned();
  const initial=await controls.advance();
  await assertOwned();
+ if(finalDrainOnly){
+  // No retrieval run or notification, even if a source is due or a
+  // previous proposal was successfully published. A refusal retains the
+  // exact lease for reviewed recovery rather than releasing into deadlock.
+  need(["ready","published"].includes(initial.status),"Final drain requires reviewed publication recovery");
+  return {status:"drained",...(initial.status==="published"?{publication:initial.publication}:{})};
+ }
  if(initial.status==="published"){
   const delivery=await notify();await assertOwned();
   return {status:"published",publication:initial.publication,delivery};

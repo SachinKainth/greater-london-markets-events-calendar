@@ -289,7 +289,10 @@ export function createSharedMonitoringLease({holder,clock=Date.now,beginLeaseSet
    const assertOwned=()=>verifyOwned(store);
    try{
     await assertOwned();
-    const result=await work({leaseId,assertOwned});
+    // The exact acquired append-only journal, not a caller option or
+    // mutable permit, determines whether this is the reserved final drain.
+    const finalDrainOnly=producerCapacityAdmission&&acquired.state.journal.events.filter(e=>e.type==="acquire").length===PRODUCER_STATE_LIMITS.lifetimeAcquisitions;
+    const result=await work({leaseId,assertOwned,...(producerCapacityAdmission?{finalDrainOnly}:{})});
     // Only a successful callback may enter the isolated settlement phase.
     // Failed/uncertain work retains the acquired lease for reviewed recovery.
     let settlementStore=store;

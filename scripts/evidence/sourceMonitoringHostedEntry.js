@@ -62,7 +62,7 @@ export async function runHostedMonitoring({env=process.env,root=process.cwd(),ma
  need(typeof binding.beginLeaseSettlement==="function","Missing private lease settlement capability");
  const runId="github:"+env.GITHUB_RUN_ID+":"+env.GITHUB_RUN_ATTEMPT;
  const result=await execute({enabled:true,holder:runId,runId,readContext,storage:binding.storage,beginLeaseSettlement:binding.beginLeaseSettlement,producerCapacityAdmission:true,clock,deadline,publication:{token:publicationToken,requiredChecks,fetchImpl:publicationBudget.fetchImpl,cacheValidatedBlobs:true,seedBlobs},notificationsEnabled:false});
- need(["finished","published","submitted","pending","held"].includes(result?.status),"Unconfirmed hosted monitoring result");
+ need(["finished","published","submitted","pending","held","drained"].includes(result?.status),"Unconfirmed hosted monitoring result");
  // Only a bounded, non-sensitive status crosses the CLI/log boundary.
  return {status:result.status};
 }
