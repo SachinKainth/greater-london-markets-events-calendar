@@ -13,6 +13,8 @@ import {createPrivateMonitoringStorage} from "./sourceMonitoringPrivateStorage.j
 import {initialSharedMonitoringFiles,MONITORING_STATE_BRANCH} from "./sourceMonitoringSharedStore.js";
 import {advanceMonitoringLeaseState,replayMonitoringLeaseState} from "./sourceMonitoringLeaseState.js";
 import {inspectLostMonitoringSubmission} from "./sourceMonitoringPublicationAbandonment.js";
+import {inspectMonitoringOperator} from "./sourceMonitoringOperatorInspection.js";
+import {applyMonitoringOperatorRecovery} from "./sourceMonitoringOperatorRecovery.js";
 import {inspectMonitoringRecovery} from "./sourceMonitoringRecoveryReport.js";
 import {recoverFinishedMonitoringLease} from "./sourceMonitoringPreRetrievalRecovery.js";
 import {planMonitoringRun} from "./sourceMonitoringSchedule.js";
@@ -65,6 +67,7 @@ function seedHistory(files,target){
 }
 
 function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLimit=941,robotsDenied=false,maxRequestsPerRun=2,slowReadbacks=false,historyBytes=0,lostSubmission=false}={}){
+ let workerRunning=false,checkConclusion="success",duplicatePr=false,blockReadback=false,failWriteKind=null;
  let main=base,runNumber=0,priorReservations=0,startedMain=base,runStartedAt=initialTime,now=initialTime,blobReads=0,violations=0,sourceRequests=0,robotsRequests=0,rawWrittenBytes=0,branchCreated=false,pr=null,stagedEntries=null,binding;
  const files=new Map(initialSharedMonitoringFiles().map(f=>["/contents/"+f.path,Buffer.from(f.content,"utf8")]));
  const startingHistory=historyBytes?seedHistory(files,historyBytes):null;
@@ -110,10 +113,13 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
    else if(path==="/git/trees/"+baseTree+"?recursive=1"||stagedEntries&&path==="/git/trees/"+headTree+"?recursive=1"){const isBase=path.includes(baseTree);body={sha:isBase?baseTree:headTree,truncated:false,tree:isBase?baseEntries:stagedEntries};}
    else if(path.startsWith("/git/blobs/")&&blobs.has(path.split("/").at(-1))){blobReads++;const sha=path.split("/").at(-1),bytes=blobs.get(sha);body={sha,encoding:"base64",size:bytes.length,content:bytes.toString("base64")};}
    else if(path==="/git/ref/heads/"+branch&&branchCreated)body={ref:"refs/heads/"+branch,object:{type:"commit",sha:head}};
-   else if(path==="/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&base=main&per_page=100"||path==="/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&per_page=100")body=pr?[pr]:[];
+   else if(path==="/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&base=main&per_page=100"||path==="/pulls?state=all&head="+encodeURIComponent("SachinKainth:"+branch)+"&per_page=100")body=pr?(duplicatePr?[pr,{...pr,number:2}]:[pr]):[];
    else if(path==="/pulls/1"&&pr)body=pr;
-   else if(path==="/commits/"+head+"/check-runs?filter=latest&per_page=100"&&pr?.merged)body={total_count:1,check_runs:[{name:"fixture-build",head_sha:head,app:{slug:"github-actions"},status:"completed",conclusion:"success"}]};
+   else if(path==="/commits/"+head+"/check-runs?filter=latest&per_page=100"&&pr?.merged)body={total_count:1,check_runs:[{name:"fixture-build",head_sha:head,app:{slug:"github-actions"},status:"completed",conclusion:checkConclusion}]};
+   else if(path==="/actions/runs/1"||path==="/actions/runs/1/attempts/1")body={id:1,run_attempt:1,repository:{full_name:CALENDAR_REPOSITORY},head_repository:{full_name:CALENDAR_REPOSITORY},head_branch:"main",path:".github/workflows/source-monitoring.yml",event:"schedule",status:workerRunning?"in_progress":"completed",conclusion:"failure",head_sha:base,updated_at:new Date(initialTime+60000).toISOString()};
+   else if(path==="/actions/runs/1/attempts/1/jobs?per_page=100")body={total_count:1,jobs:[{id:1,name:"monitor",run_id:1,run_attempt:1,status:"completed",conclusion:"failure",runner_id:1,started_at:new Date(initialTime-1000).toISOString(),completed_at:new Date(initialTime+60000).toISOString()}]};
    else if(path==="/compare/"+base+"..."+merge+"?per_page=1"&&main===merge)body={status:"ahead",merge_base_commit:{sha:base},base_commit:{sha:base},behind_by:0,ahead_by:1};
+   else if(path==="/compare/"+merge+"..."+base+"?per_page=1"&&main===base)body={status:"behind",merge_base_commit:{sha:base},base_commit:{sha:merge},behind_by:1,ahead_by:0};
   }else if(isPublic&&init.method==="POST"){
    const value=JSON.parse(init.body);status=201;
    if(path==="/git/trees"&&!stagedEntries){
@@ -140,6 +146,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
    else if(path===branchPath&&init.method==="GET")body={name:MONITORING_STATE_BRANCH,commit:{sha:base}};
    else if(init.method==="GET"&&path.endsWith(query)&&files.has(path.slice(0,-query.length))){
     const p=path.slice(0,-query.length),old=stale.get(p),bytes=old?old.bytes:files.get(p);
+    if(blockReadback&&p.endsWith("/"+failWriteKind+".json"))throw Error("Synthetic unavailable CAS readback");
     if(old&&--old.remaining===0)stale.delete(p);
     body={type:"file",path:p.slice("/contents/".length),encoding:"base64",content:bytes.toString("base64"),size:bytes.length,sha:gitBlob(bytes)};
    }else if(init.method==="PUT"&&files.has(path)){
@@ -149,6 +156,7 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
     writesByKind[kind]=(writesByKind[kind]??0)+1;rawWrittenBytes+=bytes.length;
     if(slowReadbacks)stale.set(path,{bytes:files.get(path),remaining:4});
     files.set(path,bytes);body={};
+    if(kind===failWriteKind){blockReadback=true;throw Error("Synthetic applied PUT acknowledgement lost");}
    }
   }
   if(body===undefined)return unexpected();
@@ -176,6 +184,28 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
  }
  const env={GITHUB_ACTIONS:"true",GITHUB_REPOSITORY:CALENDAR_REPOSITORY,GITHUB_REF:"refs/heads/main",GITHUB_EVENT_NAME:"schedule",GITHUB_SHA:base,GITHUB_RUN_ID:"1",GITHUB_RUN_ATTEMPT:"1",SOURCE_MONITORING_ENABLED:"true",SOURCE_MONITORING_PRIVATE_STATE_READY:"true",SOURCE_MONITORING_NOTIFICATIONS_ENABLED:"false",SOURCE_MONITORING_REQUIRED_CHECKS_JSON:'["fixture-build"]',SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED:"true",SOURCE_MONITORING_PRODUCER_BUDGET_JSON:JSON.stringify({commitSha:base,armedAt:initialTime-1000,stopAt:initialTime+3600000,gets,posts:8}),SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:String(stateId),SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:String(privateLimit),SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN:privateToken,SOURCE_MONITORING_PUBLICATION_TOKEN:publicToken};
  const clock=()=>now,delay=async ms=>{now+=ms;};
+ const operatorEnv={SOURCE_MONITORING_OPERATOR_TARGET:"private-state",SOURCE_MONITORING_OPERATOR_READ_TOKEN:"fixture-operator-calendar-read",SOURCE_MONITORING_OPERATOR_STATE_READ_TOKEN:"fixture-operator-state-read",SOURCE_MONITORING_OPERATOR_STATE_WRITE_TOKEN:"fixture-operator-state-write",SOURCE_MONITORING_OPERATOR_APPLY:"true",SOURCE_MONITORING_ENABLED:"false",SOURCE_MONITORING_PRIVATE_STATE_READY:"true",SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:String(stateId),SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:String(privateLimit),SOURCE_MONITORING_OPERATOR_REQUIRED_CHECKS_JSON:'["fixture-build"]'};
+ const operatorTransport=(url,init)=>{
+  const authorization=new Headers(init.headers).get("authorization");
+  if(url.startsWith(calendarRoot+"/")){
+   assert.equal(init.method,"GET");assert.equal(authorization,"Bearer "+operatorEnv.SOURCE_MONITORING_OPERATOR_READ_TOKEN);
+   return transport(url,{...init,headers:{...init.headers,Authorization:"Bearer "+publicToken}});
+  }
+  assert.ok(url===stateRoot||url.startsWith(stateRoot+"/"));
+  const expected=init.method==="PUT"?[operatorEnv.SOURCE_MONITORING_OPERATOR_STATE_WRITE_TOKEN]:url===stateRoot||url===stateRoot+branchPath?[operatorEnv.SOURCE_MONITORING_OPERATOR_STATE_READ_TOKEN,operatorEnv.SOURCE_MONITORING_OPERATOR_STATE_WRITE_TOKEN]:[operatorEnv.SOURCE_MONITORING_OPERATOR_STATE_READ_TOKEN];
+  assert.ok(expected.some(t=>authorization==="Bearer "+t),"Operator credential isolation");
+  assert.ok(["GET","PUT"].includes(init.method));
+  return transport(url,{...init,headers:{...init.headers,Authorization:"Bearer "+privateToken}});
+ };
+ function resetOperator(){
+  Object.assign(publicCounts,emptyCounters());Object.assign(privateCounts,emptyCounters());
+  for(const k of Object.keys(writesByKind))delete writesByKind[k];
+  blockReadback=false;failWriteKind=null;now=Math.max(now,initialTime+60000);
+ }
+ function operatorMetrics(scenario,status){
+  assert.equal(violations,0);assert.equal(publicCounts.writes,0);
+  return {scenario,status,publicGets:publicCounts.gets,publicPosts:0,privateCalls:privateCounts.gets+privateCounts.writes,totalCalls:total(),privateWrites:privateCounts.writes,writesByKind:{...writesByKind},pending:state("pending").records.length,publicationStatus:replayMonitoringPublicationJournal(state("publication")).at(-1)?.status,privateLeaseHeld:replayMonitoringLeaseState(state("lease"))!==null,chargedRequests:state("requests").state.rows.length,externalRequests:0};
+ }
  return {
   run:()=>{
    runNumber++;priorReservations=state("requests").state.rows.length;startedMain=main;runStartedAt=now;
@@ -204,6 +234,50 @@ function fixture({sourceCount=0,fileCount=64,fileBytes=65536,gets=128,privateLim
    assert.equal((await inspectMonitoringRecovery({enabled:true,storage})).snapshotDigest,report.snapshotDigest);
    assert.equal(publicCounts.writes+privateCounts.writes,0);assert.equal(violations,0);
    return {scenario:"lost-pr-read-only-inspection",status:"review-required",confirmedPr:1,publicationStatus:report.publication.status,runStatus:report.latestRun.status,privateLeaseHeld:true,recoveryAuthorized:false,reasons:report.reasons,publicGets:publicCounts.gets,publicPosts:0,privateCalls:operator.counters().requests,totalCalls:total(),externalRequests:0};
+  },
+  operatorInspect:async(mode,{error,scenario=mode+"-inspection"}={})=>{
+   resetOperator();const before=new Map(files),sourceBefore=sourceRequests,robotsBefore=robotsRequests;
+   let inspected;
+   const call=()=>inspectMonitoringOperator({mode,env:operatorEnv,fetchImpl:operatorTransport,clock});
+   if(error)await assert.rejects(call,error);else inspected=await call();
+   assert.deepEqual(files,before);assert.equal(sourceRequests,sourceBefore);assert.equal(robotsRequests,robotsBefore);
+   const metrics=operatorMetrics(scenario,error?"refused":inspected.report.status);
+   assert.equal(metrics.privateWrites,0);
+   if(inspected){assert.equal(inspected.recoveryAuthorized,false);assert.equal(inspected.report.recoveryAuthorized,false);}
+   return {inspected,metrics};
+  },
+  operatorApply:async(mode,inspected,{error,scenario=mode+"-apply",staleApproval=false,failKind=null}={})=>{
+   resetOperator();const before=new Map(files),sourceBefore=sourceRequests,robotsBefore=robotsRequests;
+   const report=inspected.report;
+   const envelope={schemaVersion:1,mode,target:"private-state",stateRepositoryId:stateId,approval:{snapshotDigest:report.snapshotDigest,evidenceDigest:"b".repeat(64),evidenceRef:"synthetic fixture only",exclusiveRecoveryConfirmed:true,...(mode==="finished"?{inspectionDigest:report.evidenceDigest}:{planDigest:staleApproval?"f".repeat(64):report.plan.planDigest})}};
+   failWriteKind=failKind;
+   let result;
+   const call=()=>applyMonitoringOperatorRecovery({mode,env:operatorEnv,envelope,fetchImpl:operatorTransport,clock});
+   if(error)await assert.rejects(call,error);else result=await call();
+   const kind=mode==="published-cleanup"?"pending":mode==="finished"?"lease":"publication";
+   const expectedWrite=!error||failKind!==null;
+   for(const [path,bytes] of before){
+    if(expectedWrite&&path.endsWith("/"+kind+".json"))assert.notDeepEqual(files.get(path),bytes);
+    else assert.deepEqual(files.get(path),bytes);
+   }
+   assert.equal(sourceRequests,sourceBefore);assert.equal(robotsRequests,robotsBefore);
+   const metrics=operatorMetrics(scenario,error?"refused":result.result.status);
+   assert.deepEqual(metrics.writesByKind,expectedWrite?{[kind]:1}:{});
+   if(result){assert.equal(result.journalWrites,1);assert.equal(result.providerReads,0);if(mode!=="finished")assert.equal(result.result.leaseReleased,false);if(mode==="merged-publication")assert.equal(replayMonitoringPublicationJournal(state("publication")).at(-1).publicationRecoveryDigest,result.result.evidenceDigest);}
+   blockReadback=false;failWriteKind=null;
+   return {result,metrics};
+  },
+  setWorkerRunning:value=>{workerRunning=value;},
+  setCheckConclusion:value=>{checkConclusion=value;},
+  setDuplicatePr:value=>{duplicatePr=value;},
+  setMergedMain:value=>{main=value?merge:base;},
+  changePendingPath:()=>{
+   const p="/contents/source-monitoring-state/pending.json",before=files.get(p),envelope=JSON.parse(before);
+   envelope.journal.records[0].path=baseEntries[1].path;
+   const {checksum:priorChecksum,...payload}=envelope.journal;assert.ok(priorChecksum);
+   envelope.journal.checksum=createHash("sha256").update(JSON.stringify(payload)).digest("hex");
+   files.set(p,Buffer.from(JSON.stringify(envelope)+"\n"));
+   return ()=>files.set(p,before);
   },
   merge:()=>{assert.equal(pr?.state,"open");pr={...pr,state:"closed",merged:true,merged_at:new Date(now).toISOString(),merge_commit_sha:merge};main=merge;},
   stats:()=>{
@@ -288,6 +362,63 @@ export async function runSyntheticFullProducerCapacity(){
  const blocked=await record("lost-pr-next-tick",lost,"held-for-recovery",/lease already held/i);
  assert.equal(blocked.publicPosts,0);assert.equal(blocked.privateCalls,3);assert.equal(blocked.robotsRequests+blocked.sourceRequests,0);assert.equal(blocked.pending,1);assert.equal(blocked.privateLeaseHeld,true);assert.deepEqual(blocked.writesByKind,{});
  results.push(await lost.inspectLost());
+ // Actual separately credentialed operator entrypoints, not direct journal
+ // edits. Each approval binds its own immutable inspection and one write.
+ const lostPlan=await lost.operatorInspect("lost-submission");
+ results.push(lostPlan.metrics);
+ const submittedRecovery=await lost.operatorApply("lost-submission",lostPlan.inspected);
+ results.push(submittedRecovery.metrics);assert.equal(submittedRecovery.metrics.publicationStatus,"submitted");assert.equal(submittedRecovery.metrics.privateLeaseHeld,true);
+ results.push((await lost.operatorInspect("merged-publication",{error:/Exact merged submission not confirmed/,scenario:"operator-refuses-open-pr"})).metrics);
+ lost.merge();
+ lost.setDuplicatePr(true);
+ results.push((await lost.operatorInspect("merged-publication",{error:/Existing submission missing or ambiguous/,scenario:"operator-refuses-ambiguous-pr"})).metrics);
+ lost.setDuplicatePr(false);lost.setCheckConclusion("failure");
+ results.push((await lost.operatorInspect("merged-publication",{error:/Required publication check not confirmed/,scenario:"operator-refuses-failed-check"})).metrics);
+ lost.setCheckConclusion("success");lost.setMergedMain(false);
+ results.push((await lost.operatorInspect("merged-publication",{error:/Publication not on current main/,scenario:"operator-refuses-merge-absent-from-main"})).metrics);
+ lost.setMergedMain(true);
+ results.push((await lost.operatorInspect("published-cleanup",{error:/requires separate reconciliation/,scenario:"operator-refuses-premature-cleanup"})).metrics);
+ const mergePlan=await lost.operatorInspect("merged-publication");
+ results.push(mergePlan.metrics);
+ results.push((await lost.operatorApply("merged-publication",mergePlan.inspected,{error:/Reviewed merged publication is stale/,staleApproval:true,scenario:"operator-refuses-stale-merge-plan"})).metrics);
+ lost.setWorkerRunning(true);
+ results.push((await lost.operatorApply("merged-publication",mergePlan.inspected,{error:/termination unconfirmed/,scenario:"operator-refuses-running-worker"})).metrics);
+ lost.setWorkerRunning(false);
+ const recordedMerge=await lost.operatorApply("merged-publication",mergePlan.inspected);
+ results.push(recordedMerge.metrics);assert.equal(recordedMerge.metrics.publicationStatus,"published");assert.equal(recordedMerge.metrics.pending,1);assert.equal(recordedMerge.metrics.privateLeaseHeld,true);
+ results.push((await lost.operatorApply("merged-publication",mergePlan.inspected,{error:/requires separate reconciliation/,scenario:"operator-refuses-repeat-merge-checkpoint"})).metrics);
+ const prematureFinished=await lost.operatorInspect("interrupted");
+ results.push((await lost.operatorApply("finished",prematureFinished.inspected,{error:/requires separate evidence or provider reconciliation/,scenario:"operator-refuses-release-before-cleanup"})).metrics);
+ const restorePending=lost.changePendingPath();
+ results.push((await lost.operatorInspect("published-cleanup",{error:/Invalid pending evidence append|Merged proposal differs from pending evidence/,scenario:"operator-refuses-mismatched-pending-payload"})).metrics);
+ restorePending();
+ const cleanPlan=await lost.operatorInspect("published-cleanup");
+ results.push(cleanPlan.metrics);
+ const cleared=await lost.operatorApply("published-cleanup",cleanPlan.inspected);
+ results.push(cleared.metrics);assert.equal(cleared.metrics.pending,0);assert.equal(cleared.metrics.privateLeaseHeld,true);
+ const finishedPlan=await lost.operatorInspect("interrupted");
+ results.push(finishedPlan.metrics);assert.ok(finishedPlan.inspected.report.outcomes.every(o=>o.status==="canonical"||o.status==="skipped"));
+ const release=await lost.operatorApply("finished",finishedPlan.inspected);
+ results.push(release.metrics);assert.equal(release.metrics.privateLeaseHeld,false);assert.equal(release.metrics.chargedRequests,2);
+ const settled=await lost.operatorInspect("status");
+ results.push(settled.metrics);assert.equal(settled.inspected.report.status,"no-observed-blocker");
+ // Lost cleanup readback: the single PUT applied, but its confirmation
+ // failed. Do not retry; fresh inspection proves the new snapshot and
+ // permits only the separate finished-lease checkpoint.
+ const uncertainCleanup=fixture({sourceCount:1,fileCount:4,lostSubmission:true});
+ await record("uncertain-cleanup-submit",uncertainCleanup,"held-for-recovery",/publication capacity unavailable/i);
+ const uncertainPr=await uncertainCleanup.operatorInspect("lost-submission");
+ await uncertainCleanup.operatorApply("lost-submission",uncertainPr.inspected);
+ uncertainCleanup.merge();
+ const uncertainMerge=await uncertainCleanup.operatorInspect("merged-publication");
+ await uncertainCleanup.operatorApply("merged-publication",uncertainMerge.inspected);
+ const uncertainPlan=await uncertainCleanup.operatorInspect("published-cleanup");
+ const uncertainClear=await uncertainCleanup.operatorApply("published-cleanup",uncertainPlan.inspected,{error:/write|confirmation|unconfirmed|guard/i,failKind:"pending",scenario:"operator-uncertain-cleanup-readback"});
+ results.push(uncertainClear.metrics);assert.equal(uncertainClear.metrics.pending,0);assert.equal(uncertainClear.metrics.privateLeaseHeld,true);
+ results.push((await uncertainCleanup.operatorApply("published-cleanup",uncertainPlan.inspected,{error:/requires separate reconciliation/,scenario:"operator-refuses-repeat-cleanup"})).metrics);
+ const freshFinished=await uncertainCleanup.operatorInspect("interrupted");
+ const freshRelease=await uncertainCleanup.operatorApply("finished",freshFinished.inspected,{scenario:"operator-fresh-release-after-uncertain-cleanup"});
+ results.push(freshRelease.metrics);assert.equal(freshRelease.metrics.privateLeaseHeld,false);assert.equal(freshRelease.metrics.chargedRequests,2);
  const loaded=fixture({sourceCount:4,historyBytes:400*1024});
  const large=await record("loaded-lease-and-run-history",loaded,"submitted");
  assert.equal(large.privateCalls,557);assert.ok(large.privateResponseBodyBytes>100*1024*1024);assert.equal(large.privateLeaseHeld,false);assert.equal(large.pending,1);assert.ok(large.startingHistory.lease>=400*1024-1&&large.endingLeaseBytes>large.startingHistory.lease);
