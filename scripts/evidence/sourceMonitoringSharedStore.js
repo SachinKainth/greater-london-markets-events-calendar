@@ -55,7 +55,7 @@ const maxBytes=512*1024,maxResponse=1024*1024;
 // Conservative pilot envelope, not Git storage usage (historical objects
 // remain reachable). Operators retain the original independent hard limits.
 export const PRODUCER_STATE_LIMITS=Object.freeze({
- journalAdmissionBytes:48*1024,aggregateAdmissionBytes:128*1024,admissionRevisions:512,
+ journalAdmissionBytes:48*1024,aggregateAdmissionBytes:128*1024,admissionRevisions:512,lifetimeAcquisitions:8,
  writeBytes:64*1024,writeAttempts:32,responseBytes:128*1024,aggregateResponseBytes:32*1024*1024
 });
 const sha=v=>typeof v==="string"&&/^[a-f0-9]{40}$/.test(v);
@@ -257,7 +257,17 @@ export function createSharedMonitoringLease({holder,clock=Date.now,beginLeaseSet
   try{
    const before=producerCapacityAdmission?await store.readWithSize():await store.read();
    need(replayMonitoringLeaseState(before.state.journal)===null,"Monitoring lease already held");
-   if(producerCapacityAdmission)await admitProducerState(options,before);
+   if(producerCapacityAdmission){
+    await admitProducerState(options,before);
+    // The replay-validated, append-only lease is the durable acquisition
+    // counter. All historical acquisitions count, including reconciled or
+    // legacy holders, even when no retrieval, run or publication followed.
+    // A daily permit renewal or a fresh process cannot reset this limit.
+    // The exact lease identity remains the acquisition CAS precondition.
+    const acquisitions=before.state.journal.events.filter(e=>e.type==="acquire");
+    need(acquisitions.length<PRODUCER_STATE_LIMITS.lifetimeAcquisitions,"Producer lifetime acquisition limit exhausted");
+    need(!acquisitions.some(e=>e.holder===holder),"Producer invocation already acquired a lease");
+   }
    const leaseId=randomUUID(),identity={holder,leaseId};
    const acquire={...identity,type:"acquire",at:clock()};
    // Refuse BEFORE acquiring if the exact append-only journal cannot fit
