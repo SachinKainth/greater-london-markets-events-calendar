@@ -15,7 +15,8 @@ import {createCanonicalMonitoringTransaction} from "../scripts/evidence/sourceMo
 import {createTransactionalMonitoringAppend} from "../scripts/evidence/sourceMonitoringTransactionalAppend.js";
 
 const original=JSON.parse(readFileSync("docs/architecture/source-monitoring-pilot.json","utf8"));
-const config={...original,enabled:true,approvedForNetwork:true,sources:original.sources.slice(0,2)};
+// Exercise the reusable multi-source engine independently of the narrower hosted admission.
+const config={...original,budget:{...original.budget,maxRequestsPerRun:4},enabled:true,approvedForNetwork:true,sources:original.sources.slice(0,2)};
 const start=Date.parse("2026-12-23T12:00:00Z");
 const reviews=config.sources.map(({sourceId})=>{
  const url=sourceId.slice(7);
