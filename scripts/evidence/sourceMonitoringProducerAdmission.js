@@ -7,6 +7,7 @@ import process from "node:process";
 import {CANONICAL_EVIDENCE_FOLDER,canonicalInventory} from "./sourceMonitoringSnapshotInventory.js";
 import {validatePublicationBlobSeeds} from "./sourceMonitoringPublicationReader.js";
 import {validBudget} from "./sourceMonitoringRequestPolicy.js";
+import {admitProducerSlot} from "./sourceMonitoringProducerSchedule.js";
 import {reviewedProducerBudget} from "./sourceMonitoringProducerBudget.js";
 import {reviewedPrivateStorageControls,PRIVATE_STORAGE_LIMITS} from "./sourceMonitoringPrivateStorage.js";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
@@ -16,13 +17,13 @@ function localGit(cwd,args,{input,maxBuffer=2*1024*1024}={}){
  catch{throw Error("Local Git inventory unavailable");}
 }
 // A single selected source reserves a robots/source pair. The measured
-// full lifecycle consumed 58 publication GETs, 4 POSTs and 557 private
+// full lifecycle previously consumed 58 publication GETs, 4 POSTs and 557 private
 // operations. Keep a cold unique-blob allowance on top of the seeded path;
 // 325 private nonpublication calls plus 8 extra readbacks for each of the
 // 11 observed PUTs (including acquisition/release), plus 12 guarded reads
 // for the six other private journals. This is a conservative
 // admission floor for the measured path, NOT a proof of all recovery paths.
-export const PRODUCER_ADMISSION_LIMITS=Object.freeze({preflightGets:4,oneSourceGets:58,oneSourcePosts:4,privatePerPublication:4,privateReserve:413+PRIVATE_STORAGE_LIMITS.producerAdmissionReads,maxSourceRequestsPerRun:2});
+export const PRODUCER_ADMISSION_LIMITS=Object.freeze({preflightGets:5,oneSourceGets:59,oneSourcePosts:4,privatePerPublication:4,privateReserve:413+PRIVATE_STORAGE_LIMITS.producerAdmissionReads,maxSourceRequestsPerRun:2});
 
 export function requireProducerBatch(config){
  need(validBudget(config?.budget)&&config.budget.maxRequestsPerRun<=PRODUCER_ADMISSION_LIMITS.maxSourceRequestsPerRun,"Hosted producer batch exceeds reviewed single-source limit");
@@ -92,6 +93,7 @@ export function admitProducerInventory({inventory,budget,privateRequestLimit}){
 }
 export function localProducerAdmission({env=process.env,root=process.cwd(),now=Date.now(),readInventory=readProducerInventory}={}){
  const budget=reviewedProducerBudget(env,now),controls=reviewedPrivateStorageControls(env);
+ admitProducerSlot({env,budget,now});
  return admitProducerInventory({inventory:readInventory({root,commitSha:env.GITHUB_SHA}),budget,privateRequestLimit:controls.requestLimit});
 }
 

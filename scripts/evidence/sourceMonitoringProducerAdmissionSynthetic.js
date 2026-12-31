@@ -12,7 +12,7 @@ import {CANONICAL_EVIDENCE_FOLDER} from "./sourceMonitoringSnapshotInventory.js"
 import {createMonitoringPublicationReader,validatePublicationBlobSeeds} from "./sourceMonitoringPublicationReader.js";
 import {createProducerPublicationBudget} from "./sourceMonitoringProducerBudget.js";
 const folder=CANONICAL_EVIDENCE_FOLDER,commit="a".repeat(40),tree="b".repeat(40),blob="c".repeat(40),now=Date.parse("2026-12-30T06:17:00Z");
-const permit={commitSha:commit,armedAt:now-1000,stopAt:now+3600000,gets:59,posts:4};
+const permit={commitSha:commit,armedAt:now-1000,stopAt:now+3600000,gets:60,posts:4};
 const row=(name,identity=blob,size=2,mode="100644",type="blob")=>mode+" "+type+" "+identity+" "+size+"\t"+folder+name+"\0";
 const sample=()=>parseProducerInventory(row("a.json")+row("b.json"));
 function admit(inventory=sample(),budget=permit,privateRequestLimit=661){
@@ -32,7 +32,7 @@ export async function runSyntheticProducerAdmission(){
   assert.equal(inventory.bytes,4);assert.equal(inventory.uniqueBlobs,1);
   assert.deepEqual(inventory.files.map(f=>f.path),[folder+"a.json",folder+"b.json"]);
   assert.throws(()=>readProducerInventory({root,commitSha:commit}),/checkout mismatch/);
-  const env={GITHUB_SHA:actual,GITHUB_EVENT_NAME:"schedule",GITHUB_RUN_ATTEMPT:"1",SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED:"true",SOURCE_MONITORING_PRODUCER_BUDGET_JSON:JSON.stringify({...permit,commitSha:actual}),SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:"987654321",SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:"661"};
+  const env={GITHUB_ACTIONS:"true",GITHUB_REPOSITORY:"SachinKainth/greater-london-markets-events-calendar",GITHUB_REPOSITORY_ID:"1187438579",GITHUB_REF:"refs/heads/main",GITHUB_WORKFLOW_REF:"SachinKainth/greater-london-markets-events-calendar/.github/workflows/source-monitoring.yml@refs/heads/main",GITHUB_WORKFLOW_SHA:actual,GITHUB_RUN_ID:"123",GITHUB_SHA:actual,GITHUB_EVENT_NAME:"schedule",GITHUB_RUN_ATTEMPT:"1",SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED:"true",SOURCE_MONITORING_PRODUCER_BUDGET_JSON:JSON.stringify({...permit,commitSha:actual}),SOURCE_MONITORING_PRIVATE_STATE_REPOSITORY_ID:"987654321",SOURCE_MONITORING_PRIVATE_STATE_REQUEST_LIMIT:"661"};
   Object.defineProperty(env,"SOURCE_MONITORING_PUBLICATION_TOKEN",{get(){throw Error("credential accessed");}});
   Object.defineProperty(env,"SOURCE_MONITORING_PRIVATE_STATE_WRITE_TOKEN",{get(){throw Error("credential accessed");}});
   assert.equal(localProducerAdmission({env,root,now}).reservedPrivateRequests,661);
@@ -70,8 +70,8 @@ export async function runSyntheticProducerAdmission(){
   assert.throws(()=>validatePublicationBlobSeeds([seeds[0],seeds[0]]),/Invalid publication blob seed/);passed("blob-seed-duplicate");
   assert.throws(()=>createMonitoringPublicationReader({token:"fixture",seedBlobs:seeds}),/require a bounded cache/);passed("blob-seed-requires-bounded-cache");
  }finally{rmSync(root,{recursive:true,force:true});}
- const initial=admit();assert.equal(initial.minimumPublicationGets,59);assert.equal(initial.reservedPrivateRequests,661);passed("duplicate-blobs-counted-once");
- assert.throws(()=>admit(sample(),{...permit,gets:58}),/cannot cover single-source lifecycle/);passed("publication-cap-short");
+ const initial=admit();assert.equal(initial.minimumPublicationGets,60);assert.equal(initial.reservedPrivateRequests,661);passed("duplicate-blobs-counted-once");
+ assert.throws(()=>admit(sample(),{...permit,gets:59}),/cannot cover single-source lifecycle/);passed("publication-cap-short");
  assert.throws(()=>admit(sample(),{...permit,posts:3}),/cannot cover single-source lifecycle/);passed("publication-write-cap-short");
  assert.throws(()=>admit(sample(),permit,660),/cannot cover publication envelope/);passed("private-cap-short");
  assert.throws(()=>admit(sample(),{...permit,gets:1000,posts:8},1000),/cannot cover publication envelope/);passed("impossible-reviewed-envelope");
