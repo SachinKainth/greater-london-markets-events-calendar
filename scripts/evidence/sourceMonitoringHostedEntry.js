@@ -6,7 +6,7 @@ import {createMonitoringPublicationReader,validatePublicationBlobSeeds} from "./
 import {executeSharedPublicationMonitoring} from "./sourceMonitoringSharedPublicationExecution.js";
 import {createPrivateMonitoringStorage,reviewedPrivateStorageControls} from "./sourceMonitoringPrivateStorage.js";
 import {createProducerPublicationBudget,reviewedProducerBudget} from "./sourceMonitoringProducerBudget.js";
-import {admitProducerInventory,confirmProducerInventory,readProducerInventory,readProducerBlobSeeds} from "./sourceMonitoringProducerAdmission.js";
+import {admitProducerInventory,confirmProducerInventory,readProducerInventory,readProducerBlobSeeds,requireProducerBatch} from "./sourceMonitoringProducerAdmission.js";
 const repository="SachinKainth/greater-london-markets-events-calendar";
 const need=(ok,message)=>{if(!ok)throw Error(message);};
 const sha=value=>typeof value==="string"&&/^[a-f0-9]{40}$/.test(value);
@@ -32,6 +32,7 @@ export async function runHostedMonitoring({env=process.env,root=process.cwd(),ma
  // A disabled or unapproved repository configuration cannot acquire a lease,
  // publish evidence or send mail even when the workflow variable is enabled.
  if(!context.config.enabled||!context.config.approvedForNetwork)return {status:"disabled"};
+ requireProducerBatch(context.config);
  const budget=reviewedProducerBudget(env,clock());
  const controls=reviewedPrivateStorageControls(env);
  const requiredChecks=checkNames(env.SOURCE_MONITORING_REQUIRED_CHECKS_JSON);
