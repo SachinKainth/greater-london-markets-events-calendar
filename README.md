@@ -17,6 +17,14 @@ The application separates shared calendar functionality from annual schedules:
 
 Annual JSON is loaded directly from the selected year's folder. Only the chosen year is loaded for browsing. The old 2026/2027 JavaScript adapters remain solely for synchronous historical evidence tools and tests; new years do not need them.
 
+## Repository layout and generated files
+
+- `index.html`, `css/` and `js/` are the static application; `config/` holds shared publication and postcode settings. Edit published facts only in `data/`; keep research and provenance in the [evidence database](docs/research/evidence/2027/README.md) (tracked separately in #287).
+- `scripts/` contains CLI validation/reporting tools; `scripts/validation/` enforces data contracts, `scripts/evidence/` handles research and source monitoring, `scripts/metadata/` handles postcode releases and site staging, and `scripts/ci/` contains CI helpers. `tests/` contains regression tests and deliberate test fixtures; `.github/workflows/` runs CI and ordinary hosting deployment.
+- Generate the holiday review index from reviewed claims using the command in [Editing canonical data](#editing-canonical-data). The exact-byte regression test catches drift. Generate the subscription feed at staging time; do not commit a second copy.
+- Both hosting targets use `scripts/metadata/stage_public_site.py` to stage the public assets and the pinned postcode release. Cloudflare staging uses the root `wrangler.jsonc` as a template. Build metadata replaces the development placeholder `js/build-meta.js` in the staged site. Do not edit deployed copies, commit build outputs, or maintain a second site tree.
+- Keep the npm-generated `package-lock.json` with `package.json`; use `npm ci`. Coverage reports and research report exports are generated on demand. Immutable release references and historical audit evidence are not live configuration.
+
 ## Calendar years
 
 Visitors can choose any published year from the year navigation or a bookmark such as `?year=2026`. With no valid explicit year, the site selects the current date's year in Europe/London. If that year's calendar is not available, it opens the latest published earlier year (or the earliest published future year if none are earlier). The static site needs no scheduled year switch, special deployment or PR at midnight. Today uses the London date and opens the current year if available.
@@ -131,4 +139,4 @@ npm install --prefix "$CALENDAR_SCHEMA_TOOLS" --ignore-scripts --no-audit --no-f
 node scripts/validate-json-schema.mjs
 ```
 
-The historical data migration parity workflow is manual-only and compares the pinned pre/post-migration commits. It does not gate legitimate future research edits. General schema and semantic validation remain permanent. Native JSON imports require modern browsers and a server that serves `.json` as `application/json`.
+The [historical data migration baseline](docs/architecture/data-migration-baseline.json) preserves the pinned pre/post-migration evidence. Its one-off verification workflows are retired; general schema, duplicate-key, loader parity and semantic validation remain permanent. Native JSON imports require modern browsers and a server that serves `.json` as `application/json`.

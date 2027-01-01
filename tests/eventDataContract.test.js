@@ -2,6 +2,8 @@
 import {validDate,validateEventData} from "../scripts/validation/eventData.js";
 import {eventCatalog} from "../js/data/eventCatalog.js";
 import {getCalendarData} from "../js/data/index.js";
+import {calendarData as calendar2026} from "../js/data/2026/calendar.js";
+import {calendarData as calendar2027} from "../js/data/2027/calendar.js";
 
 const catalog={example:{name:"Example",location:"Venue",category:"markets",class:"makers",link:"https://example.com/"}};
 const annual=(changes={})=>({year:2027,status:"provisional",individualEvents:[],monthlyEvents:[],weeklyEvents:[],...changes});
@@ -50,8 +52,10 @@ test("accepts explicit precedence, variable hours, and midnight close",()=>{
   const result=validateEventData(catalog,[annual({individualEvents:[explicit()],normalSchedules:[normal({days:{1:null,2:{variable:true},6:{opens:"09:00",closes:"24:00"}}})]})]);
   expect(result).toEqual({errors:[],warnings:[]});
 });
-test("both committed annual datasets meet the hard validation contract",async()=>{
-  const result=validateEventData(eventCatalog,await Promise.all([2026,2027].map(getCalendarData)));
+test("historical adapters agree with the canonical loader and annual datasets meet the hard validation contract",async()=>{
+  const calendars=await Promise.all([2026,2027].map(getCalendarData));
+  expect(calendars).toEqual([calendar2026,calendar2027]);
+  const result=validateEventData(eventCatalog,calendars);
   expect(result.errors).toEqual([]);
 });
 
