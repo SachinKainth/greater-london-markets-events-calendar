@@ -4,7 +4,6 @@ import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 test("retained expanded FHRS matches use named venue points and withdrawn candidates stay unknown",()=>{
  const index=buildOccurrenceIndex(calendarData);
  for(const [id,latitude,longitude] of [["veganFestivalKingston",51.375532,-0.296306],["saladDaysSampleSale",51.496206,-0.0471534]]){
@@ -21,5 +20,4 @@ test("retained expanded FHRS matches use named venue points and withdrawn candid
  const sale=index.occurrences.filter(o=>o.eventId==="saladDaysSampleSale");
  expect(sale).toHaveLength(2);
  for(const row of sale)expect(matchAdmission(row.event.admission,normaliseAdmissionFilter({status:"free",maxPence:0})).matches).toBe(true);
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });

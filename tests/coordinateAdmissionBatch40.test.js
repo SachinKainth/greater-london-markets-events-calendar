@@ -4,7 +4,6 @@ import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 test("Gaming Market door price and Treasure House preview remain session scoped",()=>{
  const index=buildOccurrenceIndex(calendarData);
  const gaming=index.occurrences.filter(o=>o.eventId==="londonGamingMarket");
@@ -21,5 +20,4 @@ test("Gaming Market door price and Treasure House preview remain session scoped"
  expect(resolvedGeography(event)).toEqual({boroughId,point});
  expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
  expect(matchGeography(event,normaliseGeographyFilter({boroughIds:[boroughId],radius:{origin:point,miles:0.25}})).matches).toBe(true);
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });

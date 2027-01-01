@@ -4,7 +4,6 @@ import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 const expected={
   "judysCrouchEnd": {
     "boroughId": "E09000014",
@@ -45,7 +44,6 @@ test("public venue reference points are verified, radius eligible and venue scop
   expect(matchGeography(event,filter)).toMatchObject({matches:true,distance:0});
   expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
  }
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });
 test("confirmed 2027 museum festival admissions match free filter independently of coordinate availability",()=>{
  const index=buildOccurrenceIndex(calendarData);

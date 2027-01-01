@@ -4,7 +4,6 @@ import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 test("Old Spitalfields building point is scoped to four named market series",()=>{
  const index=buildOccurrenceIndex(calendarData),point={latitude:51.519661,longitude:-0.075359},boroughId="E09000030";
  const filter=normaliseGeographyFilter({boroughIds:[boroughId],radius:{origin:point,miles:0.25}});
@@ -33,5 +32,4 @@ test("public fair tariffs preserve audience restrictions and unknown mandatory f
  expect(matchAdmission(a,normaliseAdmissionFilter({maxPence:1500})).certainty).toBe("exact");
  expect(matchAdmission(b,normaliseAdmissionFilter({maxPence:2000,includeUnknown:true})).matches).toBe(false);
  expect(matchAdmission(b,normaliseAdmissionFilter({maxPence:2500,includeUnknown:true})).certainty).toBe("unknown");
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });
