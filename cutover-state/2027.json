@@ -1,17 +1,61 @@
 {
   "schemaVersion": 1,
   "release": "calendar-2027",
-  "revision": 0,
-  "state": "planned",
-  "baselineSha": null,
-  "baselineEvidence": null,
+  "revision": 1,
+  "state": "baseline-verified",
+  "baselineSha": "723b0f9b623c6ed038e475a44e9fd3ae1adec8f3",
+  "baselineEvidence": [
+    {
+      "kind": "production",
+      "runId": 53091231547,
+      "runAttempt": 1,
+      "artifactId": 18382228325,
+      "workflowSha": "723b0f9b623c6ed038e475a44e9fd3ae1adec8f3",
+      "digest": "sha256:e4e6d53986257e508132324cd9f4d1f834a2008d4730ac840b6a4e3b1e01f98e"
+    },
+    {
+      "kind": "privacy",
+      "runId": 53091233732,
+      "runAttempt": 1,
+      "artifactId": 18382163402,
+      "workflowSha": "723b0f9b623c6ed038e475a44e9fd3ae1adec8f3",
+      "digest": "sha256:030e10c0615459defba759821649adf58ccd57cfc31a2e90ae2e5f7ee245a034"
+    }
+  ],
   "activationPr": null,
   "activationHead": null,
   "activationSha": null,
   "rollbackPr": null,
   "rollbackHead": null,
   "rollbackSha": null,
-  "lastRun": null,
+  "lastRun": "53091164473",
   "notification": "pending",
-  "history": []
+  "history": [
+    {
+      "revision": 1,
+      "at": "2027-01-01T04:56:33.663Z",
+      "runId": "53091164473",
+      "type": "baseline-verified",
+      "state": "baseline-verified",
+      "sha": "723b0f9b623c6ed038e475a44e9fd3ae1adec8f3",
+      "evidence": [
+        {
+          "kind": "production",
+          "runId": 53091231547,
+          "runAttempt": 1,
+          "artifactId": 18382228325,
+          "workflowSha": "723b0f9b623c6ed038e475a44e9fd3ae1adec8f3",
+          "digest": "sha256:e4e6d53986257e508132324cd9f4d1f834a2008d4730ac840b6a4e3b1e01f98e"
+        },
+        {
+          "kind": "privacy",
+          "runId": 53091233732,
+          "runAttempt": 1,
+          "artifactId": 18382163402,
+          "workflowSha": "723b0f9b623c6ed038e475a44e9fd3ae1adec8f3",
+          "digest": "sha256:030e10c0615459defba759821649adf58ccd57cfc31a2e90ae2e5f7ee245a034"
+        }
+      ]
+    }
+  ]
 }
