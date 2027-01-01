@@ -1,9 +1,6 @@
 import {isDeepStrictEqual} from "node:util";
-const fields=["borough","boroughs","coordinates","admission"];
-const claim=(event,field)=>field==="admission"?event?.admission:event?.geography?.[field];
+import {metadataFields as fields,metadataValue as claim,isVerifiedMetadata as verified,hasDatedMetadataSource as dated} from "./metadataGateRules.js";
 const provenance=(value,field)=>field==="admission"?[value?.evidence]:field==="boroughs"?value.filter(b=>b?.verification==="verified").map(b=>b.source):[value?.source];
-const dated=source=>typeof source?.url==="string"&&/^https?:\/\/[^\s]+$/.test(source.url)&&/^\d{4}-\d{2}-\d{2}$/.test(source.reviewedOn??"");
-const verified=(value,field)=>field==="admission"?value?.evidence?.verification==="verified"&&["free","paid"].includes(value.status):field==="boroughs"?Array.isArray(value)&&value.some(b=>b?.verification==="verified"):value?.verification==="verified";
 function supportingValue(entry,field){
  const row=entry.record;
  if(!row||typeof row!=="object"||row.date||row.dates||row.scope?.date||row.scope?.year)return undefined;

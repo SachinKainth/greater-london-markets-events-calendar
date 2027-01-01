@@ -1,10 +1,7 @@
 // Annual overrides require annual/occurrence-scoped evidence, not an unrelated catalogue record.
 import {isDeepStrictEqual} from "node:util";
-const fields=["borough","boroughs","coordinates","admission"];
+import {metadataFields as fields,metadataValue as value,isVerifiedMetadata as verified,hasDatedMetadataSource as validSource} from "./metadataGateRules.js";
 const sections=["individualEvents","normalSchedules","monthlyEvents","weeklyEvents"];
-const value=(record,field)=>field==="admission"?record?.admission:record?.geography?.[field];
-const verified=(v,f)=>f==="admission"?v?.evidence?.verification==="verified"&&["paid","free"].includes(v.status):f==="boroughs"?Array.isArray(v)&&v.some(b=>b?.verification==="verified"):v?.verification==="verified";
-const validSource=s=>typeof s?.url==="string"&&/^https?:\/\/[^\s]+$/.test(s.url)&&/^\d{4}-\d{2}-\d{2}$/.test(s.reviewedOn??"");
 const sources=(v,f)=>f==="admission"?[v.evidence]:f==="boroughs"?v.filter(b=>b.verification==="verified").map(b=>b.source):[v.source];
 function slots(calendar){
  const result=[];
