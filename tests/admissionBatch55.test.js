@@ -2,7 +2,6 @@
 import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {eventCatalog} from "../js/data/eventCatalog.js";
 test("Judy's date-specific tariffs preserve free late entry and unknown fees",()=>{
  const rows=buildOccurrenceIndex(calendarData).occurrences;
  const entries=id=>rows.filter(row=>row.eventId===id).map(row=>row.event.admission);

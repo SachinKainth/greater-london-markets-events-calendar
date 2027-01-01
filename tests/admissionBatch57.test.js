@@ -1,6 +1,5 @@
 /** @jest-environment node */
 import {calendarData} from "../js/data/2027/calendar.js";
-import {eventCatalog} from "../js/data/eventCatalog.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
 test("dated film and travel admission excludes concessions and unknown totals from definite matches",()=>{

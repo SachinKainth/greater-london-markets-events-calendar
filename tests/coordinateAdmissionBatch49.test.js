@@ -1,5 +1,4 @@
 /** @jest-environment node */
-import {eventCatalog} from "../js/data/eventCatalog.js";
 import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
