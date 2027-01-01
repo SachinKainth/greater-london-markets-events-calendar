@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "release": "calendar-2027",
-  "revision": 2,
-  "state": "activation-pr-open",
+  "revision": 3,
+  "state": "premerge-failed",
   "baselineSha": "723b0f9b623c6ed038e475a44e9fd3ae1adec8f3",
   "baselineEvidence": [
     {
@@ -28,7 +28,7 @@
   "rollbackPr": null,
   "rollbackHead": null,
   "rollbackSha": null,
-  "lastRun": "53091164473",
+  "lastRun": "53118034527",
   "notification": "pending",
   "history": [
     {
@@ -65,6 +65,13 @@
       "state": "activation-pr-open",
       "pr": 1101,
       "headSha": "19c026e5d7c1a0d032948cf9e78020e7b4f63db5"
+    },
+    {
+      "revision": 3,
+      "at": "2027-01-01T09:16:01.392Z",
+      "runId": "53118034527",
+      "type": "premerge-failed",
+      "state": "premerge-failed"
     }
   ]
 }
