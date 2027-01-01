@@ -1,5 +1,7 @@
 # Independent cutover monitoring: minimal architecture review (#801)
 
+> **Historical record — retired.** The 2027 one-off cutover is superseded by runtime London-date calendar selection (#1111). Do not execute these procedures, recreate their workflows, or rearm the dedicated watchdog. See #1109 for retirement and retained evidence.
+
 Owner direction: prefer the least infrastructure satisfying #38 and #801. No service is provisioned by this document and no requirement is waived.
 
 ## What managed heartbeat monitoring can and cannot prove

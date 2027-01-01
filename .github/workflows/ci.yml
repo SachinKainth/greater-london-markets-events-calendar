@@ -4,7 +4,7 @@ on:
   push:
     branches: [ main ]
   pull_request:
-    branches: [ main , ops/cutover-merge-rehearsal]
+    branches: [ main ]
 
 jobs:
   build-test-lint:
@@ -23,13 +23,6 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: '20'
-
-      - name: Validate isolated rehearsal marker
-        if: github.event_name == 'pull_request' && github.base_ref == 'ops/cutover-merge-rehearsal'
-        env:
-          REHEARSAL_BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          REHEARSAL_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-        run: node scripts/ci/check-cutover-merge-rehearsal.mjs
 
       - name: Install dependencies
         run: npm install

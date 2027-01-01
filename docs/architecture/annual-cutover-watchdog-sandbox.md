@@ -1,5 +1,7 @@
 # Isolated watchdog runtime sandbox (#801)
 
+> **Historical record — retired.** The 2027 one-off cutover is superseded by runtime London-date calendar selection (#1111). Do not execute these procedures, recreate their workflows, or rearm the dedicated watchdog. See #1109 for retirement and retained evidence.
+
 Owner approved a separate Cloudflare scheduled Worker with Healthchecks.io on 13 December 2026. Earlier owner-operated Healthchecks sandbox demonstrated explicit failure, missing heartbeat and recovery emails, with no additional failure email observed after duplicate pings. It was deleted. No monitoring secret is recorded here.
 
 ## Scope

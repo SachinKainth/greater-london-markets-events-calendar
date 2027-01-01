@@ -9,7 +9,7 @@ Initial inventory, 1 January 2027. This is a read-only release checklist, not an
 | Subscription feed (#744, #951, #991) | Feed generator implemented | Endpoint and client compatibility not independently verified in this inventory; visitor link outstanding | Verify canonical calendar.ics, test client subscriptions, add accessible link; coordinate multi-year scope |
 | Source monitoring (#739, #989, #1083) | Partial implementation, offline controller merged | Parked, unarmed | Source clearance and cost/safety acceptance outstanding; no activation until reprioritized |
 | Multi-year calendar (#652, #759) | Runtime year selection and year links implemented | Pending build and hosted verification | Verify both hosts and date-boundary/navigation tests; add future calendars through reviewed content updates |
-| Annual cutover (#1109) | Legacy implementation | Execution workflow disabled; retirement pending | Remove only dedicated machinery; preserve history and shared CI/rollback |
+| Annual cutover (#1109) | Dedicated repository workflows, scripts, tests and ACTIVE_YEAR removed in #1109 cleanup | No activation workflow; dedicated external resources still to reconcile | Preserve history and shared CI/rollback; verify external resource retirement under #1109 |
 
 ## Maintenance
 
