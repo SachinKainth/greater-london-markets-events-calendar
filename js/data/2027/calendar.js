@@ -1,4 +1,5 @@
-// Canonical 2027 data lives in data/2027/. Compose the existing resolver shape.
+// Synchronous compatibility import for historical evidence tools and tests.
+// The runtime loader reads canonical annual JSON directly.
 import schedule from "../../../data/2027/calendar.json" with {type:"json"};
-import {holidayReviewEventIds} from "./holidayReview.js";
-export const calendarData={year:schedule.year,status:schedule.status,holidayReviewEventIds,individualEvents:schedule.individualEvents,normalSchedules:schedule.normalSchedules,monthlyEvents:schedule.monthlyEvents,weeklyEvents:schedule.weeklyEvents};
+import holidayReviewEventIds from "../../../data/2027/holiday-review.json" with {type:"json"};
+export const calendarData={...schedule,holidayReviewEventIds};

@@ -12,10 +12,10 @@ The application separates shared calendar functionality from annual schedules:
 - `js/core/` contains the year-independent calendar renderer, event engine, date utilities, DOM helpers and navigation.
 - `data/event-catalog.json` is the canonical shared event catalogue and contains shared event defaults, including semantic categories, event-specific presentation classes, names, links and times. Categories describe what an event is; presentation classes independently control its colour.
 - `data/YEAR/calendar.json` contains the canonical schedule, including recurring rules, individual dates and exceptions.
-- `data/2027/holiday-review.json` contains generated review-only event IDs (not confirmed openings).
+- `data/YEAR/holiday-review.json` contains generated review-only event IDs (not confirmed openings) and is required for calendars with normal schedules.
 - `data/schemas/` contains portable JSON Schema contracts. `js/data/` contains only loading and compatibility adapters, never manually maintained event records.
 
-Annual data is loaded dynamically from the selected year's folder. Only the chosen year is loaded for browsing.
+Annual JSON is loaded directly from the selected year's folder. Only the chosen year is loaded for browsing. The old 2026/2027 JavaScript adapters remain solely for synchronous historical evidence tools and tests; new years do not need them.
 
 ## Calendar years
 
@@ -23,7 +23,7 @@ Visitors can choose any published year from the year navigation or a bookmark su
 
 To add a future year:
 
-1. Create `data/YEAR/calendar.json` with `year` matching the folder name and the existing annual data contract. Create the thin `js/data/YEAR/calendar.js` adapter.
+1. Create `data/YEAR/calendar.json` with `year` matching the folder name and the existing annual data contract. No JavaScript adapter is needed. If the calendar contains normal schedules, provide its generated `holiday-review.json` index (an empty array if no reviews are required).
 2. Define evidence-supported dates, recurring schedules and exceptions, using annual overrides for year-specific differences.
 3. Add tests and verify dates, exceptions and links. Future calendars may be partial; never imply unknown dates are confirmed.
 4. Add the year to `PUBLISHED_YEARS` when reviewed and ready for ordinary publication. This is independent of the current date. Retain historical calendars and continue evidence maintenance.
@@ -123,7 +123,7 @@ CI checks calendar rendering, event counts and deterministic URL generation. It 
 
 Edit JSON files under `data/`, not JavaScript adapters. Keep stable IDs, array ordering, two-space indentation, UTF-8 and a final newline. Use null/absence only according to the domain contract; never infer missing admission, coordinates or holiday openings. Keep research evidence linked by stable identifiers in the separate evidence database (see #287); do not duplicate it in published records. Regenerate the 2027 review index using `node scripts/evidence/holidayReviewData.js --write` after reviewed claim dispositions change.
 
-Run `npm run validate:data` for strict duplicate-key, adapter parity and semantic checks. The independent Draft 2020-12 schema gate uses isolated, build-only Ajv 8.17.1 (no browser dependency). To run it locally in a POSIX shell:
+Run `npm run validate:data` for strict duplicate-key, loader parity and semantic checks. The independent Draft 2020-12 schema gate uses isolated, build-only Ajv 8.17.1 (no browser dependency). To run it locally in a POSIX shell:
 
 ```bash
 export CALENDAR_SCHEMA_TOOLS="$(mktemp -d)"
