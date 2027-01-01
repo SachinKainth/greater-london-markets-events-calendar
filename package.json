@@ -3,9 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "description": "Markets, fairs, exhibitions and public events across Greater London.",
-  "main": "calendar.js",
   "scripts": {
-    "start": "node index.js",
     "test": "jest",
     "test:coverage": "jest --coverage",
     "validate:data": "node scripts/validate-event-data.js",
@@ -15,8 +13,6 @@
     "type": "git",
     "url": "git+https://github.com/SachinKainth/greater-london-markets-events-calendar.git"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/SachinKainth/greater-london-markets-events-calendar/issues"
@@ -31,7 +27,6 @@
     "ical.js": "^2.2.1",
     "jest": "^30.3.0",
     "jest-environment-jsdom": "^30.3.0",
-    "node-fetch": "^3.3.2",
     "parse5": "7.3.0"
   }
 }
