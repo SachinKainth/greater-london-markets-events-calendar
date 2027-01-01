@@ -4,12 +4,17 @@ Initial inventory, 1 January 2027. This is a read-only release checklist, not an
 
 | Feature / owner | Implementation | Release / activation | Gate and next action |
 | --- | --- | --- | --- |
-| 2027 calendar (#38, #1103) | Merged | Both hosts verified at 09:29 UTC according to #1109 | 2027 is a published calendar; runtime year selection under #759 (hosted verification pending) |
-| Postcode radius (#31, #803) | Merged | Enabled on main; pinned approved release | `config/postcode.config.js`: POSTCODE_RELEASE.enabled=true; verify both hosts and privacy checks after changes |
+| 2027 calendar (#38, #1103) | Merged | Both hosts verified at 09:29 UTC according to #1109 | 2027 is a published calendar; runtime London-date default verified on both hosts at `3bf7053`; no annual activation gate (#759) |
+| Postcode radius (#31, #803) | Merged | Enabled on both hosts at `3bf7053`; pinned approved release | `config/postcode.config.js`: POSTCODE_RELEASE.enabled=true; verify both hosts and privacy checks after changes |
 | Subscription feed (#744, #951, #991) | Feed generator implemented | Endpoint and client compatibility not independently verified in this inventory; visitor link outstanding | Verify canonical calendar.ics, test client subscriptions, add accessible link; coordinate multi-year scope |
 | Source monitoring (#739, #989, #1083) | Partial implementation, offline controller merged | Parked, unarmed | Source clearance and cost/safety acceptance outstanding; no activation until reprioritized |
-| Multi-year calendar (#652, #759) | Runtime year selection and year links implemented | Pending build and hosted verification | Verify both hosts and date-boundary/navigation tests; add future calendars through reviewed content updates |
-| Annual cutover (#1109) | Dedicated repository workflows, scripts, tests and ACTIVE_YEAR removed in #1109 cleanup | No activation workflow; dedicated external resources still to reconcile | Preserve history and shared CI/rollback; verify external resource retirement under #1109 |
+| Multi-year calendar (#652, #759) | Runtime London-date selection and year navigation merged (#1111) | 2026 archive and 2027 current verified on both hosts; future-year publication supported, no future calendar yet published | Date-boundary tests and hosted verification passed; add future calendars through ordinary reviewed content updates |
+| Annual cutover (#1109) | Retired by #1111 and #1112: dedicated workflows, scripts, tests and ACTIVE_YEAR removed | Retired; 2 Workers, 4 Healthchecks checks, 4 repository secrets, 4 variables, dedicated GitHub App access and rehearsal-only ruleset removed | Preserve historical evidence and normal protected CI/rollback; no annual activation or replacement controller |
+
+## Retirement and deployment evidence — 1 January 2027
+
+- Exact served revision: [3bf7053158197a877af828f31fba052e0f369ffd](https://github.com/SachinKainth/greater-london-markets-events-calendar/commit/3bf7053158197a877af828f31fba052e0f369ffd). [Normal CI and deployment](https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/53153198232) and [hosted verification](https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/53153198167) passed, including postcode gate on desktop and mobile. Direct browser checks confirmed both hosts offer 2027 by default and 2026 archive, with 12 months and 24,999/141 occurrences respectively; the Pages cache-related transient was rechecked after expiry.
+- [Retirement evidence and owner-approved resource removal](https://github.com/SachinKainth/greater-london-markets-events-calendar/issues/1109#issuecomment-8284377628). Retain the historical rehearsal branch, state/evidence repositories and audit records. Main protection and source-monitoring controls remain unchanged.
 
 ## Maintenance
 
