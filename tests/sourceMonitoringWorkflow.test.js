@@ -6,7 +6,7 @@ test("unarmed workflow has only manual dispatch and no job that can start a runn
  const events=workflow.split("\non:\n")[1].split("\n\n")[0];
  expect(events.split("\n").filter(line=>!line.trim().startsWith("#")).join("\n")).toBe("  workflow_dispatch:");
  const jobs=workflow.split("\njobs:\n")[1];
- expect([...jobs.matchAll(/^  (\w[\w-]*):\s*$/gm)].map(match=>match[1])).toEqual(["monitor"]);
+ expect([...jobs.matchAll(/^ {2}(\w[\w-]*):\s*$/gm)].map(match=>match[1])).toEqual(["monitor"]);
  expect(workflow.match(/runs-on:/g)).toHaveLength(1);
  expect(monitor.split("\n").find(line=>line.trimStart().startsWith("if:")).trim()).toBe("if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main' && vars.SOURCE_MONITORING_ENABLED == 'true' && vars.SOURCE_MONITORING_PRIVATE_STATE_READY == 'true' && vars.SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED == 'true' && github.event_name == 'schedule' && github.run_attempt == 1 && vars.SOURCE_MONITORING_NOTIFICATIONS_ENABLED != 'true'");
  expect(header).not.toContain("secrets.");
