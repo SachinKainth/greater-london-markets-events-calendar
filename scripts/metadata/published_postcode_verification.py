@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 from consume_postcode_release import REPO, consume, download, validate_release, release_identity
 from verify_postcode_snapshot import verify_snapshot
+from stage_public_site import CONFIG, measure_within_budget
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
@@ -57,9 +58,15 @@ def verify(repo, lock, site):
     licence = verified["licence.txt"].decode("utf-8")
     if not all(text in licence for text in ("Crown copyright", "Royal Mail", "National Statistics", "2026")):
         raise ValueError("Expected original attribution notices missing")
-    config = (site / "config/postcode.config.js").read_text(encoding="utf-8")
-    if "enabled:false,snapshotSha256:null" not in config:
-        raise ValueError("This verification must leave the public gate disabled")
+    # Production may now enable the reviewed snapshot. Disable only this
+    # disposable copy so the browser tests can exercise both gate states.
+    config_path = site / "config/postcode.config.js"
+    config = config_path.read_text(encoding="utf-8")
+    match = CONFIG.fullmatch("\n".join(line for line in config.splitlines() if line.strip() and not line.lstrip().startswith("//")))
+    if not match or json.loads(match.group(2)) != (lock["provenanceSha256"] if match.group(1) == "true" else None):
+        raise ValueError("Unrecognised or mismatched postcode release configuration")
+    config_path.write_text("export const POSTCODE_RELEASE = Object.freeze({enabled:false,snapshotSha256:null});\n", encoding="utf-8")
+    staged.update(measure_within_budget(site))
     return {"schemaVersion": 1, "releaseId": lock["releaseId"], "tag": tag,
             "publishedAt": lock["publishedAt"], "immutable": True,
             "archiveSha256": lock["archiveSha256"], "archiveBytes": archive_size,
