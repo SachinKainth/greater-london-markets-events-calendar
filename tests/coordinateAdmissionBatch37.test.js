@@ -4,7 +4,6 @@ import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 test("two Judy's venue points are location scoped and reach actual occurrences",()=>{
  const index=buildOccurrenceIndex(calendarData);
  for(const [id,boroughId,point] of [["judysRegentsPark","E09000007",{latitude:51.538100,longitude:-0.149363}],["judysWandsworth","E09000032",{latitude:51.453309,longitude:-0.174557}]]){
@@ -27,5 +26,4 @@ test("dated admission options preserve fee and audience uncertainty",()=>{
  expect(matchAdmission(eventCatalog.judysRegentsPark.admission,normaliseAdmissionFilter({maxPence:300})).matches).toBe(false);
  expect(matchAdmission(eventCatalog.judysRegentsPark.admission,normaliseAdmissionFilter({status:"free"})).matches).toBe(false);
  expect(matchAdmission(eventCatalog.judysWandsworth.admission).status).toBe("unknown");
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });

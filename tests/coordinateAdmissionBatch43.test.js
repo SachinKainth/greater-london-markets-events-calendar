@@ -4,7 +4,6 @@ import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 test("catalogue admission prices and Firsts date-specific prices retain scope",()=>{
  const index=buildOccurrenceIndex(calendarData),free=normaliseAdmissionFilter({status:"free"});
  for(const [id,amount] of [["richmondMayCraftFair",0],["canopyMarket",0],["veganFestivalKingston",550],["veganFestivalWalthamstow",650],["mindBodySoulExperience",2000]]){
@@ -29,5 +28,4 @@ test("catalogue admission prices and Firsts date-specific prices retain scope",(
   expect(matchGeography(event,normaliseGeographyFilter({boroughIds:[boroughId],radius:{origin:point,miles:0.25}})).matches).toBe(true);
   expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
  }
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });

@@ -4,7 +4,6 @@ import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 test("Goldsmiths building point reaches all twelve fair dates",()=>{
  const index=buildOccurrenceIndex(calendarData),point={latitude:51.515671,longitude:-0.095893},boroughId="E09000001";
  const e=eventCatalog.goldsmithsFair;
@@ -32,5 +31,4 @@ test("Travel Show single ticket basket and winter-only Decorative Fair tariffs",
    expect(row.event.admission.options[0].price.amountPence).toBe(row.date==="2027-01-19"?2000:1000);
   }else expect(matchAdmission(row.event.admission).status).toBe("unknown");
  }
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });

@@ -55,6 +55,8 @@ test("accepts explicit precedence, variable hours, and midnight close",()=>{
 test("historical adapters agree with the canonical loader and annual datasets meet the hard validation contract",async()=>{
   const calendars=await Promise.all([2026,2027].map(getCalendarData));
   expect(calendars).toEqual([calendar2026,calendar2027]);
+  // One explicit 2027-only validation replaces identical checks in metadata batch suites.
+  expect(validateEventData(eventCatalog,[calendar2027]).errors).toEqual([]);
   const result=validateEventData(eventCatalog,calendars);
   expect(result.errors).toEqual([]);
 });

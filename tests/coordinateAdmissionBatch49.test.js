@@ -1,9 +1,7 @@
 /** @jest-environment node */
-import {eventCatalog} from "../js/data/eventCatalog.js";
 import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 test("adult admission, restricted free tickets and advertised starting price remain distinct",()=>{
  const index=buildOccurrenceIndex(calendarData);
  const h=index.occurrences.find(o=>o.eventId==="huggletsBearFest").event.admission;
@@ -17,5 +15,4 @@ test("adult admission, restricted free tickets and advertised starting price rem
  expect(d.options[0].price).toEqual({kind:"from",minPence:800});
  expect(d.options[0].mandatoryFeePence).toBeNull();
  expect(matchAdmission(d,normaliseAdmissionFilter({maxPence:800})).matches).toBe(false);
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });

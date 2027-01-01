@@ -4,7 +4,6 @@ import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 test("Hampstead and Battersea building reference points are venue scoped",()=>{
  const index=buildOccurrenceIndex(calendarData);
  for(const [id,boroughId,point] of [["judysHampstead","E09000003",{latitude:51.580143,longitude:-0.189945}],["judysBattersea","E09000032",{latitude:51.465198,longitude:-0.160794}]]){
@@ -29,5 +28,4 @@ test("fair prices preserve time windows, child restrictions and unknown fees",()
  expect(matchAdmission(eventCatalog.judysBattersea.admission,normaliseAdmissionFilter({maxPence:400})).matches).toBe(false);
  expect(matchAdmission(eventCatalog.judysBattersea.admission,normaliseAdmissionFilter({maxPence:400,includeUnknown:true})).certainty).toBe("unknown");
  expect(matchAdmission(eventCatalog.judysHampstead.admission).status).toBe("unknown");
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });

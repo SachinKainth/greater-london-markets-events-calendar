@@ -4,7 +4,6 @@ import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 test("four dated civic festivals and two markets have explicit free admission",()=>{
  const index=buildOccurrenceIndex(calendarData);
  const free=normaliseAdmissionFilter({status:"free",maxPence:0});
@@ -24,5 +23,4 @@ test("four dated civic festivals and two markets have explicit free admission",(
  }
  expect(matchAdmission(eventCatalog.crownGreyhoundWeddingFair.admission).status).toBe("unknown");
  expect(matchAdmission(eventCatalog.gardenMuseumPlantFair.admission).status).toBe("unknown");
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });

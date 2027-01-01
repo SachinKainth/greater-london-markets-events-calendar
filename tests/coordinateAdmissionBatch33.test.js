@@ -4,7 +4,6 @@ import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 test("Lewisham named venue points reach the published occurrences",()=>{
  const index=buildOccurrenceIndex(calendarData),boroughId="E09000023";
  for(const [id,point] of [["slcMansion",{latitude:51.418613,longitude:-0.018813}],["slcNewCross",{latitude:51.474270,longitude:-0.035439}]]){
@@ -28,5 +27,4 @@ test("independent free market policies and Collect concessions preserve search s
  expect(admission.options.filter(o=>o.status==="free").every(o=>o.audience!=="general")).toBe(true);
  expect(matchAdmission(admission,free).matches).toBe(false);
  expect(matchAdmission(admission,normaliseAdmissionFilter({maxPence:2000,includeUnknown:true})).matches).toBe(false);
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });

@@ -4,7 +4,6 @@ import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 test("Marylebone building reference point is location scoped",()=>{
  const e=eventCatalog.oldMaryleboneWeddingShowcase;
  const point={latitude:51.521326,longitude:-0.160004};
@@ -23,5 +22,4 @@ test("Horniman and Docklands free admission matches resolved 2027 occurrences wi
    expect(resolvedGeography(row.event).point).toBeNull();
   }
  }
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });

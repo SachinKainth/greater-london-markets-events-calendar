@@ -4,7 +4,6 @@ import {calendarData} from "../js/data/2027/calendar.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 test("Enfield adult cash admission, free child entry and free exhibitions",()=>{
  const index=buildOccurrenceIndex(calendarData);
  const free=normaliseAdmissionFilter({status:"free",maxPence:0});
@@ -21,5 +20,4 @@ test("Enfield adult cash admission, free child entry and free exhibitions",()=>{
  expect(resolvedGeography(event)).toEqual({boroughId,point});
  expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
  expect(matchGeography(event,normaliseGeographyFilter({boroughIds:[boroughId],radius:{origin:point,miles:0.25}})).matches).toBe(true);
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });
