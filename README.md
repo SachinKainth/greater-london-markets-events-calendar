@@ -8,34 +8,31 @@ Live application: https://sachinkainth.github.io/greater-london-markets-events-c
 
 The application separates shared calendar functionality from annual schedules:
 
-- `config/calendar.config.js` selects the year displayed by the public site.
+- `config/published-years.js` lists the reviewed calendars available to visitors and subscribers; it does not select the current year.
 - `js/core/` contains the year-independent calendar renderer, event engine, date utilities, DOM helpers and navigation.
 - `data/event-catalog.json` is the canonical shared event catalogue and contains shared event defaults, including semantic categories, event-specific presentation classes, names, links and times. Categories describe what an event is; presentation classes independently control its colour.
 - `data/YEAR/calendar.json` contains the canonical schedule, including recurring rules, individual dates and exceptions.
 - `data/2027/holiday-review.json` contains generated review-only event IDs (not confirmed openings).
 - `data/schemas/` contains portable JSON Schema contracts. `js/data/` contains only loading and compatibility adapters, never manually maintained event records.
 
-Annual data is loaded dynamically from the selected year's folder. There is no central year registry to update.
+Annual data is loaded dynamically from the selected year's folder. Only the chosen year is loaded for browsing.
 
-## Selecting the public calendar year
+## Calendar years
 
-The only setting needed to select the public calendar is `ACTIVE_YEAR` in `config/calendar.config.js`.
-
-It remains set to `2026` until the 2027 calendar has been verified and is ready to be published.
+Visitors can choose any published year from the year navigation or a bookmark such as `?year=2026`. With no valid explicit year, the site selects the current date's year in Europe/London. If that year's calendar is not available, it opens the latest published earlier year (or the earliest published future year if none are earlier). The static site needs no scheduled year switch, special deployment or PR at midnight. Today uses the London date and opens the current year if available.
 
 To add a future year:
 
-1. Create `data/YEAR/calendar.json` with `year` matching the folder name, a `status`, and `individualEvents`, `monthlyEvents`, `weeklyEvents` arrays (and `normalSchedules` where appropriate). Create a thin named export adapter at `js/data/YEAR/calendar.js`, following 2026's adapter; if separate generated review data is required, follow the 2027 composition adapter.
-2. Define that year's individual dates, recurring schedules and exceptions.
-3. Add only year-specific differences from the shared catalogue as event `overrides`.
-4. Add tests and verify dates, exceptions and links.
-5. Change `ACTIVE_YEAR` when the public site should display that year.
+1. Create `data/YEAR/calendar.json` with `year` matching the folder name and the existing annual data contract. Create the thin `js/data/YEAR/calendar.js` adapter.
+2. Define evidence-supported dates, recurring schedules and exceptions, using annual overrides for year-specific differences.
+3. Add tests and verify dates, exceptions and links. Future calendars may be partial; never imply unknown dates are confirmed.
+4. Add the year to `PUBLISHED_YEARS` when reviewed and ready for ordinary publication. This is independent of the current date. Retain historical calendars and continue evidence maintenance.
 
-No central import or registry needs to be edited when a year is added. Only the new year's data and thin adapter are needed.
+The year selector preserves shareable search/category/borough/admission filters and clears the old year's absolute date range. In-memory postcode radius is intentionally not carried into a new page.
 
 ## Calendar subscription feed
 
-The site publishes `calendar.ics`, an iCalendar subscription feed. It lists every occurrence of the published years: `ACTIVE_YEAR` and every earlier year folder under `data/`. A later, provisional year folder is never included; it joins the feed when `ACTIVE_YEAR` is changed to it. Each entry matches what the site shows for that date.
+The site publishes `calendar.ics`, an iCalendar subscription feed. It lists every occurrence from `PUBLISHED_YEARS`, including reviewed future years when published, but not draft folders. Each entry matches what the site shows for that date.
 
 - Every entry is an all-day event (an agreed product choice). Short hours such as `10:00–16:00` appear in the title. Every hours text appears in the notes.
 - Usual-schedule (normal) entries are titled `Usual: ...`, and their notes say they are not confirmed dates.

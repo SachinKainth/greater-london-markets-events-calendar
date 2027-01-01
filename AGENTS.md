@@ -2,6 +2,10 @@
 
 Read the [project README](README.md) for the catalogue, annual schedules and override rules. Preserve production behaviour unless the assigned issue explicitly justifies a change. Keep each PR focused, write meaningful commit messages and reference relevant issues. Mention a related issue without closing it unless the change fulfils its acceptance criteria.
 
+## Simplicity first
+
+This is a static calendar, not a distributed service. Prefer static data, native browser features and ordinary CI/CD. Derive time-dependent views from the London date at runtime; do not introduce annual activation flags, scheduled year-switch deployments, custom controllers or new infrastructure when a direct implementation suffices. Reuse existing code only where useful, remove superseded machinery rather than accumulating it, and keep validation proportionate to the actual risk. Explain any genuine need for extra complexity before introducing it.
+
 ## Research and evidence
 
 Start with the [evidence database](docs/research/evidence/2027/README.md) and [published claim verification guide](docs/research/evidence/2027/published-verification/README.md). Search by event ID, field, date scope, source URL and aliases before assigning or repeating an investigation. Use the existing structured records and stable observation IDs. Keep historical imports distinct from newly consulted sources.

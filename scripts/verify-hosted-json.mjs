@@ -55,15 +55,15 @@ try{
    const page=await context.newPage();
    const pageErrors=[];
    page.on("pageerror",e=>pageErrors.push(String(e)));
+   url.searchParams.set("year","2026");
    const start=Date.now();
    await page.goto(url.href,{timeout:30000,waitUntil:"domcontentloaded"});
    await page.waitForFunction(()=>document.querySelectorAll(".month").length===12,{},{timeout:30000});
    result.readyMs=Date.now()-start;
    const actual=await page.evaluate(async()=>{
     const loader=await import(new URL("js/data/index.js",location.href).href);
-    const config=await import(new URL("config/calendar.config.js",location.href).href);
     const next=await loader.getCalendarData(2027);
-    return {year:config.ACTIVE_YEAR,title:document.querySelector("h1")?.textContent,count:document.querySelectorAll(".event").length,anchors:document.querySelectorAll(".month").length,build:globalThis.CALENDAR_BUILD_INFO??null,nextYear:next.year,nextExplicit:next.individualEvents.length,nextRules:next.normalSchedules.length,nextReviewIds:next.holidayReviewEventIds.length,results:document.getElementById("filterResults")?.textContent};
+    return {year:Number(document.querySelector("h1")?.textContent.match(/\d{4}$/)?.[0]),title:document.querySelector("h1")?.textContent,count:document.querySelectorAll(".event").length,anchors:document.querySelectorAll(".month").length,build:globalThis.CALENDAR_BUILD_INFO??null,nextYear:next.year,nextExplicit:next.individualEvents.length,nextRules:next.normalSchedules.length,nextReviewIds:next.holidayReviewEventIds.length,results:document.getElementById("filterResults")?.textContent};
    });
    result.page=actual;
    result.pageErrors=pageErrors;

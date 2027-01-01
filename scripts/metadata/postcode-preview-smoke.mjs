@@ -1,4 +1,4 @@
-// Disposable preview only: public gate remains off.
+// Disposable browser preview: exercise the disabled gate regardless of production configuration.
 import {createRequire} from "node:module";
 import {createServer} from "node:http";
 import {readFile,writeFile} from "node:fs/promises";
@@ -16,7 +16,10 @@ const server=createServer(async(req,res)=>{
   const path=new URL(req.url,"http://localhost").pathname.replace(/^\/project\//,"/");
   const file=resolve(root,"."+path);
   if(!file.startsWith(root+sep))throw Error("invalid path");
-  const body=await readFile(file);
+  // This is a local-only fixture, not a change to the staged or public site.
+  const body=path==="/config/postcode.config.js"
+    ? "export const POSTCODE_RELEASE = Object.freeze({enabled:false,snapshotSha256:null});\n"
+    : await readFile(file);
   res.writeHead(200,{"Content-Type":mime[extname(file)]??"application/octet-stream"});
   res.end(body);
  }catch{res.writeHead(404);res.end();}

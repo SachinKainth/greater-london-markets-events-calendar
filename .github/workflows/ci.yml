@@ -8,6 +8,8 @@ on:
 
 jobs:
   build-test-lint:
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -56,8 +58,11 @@ jobs:
         run: npm run test:coverage
 
       - name: Verify public site staging
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/ci/test_check_artifact_budget.py
+          python3 scripts/metadata/test_postcode_release_consumer.py
           python3 scripts/metadata/test_stage_public_site.py
           python3 scripts/metadata/test_stage_cloudflare_site.py
           python3 scripts/metadata/stage_cloudflare_site.py check
@@ -152,6 +157,8 @@ jobs:
           sed -i "s/__BUILD_SHA__/${BUILD_SHA}/g" index.html
 
       - name: Stage allowlisted public site
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: python3 scripts/metadata/stage_public_site.py --repo "$GITHUB_WORKSPACE" --destination "$RUNNER_TEMP/public-site"
 
       - name: Upload GitHub Pages artifact

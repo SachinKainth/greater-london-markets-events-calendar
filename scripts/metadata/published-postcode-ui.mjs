@@ -1,4 +1,4 @@
-// Actual published snapshot, disposable HTTP server, response-only feature flag and year selection.
+// Actual published snapshot, disposable HTTP server, response-only feature flag and explicit year URLs.
 // No fixture postcode responses, no public deployment, no visitor inputs.
 import {createRequire} from "node:module";
 import {createServer} from "node:http";
@@ -43,7 +43,6 @@ const server=createServer(async(req,res)=>{
   const file=resolve(root,m[2]);
   if(!file.startsWith(root+sep))throw Error("path");
   let body=await readFile(file);
-  if(m[2]==="config/calendar.config.js")body=body.toString().replace(/ACTIVE_YEAR = \d{4}/,"ACTIVE_YEAR = "+m[1]);
   if(m[2]==="config/postcode.config.js"){
    const text=body.toString();
    assert(text.includes("enabled:false,snapshotSha256:null"));
@@ -70,7 +69,7 @@ try{
     });
     page.on("pageerror",e=>errors.push(String(e)));
     page.on("response",r=>{if(r.status()>=400&&!r.url().endsWith("/js/build-meta.js"))failed.push(r.url());});
-    await page.goto(origin+"/"+year+"/calendar/index.html?keep=yes");
+    await page.goto(origin+"/"+year+"/calendar/index.html?year="+year+"&keep=yes");
     await page.locator("#filter-query").waitFor();
     await page.locator(".advanced-filters summary").click();
     const field=page.locator("#filter-postcode"),status=page.locator("#filter-postcode-status"),radius=page.locator("#filter-radius-miles");

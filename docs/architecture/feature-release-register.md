@@ -4,11 +4,11 @@ Initial inventory, 1 January 2027. This is a read-only release checklist, not an
 
 | Feature / owner | Implementation | Release / activation | Gate and next action |
 | --- | --- | --- | --- |
-| 2027 calendar (#38, #1103) | Merged | Both hosts verified at 09:29 UTC according to #1109 | `config/calendar.config.js`: ACTIVE_YEAR=2027; replace annual selection under #759 |
+| 2027 calendar (#38, #1103) | Merged | Both hosts verified at 09:29 UTC according to #1109 | 2027 is a published calendar; runtime year selection under #759 (hosted verification pending) |
 | Postcode radius (#31, #803) | Merged | Enabled on main; pinned approved release | `config/postcode.config.js`: POSTCODE_RELEASE.enabled=true; verify both hosts and privacy checks after changes |
 | Subscription feed (#744, #951, #991) | Feed generator implemented | Endpoint and client compatibility not independently verified in this inventory; visitor link outstanding | Verify canonical calendar.ics, test client subscriptions, add accessible link; coordinate multi-year scope |
 | Source monitoring (#739, #989, #1083) | Partial implementation, offline controller merged | Parked, unarmed | Source clearance and cost/safety acceptance outstanding; no activation until reprioritized |
-| Multi-year calendar (#652, #759) | Existing annual loader; simultaneous publication incomplete | Not released | Implement explicit year URLs and London-time default without annual deployment |
+| Multi-year calendar (#652, #759) | Runtime year selection and year links implemented | Pending build and hosted verification | Verify both hosts and date-boundary/navigation tests; add future calendars through reviewed content updates |
 | Annual cutover (#1109) | Legacy implementation | Execution workflow disabled; retirement pending | Remove only dedicated machinery; preserve history and shared CI/rollback |
 
 ## Maintenance

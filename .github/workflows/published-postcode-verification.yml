@@ -20,6 +20,8 @@ jobs:
         with:
           persist-credentials: false
       - name: Verify published release, restore archive and stage disposable site
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p "$RUNNER_TEMP/published-postcode-evidence"
           python3 scripts/metadata/published_postcode_verification.py --repo "$GITHUB_WORKSPACE" --lock docs/architecture/postcode-published-lock.json --site "$RUNNER_TEMP/published-postcode-site" --report "$RUNNER_TEMP/published-postcode-evidence/release-verification.json"
