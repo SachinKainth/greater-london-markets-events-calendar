@@ -1,6 +1,7 @@
 """Shared host build command; consume a reviewed published asset, never rebuild upstream."""
 import argparse
 import json
+import os
 import tempfile
 import urllib.request
 from pathlib import Path
@@ -38,6 +39,9 @@ def validate_release(lock, metadata):
 
 class SafeRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
+        # An authenticated metadata request must never forward its token.
+        if req.has_header("Authorization"):
+            raise ValueError("Unexpected authenticated metadata redirect")
         u = urlsplit(newurl)
         if u.scheme != "https" or u.hostname not in {"github.com", "release-assets.githubusercontent.com", "objects.githubusercontent.com"} or u.username or u.password or u.port not in (None, 443):
             raise ValueError("Unexpected release download redirect")
@@ -45,8 +49,14 @@ class SafeRedirect(urllib.request.HTTPRedirectHandler):
 
 def download(url, limit):
     opener = urllib.request.build_opener(SafeRedirect())
-    request = urllib.request.Request(url, headers={"User-Agent": "greater-london-calendar-build",
-                                      "Accept": "application/vnd.github+json" if url.startswith("https://api.github.com/") else "application/octet-stream"})
+    metadata = url.startswith("https://api.github.com/repos/" + REPO + "/releases/tags/postcode-gb-")
+    headers = {"User-Agent": "greater-london-calendar-build",
+               "Accept": "application/vnd.github+json" if metadata else "application/octet-stream"}
+    # GitHub Actions supplies its existing scoped token only for the API read.
+    # Cloudflare and local public builds still work without it.
+    if metadata and os.environ.get("GH_TOKEN"):
+        headers["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
+    request = urllib.request.Request(url, headers=headers)
     with opener.open(request, timeout=90) as response:
         raw = response.read(limit + 1)
     if len(raw) > limit:

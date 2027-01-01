@@ -1,7 +1,9 @@
 import json
 import unittest
+import urllib.request
+from unittest.mock import patch, MagicMock
 from package_postcode_snapshot import package
-from consume_postcode_release import consume, release_identity, validate_release, REPO
+from consume_postcode_release import consume, release_identity, validate_release, download, SafeRedirect, REPO
 from test_postcode_candidate import CandidateTests
 
 class ConsumerTests(unittest.TestCase):
@@ -36,6 +38,23 @@ class ConsumerTests(unittest.TestCase):
         self.assertEqual(report["snapshotId"], "sha256:" + self.lock["provenanceSha256"])
         self.assertTrue((dest / report["snapshotRelativePath"] / "manifest.json").is_file())
         self.assertEqual(len(calls), 2)
+
+    def test_download_token_is_metadata_only_and_never_redirected(self):
+        opener = MagicMock()
+        opener.open.return_value.__enter__.return_value.read.return_value = b"{}"
+        metadata = "https://api.github.com/repos/" + REPO + "/releases/tags/" + release_identity(self.lock)[0]
+        with patch.dict("os.environ", {"GH_TOKEN": "fixture"}), patch("urllib.request.build_opener", return_value=opener):
+            download(metadata, 20)
+            request = opener.open.call_args.args[0]
+            self.assertEqual(request.get_header("Authorization"), "Bearer fixture")
+            with self.assertRaises(ValueError):
+                SafeRedirect().redirect_request(request, None, 302, "", {}, self.url)
+            download(self.url, 20)
+            self.assertFalse(opener.open.call_args.args[0].has_header("Authorization"))
+        without_token = urllib.request.Request(self.url)
+        redirected = SafeRedirect().redirect_request(without_token, None, 302, "", {}, "https://release-assets.githubusercontent.com/fixture")
+        self.assertIsNotNone(redirected)
+        self.assertFalse(redirected.has_header("Authorization"))
 
     def test_fail_closed(self):
         for patch in ({"draft": True}, {"immutable": False}, {"tag_name": "latest"}, {"assets": []},
