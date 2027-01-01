@@ -1,5 +1,7 @@
 # Cloudflare Workers staged public assets (#31)
 
+> **Current status (1 January 2027, #1116):** Both staging command migrations were completed and verified (see [hosted evidence](cloudflare-hosted-evidence.md)). The one-time [preview migration workflow](https://github.com/SachinKainth/greater-london-markets-events-calendar/blob/940d40888916aa2b447eb7b27a181ac2d3592dce/.github/workflows/cloudflare-preview-command-migration.yml) and [production migration workflow](https://github.com/SachinKainth/greater-london-markets-events-calendar/blob/940d40888916aa2b447eb7b27a181ac2d3592dce/.github/workflows/cloudflare-production-command-migration.yml) are retired; those commands are already configured. Do not rerun the migration or restore checkout-root asset serving. Keep `scripts/metadata/stage_cloudflare_site.py`, regular deployment builds and the read-only `cloudflare-build-config-audit.yml` and `verify-hosted-staged-calendar.yml` workflows. The handoff below records the original migration steps, not outstanding work.
+
 The shared GitHub Pages staging implementation can also prepare an isolated asset directory and a generated Wrangler configuration for Workers Builds. The checked-in root Wrangler configuration is deliberately unchanged until the dashboard migration is verified.
 
 ## Validation and rollout
