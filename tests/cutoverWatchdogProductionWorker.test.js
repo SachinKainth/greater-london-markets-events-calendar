@@ -65,15 +65,25 @@ test.each([
   else globalThis.fetch=originalFetch;
  }
 });
-test("scheduled handler identifies rejected health and heartbeat signals without logging response bodies",async()=>{
- const old=globalThis.fetch;
+test.each([
+ ["2026-12-31T23:59:00Z",health,"health"],
+ ["2026-12-31T23:59:00Z",heartbeat,"heartbeat"],
+ ["2027-01-01T00:31:00Z",health+"/fail","health"],
+ ["2027-01-01T00:31:00Z",heartbeat,"heartbeat"]
+])("scheduled handler identifies rejected signal at %s on %s (%s) without logging response bodies",async(at,endpoint,kind)=>{
+ const old=globalThis.fetch,now=jest.spyOn(Date,"now").mockReturnValue(Date.parse(at));
+ const log=jest.spyOn(console,"log").mockImplementation(()=>{});
+ const f=fixture(),attempts=[];
  try{
-  for(const endpoint of [health,heartbeat]){
-   const f=fixture();
-   globalThis.fetch=async(url,opts)=>url===endpoint?{status:503,ok:false}:f.fetchImpl(url,opts);
-   await expect(worker.scheduled({cron:"*/5 * * * *"},{...env,CUTOVER_WATCHDOG_DELIVERY_MODE:"approved-transition-only"})).rejects.toThrow("Production watchdog tick failed: Managed "+(endpoint===health?"health":"heartbeat")+" signal not acknowledged");
-  }
- }finally{globalThis.fetch=old;}
+  globalThis.fetch=async(url,opts)=>{
+   attempts.push(url);
+   return url===endpoint?{status:503,ok:false,text:async()=>"private response body"}:f.fetchImpl(url,opts);
+  };
+  await expect(worker.scheduled({cron:"*/5 * * * *"},{...env,CUTOVER_WATCHDOG_DELIVERY_MODE:"approved-transition-only"})).rejects.toThrow("Production watchdog tick failed: Managed "+kind+" signal not acknowledged");
+  expect(attempts).toContain(endpoint);
+  if(kind==="health")expect(attempts).not.toContain(heartbeat);
+  expect(JSON.stringify(log.mock.calls)).not.toContain("private response body");
+ }finally{globalThis.fetch=old;now.mockRestore();log.mockRestore();}
 });
 
 test.each([
