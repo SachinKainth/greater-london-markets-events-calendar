@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "release": "calendar-2027",
-  "revision": 1,
-  "state": "baseline-verified",
+  "revision": 2,
+  "state": "activation-pr-open",
   "baselineSha": "723b0f9b623c6ed038e475a44e9fd3ae1adec8f3",
   "baselineEvidence": [
     {
@@ -22,8 +22,8 @@
       "digest": "sha256:030e10c0615459defba759821649adf58ccd57cfc31a2e90ae2e5f7ee245a034"
     }
   ],
-  "activationPr": null,
-  "activationHead": null,
+  "activationPr": 1101,
+  "activationHead": "19c026e5d7c1a0d032948cf9e78020e7b4f63db5",
   "activationSha": null,
   "rollbackPr": null,
   "rollbackHead": null,
@@ -56,6 +56,15 @@
           "digest": "sha256:030e10c0615459defba759821649adf58ccd57cfc31a2e90ae2e5f7ee245a034"
         }
       ]
+    },
+    {
+      "revision": 2,
+      "at": "2027-01-01T04:56:41.580Z",
+      "runId": "53091164473",
+      "type": "activation-pr-opened",
+      "state": "activation-pr-open",
+      "pr": 1101,
+      "headSha": "19c026e5d7c1a0d032948cf9e78020e7b4f63db5"
     }
   ]
 }
