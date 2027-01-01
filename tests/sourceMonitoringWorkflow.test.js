@@ -1,32 +1,22 @@
 /** @jest-environment node */
 import {readFileSync} from "node:fs";
 const workflow=readFileSync(".github/workflows/source-monitoring.yml","utf8");
-const [disabled,monitor]=workflow.split("\n  monitor:");
-test("monitoring is scheduled with manual dispatch inert and behind main and explicit opt-in",()=>{
- expect(workflow).toContain("cron: '17 6,18 * * *'");
- expect(workflow).toContain("workflow_dispatch:");
- expect(workflow).not.toMatch(/\n {2}(push|pull_request|pull_request_target|workflow_run):/);
- for(const job of [disabled,monitor]){
-  expect(job).toContain("github.repository == 'SachinKainth/greater-london-markets-events-calendar'");
-  expect(job).toContain("github.ref == 'refs/heads/main'");
- }
- expect(disabled).toContain("vars.SOURCE_MONITORING_ENABLED != 'true'");
- expect(monitor).toContain("vars.SOURCE_MONITORING_ENABLED == 'true'");
- expect(disabled).toContain("vars.SOURCE_MONITORING_PRIVATE_STATE_READY != 'true'");
- expect(monitor).toContain("vars.SOURCE_MONITORING_PRIVATE_STATE_READY == 'true'");
- expect(disabled).toContain("vars.SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED != 'true'");
- expect(monitor).toContain("vars.SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED == 'true'");
- expect(monitor).toContain("github.event_name == 'schedule'");
- expect(monitor).toContain("github.run_attempt == 1");
- expect(monitor).toContain("vars.SOURCE_MONITORING_NOTIFICATIONS_ENABLED != 'true'");
- expect(disabled).not.toContain("secrets.");
- expect(disabled).not.toContain("actions/checkout");
+const [header,monitor]=workflow.split("\n  monitor:");
+test("unarmed workflow has only manual dispatch and no job that can start a runner",()=>{
+ const events=workflow.split("\non:\n")[1].split("\n\n")[0];
+ expect(events.split("\n").filter(line=>!line.trim().startsWith("#")).join("\n")).toBe("  workflow_dispatch:");
+ const jobs=workflow.split("\njobs:\n")[1];
+ expect([...jobs.matchAll(/^  (\w[\w-]*):\s*$/gm)].map(match=>match[1])).toEqual(["monitor"]);
+ expect(workflow.match(/runs-on:/g)).toHaveLength(1);
+ expect(monitor.split("\n").find(line=>line.trimStart().startsWith("if:")).trim()).toBe("if: github.repository == 'SachinKainth/greater-london-markets-events-calendar' && github.ref == 'refs/heads/main' && vars.SOURCE_MONITORING_ENABLED == 'true' && vars.SOURCE_MONITORING_PRIVATE_STATE_READY == 'true' && vars.SOURCE_MONITORING_PRODUCER_CAPACITY_REVIEWED == 'true' && github.event_name == 'schedule' && github.run_attempt == 1 && vars.SOURCE_MONITORING_NOTIFICATIONS_ENABLED != 'true'");
+ expect(header).not.toContain("secrets.");
+ expect(header).not.toContain("runs-on:");
 });
-test("scheduled execution is bounded and does not cancel another monitoring run",()=>{
+test("retained protected execution is bounded and does not cancel another monitoring run",()=>{
  expect(workflow).toContain("group: source-monitoring-pilot");
  expect(workflow).toContain("cancel-in-progress: false");
  expect(monitor).toContain("timeout-minutes: 20");
- expect(disabled).toContain("permissions: {}");
+ expect(header).toContain("permissions: {}");
  expect(monitor).toContain("contents: read");
  expect(monitor).not.toMatch(/:\s+write\s*$/m);
  expect(monitor).toContain("ref: ${{ github.sha }}");

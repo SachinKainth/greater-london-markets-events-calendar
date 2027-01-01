@@ -16,6 +16,7 @@ test("only verified scheduled completion is healthy",()=>{
  expectAlert({runs:[{...run,event:"workflow_dispatch"}]},"scheduled-run-missed");
  expectAlert({runs:[{...run,monitorJob:{...run.monitorJob,result:"disabled"}}]},"monitor-job-unconfirmed");
  expectAlert({runs:[{...run,monitorJob:null}]},"monitor-job-unconfirmed");
+ expectAlert({runs:[{...run,monitorJob:{status:"completed",conclusion:"skipped",result:null}}]},"monitor-job-unconfirmed");
 });
 test("scheduled failure, cancellation, ambiguous candidates and stalled workflow alert",()=>{
  expectAlert({runs:[{...run,conclusion:"failure"}]},"workflow-failed");
