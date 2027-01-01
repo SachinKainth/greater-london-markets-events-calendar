@@ -182,8 +182,10 @@ try{
       assert.notEqual(enabled,body,"Postcode release fixture injection no longer matches");
       await route.fulfill({response,body:enabled});
     });
-    await page.route("https://api.postcodes.io/**",async route=>{
-      externalRequests.push(route.request().url());await route.abort();
+    await page.route("**/*",async route=>{
+      const url=new URL(route.request().url());
+      if(url.origin!==origin){externalRequests.push(url.origin);return route.abort();}
+      return route.fallback();
     });
     await page.route("**/data/postcodes/snapshots/**",async route=>{
       const path=new URL(route.request().url()).pathname;

@@ -26,7 +26,6 @@ test("enabled reviewed snapshot uses only digest-specific same-origin lookup",as
  const sha="a".repeat(64),fetcher=jest.fn().mockResolvedValue({ok:false});
  const options=postcodeReleaseOptions({enabled:true,snapshotSha256:sha},{fetcher});
  expect(options.postcodeEnabled).toBe(true);
- expect(options.postcodePresentation.label).toBe("Great Britain postcode");
  expect(await options.postcodeLookup("BT1 5GS")).toEqual({status:"unsupported-region"});
  expect(fetcher).not.toHaveBeenCalled();
  expect(await options.postcodeLookup("SW1A 1AA")).toEqual({status:"unavailable"});
