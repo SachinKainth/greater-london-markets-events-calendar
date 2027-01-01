@@ -1,4 +1,4 @@
-// Experimental same-origin postcode adapter. No dataset or production wiring.
+// Same-origin adapter for the reviewed static postcode snapshot.
 // Only a district/outward code appears in a request; match the full unit locally.
 import {normalisePostcode} from "./postcodeLookup.js";
 import {validPoint} from "./geographyFilter.js";
