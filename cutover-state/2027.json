@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "release": "calendar-2027",
-  "revision": 3,
+  "revision": 4,
   "state": "premerge-failed",
   "baselineSha": "723b0f9b623c6ed038e475a44e9fd3ae1adec8f3",
   "baselineEvidence": [
@@ -29,7 +29,7 @@
   "rollbackHead": null,
   "rollbackSha": null,
   "lastRun": "53118034527",
-  "notification": "pending",
+  "notification": "sent",
   "history": [
     {
       "revision": 1,
@@ -71,6 +71,13 @@
       "at": "2027-01-01T09:16:01.392Z",
       "runId": "53118034527",
       "type": "premerge-failed",
+      "state": "premerge-failed"
+    },
+    {
+      "revision": 4,
+      "at": "2027-01-01T09:16:10.055Z",
+      "runId": "53118034527",
+      "type": "notification-sent",
       "state": "premerge-failed"
     }
   ]
