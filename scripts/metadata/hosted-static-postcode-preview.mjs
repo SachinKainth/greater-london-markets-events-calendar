@@ -51,10 +51,10 @@ try{
    assert.equal(item.observedBuildSha,target.sha,"Hosted build identity does not match expected commit");
    const config=await page.evaluate(async()=>({
     postcode:(await import("./config/postcode.config.js")).POSTCODE_RELEASE,
-    year:(await import("./config/calendar.config.js")).ACTIVE_YEAR
+    year:Number(document.querySelector("h1")?.textContent.match(/\d{4}$/)?.[0])
    }));
    item.year=config.year;
-   assert([2026,2027].includes(config.year));assert.equal(await page.locator(".month").count(),12);
+   assert(Number.isInteger(config.year)&&config.year>=2026);assert.equal(await page.locator(".month").count(),12);
    assert.deepEqual(config.postcode,target.mode==="enabled"?{enabled:true,snapshotSha256:digest}:{enabled:false,snapshotSha256:null});
    for(const path of ["README.md","scripts/metadata/stage_public_site.py","docs/architecture/postcode-published-lock.json"]){
     assert([403,404].includes(item.publicPathStatus[path]),"Non-public path exposed: "+path);

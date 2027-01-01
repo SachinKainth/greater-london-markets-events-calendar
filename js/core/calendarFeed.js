@@ -7,13 +7,6 @@ const MAX_LINE_OCTETS = 75;
 const TITLE_HOURS = /^(From )?\d\d:\d\d(–\d\d:\d\d)?$/;
 const USUAL_SCHEDULE_NOTE = "Usual schedule, not a confirmed date: check with the organiser before travelling.";
 
-// Only years the site has released: the active year and approved history.
-// A provisional future folder must not reach subscribers.
-export function selectPublishedYears(folderYears, activeYear) {
-  if (!folderYears.includes(activeYear)) throw new Error("Active year " + activeYear + " has no data folder");
-  return folderYears.filter(year => year <= activeYear).sort((a, b) => a - b);
-}
-
 export function buildCalendarFeed(calendars, generatedAt) {
   const stamp = generatedAt.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
   const lines = [

@@ -9,7 +9,7 @@ export function hasActiveFilters(state){
   const a=state.admission,g=state.geography;
   return Boolean(state.query.trim()||state.categories.length||state.from||state.to||g.boroughIds.length||g.radius||a.status!=="all"||a.minPence!==null||a.maxPence!==null||a.includeUnknown);
 }
-export function mountCalendarSearch(calendarData,{root,status,coverage,now=()=>new Date(),browser=globalThis.window,postcodeEnabled=false,postcodeLookup,postcodePresentation}){
+export function mountCalendarSearch(calendarData,{root,status,coverage,now=()=>new Date(),browser=globalThis.window,postcodeEnabled=false,postcodeLookup,postcodePresentation,onUrlChange=()=>{}}){
   const index=buildOccurrenceIndex(calendarData);
   const known={borough:0,coordinates:0,admission:0};
   for(const entry of index.occurrences){
@@ -25,6 +25,7 @@ export function mountCalendarSearch(calendarData,{root,status,coverage,now=()=>n
     state=next;
     const search=writeFilterUrl(state,browser.location.search);
     browser.history.replaceState(browser.history.state,"",browser.location.pathname+(search?"?"+search:"")+browser.location.hash);
+    onUrlChange();
     render();
   }});
   // Results are rendered in their actual calendar dates, not a duplicate list.
@@ -70,12 +71,12 @@ export function mountCalendarSearch(calendarData,{root,status,coverage,now=()=>n
   }
   function restore(){
     state=readFilterUrl(index.year,browser.location.search);
-    adapter.setState(state);render();
+    adapter.setState(state);onUrlChange();render();
   }
   browser.addEventListener("popstate",restore,{signal:abort.signal});
   render();
   // Initial fragments may be parsed before asynchronous annual data arrives.
   const anchor=browser.location.hash.slice(1);
   if(/^(?:today|month(?:[0-9]|1[01]))$/.test(anchor))browser.document.getElementById(anchor)?.scrollIntoView?.();
-  return Object.freeze({getState:()=>state,index,clear(){state=initialFilterState(index.year);adapter.setState(state);const search=writeFilterUrl(state,browser.location.search);browser.history.replaceState(browser.history.state,"",browser.location.pathname+(search?"?"+search:"")+browser.location.hash);render();},dispose(){abort.abort();jump.remove();adapter.dispose();}});
+  return Object.freeze({getState:()=>state,index,clear(){state=initialFilterState(index.year);adapter.setState(state);const search=writeFilterUrl(state,browser.location.search);browser.history.replaceState(browser.history.state,"",browser.location.pathname+(search?"?"+search:"")+browser.location.hash);onUrlChange();render();},dispose(){abort.abort();jump.remove();adapter.dispose();}});
 }

@@ -45,6 +45,14 @@ h1 {
   border-radius: 3px;
 }
 
+.year-nav {
+  margin-bottom: 12px;
+}
+
+.year-nav a[aria-current="page"] {
+  border-bottom: 3px solid currentColor;
+}
+
 #calendar {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));

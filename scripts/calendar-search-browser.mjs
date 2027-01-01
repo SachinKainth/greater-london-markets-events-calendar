@@ -27,7 +27,6 @@ const server=createServer(async(req,res)=>{
   const file=resolve(root,route[2]);
   if(!file.startsWith(resolve(root)+sep))throw Error("path");
   let body=await readFile(file);
-  if(route[2]==="config/calendar.config.js")body=Buffer.from(body.toString().replace(/ACTIVE_YEAR = \d{4}/,"ACTIVE_YEAR = "+route[1]));
   // The baseline local browser suite always uses a disabled gate; fixture cases
   // independently replace it. Never fetch a real release in this local harness.
   if(route[2]==="config/postcode.config.js")body=Buffer.from("export const POSTCODE_RELEASE = Object.freeze({enabled:false,snapshotSha256:null});\n");
@@ -37,7 +36,7 @@ const server=createServer(async(req,res)=>{
 await new Promise(r=>server.listen(0,"127.0.0.1",r));
 const origin="http://127.0.0.1:"+server.address().port;
 const browser=await chromium.launch();
-const report={schemaVersion:1,node:process.version,scope:"local Chromium; response-only year selection and disabled baseline gate, real annual data, isolated enabled fixture, no production deployment or external postcode calls",cases:[],failureCases:[],postcodeCases:[]};
+const report={schemaVersion:1,node:process.version,scope:"local Chromium; explicit year URLs and disabled baseline gate, real annual data, isolated enabled fixture, no production deployment or external postcode calls",cases:[],failureCases:[],postcodeCases:[]};
 try{
  for(const year of [2026,2027]){
   const index=buildOccurrenceIndex(await getCalendarData(year));
@@ -62,7 +61,7 @@ try{
      assert.equal(await page.locator(".normal-schedules").evaluateAll(nodes=>nodes.reduce((n,g)=>n+Number(g.dataset.count),0)),normal);
      return rows.length;
     }
-    const start=Date.now();await page.goto(url+"?keep=yes#month5");
+    const start=Date.now();await page.goto(url+"?year="+year+"&keep=yes#month5");
     await query.waitFor();await expectMatches(initial);
     const readyMs=Date.now()-start;
     const jsonProbe=await page.evaluate(async()=>{
@@ -137,6 +136,33 @@ try{
    }finally{await context.close();}
   }
  }
+ // The same static deployment selects different London years across midnight.
+ // Use a non-London browser time zone to prove the date is not its local year.
+ {
+  const context=await browser.newContext({timezoneId:"America/Los_Angeles",viewport:{width:390,height:844}});
+  try{
+   const page=await context.newPage(),url=origin+"/2027/calendar/index.html";
+   await page.clock.setFixedTime(new Date("2026-12-31T23:59:59Z"));
+   await page.goto(url);await page.locator("#filter-query").waitFor();
+   assert.equal(await page.locator("#yearNav [aria-current=page]").getAttribute("data-year"),"2026");
+   await page.clock.setFixedTime(new Date("2027-01-01T00:00:00Z"));
+   await page.reload();await page.locator("#filter-query").waitFor();
+   assert.equal(await page.locator("#yearNav [aria-current=page]").getAttribute("data-year"),"2027");
+   assert.equal(await page.locator("#today").getAttribute("data-date"),"2027-01-01");
+   await page.locator("#filter-query").fill("art");
+   await page.locator("#yearNav a[data-year='2026']").click();await page.locator("#filter-query").waitFor();
+   assert.equal(new URL(page.url()).searchParams.get("year"),"2026");
+   assert.equal(await page.locator("#filter-query").inputValue(),"art");
+   assert.equal(await page.locator("#yearNav [aria-current=page]").getAttribute("data-year"),"2026");
+   assert.equal(await page.locator("#today").count(),0);
+   await page.locator("#todayNav a").click();await page.locator("#filter-query").waitFor();
+   assert.equal(new URL(page.url()).hash,"#today");
+   assert.equal(await page.locator("#yearNav [aria-current=page]").getAttribute("data-year"),"2027");
+   await page.goBack();await page.locator("#filter-query").waitFor();
+   assert.equal(await page.locator("#yearNav [aria-current=page]").getAttribute("data-year"),"2026");
+   report.yearSelection={boundary:true,archive:true,today:true,back:true,searchPreserved:true};
+  }finally{await context.close();}
+ }
  // Exercise the static postcode UI with a response-only release configuration and same-origin fixtures.
  for(const year of [2026,2027]){
   const index=buildOccurrenceIndex(await getCalendarData(year)),initial=initialFilterState(year);
@@ -168,7 +194,7 @@ try{
       else if(path.endsWith("/"+release+"/SW1A.json"))await respond({schemaVersion:1,release,outward:"SW1A",units:{"1AA":[point.latitude,point.longitude]}});
       else await route.fulfill({status:404,body:"unexpected shard"});
     });
-    await page.goto(origin+"/"+year+"/calendar/index.html?keep=yes");
+    await page.goto(origin+"/"+year+"/calendar/index.html?year="+year+"&keep=yes");
     const query=page.locator("#filter-query"),advanced=page.locator(".advanced-filters");
     await query.waitFor();await advanced.locator("summary").click();
     const postcode=page.locator("#filter-postcode"),radius=page.locator("#filter-radius-miles");
@@ -224,7 +250,7 @@ try{
   try{
    const page=await context.newPage();
    await page.route("**/"+path,route=>route.fulfill({status:kind==="missing"?404:200,contentType:"application/json",body:kind==="missing"?"{}":"{broken"}));
-   await page.goto(origin+"/"+year+"/calendar/index.html");
+   await page.goto(origin+"/"+year+"/calendar/index.html?year="+year);
    await page.waitForFunction(()=>document.getElementById("filterResults")?.textContent.startsWith("Unable to load calendar data"));
    assert.equal(await page.locator(".event").count(),0);
    report.failureCases.push({year,path,kind,visibleError:true});

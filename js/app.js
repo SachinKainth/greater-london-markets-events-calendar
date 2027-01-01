@@ -1,4 +1,4 @@
-import { ACTIVE_YEAR } from "../config/calendar.config.js";
+import { resolveCalendarYear, londonCalendarDate } from "./core/yearSelection.js";
 import { POSTCODE_RELEASE } from "../config/postcode.config.js";
 import { postcodeReleaseOptions } from "./core/postcodeRelease.js";
 import * as dom from "./core/dom.js";
@@ -28,19 +28,23 @@ function renderBuildInfo() {
 
 renderBuildInfo();
 
-export async function initCalendar(year = ACTIVE_YEAR) {
+export async function initCalendar(year = resolveCalendarYear(window.location.search)) {
   const calendarData = await getCalendarData(year);
 
   dom.setPageTitle(calendarData.year);
   navigation.setMonthLinks();
-  navigation.setTodayLink();
+  const updateYearNavigation = () => {
+    navigation.setYearLinks(year, window.location.search);
+    navigation.setTodayLink(year, window.location.search);
+  };
+  updateYearNavigation();
   searchController?.dispose();
   const root=document.getElementById("eventFilters"),status=document.getElementById("filterResults");
-  if(root&&status)searchController=mountCalendarSearch(calendarData,{root,status,coverage:document.getElementById("filterCoverage"),...postcodeReleaseOptions(POSTCODE_RELEASE)});
-  else buildCalendar(calendarData);
+  if(root&&status)searchController=mountCalendarSearch(calendarData,{root,status,coverage:document.getElementById("filterCoverage"),now:londonCalendarDate,onUrlChange:updateYearNavigation,...postcodeReleaseOptions(POSTCODE_RELEASE)});
+  else buildCalendar(calendarData,londonCalendarDate());
 }
 
-// Initialise the public calendar using the single active-year setting.
+// Select the requested published calendar, or the current London year.
 initCalendar().catch(error => {
   reportCalendarLoadError(error);
 });

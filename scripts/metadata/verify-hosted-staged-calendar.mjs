@@ -6,8 +6,11 @@ import {readFile,writeFile} from "node:fs/promises";
 import {setTimeout as delay} from "node:timers/promises";
 import process from "node:process";
 import assert from "node:assert/strict";
-import {ACTIVE_YEAR} from "../../config/calendar.config.js";
+import {resolveCalendarYear} from "../../js/core/yearSelection.js";
+import {PUBLISHED_YEARS} from "../../config/published-years.js";
 import {POSTCODE_RELEASE} from "../../config/postcode.config.js";
+const verificationTime = new Date();
+const expectedYear = resolveCalendarYear("", verificationTime);
 const require=createRequire(join(process.env.CALENDAR_BROWSER_TOOLS,"package.json"));
 const {chromium}=require("playwright");
 const {AxeBuilder}=require("@axe-core/playwright");
@@ -38,10 +41,10 @@ if(process.env.PREVIEW_URL){
  targets.push({name:"cloudflare-preview",url:url.href,requireStaged:true,expectedSha:process.env.PREVIEW_SHA});
 }else assert(!process.env.PREVIEW_SHA,"Preview SHA requires preview URL");
 if(expectedProductionSha){
- assert(Number.isInteger(ACTIVE_YEAR)&&ACTIVE_YEAR>=2026&&ACTIVE_YEAR<=9999);
+ assert(Number.isInteger(expectedYear)&&expectedYear>=2026&&expectedYear<=9999);
  assert.deepEqual(POSTCODE_RELEASE,POSTCODE_RELEASE.enabled?{enabled:true,snapshotSha256:lock.provenanceSha256}:{enabled:false,snapshotSha256:null});
 }
-const report={schemaVersion:2,expectedProduction:expectedProductionSha?{sha:expectedProductionSha,year:ACTIVE_YEAR,postcode:POSTCODE_RELEASE}:null,scope:"Read-only public hosted checks; no deployment or privacy-policy inference",hosts:[]};
+const report={schemaVersion:2,expectedProduction:expectedProductionSha?{sha:expectedProductionSha,year:expectedYear,postcode:POSTCODE_RELEASE}:null,scope:"Read-only public hosted checks; no deployment or privacy-policy inference",hosts:[]};
 const browser=await chromium.launch();
 try{
  for(const target of targets){
@@ -62,7 +65,7 @@ try{
      if(attempt<23)await delay(10000);
     }
    }
-   for(const [path,pattern] of [["",/^text\/html\b/i],["config/postcode.config.js",/(javascript|ecmascript)/i],["data/event-catalog.json",/^application\/json\b/i],["data/"+(expectedProductionSha?ACTIVE_YEAR:2027)+"/calendar.json",/^application\/json\b/i]]){
+   for(const [path,pattern] of [["",/^text\/html\b/i],["config/postcode.config.js",/(javascript|ecmascript)/i],["data/event-catalog.json",/^application\/json\b/i],...PUBLISHED_YEARS.map(year=>["data/"+year+"/calendar.json",/^application\/json\b/i])]){
     const response=await fetch(new URL(path,target.url),{redirect:"manual",signal:AbortSignal.timeout(20000)});
     if(response.status>=300&&response.status<400){
      const location=response.headers.get("location");
@@ -100,16 +103,17 @@ try{
      return route.continue();
     });
     page.on("pageerror",err=>pageErrors.push(String(err)));
+    await page.clock.setFixedTime(verificationTime);
     await page.goto(target.url,{waitUntil:"domcontentloaded",timeout:30000});
     await page.locator("#filter-query").waitFor();
     assert.equal(await page.locator(".month").count(),12);
     result.build=await page.evaluate(()=>globalThis.CALENDAR_BUILD_INFO??null);
     if(target.requireStaged)assert(/^[a-f0-9]{40}$/.test(result.build?.sha??""),"Build SHA missing");
     if(target.expectedSha)assert.equal(result.build?.sha,target.expectedSha,"Wrong deployed commit");
-    const config=await page.evaluate(async()=>({year:(await import("./config/calendar.config.js")).ACTIVE_YEAR,postcode:(await import("./config/postcode.config.js")).POSTCODE_RELEASE}));
+    const config=await page.evaluate(async()=>({year:Number(document.querySelector("h1")?.textContent.match(/\d{4}$/)?.[0]),postcode:(await import("./config/postcode.config.js")).POSTCODE_RELEASE}));
     result.year=config.year;
     assert(Number.isInteger(config.year)&&config.year>=2026);
-    if(expectedProductionSha){assert.equal(config.year,ACTIVE_YEAR);assert.deepEqual(config.postcode,POSTCODE_RELEASE);}
+    if(expectedProductionSha){assert.equal(config.year,expectedYear);assert.deepEqual(config.postcode,POSTCODE_RELEASE);}
     assert.deepEqual(config.postcode,config.postcode.enabled?{enabled:true,snapshotSha256:lock.provenanceSha256}:{enabled:false,snapshotSha256:null});
     await page.locator(".advanced-filters summary").click();
     assert.deepEqual(requests,[]);

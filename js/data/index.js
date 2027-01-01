@@ -1,7 +1,6 @@
-// Annual data is loaded directly from its year folder. Adding a new year does
-// not require updating a central registry: add data/YEAR/calendar.json and a thin
-// ./YEAR/calendar.js adapter, then select it
-// in config/calendar.config.js when it is ready to be displayed.
+// Annual data is loaded directly from its year folder. Adding a new year
+// requires data/YEAR/calendar.json and a thin ./YEAR/calendar.js adapter.
+// Publication is separate from loading: see config/published-years.js.
 export async function getCalendarData(year) {
   if (!Number.isSafeInteger(year) || year < 1900 || year > 9999) {
     throw new RangeError("Calendar year must be a four-digit integer");

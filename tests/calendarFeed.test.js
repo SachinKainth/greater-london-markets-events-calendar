@@ -1,10 +1,9 @@
 /** @jest-environment node */
 import ICAL from "ical.js";
-import {readdirSync} from "node:fs";
-import {buildCalendarFeed, selectPublishedYears} from "../js/core/calendarFeed.js";
+import {buildCalendarFeed} from "../js/core/calendarFeed.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {getCalendarData} from "../js/data/index.js";
-import {ACTIVE_YEAR} from "../config/calendar.config.js";
+import {PUBLISHED_YEARS} from "../config/published-years.js";
 
 const generatedAt = new Date("2026-12-17T10:30:00Z");
 const year = (changes = {}) => ({year: 2027, status: "provisional", individualEvents: [], weeklyEvents: [], monthlyEvents: [], ...changes});
@@ -113,12 +112,6 @@ test("notes hold only the allowlisted fields, never research notes", () => {
   expect(event.description).toBe("https://example.org/a");
 });
 
-test("publishes the active year and earlier years, never a provisional future folder", () => {
-  expect(selectPublishedYears([2027, 2025, 2026], 2026)).toEqual([2025, 2026]);
-  expect(selectPublishedYears([2026, 2027, 2028], 2026)).toEqual([2026]);
-  expect(() => selectPublishedYears([2027], 2026)).toThrow("no data folder");
-});
-
 const UID_SUFFIX = "@greater-london-markets-events-calendar";
 const USUAL_WARNING = "Usual schedule, not a confirmed date: check with the organiser before travelling.";
 const SATURDAYS = {6: {opens: "09:00", closes: "15:00"}};
@@ -193,14 +186,8 @@ function expectedEntry({eventId, date, sessionId, event}) {
   };
 }
 
-// Simulates activation by passing a different active year; production config is untouched.
-test.each([["the current active year", ACTIVE_YEAR], ["a simulated 2027 activation", 2027]])(
-  "real data under %s: every occurrence is published with exact fields", async (_, activeYear) => {
-    const folders = readdirSync("data", {withFileTypes: true})
-      .filter(entry => entry.isDirectory() && /^\d{4}$/.test(entry.name)).map(entry => Number(entry.name));
-    const years = selectPublishedYears(folders, activeYear);
-    expect(years.every(published => published <= activeYear)).toBe(true);
-    const calendars = await Promise.all(years.map(getCalendarData));
+test("real data: every occurrence of every published year has exact fields", async () => {
+    const calendars = await Promise.all(PUBLISHED_YEARS.map(getCalendarData));
     const parsed = parseEvents(buildCalendarFeed(calendars, generatedAt));
     const occurrences = calendars.flatMap(calendarData => buildOccurrenceIndex(calendarData).occurrences);
     expect(parsed).toHaveLength(occurrences.length);
