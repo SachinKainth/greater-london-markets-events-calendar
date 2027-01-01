@@ -245,7 +245,7 @@ try{
   }
  }
  // Corrupt/missing data must produce a visible error, not an empty success.
- for(const [year,path,kind] of [[2026,"data/event-catalog.json","missing"],[2026,"data/2026/calendar.json","malformed"],[2027,"data/2027/calendar.json","missing"],[2027,"data/2027/holiday-review.json","malformed"]]){
+ for(const [year,path,kind] of [[2026,"data/event-catalog.json","missing"],[2026,"data/2026/calendar.json","malformed"],[2027,"data/2027/calendar.json","missing"],[2027,"data/2027/holiday-review.json","missing"],[2027,"data/2027/holiday-review.json","malformed"]]){
   const context=await browser.newContext();
   try{
    const page=await context.newPage();

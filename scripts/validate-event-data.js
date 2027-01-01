@@ -15,7 +15,7 @@ const years=readdirSync(new URL("../data/",import.meta.url),{withFileTypes:true}
 if (!years.length) throw new Error("No annual datasets found");
 const calendars=await Promise.all(years.map(getCalendarData));
 // All canonical annual sources now live under data/. Check strict JSON before
-// semantic validation, including optional separately generated review metadata.
+// semantic validation, including the review index required by normal schedules.
 for(const calendar of calendars){
   const folder="../data/"+calendar.year+"/";
   const read=name=>parseStrictJson(readFileSync(new URL(folder+name,import.meta.url),"utf8"),folder+name);
@@ -27,7 +27,7 @@ for(const calendar of calendars){
   }
   // Compare recursively sorted object keys, preserving array order.
   const canonical=v=>Array.isArray(v)?v.map(canonical):v&&typeof v==="object"?Object.fromEntries(Object.keys(v).sort().map(k=>[k,canonical(v[k])])):v;
-  if(JSON.stringify(canonical(raw))!==JSON.stringify(canonical(calendar)))throw new Error("Annual adapter differs from canonical JSON for "+calendar.year);
+  if(JSON.stringify(canonical(raw))!==JSON.stringify(canonical(calendar)))throw new Error("Annual loader differs from canonical JSON for "+calendar.year);
 }
 const result=validateEventData(eventCatalog,calendars);
 if (!result.errors.length) for (const calendar of calendars) {
