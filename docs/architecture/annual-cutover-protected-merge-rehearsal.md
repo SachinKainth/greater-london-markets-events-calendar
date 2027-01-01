@@ -1,5 +1,7 @@
 # Protected merge rehearsal — owner-reviewed procedure
 
+> **Historical record — retired.** The 2027 one-off cutover is superseded by runtime London-date calendar selection (#1111). Do not execute these procedures, recreate their workflows, or rearm the dedicated watchdog. See #1109 for retirement and retained evidence.
+
 This is a proposed rehearsal, not proof that the dedicated GitHub App can merge through production protections. Do not run a synthetic PR against production main. Do not weaken, bypass, or temporarily disable the production ruleset.
 
 ## Isolated target

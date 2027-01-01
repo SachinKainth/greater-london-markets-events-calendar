@@ -1,6 +1,6 @@
 # Event data validation contract (#43)
 
-Run `npm run validate:data` from the repository root. CI executes the same command before coverage tests. The validator discovers four-digit annual directories; both 2026 and 2027 are included regardless of ACTIVE_YEAR. It does not change source data or browser imports.
+Run `npm run validate:data` from the repository root. CI executes the same command before coverage tests. The validator discovers four-digit annual directories; all annual directories are included regardless of the runtime publication list. It does not change source data or browser imports.
 
 | Record | Hard checks |
 | --- | --- |

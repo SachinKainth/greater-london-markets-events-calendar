@@ -1,5 +1,7 @@
 # 2027 annual cutover: owner setup and operational runbook (draft)
 
+> **Historical record — retired.** The 2027 one-off cutover is superseded by runtime London-date calendar selection (#1111). Do not execute these procedures, recreate their workflows, or rearm the dedicated watchdog. See #1109 for retirement and retained evidence.
+
 Issue #38. **Do not arm yet.** This document describes the reviewed design, not proof of a successful production rehearsal. The calendar remains 2026 until a protected activation PR is merged inside the approved window.
 
 ## Owner prerequisites

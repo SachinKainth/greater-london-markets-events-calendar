@@ -1,5 +1,7 @@
 # 2027 cutover automation — preparation and safeguards
 
+> **Historical record — retired.** The 2027 one-off cutover is superseded by runtime London-date calendar selection (#1111). Do not execute these procedures, recreate their workflows, or rearm the dedicated watchdog. See #1109 for retirement and retained evidence.
+
 Issue #38 is time-critical. Owner approved 1 January 2027 UK midnight, initial pinned postcode activation, verified dual-host release, automatic safe rollback and email for every terminal outcome. #652 owns future-year publication policy; no automatic 2028 decision.
 
 ## Planner tranche
