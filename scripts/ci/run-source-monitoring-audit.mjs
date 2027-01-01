@@ -18,6 +18,7 @@ import {runSyntheticProducerAdmission} from "../evidence/sourceMonitoringProduce
 import {runSyntheticPilotWindow} from "../evidence/sourceMonitoringPilotWindowSynthetic.js";
 import {runSyntheticProducerSchedule} from "../evidence/sourceMonitoringProducerScheduleSynthetic.js";
 import {runSyntheticMonitoringRetention} from "../evidence/sourceMonitoringRetentionSynthetic.js";
+import {runSyntheticMonitoringStop} from "../evidence/sourceMonitoringStopAttestationSynthetic.js";
 
 // A future regression that touches ambient fetch must fail even if a reader
 // catches its rejection. No external request attempt is permitted.
@@ -130,6 +131,9 @@ console.log("Offline producer scheduled-slot admission: "+producerSchedule.lengt
 const retention=await runSyntheticMonitoringRetention();
 for(const scenario of retention)console.log(JSON.stringify({retentionScenario:scenario,status:"passed",externalRequests:0}));
 console.log("Offline immutable retention inspection: "+retention.length+" scenarios passed; no live repository or credentials used.");
+const stopped=await runSyntheticMonitoringStop();
+for(const result of stopped)console.log(JSON.stringify({stopAttestationScenario:result.scenario,...result}));
+console.log("Offline shutdown attestation: "+stopped.length+" scenarios passed; no live repository or credentials used.");
 assert.equal(ambientFetchCalls,0);
 console.log("Offline scheduled runtime entry: "+Object.keys(AUDIT_ENTRY_EXPECTATIONS).length+" scenarios passed; no live providers or credentials used.");
 console.log("Offline private initialization: "+Object.keys(PRIVATE_INITIALIZATION_EXPECTATIONS).length+" scenarios passed; no live repository or credentials used.");
