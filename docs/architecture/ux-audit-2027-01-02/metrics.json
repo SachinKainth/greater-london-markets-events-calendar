@@ -1,0 +1,5190 @@
+{
+  "checkedAt": "2027-01-02T17:35:56.805Z",
+  "expectedSha": "480d265829329983e5a98e55db77cd61efd85a56",
+  "browser": "152.0.7977.0",
+  "cases": [
+    {
+      "name": "desktop",
+      "host": "https://sachinkainth.github.io/greater-london-markets-events-calendar/",
+      "width": 1440,
+      "height": 900,
+      "tasks": [
+        {
+          "name": "keyboard first tab",
+          "text": "2026 (archive)",
+          "tag": "A",
+          "outline": "solid 2px",
+          "outlineOffset": "2px"
+        },
+        {
+          "name": "keyboard second tab",
+          "text": "2027 (current)",
+          "ariaCurrent": "page"
+        },
+        {
+          "name": "Today jump",
+          "hash": "#today",
+          "y": 1410,
+          "target": "2027-01-02",
+          "visible": 0.21875,
+          "focus": "\n    \n    Greater London Markets & Events Calendar"
+        },
+        {
+          "name": "Month jump",
+          "hash": "#month1",
+          "heading": "February",
+          "top": -0.40625,
+          "y": 536
+        },
+        {
+          "name": "This weekend",
+          "status": "170 matching occurrences — 18 dated or legacy recurring; 152 usual market patterns (check before travel). Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "from": "2027-01-02",
+          "to": "2027-01-03",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?from=2027-01-02&to=2027-01-03#month1",
+          "monthCards": 12,
+          "nonEmpty": 1
+        },
+        {
+          "name": "specific dates",
+          "status": "256 matching occurrences — 22 dated or legacy recurring; 234 usual market patterns (check before travel). Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?from=2027-03-05&to=2027-03-07#month1",
+          "from": "2027-03-05",
+          "to": "2027-03-07"
+        },
+        {
+          "name": "search market",
+          "status": "5 matching occurrences — 5 dated or legacy recurring; 0 usual market patterns (check before travel). Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?q=Myddleton+Road+Market#month1",
+          "jumpVisible": true,
+          "applied": "1 active filter groups"
+        },
+        {
+          "name": "first result jump",
+          "focus": "Market Myddleton Road Market | Myddleton Road, Bowes Park, London | 11:00–16:00Free general entryGeneral market admission · £0.00 · Price source",
+          "tag": "DIV",
+          "day": "2027-01-02",
+          "visibleY": 529,
+          "organiser": [
+            {
+              "href": "https://www.myddletonroadmarket.co.uk/markets",
+              "target": "_blank",
+              "rel": "noopener noreferrer"
+            },
+            {
+              "href": "https://roamldn.com/neighbourhoods/hampstead-and-highgate/",
+              "target": "_blank",
+              "rel": "noopener noreferrer"
+            }
+          ]
+        },
+        {
+          "name": "borough filter",
+          "status": "251 matching occurrences — 12 dated or legacy recurring; 239 usual market patterns (check before travel). Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "applied": "1 active filter groups",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?borough=E09000009#month1"
+        },
+        {
+          "name": "free combined with borough",
+          "status": "251 matching occurrences — 12 dated or legacy recurring; 239 usual market patterns (check before travel). Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "applied": "2 active filter groups",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?admission=free&borough=E09000009#month1"
+        },
+        {
+          "name": "invalid postcode",
+          "status": "Enter a complete UK postcode, for example SW1A 1AA.",
+          "invalid": "true"
+        },
+        {
+          "name": "valid example postcode",
+          "status": "Radius applied.",
+          "results": "6408 matching occurrences — 130 dated or legacy recurring; 6278 usual market patterns (check before travel). Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "applied": "1 active filter groups",
+          "urlContainsPostcode": false,
+          "storageKeys": {
+            "local": [],
+            "session": []
+          }
+        },
+        {
+          "name": "reset after postcode",
+          "status": "24999 matching occurrences — 623 dated or legacy recurring; 24376 usual market patterns (check before travel).",
+          "inputEmpty": true,
+          "applied": "No filters applied"
+        },
+        {
+          "name": "no matches",
+          "status": "No matching events. Try clearing filters or broadening your search. Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "jumpVisible": false,
+          "monthCards": 12,
+          "height": 1730
+        },
+        {
+          "name": "regular markets distinction",
+          "summary": "Regular markets (2) — check before travel",
+          "note": "Usual opening pattern, not a confirmed opening for this date. Holiday, weather and trader exceptions may apply.",
+          "expandedCards": 2
+        },
+        {
+          "name": "archive keeps query",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?q=market&year=2026",
+          "query": "market",
+          "title": "Greater London Markets & Events Calendar 2026",
+          "note": "Historical calendar — not a list of upcoming events.",
+          "current": "2026 (archive)",
+          "todayHref": "?q=market&year=2027#today"
+        },
+        {
+          "name": "Back returns current-year page",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?q=market#month1",
+          "title": "Greater London Markets & Events Calendar 2027",
+          "query": "market"
+        }
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "load": {
+        "http": 200,
+        "readyElapsedMs": 3921,
+        "sha": "480d265829329983e5a98e55db77cd61efd85a56"
+      },
+      "initial": {
+        "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/",
+        "build": {
+          "sha": "480d265829329983e5a98e55db77cd61efd85a56",
+          "deployedAt": "2027-01-02 14:15 UTC"
+        },
+        "title": "Greater London Markets & Events Calendar 2027",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "document": {
+          "w": 1440,
+          "h": 32479
+        },
+        "status": "24999 matching occurrences — 623 dated or legacy recurring; 24376 usual market patterns (check before travel).",
+        "coverage": "Evidence coverage for 2027 (dated occurrences, including usual patterns): 24987 of 24999 have verified boroughs; 20945 have verified general admission; 7793 have verified venue coordinates. Missing information is excluded by the corresponding strict filter. Postcode radius uses verified venue points and straight-line distance.",
+        "yearLinks": [
+          {
+            "text": "2026 (archive)",
+            "ariaCurrent": null,
+            "x": 30,
+            "y": 87,
+            "w": 119,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "2027 (current)",
+            "ariaCurrent": "page",
+            "x": 157,
+            "y": 87,
+            "w": 118,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "yearNote": "",
+        "header": {
+          "x": 30,
+          "y": 30,
+          "w": 1380,
+          "h": 204,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "h1": {
+          "x": 30,
+          "y": 30,
+          "w": 1380,
+          "h": 37,
+          "font": "32px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "today": {
+          "x": 623,
+          "y": 128,
+          "w": 58,
+          "h": 26,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 238)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "monthLinks": [
+          {
+            "text": "Jan",
+            "x": 30,
+            "y": 128,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Feb",
+            "x": 78,
+            "y": 128,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Mar",
+            "x": 126,
+            "y": 128,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Apr",
+            "x": 174,
+            "y": 128,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "May",
+            "x": 222,
+            "y": 128,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jun",
+            "x": 273,
+            "y": 128,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jul",
+            "x": 322,
+            "y": 128,
+            "w": 35,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Aug",
+            "x": 365,
+            "y": 128,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Sep",
+            "x": 416,
+            "y": 128,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Oct",
+            "x": 465,
+            "y": 128,
+            "w": 39,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Nov",
+            "x": 512,
+            "y": 128,
+            "w": 42,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Dec",
+            "x": 562,
+            "y": 128,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "search": {
+          "x": 47,
+          "y": 292,
+          "w": 1214,
+          "h": 35,
+          "font": "15.2px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "filterPanel": {
+          "x": 30,
+          "y": 254,
+          "w": 1380,
+          "h": 172,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "more": {
+          "x": 47,
+          "y": 348,
+          "w": 1346,
+          "h": 18,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        },
+        "calendar": {
+          "x": 30,
+          "y": 536,
+          "w": 1380,
+          "h": 31877,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        },
+        "firstEvent": {
+          "x": 103,
+          "y": 602,
+          "w": 357,
+          "h": 114,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgb(230, 215, 255)",
+          "display": "block"
+        },
+        "eventCategory": {
+          "x": 109,
+          "y": 607,
+          "w": 41,
+          "h": 18,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        },
+        "eventAnchor": {
+          "x": 109,
+          "y": 608,
+          "w": 327,
+          "h": 53,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        },
+        "date": {
+          "x": 47,
+          "y": 602,
+          "w": 48,
+          "h": 28,
+          "font": "13.6px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "weekday": {
+          "x": 47,
+          "y": 619,
+          "w": 48,
+          "h": 11,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(85, 85, 85)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "months": [
+          {
+            "name": "January",
+            "top": 536,
+            "h": 13334,
+            "w": 447,
+            "days": 31,
+            "explicit": 96,
+            "normal": 2030
+          },
+          {
+            "name": "February",
+            "top": 536,
+            "h": 13165,
+            "w": 447,
+            "days": 28,
+            "explicit": 102,
+            "normal": 1899
+          },
+          {
+            "name": "March",
+            "top": 536,
+            "h": 7776,
+            "w": 447,
+            "days": 31,
+            "explicit": 70,
+            "normal": 2060
+          },
+          {
+            "name": "April",
+            "top": 13889,
+            "h": 7842,
+            "w": 447,
+            "days": 30,
+            "explicit": 52,
+            "normal": 2033
+          },
+          {
+            "name": "May",
+            "top": 13889,
+            "h": 9057,
+            "w": 447,
+            "days": 31,
+            "explicit": 87,
+            "normal": 2081
+          },
+          {
+            "name": "June",
+            "top": 13889,
+            "h": 6172,
+            "w": 447,
+            "days": 30,
+            "explicit": 44,
+            "normal": 2021
+          },
+          {
+            "name": "July",
+            "top": 22967,
+            "h": 3028,
+            "w": 447,
+            "days": 31,
+            "explicit": 19,
+            "normal": 2132
+          },
+          {
+            "name": "August",
+            "top": 22967,
+            "h": 4042,
+            "w": 447,
+            "days": 31,
+            "explicit": 23,
+            "normal": 2049
+          },
+          {
+            "name": "September",
+            "top": 22967,
+            "h": 4218,
+            "w": 447,
+            "days": 30,
+            "explicit": 35,
+            "normal": 2028
+          },
+          {
+            "name": "October",
+            "top": 27205,
+            "h": 5207,
+            "w": 447,
+            "days": 31,
+            "explicit": 48,
+            "normal": 2119
+          },
+          {
+            "name": "November",
+            "top": 27205,
+            "h": 4011,
+            "w": 447,
+            "days": 30,
+            "explicit": 31,
+            "normal": 2002
+          },
+          {
+            "name": "December",
+            "top": 27205,
+            "h": 2789,
+            "w": 447,
+            "days": 31,
+            "explicit": 16,
+            "normal": 1922
+          }
+        ],
+        "domNodes": 6902,
+        "navTiming": {
+          "domContentLoadedMs": 2910,
+          "loadMs": 2910,
+          "responseEndMs": 2811
+        },
+        "paint": [
+          {
+            "name": "first-paint",
+            "ms": 2868
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 2868
+          }
+        ],
+        "resourcesSummary": {
+          "entryCount": 31,
+          "transferBytes": 143597,
+          "encodedBytes": 134297,
+          "decodedBytes": 1000705
+        }
+      },
+      "expanded": {
+        "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/",
+        "build": {
+          "sha": "480d265829329983e5a98e55db77cd61efd85a56",
+          "deployedAt": "2027-01-02 14:15 UTC"
+        },
+        "title": "Greater London Markets & Events Calendar 2027",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "document": {
+          "w": 1440,
+          "h": 33215
+        },
+        "status": "24999 matching occurrences — 623 dated or legacy recurring; 24376 usual market patterns (check before travel).",
+        "coverage": "Evidence coverage for 2027 (dated occurrences, including usual patterns): 24987 of 24999 have verified boroughs; 20945 have verified general admission; 7793 have verified venue coordinates. Missing information is excluded by the corresponding strict filter. Postcode radius uses verified venue points and straight-line distance.",
+        "yearLinks": [
+          {
+            "text": "2026 (archive)",
+            "ariaCurrent": null,
+            "x": 30,
+            "y": 87,
+            "w": 119,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "2027 (current)",
+            "ariaCurrent": "page",
+            "x": 157,
+            "y": 87,
+            "w": 118,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "yearNote": "",
+        "header": {
+          "x": 30,
+          "y": 30,
+          "w": 1380,
+          "h": 204,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "h1": {
+          "x": 30,
+          "y": 30,
+          "w": 1380,
+          "h": 37,
+          "font": "32px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "today": {
+          "x": 623,
+          "y": 128,
+          "w": 58,
+          "h": 26,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 238)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "monthLinks": [
+          {
+            "text": "Jan",
+            "x": 30,
+            "y": 128,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Feb",
+            "x": 78,
+            "y": 128,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Mar",
+            "x": 126,
+            "y": 128,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Apr",
+            "x": 174,
+            "y": 128,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "May",
+            "x": 222,
+            "y": 128,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jun",
+            "x": 273,
+            "y": 128,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jul",
+            "x": 322,
+            "y": 128,
+            "w": 35,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Aug",
+            "x": 365,
+            "y": 128,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Sep",
+            "x": 416,
+            "y": 128,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Oct",
+            "x": 465,
+            "y": 128,
+            "w": 39,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Nov",
+            "x": 512,
+            "y": 128,
+            "w": 42,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Dec",
+            "x": 562,
+            "y": 128,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "search": {
+          "x": 47,
+          "y": 292,
+          "w": 1214,
+          "h": 35,
+          "font": "15.2px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "filterPanel": {
+          "x": 30,
+          "y": 254,
+          "w": 1380,
+          "h": 908,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "more": {
+          "x": 47,
+          "y": 348,
+          "w": 1346,
+          "h": 18,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        },
+        "calendar": {
+          "x": 30,
+          "y": 1272,
+          "w": 1380,
+          "h": 31877,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        },
+        "firstEvent": {
+          "x": 103,
+          "y": 1338,
+          "w": 357,
+          "h": 114,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgb(230, 215, 255)",
+          "display": "block"
+        },
+        "eventCategory": {
+          "x": 109,
+          "y": 1343,
+          "w": 41,
+          "h": 18,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        },
+        "eventAnchor": {
+          "x": 109,
+          "y": 1344,
+          "w": 327,
+          "h": 53,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        },
+        "date": {
+          "x": 47,
+          "y": 1338,
+          "w": 48,
+          "h": 28,
+          "font": "13.6px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "weekday": {
+          "x": 47,
+          "y": 1355,
+          "w": 48,
+          "h": 11,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(85, 85, 85)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "months": [
+          {
+            "name": "January",
+            "top": 1272,
+            "h": 13334,
+            "w": 447,
+            "days": 31,
+            "explicit": 96,
+            "normal": 2030
+          },
+          {
+            "name": "February",
+            "top": 1272,
+            "h": 13165,
+            "w": 447,
+            "days": 28,
+            "explicit": 102,
+            "normal": 1899
+          },
+          {
+            "name": "March",
+            "top": 1272,
+            "h": 7776,
+            "w": 447,
+            "days": 31,
+            "explicit": 70,
+            "normal": 2060
+          },
+          {
+            "name": "April",
+            "top": 14626,
+            "h": 7842,
+            "w": 447,
+            "days": 30,
+            "explicit": 52,
+            "normal": 2033
+          },
+          {
+            "name": "May",
+            "top": 14626,
+            "h": 9057,
+            "w": 447,
+            "days": 31,
+            "explicit": 87,
+            "normal": 2081
+          },
+          {
+            "name": "June",
+            "top": 14626,
+            "h": 6172,
+            "w": 447,
+            "days": 30,
+            "explicit": 44,
+            "normal": 2021
+          },
+          {
+            "name": "July",
+            "top": 23703,
+            "h": 3028,
+            "w": 447,
+            "days": 31,
+            "explicit": 19,
+            "normal": 2132
+          },
+          {
+            "name": "August",
+            "top": 23703,
+            "h": 4042,
+            "w": 447,
+            "days": 31,
+            "explicit": 23,
+            "normal": 2049
+          },
+          {
+            "name": "September",
+            "top": 23703,
+            "h": 4218,
+            "w": 447,
+            "days": 30,
+            "explicit": 35,
+            "normal": 2028
+          },
+          {
+            "name": "October",
+            "top": 27941,
+            "h": 5207,
+            "w": 447,
+            "days": 31,
+            "explicit": 48,
+            "normal": 2119
+          },
+          {
+            "name": "November",
+            "top": 27941,
+            "h": 4011,
+            "w": 447,
+            "days": 30,
+            "explicit": 31,
+            "normal": 2002
+          },
+          {
+            "name": "December",
+            "top": 27941,
+            "h": 2789,
+            "w": 447,
+            "days": 31,
+            "explicit": 16,
+            "normal": 1922
+          }
+        ],
+        "domNodes": 6902,
+        "navTiming": {
+          "domContentLoadedMs": 2910,
+          "loadMs": 2910,
+          "responseEndMs": 2811
+        },
+        "paint": [
+          {
+            "name": "first-paint",
+            "ms": 2868
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 2868
+          }
+        ],
+        "resourcesSummary": {
+          "entryCount": 31,
+          "transferBytes": 143597,
+          "encodedBytes": 134297,
+          "decodedBytes": 1000705
+        }
+      },
+      "archive": {
+        "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?year=2026",
+        "build": {
+          "sha": "480d265829329983e5a98e55db77cd61efd85a56",
+          "deployedAt": "2027-01-02 14:15 UTC"
+        },
+        "title": "Greater London Markets & Events Calendar 2026",
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "document": {
+          "w": 1440,
+          "h": 5166
+        },
+        "status": "141 matching occurrences — 141 dated or legacy recurring; 0 usual market patterns (check before travel).",
+        "coverage": "Evidence coverage for 2026 (dated occurrences, including usual patterns): 141 of 141 have verified boroughs; 45 have verified general admission; 0 have verified venue coordinates. Missing information is excluded by the corresponding strict filter. Postcode radius uses verified venue points and straight-line distance.",
+        "yearLinks": [
+          {
+            "text": "2026 (archive)",
+            "ariaCurrent": "page",
+            "x": 30,
+            "y": 87,
+            "w": 119,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "2027 (current)",
+            "ariaCurrent": null,
+            "x": 157,
+            "y": 87,
+            "w": 118,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "yearNote": "Historical calendar — not a list of upcoming events.",
+        "header": {
+          "x": 30,
+          "y": 30,
+          "w": 1380,
+          "h": 242,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "h1": {
+          "x": 30,
+          "y": 30,
+          "w": 1380,
+          "h": 37,
+          "font": "32px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "today": {
+          "x": 623,
+          "y": 166,
+          "w": 58,
+          "h": 26,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 238)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "monthLinks": [
+          {
+            "text": "Jan",
+            "x": 30,
+            "y": 166,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Feb",
+            "x": 78,
+            "y": 166,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Mar",
+            "x": 126,
+            "y": 166,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Apr",
+            "x": 174,
+            "y": 166,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "May",
+            "x": 222,
+            "y": 166,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jun",
+            "x": 273,
+            "y": 166,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jul",
+            "x": 322,
+            "y": 166,
+            "w": 35,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Aug",
+            "x": 365,
+            "y": 166,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Sep",
+            "x": 416,
+            "y": 166,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Oct",
+            "x": 465,
+            "y": 166,
+            "w": 39,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Nov",
+            "x": 512,
+            "y": 166,
+            "w": 42,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Dec",
+            "x": 562,
+            "y": 166,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "search": {
+          "x": 47,
+          "y": 330,
+          "w": 1214,
+          "h": 35,
+          "font": "15.2px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "filterPanel": {
+          "x": 30,
+          "y": 292,
+          "w": 1380,
+          "h": 908,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "more": {
+          "x": 47,
+          "y": 386,
+          "w": 1346,
+          "h": 18,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        },
+        "calendar": {
+          "x": 30,
+          "y": 1310,
+          "w": 1380,
+          "h": 3790,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        },
+        "firstEvent": {
+          "x": 103,
+          "y": 1376,
+          "w": 357,
+          "h": 94,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgb(243, 88, 64)",
+          "display": "block"
+        },
+        "eventCategory": {
+          "x": 109,
+          "y": 1381,
+          "w": 120,
+          "h": 18,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        },
+        "eventAnchor": {
+          "x": 109,
+          "y": 1382,
+          "w": 320,
+          "h": 34,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        },
+        "date": {
+          "x": 47,
+          "y": 1376,
+          "w": 48,
+          "h": 28,
+          "font": "13.6px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "weekday": {
+          "x": 47,
+          "y": 1393,
+          "w": 48,
+          "h": 11,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(85, 85, 85)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "months": [
+          {
+            "name": "January",
+            "top": 1310,
+            "h": 557,
+            "w": 447,
+            "days": 4,
+            "explicit": 8,
+            "normal": 0
+          },
+          {
+            "name": "February",
+            "top": 1310,
+            "h": 738,
+            "w": 447,
+            "days": 4,
+            "explicit": 10,
+            "normal": 0
+          },
+          {
+            "name": "March",
+            "top": 1310,
+            "h": 830,
+            "w": 447,
+            "days": 5,
+            "explicit": 12,
+            "normal": 0
+          },
+          {
+            "name": "April",
+            "top": 2160,
+            "h": 749,
+            "w": 447,
+            "days": 5,
+            "explicit": 10,
+            "normal": 0
+          },
+          {
+            "name": "May",
+            "top": 2160,
+            "h": 830,
+            "w": 447,
+            "days": 5,
+            "explicit": 12,
+            "normal": 0
+          },
+          {
+            "name": "June",
+            "top": 2160,
+            "h": 799,
+            "w": 447,
+            "days": 5,
+            "explicit": 11,
+            "normal": 0
+          },
+          {
+            "name": "July",
+            "top": 3010,
+            "h": 738,
+            "w": 447,
+            "days": 4,
+            "explicit": 10,
+            "normal": 0
+          },
+          {
+            "name": "August",
+            "top": 3010,
+            "h": 830,
+            "w": 447,
+            "days": 5,
+            "explicit": 12,
+            "normal": 0
+          },
+          {
+            "name": "September",
+            "top": 3010,
+            "h": 799,
+            "w": 447,
+            "days": 5,
+            "explicit": 11,
+            "normal": 0
+          },
+          {
+            "name": "October",
+            "top": 3861,
+            "h": 738,
+            "w": 447,
+            "days": 4,
+            "explicit": 10,
+            "normal": 0
+          },
+          {
+            "name": "November",
+            "top": 3861,
+            "h": 1054,
+            "w": 447,
+            "days": 7,
+            "explicit": 16,
+            "normal": 0
+          },
+          {
+            "name": "December",
+            "top": 3861,
+            "h": 1239,
+            "w": 447,
+            "days": 11,
+            "explicit": 19,
+            "normal": 0
+          }
+        ],
+        "domNodes": 1219,
+        "navTiming": {
+          "domContentLoadedMs": 35,
+          "loadMs": 35,
+          "responseEndMs": 21
+        },
+        "paint": [
+          {
+            "name": "first-paint",
+            "ms": 48
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 48
+          }
+        ],
+        "resourcesSummary": {
+          "entryCount": 30,
+          "transferBytes": 820,
+          "encodedBytes": 101286,
+          "decodedBytes": 603502
+        }
+      },
+      "axeInitial": {
+        "version": "4.11.1",
+        "passes": 25,
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "aria-prohibited-attr",
+            "impact": "serious",
+            "nodes": 1
+          }
+        ]
+      },
+      "axeExpanded": {
+        "version": "4.11.1",
+        "passes": 28,
+        "violations": [
+          {
+            "id": "target-size",
+            "impact": "serious",
+            "description": "Ensure touch targets have sufficient size and space",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI",
+            "nodes": 39,
+            "examples": [
+              {
+                "target": [
+                  "#filter-category-markets"
+                ],
+                "summary": "Fix any of the following:\n  Target has insufficient size (13px by 13px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 18px instead of at least 24px."
+              },
+              {
+                "target": [
+                  "#filter-category-makers-artisan"
+                ],
+                "summary": "Fix any of the following:\n  Target has insufficient size (13px by 13px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 18px instead of at least 24px."
+              },
+              {
+                "target": [
+                  "#filter-category-art-markets"
+                ],
+                "summary": "Fix any of the following:\n  Target has insufficient size (13px by 13px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 18px instead of at least 24px."
+              },
+              {
+                "target": [
+                  "#filter-category-fairs"
+                ],
+                "summary": "Fix any of the following:\n  Target has insufficient size (13px by 13px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 18px instead of at least 24px."
+              },
+              {
+                "target": [
+                  "#filter-category-exhibitions"
+                ],
+                "summary": "Fix any of the following:\n  Target has insufficient size (13px by 13px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 18px instead of at least 24px."
+              }
+            ]
+          }
+        ],
+        "incomplete": [
+          {
+            "id": "aria-prohibited-attr",
+            "impact": "serious",
+            "nodes": 1
+          },
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "tablet",
+      "host": "https://sachinkainth.github.io/greater-london-markets-events-calendar/",
+      "width": 768,
+      "height": 1024,
+      "tasks": [],
+      "errors": [],
+      "failedRequests": [],
+      "load": {
+        "http": 200,
+        "readyElapsedMs": 4007,
+        "sha": "480d265829329983e5a98e55db77cd61efd85a56"
+      },
+      "initial": {
+        "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/",
+        "build": {
+          "sha": "480d265829329983e5a98e55db77cd61efd85a56",
+          "deployedAt": "2027-01-02 14:15 UTC"
+        },
+        "title": "Greater London Markets & Events Calendar 2027",
+        "viewport": {
+          "w": 768,
+          "h": 1024
+        },
+        "document": {
+          "w": 768,
+          "h": 55173
+        },
+        "status": "24999 matching occurrences — 623 dated or legacy recurring; 24376 usual market patterns (check before travel).",
+        "coverage": "Evidence coverage for 2027 (dated occurrences, including usual patterns): 24987 of 24999 have verified boroughs; 20945 have verified general admission; 7793 have verified venue coordinates. Missing information is excluded by the corresponding strict filter. Postcode radius uses verified venue points and straight-line distance.",
+        "yearLinks": [
+          {
+            "text": "2026 (archive)",
+            "ariaCurrent": null,
+            "x": 19,
+            "y": 115,
+            "w": 119,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "2027 (current)",
+            "ariaCurrent": "page",
+            "x": 146,
+            "y": 115,
+            "w": 118,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "yearNote": "",
+        "header": {
+          "x": 19,
+          "y": 21,
+          "w": 730,
+          "h": 307,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "h1": {
+          "x": 19,
+          "y": 21,
+          "w": 730,
+          "h": 74,
+          "font": "32px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "today": {
+          "x": 613,
+          "y": 156,
+          "w": 58,
+          "h": 26,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 238)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "monthLinks": [
+          {
+            "text": "Jan",
+            "x": 19,
+            "y": 156,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Feb",
+            "x": 67,
+            "y": 156,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Mar",
+            "x": 115,
+            "y": 156,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Apr",
+            "x": 164,
+            "y": 156,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "May",
+            "x": 211,
+            "y": 156,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jun",
+            "x": 262,
+            "y": 156,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jul",
+            "x": 311,
+            "y": 156,
+            "w": 35,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Aug",
+            "x": 354,
+            "y": 156,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Sep",
+            "x": 405,
+            "y": 156,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Oct",
+            "x": 454,
+            "y": 156,
+            "w": 39,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Nov",
+            "x": 501,
+            "y": 156,
+            "w": 42,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Dec",
+            "x": 551,
+            "y": 156,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "search": {
+          "x": 36,
+          "y": 386,
+          "w": 563,
+          "h": 35,
+          "font": "15.2px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "filterPanel": {
+          "x": 19,
+          "y": 348,
+          "w": 730,
+          "h": 172,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "more": {
+          "x": 36,
+          "y": 442,
+          "w": 696,
+          "h": 18,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        },
+        "calendar": {
+          "x": 19,
+          "y": 652,
+          "w": 730,
+          "h": 54466,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        },
+        "firstEvent": {
+          "x": 92,
+          "y": 718,
+          "w": 265,
+          "h": 133,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgb(230, 215, 255)",
+          "display": "block"
+        },
+        "eventCategory": {
+          "x": 98,
+          "y": 723,
+          "w": 41,
+          "h": 18,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        },
+        "eventAnchor": {
+          "x": 98,
+          "y": 724,
+          "w": 233,
+          "h": 72,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        },
+        "date": {
+          "x": 36,
+          "y": 718,
+          "w": 48,
+          "h": 28,
+          "font": "13.6px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "weekday": {
+          "x": 36,
+          "y": 735,
+          "w": 48,
+          "h": 11,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(85, 85, 85)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "months": [
+          {
+            "name": "January",
+            "top": 652,
+            "h": 16538,
+            "w": 355,
+            "days": 31,
+            "explicit": 96,
+            "normal": 2030
+          },
+          {
+            "name": "February",
+            "top": 652,
+            "h": 16657,
+            "w": 355,
+            "days": 28,
+            "explicit": 102,
+            "normal": 1899
+          },
+          {
+            "name": "March",
+            "top": 17329,
+            "h": 9831,
+            "w": 355,
+            "days": 31,
+            "explicit": 70,
+            "normal": 2060
+          },
+          {
+            "name": "April",
+            "top": 17329,
+            "h": 9694,
+            "w": 355,
+            "days": 30,
+            "explicit": 52,
+            "normal": 2033
+          },
+          {
+            "name": "May",
+            "top": 27180,
+            "h": 11433,
+            "w": 355,
+            "days": 31,
+            "explicit": 87,
+            "normal": 2081
+          },
+          {
+            "name": "June",
+            "top": 27180,
+            "h": 7579,
+            "w": 355,
+            "days": 30,
+            "explicit": 44,
+            "normal": 2021
+          },
+          {
+            "name": "July",
+            "top": 38633,
+            "h": 3915,
+            "w": 355,
+            "days": 31,
+            "explicit": 19,
+            "normal": 2132
+          },
+          {
+            "name": "August",
+            "top": 38633,
+            "h": 4969,
+            "w": 355,
+            "days": 31,
+            "explicit": 23,
+            "normal": 2049
+          },
+          {
+            "name": "September",
+            "top": 43622,
+            "h": 5157,
+            "w": 355,
+            "days": 30,
+            "explicit": 35,
+            "normal": 2028
+          },
+          {
+            "name": "October",
+            "top": 43622,
+            "h": 6524,
+            "w": 355,
+            "days": 31,
+            "explicit": 48,
+            "normal": 2119
+          },
+          {
+            "name": "November",
+            "top": 50166,
+            "h": 4951,
+            "w": 355,
+            "days": 30,
+            "explicit": 31,
+            "normal": 2002
+          },
+          {
+            "name": "December",
+            "top": 50166,
+            "h": 3575,
+            "w": 355,
+            "days": 31,
+            "explicit": 16,
+            "normal": 1922
+          }
+        ],
+        "domNodes": 6902,
+        "navTiming": {
+          "domContentLoadedMs": 2805,
+          "loadMs": 2806,
+          "responseEndMs": 2659
+        },
+        "paint": [
+          {
+            "name": "first-paint",
+            "ms": 2708
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 2708
+          }
+        ],
+        "resourcesSummary": {
+          "entryCount": 31,
+          "transferBytes": 143597,
+          "encodedBytes": 134297,
+          "decodedBytes": 1000705
+        }
+      },
+      "expanded": {
+        "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/",
+        "build": {
+          "sha": "480d265829329983e5a98e55db77cd61efd85a56",
+          "deployedAt": "2027-01-02 14:15 UTC"
+        },
+        "title": "Greater London Markets & Events Calendar 2027",
+        "viewport": {
+          "w": 768,
+          "h": 1024
+        },
+        "document": {
+          "w": 768,
+          "h": 56494
+        },
+        "status": "24999 matching occurrences — 623 dated or legacy recurring; 24376 usual market patterns (check before travel).",
+        "coverage": "Evidence coverage for 2027 (dated occurrences, including usual patterns): 24987 of 24999 have verified boroughs; 20945 have verified general admission; 7793 have verified venue coordinates. Missing information is excluded by the corresponding strict filter. Postcode radius uses verified venue points and straight-line distance.",
+        "yearLinks": [
+          {
+            "text": "2026 (archive)",
+            "ariaCurrent": null,
+            "x": 19,
+            "y": 115,
+            "w": 119,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "2027 (current)",
+            "ariaCurrent": "page",
+            "x": 146,
+            "y": 115,
+            "w": 118,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "yearNote": "",
+        "header": {
+          "x": 19,
+          "y": 21,
+          "w": 730,
+          "h": 307,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "h1": {
+          "x": 19,
+          "y": 21,
+          "w": 730,
+          "h": 74,
+          "font": "32px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "today": {
+          "x": 613,
+          "y": 156,
+          "w": 58,
+          "h": 26,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 238)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "monthLinks": [
+          {
+            "text": "Jan",
+            "x": 19,
+            "y": 156,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Feb",
+            "x": 67,
+            "y": 156,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Mar",
+            "x": 115,
+            "y": 156,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Apr",
+            "x": 164,
+            "y": 156,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "May",
+            "x": 211,
+            "y": 156,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jun",
+            "x": 262,
+            "y": 156,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jul",
+            "x": 311,
+            "y": 156,
+            "w": 35,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Aug",
+            "x": 354,
+            "y": 156,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Sep",
+            "x": 405,
+            "y": 156,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Oct",
+            "x": 454,
+            "y": 156,
+            "w": 39,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Nov",
+            "x": 501,
+            "y": 156,
+            "w": 42,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Dec",
+            "x": 551,
+            "y": 156,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "search": {
+          "x": 36,
+          "y": 386,
+          "w": 563,
+          "h": 35,
+          "font": "15.2px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "filterPanel": {
+          "x": 19,
+          "y": 348,
+          "w": 730,
+          "h": 1493,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "more": {
+          "x": 36,
+          "y": 442,
+          "w": 696,
+          "h": 18,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        },
+        "calendar": {
+          "x": 19,
+          "y": 1973,
+          "w": 730,
+          "h": 54466,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        },
+        "firstEvent": {
+          "x": 92,
+          "y": 2039,
+          "w": 265,
+          "h": 133,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgb(230, 215, 255)",
+          "display": "block"
+        },
+        "eventCategory": {
+          "x": 98,
+          "y": 2044,
+          "w": 41,
+          "h": 18,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        },
+        "eventAnchor": {
+          "x": 98,
+          "y": 2045,
+          "w": 233,
+          "h": 72,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        },
+        "date": {
+          "x": 36,
+          "y": 2039,
+          "w": 48,
+          "h": 28,
+          "font": "13.6px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "weekday": {
+          "x": 36,
+          "y": 2056,
+          "w": 48,
+          "h": 11,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(85, 85, 85)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "months": [
+          {
+            "name": "January",
+            "top": 1973,
+            "h": 16538,
+            "w": 355,
+            "days": 31,
+            "explicit": 96,
+            "normal": 2030
+          },
+          {
+            "name": "February",
+            "top": 1973,
+            "h": 16657,
+            "w": 355,
+            "days": 28,
+            "explicit": 102,
+            "normal": 1899
+          },
+          {
+            "name": "March",
+            "top": 18650,
+            "h": 9831,
+            "w": 355,
+            "days": 31,
+            "explicit": 70,
+            "normal": 2060
+          },
+          {
+            "name": "April",
+            "top": 18650,
+            "h": 9694,
+            "w": 355,
+            "days": 30,
+            "explicit": 52,
+            "normal": 2033
+          },
+          {
+            "name": "May",
+            "top": 28501,
+            "h": 11433,
+            "w": 355,
+            "days": 31,
+            "explicit": 87,
+            "normal": 2081
+          },
+          {
+            "name": "June",
+            "top": 28501,
+            "h": 7579,
+            "w": 355,
+            "days": 30,
+            "explicit": 44,
+            "normal": 2021
+          },
+          {
+            "name": "July",
+            "top": 39954,
+            "h": 3915,
+            "w": 355,
+            "days": 31,
+            "explicit": 19,
+            "normal": 2132
+          },
+          {
+            "name": "August",
+            "top": 39954,
+            "h": 4969,
+            "w": 355,
+            "days": 31,
+            "explicit": 23,
+            "normal": 2049
+          },
+          {
+            "name": "September",
+            "top": 44944,
+            "h": 5157,
+            "w": 355,
+            "days": 30,
+            "explicit": 35,
+            "normal": 2028
+          },
+          {
+            "name": "October",
+            "top": 44944,
+            "h": 6524,
+            "w": 355,
+            "days": 31,
+            "explicit": 48,
+            "normal": 2119
+          },
+          {
+            "name": "November",
+            "top": 51488,
+            "h": 4951,
+            "w": 355,
+            "days": 30,
+            "explicit": 31,
+            "normal": 2002
+          },
+          {
+            "name": "December",
+            "top": 51488,
+            "h": 3575,
+            "w": 355,
+            "days": 31,
+            "explicit": 16,
+            "normal": 1922
+          }
+        ],
+        "domNodes": 6902,
+        "navTiming": {
+          "domContentLoadedMs": 2805,
+          "loadMs": 2806,
+          "responseEndMs": 2659
+        },
+        "paint": [
+          {
+            "name": "first-paint",
+            "ms": 2708
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 2708
+          }
+        ],
+        "resourcesSummary": {
+          "entryCount": 31,
+          "transferBytes": 143597,
+          "encodedBytes": 134297,
+          "decodedBytes": 1000705
+        }
+      }
+    },
+    {
+      "name": "mobile",
+      "host": "https://sachinkainth.github.io/greater-london-markets-events-calendar/",
+      "width": 390,
+      "height": 844,
+      "tasks": [
+        {
+          "name": "keyboard first tab",
+          "text": "2026 (archive)",
+          "tag": "A",
+          "outline": "solid 2px",
+          "outlineOffset": "2px"
+        },
+        {
+          "name": "keyboard second tab",
+          "text": "2027 (current)",
+          "ariaCurrent": "page"
+        },
+        {
+          "name": "Today jump",
+          "hash": "#today",
+          "y": 2012,
+          "target": "2027-01-02",
+          "visible": -0.5,
+          "focus": "\n    \n    Greater London Markets & Events Calendar"
+        },
+        {
+          "name": "Month jump",
+          "hash": "#month1",
+          "heading": "February",
+          "top": 0.3125,
+          "y": 17435
+        },
+        {
+          "name": "This weekend",
+          "status": "170 matching occurrences — 18 dated or legacy recurring; 152 usual market patterns (check before travel). Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "from": "2027-01-02",
+          "to": "2027-01-03",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?from=2027-01-02&to=2027-01-03#month1",
+          "monthCards": 12,
+          "nonEmpty": 1
+        },
+        {
+          "name": "specific dates",
+          "status": "256 matching occurrences — 22 dated or legacy recurring; 234 usual market patterns (check before travel). Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?from=2027-03-05&to=2027-03-07#month1",
+          "from": "2027-03-05",
+          "to": "2027-03-07"
+        },
+        {
+          "name": "search market",
+          "status": "5 matching occurrences — 5 dated or legacy recurring; 0 usual market patterns (check before travel). Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?q=Myddleton+Road+Market#month1",
+          "jumpVisible": true,
+          "applied": "1 active filter groups"
+        },
+        {
+          "name": "first result jump",
+          "focus": "Market Myddleton Road Market | Myddleton Road, Bowes Park, London | 11:00–16:00Free general entryGeneral market admission · £0.00 · Price source",
+          "tag": "DIV",
+          "day": "2027-01-02",
+          "visibleY": 501,
+          "organiser": [
+            {
+              "href": "https://www.myddletonroadmarket.co.uk/markets",
+              "target": "_blank",
+              "rel": "noopener noreferrer"
+            },
+            {
+              "href": "https://roamldn.com/neighbourhoods/hampstead-and-highgate/",
+              "target": "_blank",
+              "rel": "noopener noreferrer"
+            }
+          ]
+        },
+        {
+          "name": "organiser link opens new page",
+          "url": "https://www.myddletonroadmarket.co.uk/markets",
+          "title": "What's on — Myddleton Road Market",
+          "calendarUrl": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?q=Myddleton+Road+Market#month1"
+        },
+        {
+          "name": "borough filter",
+          "status": "251 matching occurrences — 12 dated or legacy recurring; 239 usual market patterns (check before travel). Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "applied": "1 active filter groups",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?borough=E09000009#month1"
+        },
+        {
+          "name": "free combined with borough",
+          "status": "251 matching occurrences — 12 dated or legacy recurring; 239 usual market patterns (check before travel). Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "applied": "2 active filter groups",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?admission=free&borough=E09000009#month1"
+        },
+        {
+          "name": "invalid postcode",
+          "status": "Enter a complete UK postcode, for example SW1A 1AA.",
+          "invalid": "true"
+        },
+        {
+          "name": "valid example postcode",
+          "status": "Radius applied.",
+          "results": "6408 matching occurrences — 130 dated or legacy recurring; 6278 usual market patterns (check before travel). Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "applied": "1 active filter groups",
+          "urlContainsPostcode": false,
+          "storageKeys": {
+            "local": [],
+            "session": []
+          }
+        },
+        {
+          "name": "reset after postcode",
+          "status": "24999 matching occurrences — 623 dated or legacy recurring; 24376 usual market patterns (check before travel).",
+          "inputEmpty": true,
+          "applied": "No filters applied"
+        },
+        {
+          "name": "no matches",
+          "status": "No matching events. Try clearing filters or broadening your search. Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+          "jumpVisible": false,
+          "monthCards": 12,
+          "height": 4211
+        },
+        {
+          "name": "regular markets distinction",
+          "summary": "Regular markets (2) — check before travel",
+          "note": "Usual opening pattern, not a confirmed opening for this date. Holiday, weather and trader exceptions may apply.",
+          "expandedCards": 2
+        },
+        {
+          "name": "archive keeps query",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?q=market&year=2026",
+          "query": "market",
+          "title": "Greater London Markets & Events Calendar 2026",
+          "note": "Historical calendar — not a list of upcoming events.",
+          "current": "2026 (archive)",
+          "todayHref": "?q=market&year=2027#today"
+        },
+        {
+          "name": "Back returns current-year page",
+          "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?q=market#month1",
+          "title": "Greater London Markets & Events Calendar 2027",
+          "query": "market"
+        }
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "load": {
+        "http": 200,
+        "readyElapsedMs": 4851,
+        "sha": "480d265829329983e5a98e55db77cd61efd85a56"
+      },
+      "initial": {
+        "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/",
+        "build": {
+          "sha": "480d265829329983e5a98e55db77cd61efd85a56",
+          "deployedAt": "2027-01-02 14:15 UTC"
+        },
+        "title": "Greater London Markets & Events Calendar 2027",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "document": {
+          "w": 390,
+          "h": 100466
+        },
+        "status": "24999 matching occurrences — 623 dated or legacy recurring; 24376 usual market patterns (check before travel).",
+        "coverage": "Evidence coverage for 2027 (dated occurrences, including usual patterns): 24987 of 24999 have verified boroughs; 20945 have verified general admission; 7793 have verified venue coordinates. Missing information is excluded by the corresponding strict filter. Postcode radius uses verified venue points and straight-line distance.",
+        "yearLinks": [
+          {
+            "text": "2026 (archive)",
+            "ariaCurrent": null,
+            "x": 12,
+            "y": 152,
+            "w": 119,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "2027 (current)",
+            "ariaCurrent": "page",
+            "x": 139,
+            "y": 152,
+            "w": 118,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "yearNote": "",
+        "header": {
+          "x": 12,
+          "y": 21,
+          "w": 366,
+          "h": 511,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "h1": {
+          "x": 12,
+          "y": 21,
+          "w": 366,
+          "h": 111,
+          "font": "32px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "today": {
+          "x": 12,
+          "y": 261,
+          "w": 58,
+          "h": 26,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 238)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "monthLinks": [
+          {
+            "text": "Jan",
+            "x": 12,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Feb",
+            "x": 60,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Mar",
+            "x": 108,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Apr",
+            "x": 156,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "May",
+            "x": 204,
+            "y": 193,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jun",
+            "x": 255,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jul",
+            "x": 304,
+            "y": 193,
+            "w": 35,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Aug",
+            "x": 12,
+            "y": 223,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Sep",
+            "x": 63,
+            "y": 223,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Oct",
+            "x": 112,
+            "y": 223,
+            "w": 39,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Nov",
+            "x": 159,
+            "y": 223,
+            "w": 42,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Dec",
+            "x": 209,
+            "y": 223,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "search": {
+          "x": 29,
+          "y": 590,
+          "w": 332,
+          "h": 35,
+          "font": "15.2px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "filterPanel": {
+          "x": 12,
+          "y": 552,
+          "w": 366,
+          "h": 214,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "more": {
+          "x": 29,
+          "y": 689,
+          "w": 332,
+          "h": 18,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        },
+        "calendar": {
+          "x": 12,
+          "y": 1028,
+          "w": 366,
+          "h": 99391,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        },
+        "firstEvent": {
+          "x": 85,
+          "y": 1094,
+          "w": 276,
+          "h": 133,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgb(230, 215, 255)",
+          "display": "block"
+        },
+        "eventCategory": {
+          "x": 91,
+          "y": 1099,
+          "w": 41,
+          "h": 18,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        },
+        "eventAnchor": {
+          "x": 91,
+          "y": 1100,
+          "w": 257,
+          "h": 72,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        },
+        "date": {
+          "x": 29,
+          "y": 1094,
+          "w": 48,
+          "h": 28,
+          "font": "13.6px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "weekday": {
+          "x": 29,
+          "y": 1111,
+          "w": 48,
+          "h": 11,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(85, 85, 85)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "months": [
+          {
+            "name": "January",
+            "top": 1028,
+            "h": 16388,
+            "w": 366,
+            "days": 31,
+            "explicit": 96,
+            "normal": 2030
+          },
+          {
+            "name": "February",
+            "top": 17435,
+            "h": 16146,
+            "w": 366,
+            "days": 28,
+            "explicit": 102,
+            "normal": 1899
+          },
+          {
+            "name": "March",
+            "top": 33601,
+            "h": 9738,
+            "w": 366,
+            "days": 31,
+            "explicit": 70,
+            "normal": 2060
+          },
+          {
+            "name": "April",
+            "top": 43359,
+            "h": 9581,
+            "w": 366,
+            "days": 30,
+            "explicit": 52,
+            "normal": 2033
+          },
+          {
+            "name": "May",
+            "top": 52960,
+            "h": 11208,
+            "w": 366,
+            "days": 31,
+            "explicit": 87,
+            "normal": 2081
+          },
+          {
+            "name": "June",
+            "top": 64189,
+            "h": 7409,
+            "w": 366,
+            "days": 30,
+            "explicit": 44,
+            "normal": 2021
+          },
+          {
+            "name": "July",
+            "top": 71618,
+            "h": 3840,
+            "w": 366,
+            "days": 31,
+            "explicit": 19,
+            "normal": 2132
+          },
+          {
+            "name": "August",
+            "top": 75478,
+            "h": 4859,
+            "w": 366,
+            "days": 31,
+            "explicit": 23,
+            "normal": 2049
+          },
+          {
+            "name": "September",
+            "top": 80357,
+            "h": 5064,
+            "w": 366,
+            "days": 30,
+            "explicit": 35,
+            "normal": 2028
+          },
+          {
+            "name": "October",
+            "top": 85440,
+            "h": 6430,
+            "w": 366,
+            "days": 31,
+            "explicit": 48,
+            "normal": 2119
+          },
+          {
+            "name": "November",
+            "top": 91890,
+            "h": 4933,
+            "w": 366,
+            "days": 30,
+            "explicit": 31,
+            "normal": 2002
+          },
+          {
+            "name": "December",
+            "top": 96844,
+            "h": 3575,
+            "w": 366,
+            "days": 31,
+            "explicit": 16,
+            "normal": 1922
+          }
+        ],
+        "domNodes": 6902,
+        "navTiming": {
+          "domContentLoadedMs": 3862,
+          "loadMs": 3862,
+          "responseEndMs": 3747
+        },
+        "paint": [
+          {
+            "name": "first-paint",
+            "ms": 3852
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 3852
+          }
+        ],
+        "resourcesSummary": {
+          "entryCount": 31,
+          "transferBytes": 143597,
+          "encodedBytes": 134297,
+          "decodedBytes": 1000705
+        }
+      },
+      "expanded": {
+        "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/",
+        "build": {
+          "sha": "480d265829329983e5a98e55db77cd61efd85a56",
+          "deployedAt": "2027-01-02 14:15 UTC"
+        },
+        "title": "Greater London Markets & Events Calendar 2027",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "document": {
+          "w": 390,
+          "h": 102474
+        },
+        "status": "24999 matching occurrences — 623 dated or legacy recurring; 24376 usual market patterns (check before travel).",
+        "coverage": "Evidence coverage for 2027 (dated occurrences, including usual patterns): 24987 of 24999 have verified boroughs; 20945 have verified general admission; 7793 have verified venue coordinates. Missing information is excluded by the corresponding strict filter. Postcode radius uses verified venue points and straight-line distance.",
+        "yearLinks": [
+          {
+            "text": "2026 (archive)",
+            "ariaCurrent": null,
+            "x": 12,
+            "y": 152,
+            "w": 119,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "2027 (current)",
+            "ariaCurrent": "page",
+            "x": 139,
+            "y": 152,
+            "w": 118,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "yearNote": "",
+        "header": {
+          "x": 12,
+          "y": 21,
+          "w": 366,
+          "h": 511,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "h1": {
+          "x": 12,
+          "y": 21,
+          "w": 366,
+          "h": 111,
+          "font": "32px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "today": {
+          "x": 12,
+          "y": 261,
+          "w": 58,
+          "h": 26,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 238)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "monthLinks": [
+          {
+            "text": "Jan",
+            "x": 12,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Feb",
+            "x": 60,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Mar",
+            "x": 108,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Apr",
+            "x": 156,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "May",
+            "x": 204,
+            "y": 193,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jun",
+            "x": 255,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jul",
+            "x": 304,
+            "y": 193,
+            "w": 35,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Aug",
+            "x": 12,
+            "y": 223,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Sep",
+            "x": 63,
+            "y": 223,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Oct",
+            "x": 112,
+            "y": 223,
+            "w": 39,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Nov",
+            "x": 159,
+            "y": 223,
+            "w": 42,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Dec",
+            "x": 209,
+            "y": 223,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "search": {
+          "x": 29,
+          "y": 590,
+          "w": 332,
+          "h": 35,
+          "font": "15.2px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "filterPanel": {
+          "x": 12,
+          "y": 552,
+          "w": 366,
+          "h": 2222,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "more": {
+          "x": 29,
+          "y": 689,
+          "w": 332,
+          "h": 18,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        },
+        "calendar": {
+          "x": 12,
+          "y": 3035,
+          "w": 366,
+          "h": 99391,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        },
+        "firstEvent": {
+          "x": 85,
+          "y": 3101,
+          "w": 276,
+          "h": 133,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgb(230, 215, 255)",
+          "display": "block"
+        },
+        "eventCategory": {
+          "x": 91,
+          "y": 3106,
+          "w": 41,
+          "h": 18,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        },
+        "eventAnchor": {
+          "x": 91,
+          "y": 3107,
+          "w": 257,
+          "h": 72,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        },
+        "date": {
+          "x": 29,
+          "y": 3101,
+          "w": 48,
+          "h": 28,
+          "font": "13.6px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "weekday": {
+          "x": 29,
+          "y": 3118,
+          "w": 48,
+          "h": 11,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(85, 85, 85)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "months": [
+          {
+            "name": "January",
+            "top": 3035,
+            "h": 16388,
+            "w": 366,
+            "days": 31,
+            "explicit": 96,
+            "normal": 2030
+          },
+          {
+            "name": "February",
+            "top": 19443,
+            "h": 16146,
+            "w": 366,
+            "days": 28,
+            "explicit": 102,
+            "normal": 1899
+          },
+          {
+            "name": "March",
+            "top": 35609,
+            "h": 9738,
+            "w": 366,
+            "days": 31,
+            "explicit": 70,
+            "normal": 2060
+          },
+          {
+            "name": "April",
+            "top": 45367,
+            "h": 9581,
+            "w": 366,
+            "days": 30,
+            "explicit": 52,
+            "normal": 2033
+          },
+          {
+            "name": "May",
+            "top": 54968,
+            "h": 11208,
+            "w": 366,
+            "days": 31,
+            "explicit": 87,
+            "normal": 2081
+          },
+          {
+            "name": "June",
+            "top": 66196,
+            "h": 7409,
+            "w": 366,
+            "days": 30,
+            "explicit": 44,
+            "normal": 2021
+          },
+          {
+            "name": "July",
+            "top": 73625,
+            "h": 3840,
+            "w": 366,
+            "days": 31,
+            "explicit": 19,
+            "normal": 2132
+          },
+          {
+            "name": "August",
+            "top": 77485,
+            "h": 4859,
+            "w": 366,
+            "days": 31,
+            "explicit": 23,
+            "normal": 2049
+          },
+          {
+            "name": "September",
+            "top": 82364,
+            "h": 5064,
+            "w": 366,
+            "days": 30,
+            "explicit": 35,
+            "normal": 2028
+          },
+          {
+            "name": "October",
+            "top": 87448,
+            "h": 6430,
+            "w": 366,
+            "days": 31,
+            "explicit": 48,
+            "normal": 2119
+          },
+          {
+            "name": "November",
+            "top": 93898,
+            "h": 4933,
+            "w": 366,
+            "days": 30,
+            "explicit": 31,
+            "normal": 2002
+          },
+          {
+            "name": "December",
+            "top": 98851,
+            "h": 3575,
+            "w": 366,
+            "days": 31,
+            "explicit": 16,
+            "normal": 1922
+          }
+        ],
+        "domNodes": 6902,
+        "navTiming": {
+          "domContentLoadedMs": 3862,
+          "loadMs": 3862,
+          "responseEndMs": 3747
+        },
+        "paint": [
+          {
+            "name": "first-paint",
+            "ms": 3852
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 3852
+          }
+        ],
+        "resourcesSummary": {
+          "entryCount": 31,
+          "transferBytes": 143597,
+          "encodedBytes": 134297,
+          "decodedBytes": 1000705
+        }
+      },
+      "axeExpanded": {
+        "version": "4.11.1",
+        "passes": 28,
+        "violations": [
+          {
+            "id": "target-size",
+            "impact": "serious",
+            "description": "Ensure touch targets have sufficient size and space",
+            "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI",
+            "nodes": 39,
+            "examples": [
+              {
+                "target": [
+                  "#filter-category-markets"
+                ],
+                "summary": "Fix any of the following:\n  Target has insufficient size (13px by 13px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 18px instead of at least 24px."
+              },
+              {
+                "target": [
+                  "#filter-category-makers-artisan"
+                ],
+                "summary": "Fix any of the following:\n  Target has insufficient size (13px by 13px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 18px instead of at least 24px."
+              },
+              {
+                "target": [
+                  "#filter-category-art-markets"
+                ],
+                "summary": "Fix any of the following:\n  Target has insufficient size (13px by 13px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 18px instead of at least 24px."
+              },
+              {
+                "target": [
+                  "#filter-category-fairs"
+                ],
+                "summary": "Fix any of the following:\n  Target has insufficient size (13px by 13px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 18px instead of at least 24px."
+              },
+              {
+                "target": [
+                  "#filter-category-exhibitions"
+                ],
+                "summary": "Fix any of the following:\n  Target has insufficient size (13px by 13px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 18px instead of at least 24px."
+              }
+            ]
+          }
+        ],
+        "incomplete": [
+          {
+            "id": "aria-prohibited-attr",
+            "impact": "serious",
+            "nodes": 1
+          }
+        ]
+      },
+      "axeInitial": {
+        "version": "4.11.1",
+        "passes": 25,
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "aria-prohibited-attr",
+            "impact": "serious",
+            "nodes": 1
+          }
+        ]
+      },
+      "taskRunLoad": {
+        "http": 200,
+        "readyElapsedMs": 6367,
+        "sha": "480d265829329983e5a98e55db77cd61efd85a56"
+      }
+    },
+    {
+      "name": "reflow",
+      "host": "https://sachinkainth.github.io/greater-london-markets-events-calendar/",
+      "width": 320,
+      "height": 800,
+      "tasks": [],
+      "errors": [],
+      "failedRequests": [],
+      "load": {
+        "http": 200,
+        "readyElapsedMs": 3975,
+        "sha": "480d265829329983e5a98e55db77cd61efd85a56"
+      },
+      "initial": {
+        "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/",
+        "build": {
+          "sha": "480d265829329983e5a98e55db77cd61efd85a56",
+          "deployedAt": "2027-01-02 14:15 UTC"
+        },
+        "title": "Greater London Markets & Events Calendar 2027",
+        "viewport": {
+          "w": 320,
+          "h": 800
+        },
+        "document": {
+          "w": 320,
+          "h": 114706
+        },
+        "status": "24999 matching occurrences — 623 dated or legacy recurring; 24376 usual market patterns (check before travel).",
+        "coverage": "Evidence coverage for 2027 (dated occurrences, including usual patterns): 24987 of 24999 have verified boroughs; 20945 have verified general admission; 7793 have verified venue coordinates. Missing information is excluded by the corresponding strict filter. Postcode radius uses verified venue points and straight-line distance.",
+        "yearLinks": [
+          {
+            "text": "2026 (archive)",
+            "ariaCurrent": null,
+            "x": 12,
+            "y": 152,
+            "w": 119,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "2027 (current)",
+            "ariaCurrent": "page",
+            "x": 139,
+            "y": 152,
+            "w": 118,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "yearNote": "",
+        "header": {
+          "x": 12,
+          "y": 21,
+          "w": 296,
+          "h": 577,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "h1": {
+          "x": 12,
+          "y": 21,
+          "w": 296,
+          "h": 111,
+          "font": "32px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "today": {
+          "x": 12,
+          "y": 261,
+          "w": 58,
+          "h": 26,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 238)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "monthLinks": [
+          {
+            "text": "Jan",
+            "x": 12,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Feb",
+            "x": 60,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Mar",
+            "x": 108,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Apr",
+            "x": 156,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "May",
+            "x": 204,
+            "y": 193,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jun",
+            "x": 255,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jul",
+            "x": 12,
+            "y": 223,
+            "w": 35,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Aug",
+            "x": 55,
+            "y": 223,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Sep",
+            "x": 106,
+            "y": 223,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Oct",
+            "x": 156,
+            "y": 223,
+            "w": 39,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Nov",
+            "x": 202,
+            "y": 223,
+            "w": 42,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Dec",
+            "x": 252,
+            "y": 223,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "search": {
+          "x": 29,
+          "y": 656,
+          "w": 262,
+          "h": 35,
+          "font": "15.2px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "filterPanel": {
+          "x": 12,
+          "y": 618,
+          "w": 296,
+          "h": 214,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "more": {
+          "x": 29,
+          "y": 755,
+          "w": 262,
+          "h": 18,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        },
+        "calendar": {
+          "x": 12,
+          "y": 1115,
+          "w": 296,
+          "h": 113543,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        },
+        "firstEvent": {
+          "x": 76,
+          "y": 1178,
+          "w": 218,
+          "h": 170,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgb(230, 215, 255)",
+          "display": "block"
+        },
+        "eventCategory": {
+          "x": 82,
+          "y": 1183,
+          "w": 41,
+          "h": 18,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        },
+        "eventAnchor": {
+          "x": 82,
+          "y": 1184,
+          "w": 203,
+          "h": 91,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        },
+        "date": {
+          "x": 26,
+          "y": 1178,
+          "w": 42,
+          "h": 28,
+          "font": "13.6px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "weekday": {
+          "x": 26,
+          "y": 1195,
+          "w": 42,
+          "h": 11,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(85, 85, 85)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "months": [
+          {
+            "name": "January",
+            "top": 1115,
+            "h": 19063,
+            "w": 296,
+            "days": 31,
+            "explicit": 96,
+            "normal": 2030
+          },
+          {
+            "name": "February",
+            "top": 20199,
+            "h": 18447,
+            "w": 296,
+            "days": 28,
+            "explicit": 102,
+            "normal": 1899
+          },
+          {
+            "name": "March",
+            "top": 38665,
+            "h": 10983,
+            "w": 296,
+            "days": 31,
+            "explicit": 70,
+            "normal": 2060
+          },
+          {
+            "name": "April",
+            "top": 49668,
+            "h": 10899,
+            "w": 296,
+            "days": 30,
+            "explicit": 52,
+            "normal": 2033
+          },
+          {
+            "name": "May",
+            "top": 60588,
+            "h": 12963,
+            "w": 296,
+            "days": 31,
+            "explicit": 87,
+            "normal": 2081
+          },
+          {
+            "name": "June",
+            "top": 73571,
+            "h": 8469,
+            "w": 296,
+            "days": 30,
+            "explicit": 44,
+            "normal": 2021
+          },
+          {
+            "name": "July",
+            "top": 82060,
+            "h": 4193,
+            "w": 296,
+            "days": 31,
+            "explicit": 19,
+            "normal": 2132
+          },
+          {
+            "name": "August",
+            "top": 86272,
+            "h": 5499,
+            "w": 296,
+            "days": 31,
+            "explicit": 23,
+            "normal": 2049
+          },
+          {
+            "name": "September",
+            "top": 91791,
+            "h": 5846,
+            "w": 296,
+            "days": 30,
+            "explicit": 35,
+            "normal": 2028
+          },
+          {
+            "name": "October",
+            "top": 97657,
+            "h": 7384,
+            "w": 296,
+            "days": 31,
+            "explicit": 48,
+            "normal": 2119
+          },
+          {
+            "name": "November",
+            "top": 105062,
+            "h": 5622,
+            "w": 296,
+            "days": 30,
+            "explicit": 31,
+            "normal": 2002
+          },
+          {
+            "name": "December",
+            "top": 110703,
+            "h": 3954,
+            "w": 296,
+            "days": 31,
+            "explicit": 16,
+            "normal": 1922
+          }
+        ],
+        "domNodes": 6902,
+        "navTiming": {
+          "domContentLoadedMs": 3167,
+          "loadMs": 3167,
+          "responseEndMs": 3073
+        },
+        "paint": [
+          {
+            "name": "first-paint",
+            "ms": 3124
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 3124
+          }
+        ],
+        "resourcesSummary": {
+          "entryCount": 31,
+          "transferBytes": 143597,
+          "encodedBytes": 134297,
+          "decodedBytes": 1000705
+        }
+      },
+      "expanded": {
+        "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/",
+        "build": {
+          "sha": "480d265829329983e5a98e55db77cd61efd85a56",
+          "deployedAt": "2027-01-02 14:15 UTC"
+        },
+        "title": "Greater London Markets & Events Calendar 2027",
+        "viewport": {
+          "w": 320,
+          "h": 800
+        },
+        "document": {
+          "w": 320,
+          "h": 116874
+        },
+        "status": "24999 matching occurrences — 623 dated or legacy recurring; 24376 usual market patterns (check before travel).",
+        "coverage": "Evidence coverage for 2027 (dated occurrences, including usual patterns): 24987 of 24999 have verified boroughs; 20945 have verified general admission; 7793 have verified venue coordinates. Missing information is excluded by the corresponding strict filter. Postcode radius uses verified venue points and straight-line distance.",
+        "yearLinks": [
+          {
+            "text": "2026 (archive)",
+            "ariaCurrent": null,
+            "x": 12,
+            "y": 152,
+            "w": 119,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "2027 (current)",
+            "ariaCurrent": "page",
+            "x": 139,
+            "y": 152,
+            "w": 118,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "yearNote": "",
+        "header": {
+          "x": 12,
+          "y": 21,
+          "w": 296,
+          "h": 577,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "h1": {
+          "x": 12,
+          "y": 21,
+          "w": 296,
+          "h": 111,
+          "font": "32px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "today": {
+          "x": 12,
+          "y": 261,
+          "w": 58,
+          "h": 26,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 238)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "monthLinks": [
+          {
+            "text": "Jan",
+            "x": 12,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Feb",
+            "x": 60,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Mar",
+            "x": 108,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Apr",
+            "x": 156,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "May",
+            "x": 204,
+            "y": 193,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jun",
+            "x": 255,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jul",
+            "x": 12,
+            "y": 223,
+            "w": 35,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Aug",
+            "x": 55,
+            "y": 223,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Sep",
+            "x": 106,
+            "y": 223,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Oct",
+            "x": 156,
+            "y": 223,
+            "w": 39,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Nov",
+            "x": 202,
+            "y": 223,
+            "w": 42,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Dec",
+            "x": 252,
+            "y": 223,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "search": {
+          "x": 29,
+          "y": 656,
+          "w": 262,
+          "h": 35,
+          "font": "15.2px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "filterPanel": {
+          "x": 12,
+          "y": 618,
+          "w": 296,
+          "h": 2383,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "more": {
+          "x": 29,
+          "y": 755,
+          "w": 262,
+          "h": 18,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        },
+        "calendar": {
+          "x": 12,
+          "y": 3284,
+          "w": 296,
+          "h": 113543,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        },
+        "firstEvent": {
+          "x": 76,
+          "y": 3347,
+          "w": 218,
+          "h": 170,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgb(230, 215, 255)",
+          "display": "block"
+        },
+        "eventCategory": {
+          "x": 82,
+          "y": 3352,
+          "w": 41,
+          "h": 18,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        },
+        "eventAnchor": {
+          "x": 82,
+          "y": 3353,
+          "w": 203,
+          "h": 91,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        },
+        "date": {
+          "x": 26,
+          "y": 3347,
+          "w": 42,
+          "h": 28,
+          "font": "13.6px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "weekday": {
+          "x": 26,
+          "y": 3364,
+          "w": 42,
+          "h": 11,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(85, 85, 85)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "months": [
+          {
+            "name": "January",
+            "top": 3284,
+            "h": 19063,
+            "w": 296,
+            "days": 31,
+            "explicit": 96,
+            "normal": 2030
+          },
+          {
+            "name": "February",
+            "top": 22367,
+            "h": 18447,
+            "w": 296,
+            "days": 28,
+            "explicit": 102,
+            "normal": 1899
+          },
+          {
+            "name": "March",
+            "top": 40834,
+            "h": 10983,
+            "w": 296,
+            "days": 31,
+            "explicit": 70,
+            "normal": 2060
+          },
+          {
+            "name": "April",
+            "top": 51836,
+            "h": 10899,
+            "w": 296,
+            "days": 30,
+            "explicit": 52,
+            "normal": 2033
+          },
+          {
+            "name": "May",
+            "top": 62756,
+            "h": 12963,
+            "w": 296,
+            "days": 31,
+            "explicit": 87,
+            "normal": 2081
+          },
+          {
+            "name": "June",
+            "top": 75739,
+            "h": 8469,
+            "w": 296,
+            "days": 30,
+            "explicit": 44,
+            "normal": 2021
+          },
+          {
+            "name": "July",
+            "top": 84228,
+            "h": 4193,
+            "w": 296,
+            "days": 31,
+            "explicit": 19,
+            "normal": 2132
+          },
+          {
+            "name": "August",
+            "top": 88441,
+            "h": 5499,
+            "w": 296,
+            "days": 31,
+            "explicit": 23,
+            "normal": 2049
+          },
+          {
+            "name": "September",
+            "top": 93959,
+            "h": 5846,
+            "w": 296,
+            "days": 30,
+            "explicit": 35,
+            "normal": 2028
+          },
+          {
+            "name": "October",
+            "top": 99826,
+            "h": 7384,
+            "w": 296,
+            "days": 31,
+            "explicit": 48,
+            "normal": 2119
+          },
+          {
+            "name": "November",
+            "top": 107230,
+            "h": 5622,
+            "w": 296,
+            "days": 30,
+            "explicit": 31,
+            "normal": 2002
+          },
+          {
+            "name": "December",
+            "top": 112872,
+            "h": 3954,
+            "w": 296,
+            "days": 31,
+            "explicit": 16,
+            "normal": 1922
+          }
+        ],
+        "domNodes": 6902,
+        "navTiming": {
+          "domContentLoadedMs": 3167,
+          "loadMs": 3167,
+          "responseEndMs": 3073
+        },
+        "paint": [
+          {
+            "name": "first-paint",
+            "ms": 3124
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 3124
+          }
+        ],
+        "resourcesSummary": {
+          "entryCount": 31,
+          "transferBytes": 143597,
+          "encodedBytes": 134297,
+          "decodedBytes": 1000705
+        }
+      }
+    },
+    {
+      "name": "cloudflare",
+      "host": "https://greater-london-markets-events-calendar.sachinkainth.workers.dev/",
+      "width": 390,
+      "height": 844,
+      "tasks": [],
+      "errors": [],
+      "failedRequests": [],
+      "load": {
+        "http": 200,
+        "readyElapsedMs": 4162,
+        "sha": "480d265829329983e5a98e55db77cd61efd85a56"
+      },
+      "initial": {
+        "url": "https://greater-london-markets-events-calendar.sachinkainth.workers.dev/",
+        "build": {
+          "sha": "480d265829329983e5a98e55db77cd61efd85a56",
+          "deployedAt": "2027-01-02 14:13 UTC"
+        },
+        "title": "Greater London Markets & Events Calendar 2027",
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "document": {
+          "w": 390,
+          "h": 100466
+        },
+        "status": "24999 matching occurrences — 623 dated or legacy recurring; 24376 usual market patterns (check before travel).",
+        "coverage": "Evidence coverage for 2027 (dated occurrences, including usual patterns): 24987 of 24999 have verified boroughs; 20945 have verified general admission; 7793 have verified venue coordinates. Missing information is excluded by the corresponding strict filter. Postcode radius uses verified venue points and straight-line distance.",
+        "yearLinks": [
+          {
+            "text": "2026 (archive)",
+            "ariaCurrent": null,
+            "x": 12,
+            "y": 152,
+            "w": 119,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "2027 (current)",
+            "ariaCurrent": "page",
+            "x": 139,
+            "y": 152,
+            "w": 118,
+            "h": 29,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "yearNote": "",
+        "header": {
+          "x": 12,
+          "y": 21,
+          "w": 366,
+          "h": 511,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "h1": {
+          "x": 12,
+          "y": 21,
+          "w": 366,
+          "h": 111,
+          "font": "32px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "today": {
+          "x": 12,
+          "y": 261,
+          "w": 58,
+          "h": 26,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 238)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "monthLinks": [
+          {
+            "text": "Jan",
+            "x": 12,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Feb",
+            "x": 60,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Mar",
+            "x": 108,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Apr",
+            "x": 156,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "May",
+            "x": 204,
+            "y": 193,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jun",
+            "x": 255,
+            "y": 193,
+            "w": 40,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Jul",
+            "x": 304,
+            "y": 193,
+            "w": 35,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Aug",
+            "x": 12,
+            "y": 223,
+            "w": 43,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Sep",
+            "x": 63,
+            "y": 223,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Oct",
+            "x": 112,
+            "y": 223,
+            "w": 39,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Nov",
+            "x": 159,
+            "y": 223,
+            "w": 42,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          },
+          {
+            "text": "Dec",
+            "x": 209,
+            "y": 223,
+            "w": 41,
+            "h": 26,
+            "font": "16px",
+            "weight": "700",
+            "fg": "rgb(0, 0, 238)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "display": "block"
+          }
+        ],
+        "search": {
+          "x": 29,
+          "y": 590,
+          "w": 332,
+          "h": 35,
+          "font": "15.2px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "filterPanel": {
+          "x": 12,
+          "y": 552,
+          "w": 366,
+          "h": 214,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "display": "block"
+        },
+        "more": {
+          "x": 29,
+          "y": 689,
+          "w": 332,
+          "h": 18,
+          "font": "16px",
+          "weight": "700",
+          "fg": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        },
+        "calendar": {
+          "x": 12,
+          "y": 1028,
+          "w": 366,
+          "h": 99391,
+          "font": "16px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        },
+        "firstEvent": {
+          "x": 85,
+          "y": 1094,
+          "w": 276,
+          "h": 133,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgb(230, 215, 255)",
+          "display": "block"
+        },
+        "eventCategory": {
+          "x": 91,
+          "y": 1099,
+          "w": 41,
+          "h": 18,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        },
+        "eventAnchor": {
+          "x": 91,
+          "y": 1100,
+          "w": 257,
+          "h": 72,
+          "font": "13.6px",
+          "weight": "400",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        },
+        "date": {
+          "x": 29,
+          "y": 1094,
+          "w": 48,
+          "h": 28,
+          "font": "13.6px",
+          "weight": "700",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "weekday": {
+          "x": 29,
+          "y": 1111,
+          "w": 48,
+          "h": 11,
+          "font": "10.2px",
+          "weight": "400",
+          "fg": "rgb(85, 85, 85)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        },
+        "months": [
+          {
+            "name": "January",
+            "top": 1028,
+            "h": 16388,
+            "w": 366,
+            "days": 31,
+            "explicit": 96,
+            "normal": 2030
+          },
+          {
+            "name": "February",
+            "top": 17435,
+            "h": 16146,
+            "w": 366,
+            "days": 28,
+            "explicit": 102,
+            "normal": 1899
+          },
+          {
+            "name": "March",
+            "top": 33601,
+            "h": 9738,
+            "w": 366,
+            "days": 31,
+            "explicit": 70,
+            "normal": 2060
+          },
+          {
+            "name": "April",
+            "top": 43359,
+            "h": 9581,
+            "w": 366,
+            "days": 30,
+            "explicit": 52,
+            "normal": 2033
+          },
+          {
+            "name": "May",
+            "top": 52960,
+            "h": 11208,
+            "w": 366,
+            "days": 31,
+            "explicit": 87,
+            "normal": 2081
+          },
+          {
+            "name": "June",
+            "top": 64189,
+            "h": 7409,
+            "w": 366,
+            "days": 30,
+            "explicit": 44,
+            "normal": 2021
+          },
+          {
+            "name": "July",
+            "top": 71618,
+            "h": 3840,
+            "w": 366,
+            "days": 31,
+            "explicit": 19,
+            "normal": 2132
+          },
+          {
+            "name": "August",
+            "top": 75478,
+            "h": 4859,
+            "w": 366,
+            "days": 31,
+            "explicit": 23,
+            "normal": 2049
+          },
+          {
+            "name": "September",
+            "top": 80357,
+            "h": 5064,
+            "w": 366,
+            "days": 30,
+            "explicit": 35,
+            "normal": 2028
+          },
+          {
+            "name": "October",
+            "top": 85440,
+            "h": 6430,
+            "w": 366,
+            "days": 31,
+            "explicit": 48,
+            "normal": 2119
+          },
+          {
+            "name": "November",
+            "top": 91890,
+            "h": 4933,
+            "w": 366,
+            "days": 30,
+            "explicit": 31,
+            "normal": 2002
+          },
+          {
+            "name": "December",
+            "top": 96844,
+            "h": 3575,
+            "w": 366,
+            "days": 31,
+            "explicit": 16,
+            "normal": 1922
+          }
+        ],
+        "domNodes": 6902,
+        "navTiming": {
+          "domContentLoadedMs": 3101,
+          "loadMs": 3101,
+          "responseEndMs": 2947
+        },
+        "paint": [
+          {
+            "name": "first-paint",
+            "ms": 3076
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 3076
+          }
+        ],
+        "resourcesSummary": {
+          "entryCount": 31,
+          "transferBytes": 131043,
+          "encodedBytes": 121743,
+          "decodedBytes": 1000707
+        }
+      }
+    }
+  ],
+  "notes": [],
+  "syntheticError": {
+    "http": 200,
+    "status": "Unable to load calendar data. Please reload the page and try again.",
+    "body": "Categories:\nMarkets\nMakers & artisan markets\nArt markets\nFairs\nExhibitions\nPop-ups & curated temporary shopping\nFlowers\nAntiques\nCheese\nFoodSt\nMakers Market\nArt\nCar Boot\nDuck Pond\nDuck Pond Christmas Market\nFood Market\nWinter Fair\n\nUnable to load calendar data. Please reload the page and try again.\n\nBuild: 480d265 · deployed 2027-01-02 14:15 UTC",
+    "screenshot": "mobile-load-error.jpg"
+  },
+  "manualAccessibility": {
+    "incomplete": [
+      {
+        "id": "aria-prohibited-attr",
+        "nodes": [
+          {
+            "target": [
+              ".legend"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute is not well supported on a div with no valid role attribute.",
+            "html": "<div class=\"legend\" aria-label=\"Event colour key\">"
+          }
+        ]
+      }
+    ],
+    "violations": [
+      {
+        "id": "target-size",
+        "nodes": 39
+      }
+    ],
+    "checkbox": {
+      "width": 13,
+      "height": 13,
+      "y": 1073.46875
+    },
+    "checkboxLabel": {
+      "width": 303.625,
+      "height": 21,
+      "y": 1069.46875
+    },
+    "nextLabel": {
+      "width": 303.625,
+      "height": 21,
+      "y": 1090.46875
+    },
+    "palettes": [
+      {
+        "bg": "rgb(255, 255, 255)",
+        "fg": "rgb(0, 0, 0)",
+        "contrast": 21
+      },
+      {
+        "bg": "rgb(255, 192, 203)",
+        "fg": "rgb(0, 0, 0)",
+        "contrast": 13.654214140493226
+      },
+      {
+        "bg": "rgb(217, 179, 255)",
+        "fg": "rgb(0, 0, 0)",
+        "contrast": 11.84238256673149
+      },
+      {
+        "bg": "rgb(255, 240, 153)",
+        "fg": "rgb(0, 0, 0)",
+        "contrast": 18.176016820632228
+      },
+      {
+        "bg": "rgb(255, 179, 71)",
+        "fg": "rgb(0, 0, 0)",
+        "contrast": 11.791026303209124
+      },
+      {
+        "bg": "rgb(173, 216, 230)",
+        "fg": "rgb(0, 0, 0)",
+        "contrast": 13.741828256161323
+      },
+      {
+        "bg": "rgb(204, 193, 72)",
+        "fg": "rgb(0, 0, 0)",
+        "contrast": 11.28903544488372
+      },
+      {
+        "bg": "rgb(72, 236, 236)",
+        "fg": "rgb(0, 0, 0)",
+        "contrast": 14.484950326871408
+      },
+      {
+        "bg": "rgb(243, 88, 64)",
+        "fg": "rgb(0, 0, 0)",
+        "contrast": 6.2808598019567
+      },
+      {
+        "bg": "rgb(184, 216, 192)",
+        "fg": "rgb(0, 0, 0)",
+        "contrast": 13.621570369138633
+      },
+      {
+        "bg": "rgb(179, 177, 182)",
+        "fg": "rgb(0, 0, 0)",
+        "contrast": 9.881077164834585
+      },
+      {
+        "bg": "rgb(230, 215, 255)",
+        "fg": "rgb(0, 0, 0)",
+        "contrast": 15.52877432792612
+      },
+      {
+        "bg": "rgb(215, 232, 245)",
+        "fg": "rgb(0, 0, 0)",
+        "contrast": 16.750574127770584
+      }
+    ],
+    "title": "Greater London Markets & Events Calendar 2027"
+  },
+  "initialFailedSearch": {
+    "query": "Chiswick Flower Market",
+    "desktop": {
+      "name": "search market",
+      "status": "No matching events. Try clearing filters or broadening your search. Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+      "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?q=Chiswick+Flower+Market#month1",
+      "jumpVisible": false,
+      "applied": "1 active filter groups"
+    },
+    "mobile": {
+      "name": "search market",
+      "status": "No matching events. Try clearing filters or broadening your search. Review-only schedule exceptions are hidden while filtering; clear filters to see them.",
+      "url": "https://sachinkainth.github.io/greater-london-markets-events-calendar/?q=Chiswick+Flower+Market#month1",
+      "jumpVisible": false,
+      "applied": "1 active filter groups"
+    },
+    "reason": "No matching occurrences; jump hidden; corrected positive search to confirmed present Myddleton Road Market. No additional event verification implied."
+  },
+  "preview": {
+    "previousUrl": "https://ba3f519b-greater-london-markets-events-calendar.sachinkainth.workers.dev/",
+    "buildMetaHttp": 500,
+    "outcome": "Worker threw exception; prior preview run verified before merge but cannot recapture this expired preview. Documentation PR preview pending."
+  }
+}
