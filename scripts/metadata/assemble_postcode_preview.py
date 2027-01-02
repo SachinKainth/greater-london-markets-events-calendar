@@ -13,6 +13,17 @@ MAX_SITE_FILES = 19000
 MAX_SITE_BYTES = 900_000_000
 MAX_FILE_BYTES = 25 * 1024 * 1024
 
+def copy_public_files(repo, site):
+    site.mkdir()
+    for name in (*PUBLIC_FILES, *PUBLIC_DIRS):
+        source = repo / name
+        if source.is_symlink() or any(p.is_symlink() for p in source.rglob("*")):
+            raise ValueError("Unsafe site input: " + name)
+        if name in PUBLIC_FILES:
+            shutil.copy2(source, site / name)
+        else:
+            shutil.copytree(source, site / name)
+
 def assemble(repo, snapshot, expected, destination):
     repo = repo.resolve()
     destination = destination.resolve()
@@ -21,15 +32,7 @@ def assemble(repo, snapshot, expected, destination):
     identity = verify_snapshot(snapshot, expected)
     with tempfile.TemporaryDirectory(dir=destination.parent) as tmp:
         site = Path(tmp) / "site"
-        site.mkdir()
-        for name in (*PUBLIC_FILES, *PUBLIC_DIRS):
-            source = repo / name
-            if source.is_symlink() or any(p.is_symlink() for p in source.rglob("*")):
-                raise ValueError("Unsafe site input: " + name)
-            if name in PUBLIC_FILES:
-                shutil.copy2(source, site / name)
-            else:
-                shutil.copytree(source, site / name)
+        copy_public_files(repo, site)
         root = site / "data" / "postcodes"
         root.mkdir()
         isolated = isolate(snapshot, root, expected)
