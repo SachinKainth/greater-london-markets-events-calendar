@@ -6,6 +6,7 @@ import {readFile,writeFile} from "node:fs/promises";
 import {setTimeout as delay} from "node:timers/promises";
 import process from "node:process";
 import assert from "node:assert/strict";
+import {verifyEnabledPostcodeScenario} from "./hostedPostcodeScenario.js";
 import {resolveCalendarYear} from "../../js/core/yearSelection.js";
 import {PUBLISHED_YEARS} from "../../config/published-years.js";
 import {POSTCODE_RELEASE} from "../../config/postcode.config.js";
@@ -124,55 +125,9 @@ try{
      assert.match(await page.locator(".advanced-filters").textContent(),/Postcode lookup is not enabled yet/);
     }else{
      assert(snapshot.ok,"Enabled snapshot manifest not accessible");
-     const field=page.locator("#filter-postcode"),radius=page.locator("#filter-radius-miles");
-     async function submit(value,message){
-      await field.fill(value);await field.press("Enter");
-      await page.waitForFunction(t=>document.getElementById("filter-postcode-status")?.textContent.includes(t),message);
-     }
-     async function expectMatches(point,miles,boroughIds=[],admission="all"){
-      const expected=await page.evaluate(async({point,miles,boroughIds,admission,year})=>{
-       const {getCalendarData}=await import("./js/data/index.js");
-       const {buildOccurrenceIndex}=await import("./js/core/occurrenceIndex.js");
-       const {initialFilterState,reduceFilters,selectOccurrenceMatches}=await import("./js/core/filterState.js");
-       const index=buildOccurrenceIndex(await getCalendarData(year));
-       let state=reduceFilters(initialFilterState(year),{type:"geography",value:{radius:{origin:point,miles},boroughIds}});
-       state=reduceFilters(state,{type:"admission",value:{status:admission}});
-       const matches=selectOccurrenceMatches(index,state);
-       return {count:matches.length,normal:matches.filter(x=>x.occurrence.kind==="normal").length};
-      },{point,miles,boroughIds,admission,year:config.year});
-      await page.waitForFunction(({count,normal})=>{
-       const text=document.getElementById("filterResults")?.textContent??"";
-       return count===0?text.startsWith("No matching events"):text.startsWith(count+" matching occurrences — "+(count-normal)+" dated or legacy recurring; "+normal+" usual market patterns");
-      },expected);
-      return expected.count;
-     }
-     await submit("bad","Enter a complete UK postcode");assert.deepEqual(requests,[]);
-     const shardResponse=page.waitForResponse(res=>new URL(res.url()).pathname.endsWith("/SW1A.json")&&res.ok());
-     await submit("SW1A 1AA","Radius applied.");
-     const shard=await (await shardResponse).json();
-     assert(Array.isArray(shard.units?.["1AA"]));
-     const [latitude,longitude]=shard.units["1AA"],point={latitude,longitude};
-     assert(Number.isFinite(latitude)&&Number.isFinite(longitude));
-     const base=new URL("data/postcodes/snapshots/"+lock.provenanceSha256+"/",target.url).pathname;
-     assert.equal(requests.length,2);assert.equal(requests[0],base+"manifest.json");
-     assert(requests[1].startsWith(base)&&/\/\d{4}-\d{2}-\d{2}\/SW1A\.json$/.test(requests[1]));
-     const initialCount=await expectMatches(point,5);
-     assert(initialCount>0,"Enabled release has no matches for public reference postcode");
-     await page.locator("#filter-borough-E09000033").check();
-     const boroughCount=await expectMatches(point,5,["E09000033"]);
-     await radius.selectOption("0.25");
-     const quarterCount=await expectMatches(point,0.25,["E09000033"]);
-     await page.locator("#filter-admission").selectOption("free");
-     const freeCount=await expectMatches(point,0.25,["E09000033"],"free");
-     assert(freeCount<=quarterCount&&quarterCount<=boroughCount&&boroughCount<=initialCount);
-     assert.equal(requests.length,2);
-     await page.getByRole("button",{name:"Clear postcode radius",exact:true}).click();
-     await submit("BT1 5GS","Northern Ireland");assert.equal(requests.length,2);
-     await page.getByRole("button",{name:"Clear all filters",exact:true}).click();
-     assert.equal(await field.inputValue(),"");
-     assert(!/SW1A|1AA|latitude|radius=/.test(page.url()));
-     assert.equal(await page.evaluate(()=>localStorage.length+sessionStorage.length),0);
-     item.counts={initialCount,boroughCount,quarterCount,freeCount};
+     item.counts=await verifyEnabledPostcodeScenario({page,requests,year:config.year,
+      base:new URL("data/postcodes/snapshots/"+lock.provenanceSha256+"/",target.url).pathname,
+      requirePositiveInitialCount:true,checkPreviewDetails:false});
     }
     await page.locator("#filter-query").fill("art");
     await page.getByRole("button",{name:"Clear all filters",exact:true}).click();

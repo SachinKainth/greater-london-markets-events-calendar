@@ -34,10 +34,12 @@ on:
       - 'docs/architecture/postcode-published-lock.json'
       - '.github/workflows/verify-hosted-staged-calendar.yml'
       - 'scripts/metadata/verify-hosted-staged-calendar.mjs'
+      - 'scripts/metadata/hostedPostcodeScenario.js'
   pull_request:
     paths:
       - '.github/workflows/verify-hosted-staged-calendar.yml'
       - 'scripts/metadata/verify-hosted-staged-calendar.mjs'
+      - 'scripts/metadata/hostedPostcodeScenario.js'
 permissions:
   contents: read
 jobs:
