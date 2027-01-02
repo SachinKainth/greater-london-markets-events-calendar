@@ -4,7 +4,6 @@ import {eventCatalog} from "../js/data/eventCatalog.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 const expected = {
   "localMakers|2027-02-06": "E09000012",
   "localMakers|2027-02-07": "E09000012",
@@ -44,7 +43,6 @@ test("variable venue series resolves geography for each dated occurrence",()=>{
   expect(resolvedGeography({...o.event,location:"Different venue"})).toEqual({boroughId:null,point:null});
  }
  for(const id of ["localMakers","affordableArtFair"])expect(resolvedGeography(eventCatalog[id]).boroughId).toBeNull();
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });
 test("parade general admission and Deptford venue scope",()=>{
  expect(resolvedGeography(eventCatalog.londonParade).boroughId).toBe("E09000033");

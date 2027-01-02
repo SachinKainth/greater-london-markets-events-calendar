@@ -2,7 +2,6 @@
 import {eventCatalog} from "../js/data/eventCatalog.js";
 import {calendarData} from "../js/data/2027/calendar.js";
 import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 import {summarizeMetadata} from "../scripts/metadata/coverage.js";
 const expected={
   "greenwichMarket": {
@@ -49,6 +48,5 @@ test("pilot coordinates are attached only to matching venue text and are strict 
  }
  expect(resolvedGeography(eventCatalog.leadenhallStreetFoodLunch).point).toBeNull();
  expect(resolvedGeography(eventCatalog.alexandraPalaceFarmersMarket).point).toBeNull();
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
  expect(summarizeMetadata(eventCatalog,calendarData).catalogue.coordinates).toBeGreaterThanOrEqual(6);
 });

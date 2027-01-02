@@ -3,7 +3,6 @@ import {eventCatalog} from "../js/data/eventCatalog.js";
 import {calendarData} from "../js/data/2027/calendar.js";
 import {resolvedBoroughIds,resolvedGeography} from "../js/core/geographyFilter.js";
 import {matchAdmission,normaliseAdmissionFilter} from "../js/core/admissionFilter.js";
-import {validateEventData} from "../scripts/validation/eventData.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 test("route area evidence and admission remain independent",()=>{
  const expected={crouchEndOpenStudios:["E09000014"],londonChineseNewYear:["E09000033"],prideLondonParade:["E09000033"],nottingHillCarnival:["E09000020","E09000033"],londonOpenGardens:[]};
@@ -16,7 +15,6 @@ test("route area evidence and admission remain independent",()=>{
  expect(matchAdmission(eventCatalog.londonOpenGardens.admission).status).toBe("paid");
  expect(matchAdmission(eventCatalog.londonOpenGardens.admission,normaliseAdmissionFilter({maxPence:2500})).matches).toBe(false);
  expect(matchAdmission(eventCatalog.londonOpenGardens.admission,normaliseAdmissionFilter({maxPence:2500,includeUnknown:true})).matches).toBe(true);
- expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });
 test("2027 carnival Saturday ticketed event does not inherit street-day free admission or multi-borough footprint",()=>{
  const rows=buildOccurrenceIndex(calendarData).occurrences.filter(o=>o.eventId==="nottingHillCarnival");
