@@ -2,11 +2,10 @@
 import argparse
 import json
 import re
-import shutil
 import subprocess
 import tempfile
 from pathlib import Path
-from assemble_postcode_preview import PUBLIC_FILES, PUBLIC_DIRS, MAX_SITE_FILES, MAX_SITE_BYTES, MAX_FILE_BYTES
+from assemble_postcode_preview import MAX_SITE_FILES, MAX_SITE_BYTES, MAX_FILE_BYTES, copy_public_files
 from consume_postcode_release import consume, release_identity
 
 FEED_NAME = "calendar.ics"
@@ -54,17 +53,6 @@ def stage_site(repo, destination, consumer=consume, feed=write_calendar_feed):
         report.update(measure_within_budget(site))
         site.rename(destination)
     return report
-
-def copy_public_files(repo, site):
-    site.mkdir()
-    for name in (*PUBLIC_FILES, *PUBLIC_DIRS):
-        source = repo / name
-        if source.is_symlink() or any(p.is_symlink() for p in source.rglob("*")):
-            raise ValueError("Unsafe site input: " + name)
-        if name in PUBLIC_FILES:
-            shutil.copy2(source, site / name)
-        else:
-            shutil.copytree(source, site / name)
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
